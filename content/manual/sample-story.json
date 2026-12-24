@@ -1,14 +1,15 @@
 {
-  "id": "welcome-indusvale-v3",
-  "pinned": true,
+  "id": "indusvale-mountain-to-sea-corridor",
   "desk": "MAGAZINE",
-  "region": "AJK & Pakistan",
+  "pinned": true,
+  "region": "Pakistan, AJK & Global Diaspora",
   "date": "2026-12-24",
-  "title_en": "Why INDUSVALE: Connecting the Mountain-to-Sea Corridor",
-  "title_ur": "انڈس ویل کیوں: پہاڑوں سے سمندر تک کا نیا صحافتی سفر",
-  "summary_en": "From Muzaffarabad and Islamabad to the global diaspora, INDUSVALE brings verification-first reporting across markets, regional governance, and heritage.",
-  "summary_ur": "مظفرآباد اور اسلام آباد سے عالمی ڈائاسپورا تک، انڈس ویل معیشت، علاقائی گورننس اور تہذیبی ورثے پر تصدیق شدہ صحافت پیش کرتا ہے۔",
-  "body_en": "Built on a bilingual English and Urdu editorial mandate, INDUSVALE unites independent regional reporting from Azad Jammu and Kashmir with national market intelligence from Pakistan and global diaspora perspectives.",
+  "title_en": "Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time",
+  "title_ur": "انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن",
+  "summary_en": "From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.",
+  "summary_ur": "مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔",
+  "body_en": "Regional decision-makers rarely suffer from a lack of headlines; they suffer from fragmented timelines. A currency move hits in Karachi, a hydro or tourism policy shifts in Muzaffarabad, and remittance sentiment surfaces hours earlier across diaspora feeds in the Gulf and Britain. INDUSVALE is structured as a single bilingual desk to compress that gap: automated ingestion every three hours, live client-side FX ticks every sixty seconds, explicit delta tracking against prior snapshots, and a dedicated SOCIAL desk that surfaces community signals without laundering unverified rumors into fact.",
   "source_name": "INDUSVALE Editorial Board",
-  "source_url": "https://indusvale.gt.tc"
+  "source_url": "https://indusvale.gt.tc",
+  "tags": ["editorial", "ajk", "markets", "diaspora"]
 }
