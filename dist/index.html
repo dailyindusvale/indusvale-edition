@@ -1,139 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daily INDUSVALE — Pakistan, Kashmir &amp; Markets Terminal</title>
-  <meta name="description" content="Bilingual digital broadsheet & market terminal covering Pakistan, Azad Jammu & Kashmir, live FX/bullion/crude, and diaspora affairs." />
+  <meta name="description" content="Bilingual digital broadsheet & market terminal covering Pakistan, Kashmir, live FX/bullion/crude, and global cities." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2242%22%20height%3D%2242%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%20style%3D%22flex-shrink%3A0%3Bdisplay%3Ablock%3B%22%3E%0A%20%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23111317%22%20stroke%3D%22%23D4AF37%22%20stroke-width%3D%222.5%22/%3E%0A%20%20%3Cpath%20d%3D%22M10%2044L25%2022L35%2035L43%2026L54%2044H10Z%22%20fill%3D%22%23E6ECF2%22/%3E%0A%20%20%3Cpath%20d%3D%22M10%2049C18%2044%2026%2053%2034%2048C42%2043%2048%2051%2054%2047V54H10V49Z%22%20fill%3D%22%23C8102E%22/%3E%0A%20%20%3Cpath%20d%3D%22M47%2011C51%2014%2052%2019%2048%2023C44%2020%2043%2015%2047%2011Z%22%20fill%3D%22%232E6F2B%22/%3E%0A%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2242%22%20height%3D%2242%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%20style%3D%22flex-shrink%3A0%3Bdisplay%3Ablock%3B%22%3E%0A%20%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23111317%22%20stroke%3D%22%23D4AF37%22%20stroke-width%3D%222.5%22/%3E%0A%20%20%3Cpath%20d%3D%22M10%2044L25%2022L35%2035L43%2026L54%2044H10Z%22%20fill%3D%22%23E6ECF2%22/%3E%0A%20%20%3Cpath%20d%3D%22M10%2049C18%2044%2026%2053%2034%2048C42%2043%2048%2051%2054%2047V54H10V49Z%22%20fill%3D%22%23C8102E%22/%3E%0A%20%20%3Cpath%20d%3D%22M47%2011C51%2014%2052%2019%2048%2023C44%2020%2043%2015%2047%2011Z%22%20fill%3D%22%232E6F2B%22/%3E%0A%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg:#0B0D10; --panel:#12161C; --panel2:#181D25; --line:#262E3A;
-      --text:#F2F5F8; --muted:#93A0B2; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37;
+      --bg:#111317; --panel:#171B22; --panel2:#1E242E; --line:#2B3340;
+      --text:#F3F5F8; --muted:#9AA7B8; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37;
+      --tape-bg:#0B0D10; --header-bg:rgba(17,19,23,.92); --shadow:0 12px 30px rgba(0,0,0,.28);
     }
-    * { box-sizing:border-box; }
+    html[data-theme="light"] {
+      --bg:#F5F3EE; --panel:#FFFFFF; --panel2:#EFECE5; --line:#D7D1C5;
+      --text:#111317; --muted:#56606E; --red:#C8102E; --green:#2E6F2B; --gold:#A7831C;
+      --tape-bg:#111317; --header-bg:rgba(245,243,238,.94); --shadow:0 10px 24px rgba(17,19,23,.08);
+    }
+    * { box-sizing:border-box; min-width:0; }
+    html, body { overflow-x:hidden; max-width:100%; }
     body {
       margin:0;
       background:
-        radial-gradient(1200px 550px at 85% -10%, rgba(200,16,46,.16), transparent 60%),
-        radial-gradient(900px 500px at 8% 0%, rgba(46,111,43,.14), transparent 55%),
+        radial-gradient(1100px 480px at 88% -8%, rgba(200,16,46,.14), transparent 60%),
+        radial-gradient(850px 440px at 10% 0%, rgba(46,111,43,.12), transparent 55%),
         var(--bg);
       color:var(--text); font-family:'Inter',sans-serif;
     }
     .mono { font-family:'JetBrains Mono',monospace; font-variant-numeric:tabular-nums; }
 
-    .tape { display:flex; align-items:center; height:36px; background:#07090C; border-bottom:1px solid var(--line); overflow:hidden; }
-    .tape-tag { position:relative; z-index:2; flex-shrink:0; height:100%; padding:0 13px; display:flex; align-items:center; background:var(--red); color:#fff; font-size:11px; font-weight:800; letter-spacing:.08em; }
+    .tape { display:flex; align-items:center; height:34px; background:var(--tape-bg); border-bottom:1px solid var(--line); overflow:hidden; }
+    .tape-tag { flex-shrink:0; height:100%; padding:0 13px; display:flex; align-items:center; background:var(--red); color:#fff; font-size:11px; font-weight:800; letter-spacing:.08em; }
     .tape-mask { flex:1; overflow:hidden; }
-    .tape-track { display:inline-block; white-space:nowrap; padding-left:20px; font-size:12px; color:#DCE3EC; animation:scroll 42s linear infinite; }
+    .tape-track { display:inline-block; white-space:nowrap; padding-left:20px; font-size:12px; color:#E6ECF2; animation:scroll 44s linear infinite; }
     .tape:hover .tape-track { animation-play-state:paused; }
     @keyframes scroll { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 
-    header { position:sticky; top:0; z-index:30; backdrop-filter:blur(12px); background:rgba(11,13,16,.92); border-bottom:1px solid var(--line); }
+    header { position:sticky; top:0; z-index:30; backdrop-filter:blur(12px); background:var(--header-bg); border-bottom:1px solid var(--line); }
     .head-inner { max-width:1380px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
     .brand { display:flex; align-items:center; gap:11px; text-decoration:none; color:inherit; }
-    .brand-text { display:flex; flex-direction:column; line-height:1; }
-    .brand-daily { font-size:10px; font-weight:800; letter-spacing:.22em; color:var(--gold); text-transform:uppercase; margin-bottom:2px; }
-    .wm { font-family:'Montserrat',sans-serif; font-size:22px; font-weight:900; }
+    .brand-text { display:flex; flex-direction:column; line-height:1.05; }
+    .brand-daily { font-size:10px; font-weight:800; letter-spacing:.22em; color:var(--gold); text-transform:uppercase; }
+    .wm { font-family:'Montserrat',sans-serif; font-size:21px; font-weight:900; }
     .wm span { color:var(--red); }
 
     .controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
     .weather-box { display:flex; align-items:center; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:5px 10px; font-size:12px; }
-    .weather-box select { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:4px 8px; font-size:12px; }
-    .pill { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:7px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; }
+    .weather-box select { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:4px 8px; font-size:12px; max-width:240px; }
+    .pill { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:8px 12px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; }
     .pill.primary { background:var(--red); border-color:var(--red); color:#fff; }
 
     .kpi-wrap, .bar, .city-banner-wrap, main { max-width:1380px; margin:16px auto 0; padding:0 20px; }
-    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr)); gap:10px; }
-    .kpi { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+    .kpi { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:11px 13px; box-shadow:var(--shadow); }
     .kpi-lbl { font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
     .kpi-val { font-size:14px; font-weight:700; margin-top:4px; }
     .delta { font-size:10px; margin-left:6px; }
-    .delta.up { color:#22C55E; } .delta.down { color:#EF4444; } .delta.flat { color:var(--muted); }
+    .delta.up { color:#16A34A; } .delta.down { color:#DC2626; } .delta.flat { color:var(--muted); }
 
     .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
     .tabs { display:flex; gap:8px; flex-wrap:wrap; }
     .tab { background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12px; font-weight:700; cursor:pointer; }
     .tab.active { background:var(--text); color:var(--bg); border-color:var(--text); }
-    .search-box { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12.5px; width:220px; }
+    .search-box { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12.5px; width:230px; max-width:100%; }
 
     .city-banner {
-      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
-      background:linear-gradient(90deg, rgba(46,111,43,.22), rgba(200,16,46,.18));
-      border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:13px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      background:var(--panel); border:1px solid var(--gold); border-left:4px solid var(--green);
+      border-radius:10px; padding:10px 14px; font-size:13px;
     }
     .empty-state {
       grid-column:1/-1; background:var(--panel); border:1px dashed var(--line); border-radius:10px;
       padding:28px; text-align:center; color:var(--muted);
     }
 
-    main { margin-bottom:54px; }
-    .content-layout { display:grid; grid-template-columns:2.25fr 1fr; gap:18px; align-items:start; }
-    @media (max-width:980px) { .content-layout { grid-template-columns:1fr; } }
-    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(285px,1fr)); gap:16px; }
-    .story { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:20px; display:flex; flex-direction:column; gap:10px; transition:border-color .15s, transform .15s; }
-    .story:hover { border-color:#3D4A5D; transform:translateY(-2px); }
-    .story:first-child { border-left:4px solid var(--red); }
-    .meta { display:flex; gap:8px; flex-wrap:wrap; font-size:11.5px; color:var(--muted); align-items:center; }
-    .badge { padding:2px 8px; border-radius:4px; font-size:10px; font-weight:800; color:#fff; background:var(--red); }
+    main { margin-bottom:56px; }
+    .content-layout { display:grid; grid-template-columns:minmax(0,2.35fr) minmax(270px,1fr); gap:20px; align-items:start; }
+    @media (max-width:1020px) { .content-layout { grid-template-columns:1fr; } }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:16px; }
+    .story {
+      background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px;
+      display:flex; flex-direction:column; gap:10px; box-shadow:var(--shadow);
+      overflow-wrap:anywhere; word-break:break-word;
+    }
+    .story:first-child { border-top:3px solid var(--red); }
+    .meta { display:flex; gap:7px; flex-wrap:wrap; font-size:11.5px; color:var(--muted); align-items:center; }
+    .badge { padding:2px 8px; border-radius:4px; font-size:10px; font-weight:800; color:#fff; background:var(--red); flex-shrink:0; }
     .badge.desk-markets { background:var(--green); } .badge.desk-social { background:#1D4ED8; } .badge.desk-magazine { background:#9A5B13; }
-    .pin { background:var(--gold); color:#0B0D10; padding:2px 7px; border-radius:4px; font-size:10px; font-weight:800; }
-    h2 { margin:0; font-size:17.5px; line-height:1.35; }
-    p { margin:0; color:#C5D0DE; font-size:13.8px; line-height:1.55; }
+    .pin { background:var(--gold); color:#111317; padding:2px 7px; border-radius:4px; font-size:10px; font-weight:800; }
+    h2 { margin:0; font-size:17.5px; line-height:1.35; overflow-wrap:anywhere; }
+    p { margin:0; color:var(--muted); font-size:13.8px; line-height:1.6; overflow-wrap:anywhere; }
+    .clamp { display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
     .ur { font-family:'Noto Nastaliq Urdu',serif; line-height:2.15; display:none; }
     body.urdu .en { display:none; } body.urdu .ur { display:block; }
-    .foot { margin-top:auto; padding-top:8px; display:flex; justify-content:space-between; align-items:center; gap:8px; }
-    .foot-actions { display:flex; align-items:center; gap:6px; }
-    .src-label { font-size:11px; color:var(--muted); }
-    .read-btn { background:transparent; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:6px 11px; font-size:12px; font-weight:700; cursor:pointer; }
-    .share-btn { background:var(--red); color:#fff; border:none; border-radius:6px; padding:6px 12px; font-size:12px; font-weight:700; cursor:pointer; }
+    .foot { margin-top:auto; padding-top:10px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .foot-actions { display:flex; align-items:center; gap:6px; flex-shrink:0; }
+    .src-label { font-size:11px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .read-btn { background:transparent; color:var(--text); border:1px solid var(--line); border-radius:7px; padding:6px 12px; font-size:12px; font-weight:700; cursor:pointer; }
+    .share-btn { background:var(--red); color:#fff; border:none; border-radius:7px; padding:6px 12px; font-size:12px; font-weight:700; cursor:pointer; }
     .hidden { display:none !important; }
 
-    .rail { position:sticky; top:78px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }
-    .rail h3 { margin:0 0 10px; padding-bottom:8px; border-bottom:1px solid var(--line); font-size:12px; color:var(--gold); text-transform:uppercase; letter-spacing:.08em; }
+    .rail { position:sticky; top:78px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; box-shadow:var(--shadow); }
+    .rail h3 { margin:0 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); font-size:12px; color:var(--gold); text-transform:uppercase; letter-spacing:.08em; }
     .rail-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
-    .rail-item { background:var(--panel2); border:1px solid transparent; border-radius:7px; padding:10px; cursor:pointer; font-size:13px; }
-    .rail-item:hover { border-color:var(--red); }
+    .rail-item { background:var(--panel2); border:1px solid transparent; border-radius:8px; padding:10px 12px; cursor:pointer; font-size:13px; overflow-wrap:anywhere; }
+    .rail-item:hover { border-color:var(--gold); }
     .rail-desk { color:var(--gold); font-size:10px; font-weight:800; margin-right:6px; }
 
-    /* Brand Book Footer + Action Buttons (No inline forms) */
+    /* Brand Book Footer */
     footer {
-      background:linear-gradient(180deg, #0E1117 0%, #07090C 100%);
-      border-top:2px solid var(--gold);
-      padding:28px 20px;
-      color:var(--muted);
-      font-size:12.5px;
+      background:var(--panel); border-top:2px solid var(--gold); padding:34px 20px 24px; color:var(--muted); font-size:12.5px;
     }
-    .footer-inner {
+    .footer-grid {
       max-width:1380px; margin:0 auto;
-      display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap;
+      display:grid; grid-template-columns:1.5fr 1fr 1fr auto; gap:24px; align-items:start;
     }
-    .footer-brand { display:flex; align-items:center; gap:12px; color:var(--text); }
-    .footer-actions { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+    @media (max-width:960px) { .footer-grid { grid-template-columns:1fr 1fr; } }
+    @media (max-width:560px) { .footer-grid { grid-template-columns:1fr; } }
+    .footer-col h4 { margin:0 0 10px; font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--gold); }
+    .footer-col ul { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+    .footer-col button { background:none; border:none; padding:0; color:var(--text); font-size:12.5px; cursor:pointer; text-align:left; }
+    .footer-col button:hover { color:var(--gold); }
+    .footer-actions { display:flex; flex-direction:column; gap:10px; }
     .brand-btn {
-      display:inline-flex; align-items:center; gap:9px;
-      padding:11px 18px; border-radius:10px; font-size:12.5px; font-weight:800;
-      letter-spacing:.04em; cursor:pointer; border:1px solid var(--gold);
-      transition:transform .12s, box-shadow .12s;
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:11px 16px; border-radius:10px; font-size:12.5px; font-weight:800; cursor:pointer; border:1px solid var(--gold);
     }
-    .brand-btn:hover { transform:translateY(-1px); box-shadow:0 8px 22px rgba(0,0,0,.45); }
     .brand-btn.nl { background:var(--red); border-color:var(--red); color:#fff; }
     .brand-btn.vol { background:var(--green); border-color:var(--gold); color:#fff; }
+    .footer-base {
+      max-width:1380px; margin:22px auto 0; padding-top:16px; border-top:1px solid var(--line);
+      display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:11.5px;
+    }
 
     /* Drawers & Modals */
-    .drawer-bg, .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.76); z-index:50; display:none; }
+    .drawer-bg, .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.74); z-index:50; display:none; }
     .drawer-bg.open { display:flex; justify-content:flex-end; }
-    .drawer { width:min(640px,100vw); height:100%; background:var(--panel); border-left:1px solid var(--line); padding:26px; overflow-y:auto; display:flex; flex-direction:column; gap:14px; }
-
+    .drawer { width:min(640px,100vw); height:100%; background:var(--panel); border-left:1px solid var(--line); padding:26px; overflow-y:auto; display:flex; flex-direction:column; gap:14px; overflow-wrap:anywhere; }
     .modal-bg.open { display:flex; align-items:center; justify-content:center; padding:16px; }
     .modal-card {
-      width:min(440px,100%);
-      background:linear-gradient(160deg, #151A23 0%, #0D1016 100%);
-      border:1.5px solid var(--gold); border-radius:16px; padding:24px;
-      display:flex; flex-direction:column; gap:12px; box-shadow:0 24px 60px rgba(0,0,0,.6);
+      width:min(440px,100%); background:var(--panel); border:1.5px solid var(--gold);
+      border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:12px; box-shadow:var(--shadow);
     }
     .modal-head { display:flex; align-items:center; justify-content:space-between; gap:10px; }
     .form-grid { display:grid; gap:10px; }
@@ -141,28 +151,20 @@
       width:100%; background:var(--panel2); color:var(--text); border:1px solid var(--line);
       border-radius:10px; padding:11px 13px; font-size:13.5px; font-family:inherit; outline:none;
     }
-    .form-grid input:focus, .form-grid select:focus { border-color:var(--gold); }
-    .submit-btn {
-      border:none; border-radius:10px; padding:12px 16px; font-size:13.5px; font-weight:800; cursor:pointer;
-    }
+    .submit-btn { border:none; border-radius:10px; padding:12px 16px; font-size:13.5px; font-weight:800; cursor:pointer; }
     .submit-btn.nl { background:var(--red); color:#fff; }
     .submit-btn.vol { background:var(--green); color:#fff; border:1px solid var(--gold); }
-
     .share-links { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
     .share-links a, .share-links button {
       text-align:center; text-decoration:none; background:var(--panel2); color:var(--text);
       border:1px solid var(--line); border-radius:8px; padding:10px; font-size:12.5px; font-weight:700; cursor:pointer;
     }
 
-    /* Post-submit Pop-Up Toast */
     .receipt-toast {
       position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
-      z-index:80; opacity:0; pointer-events:none;
-      display:flex; align-items:center; gap:12px;
-      background:#111317; color:var(--text); border:1.5px solid var(--gold);
-      border-left:5px solid var(--green); border-radius:12px; padding:14px 18px;
-      box-shadow:0 18px 40px rgba(0,0,0,.6); transition:opacity .2s, transform .2s;
-      max-width:min(92vw,520px); font-size:13px; font-weight:600;
+      z-index:80; opacity:0; pointer-events:none; display:flex; align-items:center; gap:12px;
+      background:#111317; color:#F3F5F8; border:1.5px solid var(--gold); border-left:5px solid var(--green);
+      border-radius:12px; padding:14px 18px; transition:opacity .2s, transform .2s; max-width:min(92vw,520px); font-size:13px; font-weight:600;
     }
     .receipt-toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
     .receipt-toast.warn { border-left-color:var(--red); }
@@ -192,37 +194,35 @@
         <div class="weather-box mono">
           <select id="city-select" aria-label="Select City">
             <option value="ALL">All Cities</option>
-<option value="Islamabad">Islamabad</option>
-<option value="Rawalpindi">Rawalpindi</option>
-<option value="Muzaffarabad">Muzaffarabad</option>
-<option value="Mirpur">Mirpur</option>
-<option value="Kotli">Kotli</option>
-<option value="Bagh">Bagh</option>
-<option value="Rawalakot">Rawalakot</option>
-<option value="Karachi">Karachi</option>
-<option value="Lahore">Lahore</option>
-<option value="Peshawar">Peshawar</option>
-<option value="Quetta">Quetta</option>
-<option value="Faisalabad">Faisalabad</option>
-<option value="Multan">Multan</option>
-<option value="Sialkot">Sialkot</option>
-<option value="Gujranwala">Gujranwala</option>
-<option value="Gilgit">Gilgit</option>
-<option value="Skardu">Skardu</option>
+<option value="Karachi">Karachi (Sindh)</option>
+<option value="Lahore">Lahore (Punjab)</option>
+<option value="Islamabad">Islamabad (Federal)</option>
+<option value="Quetta">Quetta (Balochistan)</option>
+<option value="Peshawar">Peshawar (KP)</option>
+<option value="Muzaffarabad">Muzaffarabad (AJK, Valley, Ladakh &amp; Leh)</option>
+<option value="Mirpur">Mirpur (AJK, Poonch &amp; Jammu)</option>
+<option value="Singapore">Singapore</option>
 <option value="Dubai">Dubai</option>
-<option value="Abu Dhabi">Abu Dhabi</option>
-<option value="Riyadh">Riyadh</option>
-<option value="Jeddah">Jeddah</option>
-<option value="Doha">Doha</option>
+<option value="Kuala Lumpur">Kuala Lumpur</option>
+<option value="Sydney">Sydney</option>
+<option value="Auckland">Auckland</option>
+<option value="Tokyo">Tokyo</option>
+<option value="Berlin">Berlin</option>
+<option value="Paris">Paris</option>
 <option value="London">London</option>
-<option value="Birmingham">Birmingham</option>
-<option value="Bradford">Bradford</option>
-<option value="Manchester">Manchester</option>
-<option value="Toronto">Toronto</option>
+<option value="Oslo">Oslo</option>
+<option value="Barcelona">Barcelona</option>
 <option value="New York">New York</option>
+<option value="Houston">Houston</option>
+<option value="Las Vegas">Las Vegas</option>
+<option value="Rio de Janeiro">Rio de Janeiro</option>
+<option value="Cairo">Cairo</option>
+<option value="Moscow">Moscow</option>
+<option value="Tel Aviv">Tel Aviv</option>
           </select>
           <span id="weather-readout">All Regions</span>
         </div>
+        <button class="pill" id="theme-toggle" type="button">Light Mode</button>
         <button class="pill primary" id="lang-toggle" type="button">EN / اردو</button>
       </div>
     </div>
@@ -249,8 +249,8 @@
       <button class="tab" type="button" data-desk="MAGAZINE">MAGAZINE</button>
     </div>
     <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-      <input class="search-box" type="search" id="search-input" placeholder="Search headlines, AJK, FX..." />
-      <div class="meta mono" id="fx-stamp">Updated: 2026-12-24 19:53 PKT</div>
+      <input class="search-box" type="search" id="search-input" placeholder="Search headlines, Kashmir, FX..." />
+      <div class="meta mono" id="fx-stamp">Updated: 2026-12-24 20:05 PKT</div>
     </div>
   </div>
 
@@ -265,19 +265,16 @@
     <div class="content-layout">
       <section class="grid" id="grid">
         
-    <article class="story" data-desk="WIRE" data-idx="0" data-search="over 20 killed, 37 injured in suicide attack during funeral prayers in kp&amp;#x27;s khyber &amp;lt;p&amp;gt;peshawar: over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in bara tehsil of khyber district on thursday.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;kp governor’s adviser on information and public relations samar haroon bilour initially told &amp;lt;em&amp;gt;dawn&amp;lt;/em&amp;gt; that 13 deaths had been confirmed, adding that the inci dawn wire dawn wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="0" data-search="over 20 killed, 37 injured in suicide attack during funeral prayers in kp&#x27;s khyber peshawar: over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in bara tehsil of khyber district on thursday. kp governor’s adviser on information and public relations samar haroon bilour initially told dawn that 13 deaths had been confirmed, adding that the inci dawn wire dawn wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Dawn · 2026-12-24</span>
+        <span class="meta-text">Dawn · 2026-12-24</span>
       </div>
       <h2 class="en">Over 20 killed, 37 injured in suicide attack during funeral prayers in KP&#x27;s Khyber</h2>
       <h2 class="ur" dir="rtl">Over 20 killed, 37 injured in suicide attack during funeral prayers in KP&#x27;s Khyber</h2>
-      <p class="en">&lt;p&gt;PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.&lt;/p&gt;
-&lt;p&gt;KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told &lt;em&gt;Dawn&lt;/em&gt; that 13 deaths had been confirmed, adding that the inci</p>
-      <p class="ur" dir="rtl">&lt;p&gt;PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.&lt;/p&gt;
-&lt;p&gt;KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told &lt;em&gt;Dawn&lt;/em&gt; that 13 deaths had been confirmed, adding that the inci</p>
+      <p class="en clamp">PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday. KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told Dawn that 13 deaths had been confirmed, adding that the inci</p>
+      <p class="ur clamp" dir="rtl">PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday. KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told Dawn that 13 deaths had been confirmed, adding that the inci</p>
       <div class="foot">
         <span class="src-label">Dawn</span>
         <div class="foot-actions">
@@ -287,19 +284,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="1" data-search="‘quaid’s pakistan is shining’: pm shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary &amp;lt;p&amp;gt;prime minister shehbaz sharif on wednesday said that the “quaid’s pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;the premier, chief of defence forces and chief of the army staff field marshal asim munir were among the senior milita dawn wire dawn wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="1" data-search="‘quaid’s pakistan is shining’: pm shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary prime minister shehbaz sharif on wednesday said that the “quaid’s pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. the premier, chief of defence forces and chief of the army staff field marshal asim munir were among the senior milita dawn wire dawn wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Dawn · 2026-12-24</span>
+        <span class="meta-text">Dawn · 2026-12-24</span>
       </div>
       <h2 class="en">‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary</h2>
       <h2 class="ur" dir="rtl">‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary</h2>
-      <p class="en">&lt;p&gt;Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.&lt;/p&gt;
-&lt;p&gt;The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita</p>
-      <p class="ur" dir="rtl">&lt;p&gt;Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.&lt;/p&gt;
-&lt;p&gt;The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita</p>
+      <p class="en clamp">Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita</p>
+      <p class="ur clamp" dir="rtl">Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita</p>
       <div class="foot">
         <span class="src-label">Dawn</span>
         <div class="foot-actions">
@@ -309,19 +303,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="2" data-search="ppp has &amp;#x27;no issues&amp;#x27; with devolution of power, will extend cooperation for govt&amp;#x27;s consensus efforts: bilawal &amp;lt;p&amp;gt;ppp chairperson bilawal bhutto-zardari said on thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;“the prime minister’s effort is that a consensus be developed, and through that co dawn wire dawn wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="2" data-search="ppp has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: bilawal ppp chairperson bilawal bhutto-zardari said on thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “the prime minister’s effort is that a consensus be developed, and through that co dawn wire dawn wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Dawn · 2026-12-24</span>
+        <span class="meta-text">Dawn · 2026-12-24</span>
       </div>
       <h2 class="en">PPP has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: Bilawal</h2>
       <h2 class="ur" dir="rtl">PPP has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: Bilawal</h2>
-      <p class="en">&lt;p&gt;PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.&lt;/p&gt;
-&lt;p&gt;“The prime minister’s effort is that a consensus be developed, and through that co</p>
-      <p class="ur" dir="rtl">&lt;p&gt;PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.&lt;/p&gt;
-&lt;p&gt;“The prime minister’s effort is that a consensus be developed, and through that co</p>
+      <p class="en clamp">PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be developed, and through that co</p>
+      <p class="ur clamp" dir="rtl">PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be developed, and through that co</p>
       <div class="foot">
         <span class="src-label">Dawn</span>
         <div class="foot-actions">
@@ -331,19 +322,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="3" data-search="na, senate opposition leaders write to adiala jail superintendent, seek &amp;#x27;immediate&amp;#x27; meeting with imran &amp;lt;p&amp;gt;islamabad: opposition leaders in the national assembly (na) and senate on thursday dispatched a letter to the superintendent of rawalpindi’s adiala jail, seeking a “immediate” meeting with incarcerated pti founder and former prime minister imran khan.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;imran has been &amp;lt;a href=&amp;quot;https://www.dawn.com/news/1768623&amp;quot; dawn wire dawn wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="3" data-search="rawalpindi court partly accepts suit against use of the name &#x27;bahria&#x27; for malik riaz&#x27;s housing society islamabad: a rawalpindi civil court on thursday partly accepted a decades-old suit filed by naval subsidiary bahria foundation against property tycoon malik riaz’s property firm, hussain global associates (pvt) ltd, and bahria town. the case centres on the use of the name “bahria” for riaz’s housing society.&lt; dawn wire dawn wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Dawn · 2026-12-24</span>
+        <span class="meta-text">Dawn · 2026-12-24</span>
       </div>
-      <h2 class="en">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</h2>
-      <h2 class="ur" dir="rtl">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</h2>
-      <p class="en">&lt;p&gt;ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.&lt;/p&gt;
-&lt;p&gt;Imran has been &lt;a href=&quot;https://www.dawn.com/news/1768623&quot;</p>
-      <p class="ur" dir="rtl">&lt;p&gt;ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.&lt;/p&gt;
-&lt;p&gt;Imran has been &lt;a href=&quot;https://www.dawn.com/news/1768623&quot;</p>
+      <h2 class="en">Rawalpindi court partly accepts suit against use of the name &#x27;Bahria&#x27; for Malik Riaz&#x27;s housing society</h2>
+      <h2 class="ur" dir="rtl">Rawalpindi court partly accepts suit against use of the name &#x27;Bahria&#x27; for Malik Riaz&#x27;s housing society</h2>
+      <p class="en clamp">ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town. The case centres on the use of the name “Bahria” for Riaz’s housing society.&lt;</p>
+      <p class="ur clamp" dir="rtl">ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town. The case centres on the use of the name “Bahria” for Riaz’s housing society.&lt;</p>
       <div class="foot">
         <span class="src-label">Dawn</span>
         <div class="foot-actions">
@@ -353,22 +341,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="4" data-search="senate passes bill against child marriage in kp, sets 18 as minimum age &amp;lt;p&amp;gt;islamabad: the senate on thursday passed the khyber pakhtunkhwa child marriage restraint bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;the bill was moved in the house by law minister azam nazeer tarar for immediate consideration and passage.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;the  dawn wire dawn wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="4" data-search="na, senate opposition leaders write to adiala jail superintendent, seek &#x27;immediate&#x27; meeting with imran islamabad: opposition leaders in the national assembly (na) and senate on thursday dispatched a letter to the superintendent of rawalpindi’s adiala jail, seeking a “immediate” meeting with incarcerated pti founder and former prime minister imran khan. imran has been &lt;a href=&quot;https://www.dawn.com/news/1768623&quot; dawn wire dawn wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Dawn · 2026-12-24</span>
+        <span class="meta-text">Dawn · 2026-12-24</span>
       </div>
-      <h2 class="en">Senate passes bill against child marriage in KP, sets 18 as minimum age</h2>
-      <h2 class="ur" dir="rtl">Senate passes bill against child marriage in KP, sets 18 as minimum age</h2>
-      <p class="en">&lt;p&gt;ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.&lt;/p&gt;
-&lt;p&gt;The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.&lt;/p&gt;
-&lt;p&gt;The </p>
-      <p class="ur" dir="rtl">&lt;p&gt;ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.&lt;/p&gt;
-&lt;p&gt;The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.&lt;/p&gt;
-&lt;p&gt;The </p>
+      <h2 class="en">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</h2>
+      <h2 class="ur" dir="rtl">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</h2>
+      <p class="en clamp">ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been &lt;a href=&quot;https://www.dawn.com/news/1768623&quot;</p>
+      <p class="ur clamp" dir="rtl">ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been &lt;a href=&quot;https://www.dawn.com/news/1768623&quot;</p>
       <div class="foot">
         <span class="src-label">Dawn</span>
         <div class="foot-actions">
@@ -378,19 +360,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="5" data-search="defence production bill sails through senate following passage by na &amp;lt;p&amp;gt;islamabad: a bill to establish a regulator for pakistan’s defence industry sailed through the senate on thursday, a day after &amp;lt;a href=&amp;quot;https://www.dawn.com/news/2053407&amp;quot;&amp;gt;its passage by the national assembly&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;on wednesday, the pml-n-led ruling coalition managed to get the defence industrial production and  dawn wire dawn wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="5" data-search="senate passes bill against child marriage in kp, sets 18 as minimum age islamabad: the senate on thursday passed the khyber pakhtunkhwa child marriage restraint bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. the bill was moved in the house by law minister azam nazeer tarar for immediate consideration and passage. the dawn wire dawn wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Dawn · 2026-12-24</span>
+        <span class="meta-text">Dawn · 2026-12-24</span>
       </div>
-      <h2 class="en">Defence production bill sails through Senate following passage by NA</h2>
-      <h2 class="ur" dir="rtl">Defence production bill sails through Senate following passage by NA</h2>
-      <p class="en">&lt;p&gt;ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after &lt;a href=&quot;https://www.dawn.com/news/2053407&quot;&gt;its passage by the National Assembly&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and </p>
-      <p class="ur" dir="rtl">&lt;p&gt;ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after &lt;a href=&quot;https://www.dawn.com/news/2053407&quot;&gt;its passage by the National Assembly&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and </p>
+      <h2 class="en">Senate passes bill against child marriage in KP, sets 18 as minimum age</h2>
+      <h2 class="ur" dir="rtl">Senate passes bill against child marriage in KP, sets 18 as minimum age</h2>
+      <p class="en clamp">ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage. The</p>
+      <p class="ur clamp" dir="rtl">ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage. The</p>
       <div class="foot">
         <span class="src-label">Dawn</span>
         <div class="foot-actions">
@@ -400,19 +379,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MARKETS" data-idx="6" data-search="most gulf shares little changed as investors eschew risk &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.brecorder.com/news/40455000&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;most gulf stock markets closed&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt; &amp;lt;strong&amp;gt;around flat on thursday, as maritime security risks and saudi-houthi hostilities weighed, though gains in emirates nbd bank buoyed dubai shares.&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;iran’s revolutionary guards navy said on thurs business recorder markets business recorder markets auto-wire">
+    <article class="story" data-desk="MARKETS" data-idx="6" data-search="ukraine and russia trade blame over violations as christmas truce begins kyiv: ukraine and russia began the first of three holiday ceasefires with no major assaults or strikes reported on thursday, though each accused the other of violations, with kyiv reporting russian artillery, small arms and drone fire. ukrainian president volodymyr zelenskiy said most of the business recorder markets business recorder markets auto-wire">
       <div class="meta">
         <span class="badge desk-markets">MARKETS</span>
         
-        <span>Business Recorder · 2026-12-24</span>
+        <span class="meta-text">Business Recorder · 2026-12-24</span>
       </div>
-      <h2 class="en">Most Gulf shares little changed as investors eschew risk</h2>
-      <h2 class="ur" dir="rtl">Most Gulf shares little changed as investors eschew risk</h2>
-      <p class="en">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40455000&quot;&gt;&lt;strong&gt;Most Gulf stock markets closed&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Iran’s Revolutionary Guards Navy said on Thurs</p>
-      <p class="ur" dir="rtl">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40455000&quot;&gt;&lt;strong&gt;Most Gulf stock markets closed&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Iran’s Revolutionary Guards Navy said on Thurs</p>
+      <h2 class="en">Ukraine and Russia trade blame over violations as Christmas truce begins</h2>
+      <h2 class="ur" dir="rtl">Ukraine and Russia trade blame over violations as Christmas truce begins</h2>
+      <p class="en clamp">KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Ukrainian President Volodymyr Zelenskiy said most of the</p>
+      <p class="ur clamp" dir="rtl">KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Ukrainian President Volodymyr Zelenskiy said most of the</p>
       <div class="foot">
         <span class="src-label">Business Recorder</span>
         <div class="foot-actions">
@@ -422,16 +398,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MARKETS" data-idx="7" data-search="copper climbs on chilean mine halt, us-china trade truce &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;copper climbed&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt; &amp;lt;strong&amp;gt;back above $12,000 on thursday after anglo american confirmed a longer suspension of operations at a major copper mine in chile, while a six-month extension of the  business recorder markets business recorder markets auto-wire">
+    <article class="story" data-desk="MARKETS" data-idx="7" data-search="most gulf shares little changed as investors eschew risk most gulf stock markets closed around flat on thursday, as maritime security risks and saudi-houthi hostilities weighed, though gains in emirates nbd bank buoyed dubai shares. iran’s revolutionary guards navy said on thurs business recorder markets business recorder markets auto-wire">
       <div class="meta">
         <span class="badge desk-markets">MARKETS</span>
         
-        <span>Business Recorder · 2026-12-24</span>
+        <span class="meta-text">Business Recorder · 2026-12-24</span>
       </div>
-      <h2 class="en">Copper climbs on Chilean mine halt, US-China trade truce</h2>
-      <h2 class="ur" dir="rtl">Copper climbs on Chilean mine halt, US-China trade truce</h2>
-      <p class="en">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm&quot;&gt;&lt;strong&gt;Copper climbed&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the </p>
-      <p class="ur" dir="rtl">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm&quot;&gt;&lt;strong&gt;Copper climbed&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the </p>
+      <h2 class="en">Most Gulf shares little changed as investors eschew risk</h2>
+      <h2 class="ur" dir="rtl">Most Gulf shares little changed as investors eschew risk</h2>
+      <p class="en clamp">Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thurs</p>
+      <p class="ur clamp" dir="rtl">Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thurs</p>
       <div class="foot">
         <span class="src-label">Business Recorder</span>
         <div class="foot-actions">
@@ -441,19 +417,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MARKETS" data-idx="8" data-search="palm oil posts nearly 4% weekly gains, highest close in nine weeks &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;jakarta: &amp;lt;a href=&amp;quot;https://www.brecorder.com/news/amp/40454992&amp;quot;&amp;gt;malaysian palm oil futures&amp;lt;/a&amp;gt; rose on thursday and posted their second straight weekly gainon stronger chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;the benchmark palm oil business recorder markets business recorder markets auto-wire">
+    <article class="story" data-desk="MARKETS" data-idx="8" data-search="copper climbs on chilean mine halt, us-china trade truce copper climbed back above $12,000 on thursday after anglo american confirmed a longer suspension of operations at a major copper mine in chile, while a six-month extension of the business recorder markets business recorder markets auto-wire">
       <div class="meta">
         <span class="badge desk-markets">MARKETS</span>
         
-        <span>Business Recorder · 2026-12-24</span>
+        <span class="meta-text">Business Recorder · 2026-12-24</span>
       </div>
-      <h2 class="en">Palm oil posts nearly 4% weekly gains, highest close in nine weeks</h2>
-      <h2 class="ur" dir="rtl">Palm oil posts nearly 4% weekly gains, highest close in nine weeks</h2>
-      <p class="en">&lt;p&gt;&lt;strong&gt;JAKARTA: &lt;a href=&quot;https://www.brecorder.com/news/amp/40454992&quot;&gt;Malaysian palm oil futures&lt;/a&gt; rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The benchmark palm oil</p>
-      <p class="ur" dir="rtl">&lt;p&gt;&lt;strong&gt;JAKARTA: &lt;a href=&quot;https://www.brecorder.com/news/amp/40454992&quot;&gt;Malaysian palm oil futures&lt;/a&gt; rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The benchmark palm oil</p>
+      <h2 class="en">Copper climbs on Chilean mine halt, US-China trade truce</h2>
+      <h2 class="ur" dir="rtl">Copper climbs on Chilean mine halt, US-China trade truce</h2>
+      <p class="en clamp">Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the</p>
+      <p class="ur clamp" dir="rtl">Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the</p>
       <div class="foot">
         <span class="src-label">Business Recorder</span>
         <div class="foot-actions">
@@ -463,22 +436,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MARKETS" data-idx="9" data-search="industrials stocks drag sri lankan shares lower &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;sri lankan shares closed&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt; &amp;lt;strong&amp;gt;down on thursday, pressured by industrials stocks.&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;the cse all-share index declined 0.09% to 20,790.95 points.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;john keells  business recorder markets business recorder markets auto-wire">
+    <article class="story" data-desk="MARKETS" data-idx="9" data-search="palm oil posts nearly 4% weekly gains, highest close in nine weeks jakarta: malaysian palm oil futures rose on thursday and posted their second straight weekly gainon stronger chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. the benchmark palm oil business recorder markets business recorder markets auto-wire">
       <div class="meta">
         <span class="badge desk-markets">MARKETS</span>
         
-        <span>Business Recorder · 2026-12-24</span>
+        <span class="meta-text">Business Recorder · 2026-12-24</span>
       </div>
-      <h2 class="en">Industrials stocks drag Sri Lankan shares lower</h2>
-      <h2 class="ur" dir="rtl">Industrials stocks drag Sri Lankan shares lower</h2>
-      <p class="en">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains&quot;&gt;&lt;strong&gt;Sri Lankan shares closed&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;down on Thursday, pressured by industrials stocks.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The CSE All-Share index declined 0.09% to 20,790.95 points.&lt;/p&gt;
-&lt;p&gt;John Keells </p>
-      <p class="ur" dir="rtl">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains&quot;&gt;&lt;strong&gt;Sri Lankan shares closed&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;down on Thursday, pressured by industrials stocks.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The CSE All-Share index declined 0.09% to 20,790.95 points.&lt;/p&gt;
-&lt;p&gt;John Keells </p>
+      <h2 class="en">Palm oil posts nearly 4% weekly gains, highest close in nine weeks</h2>
+      <h2 class="ur" dir="rtl">Palm oil posts nearly 4% weekly gains, highest close in nine weeks</h2>
+      <p class="en clamp">JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil</p>
+      <p class="ur clamp" dir="rtl">JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil</p>
       <div class="foot">
         <span class="src-label">Business Recorder</span>
         <div class="foot-actions">
@@ -488,16 +455,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MARKETS" data-idx="10" data-search="asia rice: indian rice export prices steady, trading slows ahead of holiday &amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher&amp;quot;&amp;gt;&amp;lt;strong&amp;gt;indian rice export prices&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt; &amp;lt;strong&amp;gt;held steady this week near their highest level in more than 21 months, while trading activity in most key asian hubs remained muted ahead of business recorder markets business recorder markets auto-wire">
+    <article class="story" data-desk="MARKETS" data-idx="10" data-search="industrials stocks drag sri lankan shares lower sri lankan shares closed down on thursday, pressured by industrials stocks. the cse all-share index declined 0.09% to 20,790.95 points. john keells business recorder markets business recorder markets auto-wire">
       <div class="meta">
         <span class="badge desk-markets">MARKETS</span>
         
-        <span>Business Recorder · 2026-12-24</span>
+        <span class="meta-text">Business Recorder · 2026-12-24</span>
       </div>
-      <h2 class="en">Asia rice: Indian rice export prices steady, trading slows ahead of holiday</h2>
-      <h2 class="ur" dir="rtl">Asia rice: Indian rice export prices steady, trading slows ahead of holiday</h2>
-      <p class="en">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher&quot;&gt;&lt;strong&gt;Indian rice export prices&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of</p>
-      <p class="ur" dir="rtl">&lt;p&gt;&lt;a href=&quot;https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher&quot;&gt;&lt;strong&gt;Indian rice export prices&lt;/strong&gt;&lt;/a&gt; &lt;strong&gt;held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of</p>
+      <h2 class="en">Industrials stocks drag Sri Lankan shares lower</h2>
+      <h2 class="ur" dir="rtl">Industrials stocks drag Sri Lankan shares lower</h2>
+      <p class="en clamp">Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells</p>
+      <p class="ur clamp" dir="rtl">Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells</p>
       <div class="foot">
         <span class="src-label">Business Recorder</span>
         <div class="foot-actions">
@@ -507,19 +474,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MARKETS" data-idx="11" data-search="oil prices, corporate flows push indian rupee to sharpest weekly fall in sixteen &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;mumbai: &amp;lt;a href=&amp;quot;https://www.brecorder.com/news/40454991&amp;quot;&amp;gt;the indian rupee&amp;lt;/a&amp;gt; logged its sharpest weekly decline since mid-september as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the south asian currency.&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;the indian  business recorder markets business recorder markets auto-wire">
+    <article class="story" data-desk="MARKETS" data-idx="11" data-search="asia rice: indian rice export prices steady, trading slows ahead of holiday indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key asian hubs remained muted ahead of business recorder markets business recorder markets auto-wire">
       <div class="meta">
         <span class="badge desk-markets">MARKETS</span>
         
-        <span>Business Recorder · 2026-12-24</span>
+        <span class="meta-text">Business Recorder · 2026-12-24</span>
       </div>
-      <h2 class="en">Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen</h2>
-      <h2 class="ur" dir="rtl">Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen</h2>
-      <p class="en">&lt;p&gt;&lt;strong&gt;MUMBAI: &lt;a href=&quot;https://www.brecorder.com/news/40454991&quot;&gt;The Indian rupee&lt;/a&gt; logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The Indian </p>
-      <p class="ur" dir="rtl">&lt;p&gt;&lt;strong&gt;MUMBAI: &lt;a href=&quot;https://www.brecorder.com/news/40454991&quot;&gt;The Indian rupee&lt;/a&gt; logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The Indian </p>
+      <h2 class="en">Asia rice: Indian rice export prices steady, trading slows ahead of holiday</h2>
+      <h2 class="ur" dir="rtl">Asia rice: Indian rice export prices steady, trading slows ahead of holiday</h2>
+      <p class="en clamp">Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of</p>
+      <p class="ur clamp" dir="rtl">Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of</p>
       <div class="foot">
         <span class="src-label">Business Recorder</span>
         <div class="foot-actions">
@@ -529,16 +493,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="12" data-search="bomb kills at least 27 people at funeral ceremony in northwestern pakistan - al jazeera &amp;lt;a href=&amp;quot;https://news.google.com/rss/articles/cbmitwfbvv95cuxpcw9bs2dxr0jvuldkylnwqnldcxrzrgztwxjtndljq1vpme5qm2zrmzbwwthkttmtn3lnrnk3v0zgyu5ywmxuamfomny3nzffb045uzzgzmrlr2x4mzhvwf85ci15dfryd29cvmflenpvvlh2eljzwthqywk3wnm1aflsmvp0sk1mrdllovnceepjnzhisv9mwgnrcxaxc3j1tkm0r1ramexitvn1smxrexi3mhjgwxfsabwbqvvfexfmtzhxoxryvg pakistan national wire pakistan national wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="12" data-search="bomb kills at least 27 people at funeral ceremony in northwestern pakistan - al jazeera &lt;a href=&quot;https://news.google.com/rss/articles/cbmitwfbvv95cuxpcw9bs2dxr0jvuldkylnwqnldcxrzrgztwxjtndljq1vpme5qm2zrmzbwwthkttmtn3lnrnk3v0zgyu5ywmxuamfomny3nzffb045uzzgzmrlr2x4mzhvwf85ci15dfryd29cvmflenpvvlh2eljzwthqywk3wnm1aflsmvp0sk1mrdllovnceepjnzhisv9mwgnrcxaxc3j1tkm0r1ramexitvn1smxrexi3mhjgwxfsabwbqvvfexfmtzhxoxryvg pakistan national wire pakistan national wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan National · 2026-12-24</span>
+        <span class="meta-text">Pakistan National · 2026-12-24</span>
       </div>
       <h2 class="en">Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera</h2>
       <h2 class="ur" dir="rtl">Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera</h2>
-      <p class="en">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG</p>
-      <p class="ur" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG</p>
+      <p class="en clamp">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG</p>
+      <p class="ur clamp" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG</p>
       <div class="foot">
         <span class="src-label">Pakistan National</span>
         <div class="foot-actions">
@@ -548,16 +512,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="13" data-search="suicide blast at funeral gathering in northwest pakistan kills at least 22, injures 51 - arab news pk &amp;lt;a href=&amp;quot;https://news.google.com/rss/articles/cbmixafbvv95cuxqb0dmaw1psvfymtf3c0jnafuyz1v1tg56nnhsqvfuywvsm0lucfzkzg1wwv9eaxphmgnya1k5nxrxz1lpcu1aymfncxnsrwpaazdjrmf3sedxrg5jytlowgznctdhn3pov2putzletnf4nna4vvnmcxzlmc0tatyztlltb01soelreerxctlurnzhnvz2azkwci0xek1vm0ths2iysdhnae54meforvdkqm15enbltw41t1n2n0tby2rwu2vq?oc=5&amp;quot; pakistan national wire pakistan national wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="13" data-search="bombing at funeral in northwest pakistan kills at least 19, police say - reuters bomb pakistan national wire pakistan national wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan National · 2026-12-24</span>
+        <span class="meta-text">Pakistan National · 2026-12-24</span>
       </div>
-      <h2 class="en">Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK</h2>
-      <h2 class="ur" dir="rtl">Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK</h2>
-      <p class="en">&lt;a href=&quot;https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5&quot;</p>
-      <p class="ur" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5&quot;</p>
+      <h2 class="en">Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters</h2>
+      <h2 class="ur" dir="rtl">Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters</h2>
+      <p class="en clamp">Bomb</p>
+      <p class="ur clamp" dir="rtl">Bomb</p>
       <div class="foot">
         <span class="src-label">Pakistan National</span>
         <div class="foot-actions">
@@ -567,16 +531,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="14" data-search="suspected suicide blast at funeral kills 13 in nw pakistan | daily sabah - daily sabah &amp;lt;a href=&amp;quot;https://news.google.com/rss/articles/cbmipwfbvv95cuxoeg9utxrvbkpxnke5nk1fqk15ztg1du9krwnkvl9ct0znrhpyr1fpoexmlwvzx2nndy1xrxlxv0totjfzt0ltzjlhnurhcw0zm1frvexjbuvybktjv1n3dxrxyjfdm0d0yvrpamfxbtvklwdsntnoul9ibutfwlvhr2lrz04zzzgtmerlvhkzzgjealdwb0y2wu9cs3dlow1qrgntx1pqnnibrafbvv95cuxnewllqjrzoxbhmji3b0zxrwrddjf0nd pakistan national wire pakistan national wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="14" data-search="suicide blast at funeral gathering in northwest pakistan kills at least 22, injures 51 - arab news pk &lt;a href=&quot;https://news.google.com/rss/articles/cbmixafbvv95cuxqb0dmaw1psvfymtf3c0jnafuyz1v1tg56nnhsqvfuywvsm0lucfzkzg1wwv9eaxphmgnya1k5nxrxz1lpcu1aymfncxnsrwpaazdjrmf3sedxrg5jytlowgznctdhn3pov2putzletnf4nna4vvnmcxzlmc0tatyztlltb01soelreerxctlurnzhnvz2azkwci0xek1vm0ths2iysdhnae54meforvdkqm15enbltw41t1n2n0tby2rwu2vq?oc=5&quot; pakistan national wire pakistan national wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan National · 2026-12-24</span>
+        <span class="meta-text">Pakistan National · 2026-12-24</span>
       </div>
-      <h2 class="en">Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah</h2>
-      <h2 class="ur" dir="rtl">Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah</h2>
-      <p class="en">&lt;a href=&quot;https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND</p>
-      <p class="ur" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND</p>
+      <h2 class="en">Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK</h2>
+      <h2 class="ur" dir="rtl">Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK</h2>
+      <p class="en clamp">&lt;a href=&quot;https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5&quot;</p>
+      <p class="ur clamp" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5&quot;</p>
       <div class="foot">
         <span class="src-label">Pakistan National</span>
         <div class="foot-actions">
@@ -586,16 +550,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="15" data-search="suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern pakistan - npr &amp;lt;a href=&amp;quot;https://news.google.com/rss/articles/cbmidkfvx3lxte1trzv3lwrjrti2cnvfy1ewvm1gckplxzfhv1vcegdfnwxkdg9ral9qtlvhs0vfq1vhtm9lb2toc0o1rnjgu1hymepmuxo0dhziztrunfi4ewlvsljpazdslwq4y3hovk5gb0lhzxyzqw5wvnn6qmc?oc=5&amp;quot; target=&amp;quot;_blank&amp;quot;&amp;gt;suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern pakistan&amp;lt;/a pakistan national wire pakistan national wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="15" data-search="suspected suicide blast at funeral kills 13 in nw pakistan | daily sabah - daily sabah &lt;a href=&quot;https://news.google.com/rss/articles/cbmipwfbvv95cuxoeg9utxrvbkpxnke5nk1fqk15ztg1du9krwnkvl9ct0znrhpyr1fpoexmlwvzx2nndy1xrxlxv0totjfzt0ltzjlhnurhcw0zm1frvexjbuvybktjv1n3dxrxyjfdm0d0yvrpamfxbtvklwdsntnoul9ibutfwlvhr2lrz04zzzgtmerlvhkzzgjealdwb0y2wu9cs3dlow1qrgntx1pqnnibrafbvv95cuxnewllqjrzoxbhmji3b0zxrwrddjf0nd pakistan national wire pakistan national wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan National · 2026-12-24</span>
+        <span class="meta-text">Pakistan National · 2026-12-24</span>
       </div>
-      <h2 class="en">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR</h2>
-      <h2 class="ur" dir="rtl">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR</h2>
-      <p class="en">&lt;a href=&quot;https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5&quot; target=&quot;_blank&quot;&gt;Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan&lt;/a</p>
-      <p class="ur" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5&quot; target=&quot;_blank&quot;&gt;Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan&lt;/a</p>
+      <h2 class="en">Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah</h2>
+      <h2 class="ur" dir="rtl">Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah</h2>
+      <p class="en clamp">&lt;a href=&quot;https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND</p>
+      <p class="ur clamp" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND</p>
       <div class="foot">
         <span class="src-label">Pakistan National</span>
         <div class="foot-actions">
@@ -605,16 +569,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="16" data-search="bombing at funeral in northwest pakistan kills at least 19, police say - reuters &amp;lt;a href=&amp;quot;https://news.google.com/rss/articles/cbmitafbvv95cuxnwu50yzrjql9bcwftmghrmtrxxzl3whvznmxuzevuvjq1tvjay2i5nfa0r1kwdmtxddayx1funejgmjdjd2u2bnixmtltoxbmufjmnwreuep1ni11u3zdq2h1dvbqmfldrs1unfris1zcsk90ynktdw55qth3nfowemlurxbrzvj3s0y1uhfbv200atdjoxr6tehentjoogjoc2tmu2oyehy2blrdwu0xwk1dodi?oc=5&amp;quot; target=&amp;quot;_blank&amp;quot;&amp;gt;bomb pakistan national wire pakistan national wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="16" data-search="suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern pakistan - npr suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern pakistan&lt;/a pakistan national wire pakistan national wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan National · 2026-12-24</span>
+        <span class="meta-text">Pakistan National · 2026-12-24</span>
       </div>
-      <h2 class="en">Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters</h2>
-      <h2 class="ur" dir="rtl">Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters</h2>
-      <p class="en">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5&quot; target=&quot;_blank&quot;&gt;Bomb</p>
-      <p class="ur" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5&quot; target=&quot;_blank&quot;&gt;Bomb</p>
+      <h2 class="en">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR</h2>
+      <h2 class="ur" dir="rtl">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR</h2>
+      <p class="en clamp">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan&lt;/a</p>
+      <p class="ur clamp" dir="rtl">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan&lt;/a</p>
       <div class="foot">
         <span class="src-label">Pakistan National</span>
         <div class="foot-actions">
@@ -624,16 +588,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="WIRE" data-idx="17" data-search="hyderabad&amp;#x27;s gcbhs school to face karachi&amp;#x27;s beaconhouse in sindh provincial final of allied rising... - pakistan cricket board (pcb) &amp;lt;a href=&amp;quot;https://news.google.com/rss/articles/cbmi4wfbvv95cuxpsjnozgjxvfzoa2pjcu40ahlgsjbxa0txy3j5nzjyn1fiamtosmrfy1hfotrrewtkwxztutbxy3dcvuuzq1jsajdrmtbuy2jfx3l1r1vtaug0du9sz3f4rg1qmtq4b1pztun1b3etsjhunnvisvzvn2t4bxgxavphswg1u0hddmpeeefxv3ngbvv5u19brmvjmefnt1jwtvpfrvbrckpkltlhytfjbxzhctbpsdg0y21ibkg4dkqtmhdzbfk3lvhwsu pakistan national wire pakistan national wire auto-wire">
+    <article class="story" data-desk="WIRE" data-idx="17" data-search="india and pakistan close 2026 with old rows, new accusations - dw.com &lt;a href=&quot;https://news.google.com/rss/articles/cbmilwfbvv95cuxnz2luvmtrn1lox0fssuxvnmg4mknsykm1y0zxykhnvdblvhbdbgo4txuwskrnqlric25xem5vc1npbtbounprbhlivmtcr28wymzdy3ncs3bldldzuwxwc3nnzezsm3nxs2q0vflrsehhtmlgulf6swqtbgljwjdqtwtyr2ruaudadwc4qw1sx1y4cvviwdzn0ggxaufvx3lxte15sg00dzfqv1bgvufpvzlymg85njzubvjiczn2oxldlvfmrwy1tv pakistan national wire pakistan national wire auto-wire">
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan National · 2026-12-24</span>
+        <span class="meta-text">Pakistan National · 2026-12-24</span>
       </div>
-      <h2 class="en">Hyderabad&#x27;s GCBHS School to face Karachi&#x27;s Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)</h2>
-      <h2 class="ur" dir="rtl">Hyderabad&#x27;s GCBHS School to face Karachi&#x27;s Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)</h2>
-      <p class="en">&lt;a href=&quot;https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU</p>
-      <p class="ur" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU</p>
+      <h2 class="en">India and Pakistan close 2026 with old rows, new accusations - DW.com</h2>
+      <h2 class="ur" dir="rtl">India and Pakistan close 2026 with old rows, new accusations - DW.com</h2>
+      <p class="en clamp">&lt;a href=&quot;https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV</p>
+      <p class="ur clamp" dir="rtl">&lt;a href=&quot;https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV</p>
       <div class="foot">
         <span class="src-label">Pakistan National</span>
         <div class="foot-actions">
@@ -643,16 +607,16 @@
       </div>
     </article>
 
-    <article class="story" data-desk="MAGAZINE" data-idx="18" data-search="why indusvale: connecting the mountain-to-sea corridor in real time from muzaffarabad and islamabad to karachi and diaspora hubs in london, riyadh, and dubai, indusvale pairs 3-hourly wire synthesis with live fx telemetry and social-radar verification. pakistan, ajk &amp;amp; global diaspora magazine indusvale editorial board editorial ajk markets diaspora">
+    <article class="story" data-desk="MAGAZINE" data-idx="18" data-search="why indusvale: connecting the mountain-to-sea corridor in real time from muzaffarabad and islamabad to karachi and diaspora hubs in london, riyadh, and dubai, indusvale pairs 3-hourly wire synthesis with live fx telemetry and social-radar verification. pakistan, ajk &amp; global diaspora magazine indusvale editorial board editorial ajk markets diaspora">
       <div class="meta">
         <span class="badge desk-magazine">MAGAZINE</span>
         <span class="pin">FEATURE</span>
-        <span>Pakistan, AJK &amp; Global Diaspora · 2026-12-24</span>
+        <span class="meta-text">Pakistan, AJK &amp; Global Diaspora · 2026-12-24</span>
       </div>
       <h2 class="en">Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time</h2>
       <h2 class="ur" dir="rtl">انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن</h2>
-      <p class="en">From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.</p>
-      <p class="ur" dir="rtl">مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔</p>
+      <p class="en clamp">From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.</p>
+      <p class="ur clamp" dir="rtl">مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔</p>
       <div class="foot">
         <span class="src-label">INDUSVALE Editorial Board</span>
         <div class="foot-actions">
@@ -667,48 +631,68 @@
       </section>
       <aside class="rail">
         <h3>Social &amp; Breaking Radar</h3>
-        <ul class="rail-list"><li class="rail-item" data-open="0"><span class="rail-desk">WIRE</span><span class="en">Over 20 killed, 37 injured in suicide attack during funeral prayers in KP&#x27;s Khyber</span><span class="ur" dir="rtl">Over 20 killed, 37 injured in suicide attack during funeral prayers in KP&#x27;s Khyber</span></li><li class="rail-item" data-open="1"><span class="rail-desk">WIRE</span><span class="en">‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary</span><span class="ur" dir="rtl">‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary</span></li><li class="rail-item" data-open="2"><span class="rail-desk">WIRE</span><span class="en">PPP has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: Bilawal</span><span class="ur" dir="rtl">PPP has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: Bilawal</span></li><li class="rail-item" data-open="3"><span class="rail-desk">WIRE</span><span class="en">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</span><span class="ur" dir="rtl">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</span></li><li class="rail-item" data-open="4"><span class="rail-desk">WIRE</span><span class="en">Senate passes bill against child marriage in KP, sets 18 as minimum age</span><span class="ur" dir="rtl">Senate passes bill against child marriage in KP, sets 18 as minimum age</span></li><li class="rail-item" data-open="5"><span class="rail-desk">WIRE</span><span class="en">Defence production bill sails through Senate following passage by NA</span><span class="ur" dir="rtl">Defence production bill sails through Senate following passage by NA</span></li></ul>
+        <ul class="rail-list"><li class="rail-item" data-open="0"><span class="rail-desk">WIRE</span><span class="en">Over 20 killed, 37 injured in suicide attack during funeral prayers in KP&#x27;s Khyber</span><span class="ur" dir="rtl">Over 20 killed, 37 injured in suicide attack during funeral prayers in KP&#x27;s Khyber</span></li><li class="rail-item" data-open="1"><span class="rail-desk">WIRE</span><span class="en">‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary</span><span class="ur" dir="rtl">‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary</span></li><li class="rail-item" data-open="2"><span class="rail-desk">WIRE</span><span class="en">PPP has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: Bilawal</span><span class="ur" dir="rtl">PPP has &#x27;no issues&#x27; with devolution of power, will extend cooperation for govt&#x27;s consensus efforts: Bilawal</span></li><li class="rail-item" data-open="3"><span class="rail-desk">WIRE</span><span class="en">Rawalpindi court partly accepts suit against use of the name &#x27;Bahria&#x27; for Malik Riaz&#x27;s housing society</span><span class="ur" dir="rtl">Rawalpindi court partly accepts suit against use of the name &#x27;Bahria&#x27; for Malik Riaz&#x27;s housing society</span></li><li class="rail-item" data-open="4"><span class="rail-desk">WIRE</span><span class="en">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</span><span class="ur" dir="rtl">NA, Senate opposition leaders write to Adiala jail superintendent, seek &#x27;immediate&#x27; meeting with Imran</span></li><li class="rail-item" data-open="5"><span class="rail-desk">WIRE</span><span class="en">Senate passes bill against child marriage in KP, sets 18 as minimum age</span><span class="ur" dir="rtl">Senate passes bill against child marriage in KP, sets 18 as minimum age</span></li></ul>
       </aside>
     </div>
   </main>
 
   <footer>
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true" style="flex-shrink:0;display:block;">
-  <rect width="64" height="64" rx="12" fill="#111317" stroke="#D4AF37" stroke-width="2.5"/>
-  <path d="M10 44L25 22L35 35L43 26L54 44H10Z" fill="#E6ECF2"/>
-  <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
-  <path d="M47 11C51 14 52 19 48 23C44 20 43 15 47 11Z" fill="#2E6F2B"/>
-</svg>
-        <div class="brand-text">
-          <span class="brand-daily">DAILY</span>
-          <span class="wm" style="font-size:18px;">INDUS<span>VALE</span></span>
-        </div>
-        <span>· Pakistan, Azad Jammu &amp; Kashmir &amp; Global Diaspora</span>
-      </div>
-      <div class="footer-actions">
-        <button class="brand-btn nl" type="button" id="open-nl-modal">Newsletter Signup</button>
-        <button class="brand-btn vol" type="button" id="open-vol-modal">Community Journalism Volunteers</button>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Newsletter Pop-Up Modal -->
-  <div class="modal-bg" id="nl-modal">
-    <div class="modal-card">
-      <div class="modal-head">
-        <div class="brand-brand" style="display:flex;align-items:center;gap:10px;">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:11px;margin-bottom:10px;">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true" style="flex-shrink:0;display:block;">
   <rect width="64" height="64" rx="12" fill="#111317" stroke="#D4AF37" stroke-width="2.5"/>
   <path d="M10 44L25 22L35 35L43 26L54 44H10Z" fill="#E6ECF2"/>
   <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
   <path d="M47 11C51 14 52 19 48 23C44 20 43 15 47 11Z" fill="#2E6F2B"/>
 </svg>
-          <div>
-            <div class="brand-daily">DAILY INDUSVALE</div>
-            <strong style="font-size:16px;">Newsletter Signup</strong>
+          <div class="brand-text">
+            <span class="brand-daily">DAILY</span>
+            <span class="wm" style="font-size:18px;color:var(--text);">INDUS<span>VALE</span></span>
           </div>
+        </div>
+        <p style="font-size:12.5px;">Bilingual digital broadsheet and market terminal covering Pakistan’s provinces, Kashmir &amp; Ladakh, and global financial capitals.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Desks</h4>
+        <ul>
+          <li><button type="button" data-jump-desk="WIRE">National &amp; Kashmir Wire</button></li>
+          <li><button type="button" data-jump-desk="MARKETS">FX, Bullion &amp; PSX</button></li>
+          <li><button type="button" data-jump-desk="SOCIAL">Social Radar</button></li>
+          <li><button type="button" data-jump-desk="MAGAZINE">Enterprise Magazine</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Regions</h4>
+        <ul>
+          <li><button type="button" data-jump-city="Islamabad">Pakistan Provinces</button></li>
+          <li><button type="button" data-jump-city="Muzaffarabad">AJK, Valley &amp; Ladakh</button></li>
+          <li><button type="button" data-jump-city="London">Europe &amp; UK</button></li>
+          <li><button type="button" data-jump-city="Dubai">Gulf &amp; Asia-Pacific</button></li>
+        </ul>
+      </div>
+      <div class="footer-actions">
+        <button class="brand-btn nl" type="button" id="open-nl-modal">Newsletter Signup</button>
+        <button class="brand-btn vol" type="button" id="open-vol-modal">Community Journalism Volunteers</button>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>Daily INDUSVALE · Brand Book v3.0</span>
+      <span>Privacy-first submissions · Direct sheet sync</span>
+    </div>
+  </footer>
+
+  <div class="modal-bg" id="nl-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true" style="flex-shrink:0;display:block;">
+  <rect width="64" height="64" rx="12" fill="#111317" stroke="#D4AF37" stroke-width="2.5"/>
+  <path d="M10 44L25 22L35 35L43 26L54 44H10Z" fill="#E6ECF2"/>
+  <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
+  <path d="M47 11C51 14 52 19 48 23C44 20 43 15 47 11Z" fill="#2E6F2B"/>
+</svg>
+          <div><div class="brand-daily">DAILY INDUSVALE</div><strong style="font-size:16px;">Newsletter Signup</strong></div>
         </div>
         <button class="pill" type="button" data-close="nl-modal">Close</button>
       </div>
@@ -717,22 +701,20 @@
         <input type="email" id="nl-email" placeholder="Email Address" required />
         <input type="tel" id="nl-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
         <select id="nl-city" required>
-          <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
-          <option value="Muzaffarabad / AJK">Muzaffarabad / AJK</option>
-          <option value="Mirpur / Kotli">Mirpur / Kotli</option>
-          <option value="Karachi">Karachi</option>
-          <option value="Lahore">Lahore</option>
-          <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
-          <option value="UK / Europe">UK / Europe</option>
-          <option value="Gulf / Middle East">Gulf / Middle East</option>
-          <option value="North America">North America</option>
+          <option value="Islamabad / Federal">Islamabad / Federal</option>
+          <option value="Karachi / Sindh">Karachi / Sindh</option>
+          <option value="Lahore / Punjab">Lahore / Punjab</option>
+          <option value="Peshawar / KP">Peshawar / KP</option>
+          <option value="Quetta / Balochistan">Quetta / Balochistan</option>
+          <option value="Muzaffarabad / Kashmir &amp; Ladakh">Muzaffarabad / Kashmir &amp; Ladakh</option>
+          <option value="Mirpur / Poonch &amp; Jammu">Mirpur / Poonch &amp; Jammu</option>
+          <option value="International / Diaspora">International / Diaspora</option>
         </select>
         <button class="submit-btn nl" type="submit">Subscribe</button>
       </form>
     </div>
   </div>
 
-  <!-- Volunteer Pop-Up Modal -->
   <div class="modal-bg" id="vol-modal">
     <div class="modal-card">
       <div class="modal-head">
@@ -743,10 +725,7 @@
   <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
   <path d="M47 11C51 14 52 19 48 23C44 20 43 15 47 11Z" fill="#2E6F2B"/>
 </svg>
-          <div>
-            <div class="brand-daily">DAILY INDUSVALE</div>
-            <strong style="font-size:16px;">Community Journalism Volunteers</strong>
-          </div>
+          <div><div class="brand-daily">DAILY INDUSVALE</div><strong style="font-size:16px;">Community Journalism Volunteers</strong></div>
         </div>
         <button class="pill" type="button" data-close="vol-modal">Close</button>
       </div>
@@ -754,12 +733,12 @@
         <input type="text" id="vol-name" placeholder="Full Name" required />
         <input type="email" id="vol-email" placeholder="Email Address" required />
         <input type="tel" id="vol-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
-        <input type="text" id="vol-location" placeholder="City / District / Country" required />
+        <input type="text" id="vol-location" placeholder="City / Region / Country" required />
         <select id="vol-beat" required>
-          <option value="Kashmir & AJK Ground Wire">Kashmir &amp; AJK Ground Wire</option>
-          <option value="Business & Markets">Business &amp; Markets</option>
+          <option value="Kashmir, AJK & Ladakh Wire">Kashmir, AJK &amp; Ladakh Wire</option>
+          <option value="Pakistan Provinces & Markets">Pakistan Provinces &amp; Markets</option>
           <option value="Urdu Translation / Editing">Urdu Translation / Editing</option>
-          <option value="Video / Social Radar">Video / Social Radar</option>
+          <option value="Global Desks & Social Radar">Global Desks &amp; Social Radar</option>
         </select>
         <input type="text" id="vol-portfolio" placeholder="Social or Portfolio Link (optional)" />
         <button class="submit-btn vol" type="submit">Apply</button>
@@ -767,7 +746,6 @@
     </div>
   </div>
 
-  <!-- Reader Drawer -->
   <div class="drawer-bg" id="drawer">
     <div class="drawer">
       <div style="display:flex;justify-content:space-between;align-items:center;">
@@ -783,7 +761,6 @@
     </div>
   </div>
 
-  <!-- Share Modal -->
   <div class="modal-bg" id="share-modal">
     <div class="modal-card" style="width:min(380px,100%);">
       <div class="modal-head">
@@ -800,7 +777,6 @@
     </div>
   </div>
 
-  <!-- Post-Submit Pop-Up Confirmation -->
   <div class="receipt-toast" id="receipt-toast" role="status" aria-live="polite">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true" style="flex-shrink:0;display:block;">
   <rect width="64" height="64" rx="12" fill="#111317" stroke="#D4AF37" stroke-width="2.5"/>
@@ -812,12 +788,27 @@
   </div>
 
   <script>
-    const STORIES = [{"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber", "title_ur": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber", "summary_en": "<p>PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.<\/p>\n<p>KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told <em>Dawn<\/em> that 13 deaths had been confirmed, adding that the inci", "summary_ur": "<p>PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.<\/p>\n<p>KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told <em>Dawn<\/em> that 13 deaths had been confirmed, adding that the inci", "body_en": "<p>PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.<\/p>\n<p>KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told <em>Dawn<\/em> that 13 deaths had been confirmed, adding that the inci", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053455/over-20-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary", "title_ur": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary", "summary_en": "<p>Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.<\/p>\n<p>The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita", "summary_ur": "<p>Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.<\/p>\n<p>The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita", "body_en": "<p>Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.<\/p>\n<p>The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal", "title_ur": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal", "summary_en": "<p>PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.<\/p>\n<p>“The prime minister’s effort is that a consensus be developed, and through that co", "summary_ur": "<p>PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.<\/p>\n<p>“The prime minister’s effort is that a consensus be developed, and through that co", "body_en": "<p>PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.<\/p>\n<p>“The prime minister’s effort is that a consensus be developed, and through that co", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran", "title_ur": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran", "summary_en": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.<\/p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"", "summary_ur": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.<\/p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"", "body_en": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.<\/p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053481/na-senate-opposition-leaders-write-to-adiala-jail-superintendent-seek-immediate-meeting-with-imran"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "Senate passes bill against child marriage in KP, sets 18 as minimum age", "title_ur": "Senate passes bill against child marriage in KP, sets 18 as minimum age", "summary_en": "<p>ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.<\/p>\n<p>The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.<\/p>\n<p>The ", "summary_ur": "<p>ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.<\/p>\n<p>The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.<\/p>\n<p>The ", "body_en": "<p>ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.<\/p>\n<p>The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.<\/p>\n<p>The ", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053487/senate-passes-bill-against-child-marriage-in-kp-sets-18-as-minimum-age"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "Defence production bill sails through Senate following passage by NA", "title_ur": "Defence production bill sails through Senate following passage by NA", "summary_en": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly<\/a>.<\/p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ", "summary_ur": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly<\/a>.<\/p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ", "body_en": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly<\/a>.<\/p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Most Gulf shares little changed as investors eschew risk", "title_ur": "Most Gulf shares little changed as investors eschew risk", "summary_en": "<p><a href=\"https://www.brecorder.com/news/40455000\"><strong>Most Gulf stock markets closed<\/strong><\/a> <strong>around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.<\/strong><\/p>\n<p>Iran’s Revolutionary Guards Navy said on Thurs", "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40455000\"><strong>Most Gulf stock markets closed<\/strong><\/a> <strong>around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.<\/strong><\/p>\n<p>Iran’s Revolutionary Guards Navy said on Thurs", "body_en": "<p><a href=\"https://www.brecorder.com/news/40455000\"><strong>Most Gulf stock markets closed<\/strong><\/a> <strong>around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.<\/strong><\/p>\n<p>Iran’s Revolutionary Guards Navy said on Thurs", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455181/most-gulf-shares-little-changed-as-investors-eschew-risk"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Copper climbs on Chilean mine halt, US-China trade truce", "title_ur": "Copper climbs on Chilean mine halt, US-China trade truce", "summary_en": "<p><a href=\"https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm\"><strong>Copper climbed<\/strong><\/a> <strong>back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the ", "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm\"><strong>Copper climbed<\/strong><\/a> <strong>back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the ", "body_en": "<p><a href=\"https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm\"><strong>Copper climbed<\/strong><\/a> <strong>back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the ", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455180/copper-climbs-on-chilean-mine-halt-us-china-trade-truce"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks", "title_ur": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks", "summary_en": "<p><strong>JAKARTA: <a href=\"https://www.brecorder.com/news/amp/40454992\">Malaysian palm oil futures<\/a> rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.<\/strong><\/p>\n<p>The benchmark palm oil", "summary_ur": "<p><strong>JAKARTA: <a href=\"https://www.brecorder.com/news/amp/40454992\">Malaysian palm oil futures<\/a> rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.<\/strong><\/p>\n<p>The benchmark palm oil", "body_en": "<p><strong>JAKARTA: <a href=\"https://www.brecorder.com/news/amp/40454992\">Malaysian palm oil futures<\/a> rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.<\/strong><\/p>\n<p>The benchmark palm oil", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455179/palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine-weeks"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Industrials stocks drag Sri Lankan shares lower", "title_ur": "Industrials stocks drag Sri Lankan shares lower", "summary_en": "<p><a href=\"https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains\"><strong>Sri Lankan shares closed<\/strong><\/a> <strong>down on Thursday, pressured by industrials stocks.<\/strong><\/p>\n<p>The CSE All-Share index declined 0.09% to 20,790.95 points.<\/p>\n<p>John Keells ", "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains\"><strong>Sri Lankan shares closed<\/strong><\/a> <strong>down on Thursday, pressured by industrials stocks.<\/strong><\/p>\n<p>The CSE All-Share index declined 0.09% to 20,790.95 points.<\/p>\n<p>John Keells ", "body_en": "<p><a href=\"https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains\"><strong>Sri Lankan shares closed<\/strong><\/a> <strong>down on Thursday, pressured by industrials stocks.<\/strong><\/p>\n<p>The CSE All-Share index declined 0.09% to 20,790.95 points.<\/p>\n<p>John Keells ", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455178/industrials-stocks-drag-sri-lankan-shares-lower"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday", "title_ur": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday", "summary_en": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices<\/strong><\/a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of", "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices<\/strong><\/a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of", "body_en": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices<\/strong><\/a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen", "title_ur": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen", "summary_en": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee<\/a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.<\/strong><\/p>\n<p>The Indian ", "summary_ur": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee<\/a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.<\/strong><\/p>\n<p>The Indian ", "body_en": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee<\/a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.<\/strong><\/p>\n<p>The Indian ", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455176/oil-prices-corporate-flows-push-indian-rupee-to-sharpest-weekly-fall-in-sixteen"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera", "title_ur": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK", "title_ur": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah", "title_ur": "Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0NDl2U0lKTHcxQU5mQnU2bm1qV1ZyM3oxVmZKYnhuQXNVa2lmbHdYVm9kcHpPdlpmdTJiZE12MGRmVTBFVktOS01qSm9BRkNydjZrclpPWWRRWF8wV3JBYnpBbk16emhXUlBmNWo4VUs2UTdMRmNsb1lhVDgyWmdkS1lQaTQtaVpESDB0ZDE3bDFXUzZKQm1L?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR", "title_ur": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5\" target=\"_blank\">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan<\/a", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5\" target=\"_blank\">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan<\/a", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5\" target=\"_blank\">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan<\/a", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters", "title_ur": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Hyderabad's GCBHS School to face Karachi's Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)", "title_ur": "Hyderabad's GCBHS School to face Karachi's Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSUYza2diaGhMSVRfX1EzUDZ2MXZ4QnQ1dk14TQ?oc=5"}, {"desk": "MAGAZINE", "region": "Pakistan, AJK & Global Diaspora", "date": "2026-12-24", "title_en": "Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time", "title_ur": "انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن", "summary_en": "From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.", "summary_ur": "مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔", "body_en": "Regional decision-makers rarely suffer from a lack of headlines; they suffer from fragmented timelines. A currency move hits in Karachi, a hydro or tourism policy shifts in Muzaffarabad, and remittance sentiment surfaces hours earlier across diaspora feeds in the Gulf and Britain. INDUSVALE is structured as a single bilingual desk to compress that gap: automated ingestion every three hours, live client-side FX ticks every sixty seconds, explicit delta tracking against prior snapshots, and a dedicated SOCIAL desk that surfaces community signals without laundering unverified rumors into fact.", "source_name": "INDUSVALE Editorial Board", "source_url": "https://indusvale.gt.tc"}];
-    const CITIES = {"ALL": {"lat": "", "lon": "", "label": "All Cities", "keywords": ["all"]}, "Islamabad": {"lat": "33.6844", "lon": "73.0479", "label": "Islamabad", "keywords": ["islamabad", "twin cities", "capital", "isb", "pakistan"]}, "Rawalpindi": {"lat": "33.5651", "lon": "73.0169", "label": "Rawalpindi", "keywords": ["rawalpindi", "pindi", "twin cities", "rwp"]}, "Muzaffarabad": {"lat": "34.3700", "lon": "73.4711", "label": "Muzaffarabad", "keywords": ["muzaffarabad", "ajk", "kashmir", "azad"]}, "Mirpur": {"lat": "33.1478", "lon": "73.7518", "label": "Mirpur", "keywords": ["mirpur", "ajk", "kashmir"]}, "Kotli": {"lat": "33.5184", "lon": "73.9022", "label": "Kotli", "keywords": ["kotli", "ajk", "kashmir"]}, "Bagh": {"lat": "33.9811", "lon": "73.7761", "label": "Bagh", "keywords": ["bagh", "ajk", "kashmir"]}, "Rawalakot": {"lat": "33.8578", "lon": "73.7604", "label": "Rawalakot", "keywords": ["rawalakot", "poonch", "ajk", "kashmir"]}, "Karachi": {"lat": "24.8607", "lon": "67.0011", "label": "Karachi", "keywords": ["karachi", "psx", "kse", "sindh"]}, "Lahore": {"lat": "31.5204", "lon": "74.3587", "label": "Lahore", "keywords": ["lahore", "punjab"]}, "Peshawar": {"lat": "34.0151", "lon": "71.5249", "label": "Peshawar", "keywords": ["peshawar", "khyber", "kp"]}, "Quetta": {"lat": "30.1798", "lon": "66.9750", "label": "Quetta", "keywords": ["quetta", "balochistan"]}, "Faisalabad": {"lat": "31.4504", "lon": "73.1350", "label": "Faisalabad", "keywords": ["faisalabad", "punjab"]}, "Multan": {"lat": "30.1575", "lon": "71.5249", "label": "Multan", "keywords": ["multan", "punjab"]}, "Sialkot": {"lat": "32.4945", "lon": "74.5229", "label": "Sialkot", "keywords": ["sialkot", "punjab"]}, "Gujranwala": {"lat": "32.1877", "lon": "74.1945", "label": "Gujranwala", "keywords": ["gujranwala", "punjab"]}, "Gilgit": {"lat": "35.9208", "lon": "74.3080", "label": "Gilgit", "keywords": ["gilgit", "gb", "northern"]}, "Skardu": {"lat": "35.2971", "lon": "75.6333", "label": "Skardu", "keywords": ["skardu", "baltistan", "gb"]}, "Dubai": {"lat": "25.2048", "lon": "55.2708", "label": "Dubai", "keywords": ["dubai", "uae", "gulf", "diaspora"]}, "Abu Dhabi": {"lat": "24.4539", "lon": "54.3773", "label": "Abu Dhabi", "keywords": ["abu dhabi", "uae", "gulf", "diaspora"]}, "Riyadh": {"lat": "24.7136", "lon": "46.6753", "label": "Riyadh", "keywords": ["riyadh", "saudi", "gulf", "diaspora"]}, "Jeddah": {"lat": "21.4858", "lon": "39.1925", "label": "Jeddah", "keywords": ["jeddah", "saudi", "gulf", "diaspora"]}, "Doha": {"lat": "25.2854", "lon": "51.5310", "label": "Doha", "keywords": ["doha", "qatar", "gulf", "diaspora"]}, "London": {"lat": "51.5072", "lon": "-0.1276", "label": "London", "keywords": ["london", "uk", "britain", "diaspora"]}, "Birmingham": {"lat": "52.4862", "lon": "-1.8904", "label": "Birmingham", "keywords": ["birmingham", "uk", "britain", "diaspora", "mirpur"]}, "Bradford": {"lat": "53.7960", "lon": "-1.7594", "label": "Bradford", "keywords": ["bradford", "uk", "britain", "diaspora", "kashmir"]}, "Manchester": {"lat": "53.4808", "lon": "-2.2426", "label": "Manchester", "keywords": ["manchester", "uk", "britain", "diaspora"]}, "Toronto": {"lat": "43.6532", "lon": "-79.3832", "label": "Toronto", "keywords": ["toronto", "canada", "diaspora"]}, "New York": {"lat": "40.7128", "lon": "-74.0060", "label": "New York", "keywords": ["new york", "usa", "us", "diaspora"]}};
+    const STORIES = [{"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber", "title_ur": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber", "summary_en": "PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday. KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told Dawn that 13 deaths had been confirmed, adding that the inci", "summary_ur": "PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday. KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told Dawn that 13 deaths had been confirmed, adding that the inci", "body_en": "PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday. KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told Dawn that 13 deaths had been confirmed, adding that the inci", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053455/over-20-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary", "title_ur": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary", "summary_en": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita", "summary_ur": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita", "body_en": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal", "title_ur": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal", "summary_en": "PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be developed, and through that co", "summary_ur": "PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be developed, and through that co", "body_en": "PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be developed, and through that co", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "Rawalpindi court partly accepts suit against use of the name 'Bahria' for Malik Riaz's housing society", "title_ur": "Rawalpindi court partly accepts suit against use of the name 'Bahria' for Malik Riaz's housing society", "summary_en": "ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town. The case centres on the use of the name “Bahria” for Riaz’s housing society.<", "summary_ur": "ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town. The case centres on the use of the name “Bahria” for Riaz’s housing society.<", "body_en": "ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town. The case centres on the use of the name “Bahria” for Riaz’s housing society.<", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053499/rawalpindi-court-partly-accepts-suit-against-use-of-the-name-bahria-for-malik-riazs-housing-society"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran", "title_ur": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran", "summary_en": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been <a href=\"https://www.dawn.com/news/1768623\"", "summary_ur": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been <a href=\"https://www.dawn.com/news/1768623\"", "body_en": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been <a href=\"https://www.dawn.com/news/1768623\"", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053481/na-senate-opposition-leaders-write-to-adiala-jail-superintendent-seek-immediate-meeting-with-imran"}, {"desk": "WIRE", "region": "Dawn", "date": "2026-12-24", "title_en": "Senate passes bill against child marriage in KP, sets 18 as minimum age", "title_ur": "Senate passes bill against child marriage in KP, sets 18 as minimum age", "summary_en": "ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage. The", "summary_ur": "ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage. The", "body_en": "ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province. The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage. The", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053487/senate-passes-bill-against-child-marriage-in-kp-sets-18-as-minimum-age"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Ukraine and Russia trade blame over violations as Christmas truce begins", "title_ur": "Ukraine and Russia trade blame over violations as Christmas truce begins", "summary_en": "KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Ukrainian President Volodymyr Zelenskiy said most of the", "summary_ur": "KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Ukrainian President Volodymyr Zelenskiy said most of the", "body_en": "KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Ukrainian President Volodymyr Zelenskiy said most of the", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455182/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Most Gulf shares little changed as investors eschew risk", "title_ur": "Most Gulf shares little changed as investors eschew risk", "summary_en": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thurs", "summary_ur": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thurs", "body_en": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thurs", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455181/most-gulf-shares-little-changed-as-investors-eschew-risk"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Copper climbs on Chilean mine halt, US-China trade truce", "title_ur": "Copper climbs on Chilean mine halt, US-China trade truce", "summary_en": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the", "summary_ur": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the", "body_en": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455180/copper-climbs-on-chilean-mine-halt-us-china-trade-truce"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks", "title_ur": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks", "summary_en": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil", "summary_ur": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil", "body_en": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455179/palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine-weeks"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Industrials stocks drag Sri Lankan shares lower", "title_ur": "Industrials stocks drag Sri Lankan shares lower", "summary_en": "Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells", "summary_ur": "Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells", "body_en": "Sri Lankan shares closed down on Thursday, pressured by industrials stocks. The CSE All-Share index declined 0.09% to 20,790.95 points. John Keells", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455178/industrials-stocks-drag-sri-lankan-shares-lower"}, {"desk": "MARKETS", "region": "Business Recorder", "date": "2026-12-24", "title_en": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday", "title_ur": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday", "summary_en": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of", "summary_ur": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of", "body_en": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of", "source_name": "Business Recorder", "source_url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera", "title_ur": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters", "title_ur": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters", "summary_en": "Bomb", "summary_ur": "Bomb", "body_en": "Bomb", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK", "title_ur": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah", "title_ur": "Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0NDl2U0lKTHcxQU5mQnU2bm1qV1ZyM3oxVmZKYnhuQXNVa2lmbHdYVm9kcHpPdlpmdTJiZE12MGRmVTBFVktOS01qSm9BRkNydjZrclpPWWRRWF8wV3JBYnpBbk16emhXUlBmNWo4VUs2UTdMRmNsb1lhVDgyWmdkS1lQaTQtaVpESDB0ZDE3bDFXUzZKQm1L?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR", "title_ur": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR", "summary_en": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan<\/a", "summary_ur": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan<\/a", "body_en": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan<\/a", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5"}, {"desk": "WIRE", "region": "Pakistan National", "date": "2026-12-24", "title_en": "India and Pakistan close 2026 with old rows, new accusations - DW.com", "title_ur": "India and Pakistan close 2026 with old rows, new accusations - DW.com", "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV", "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV", "body_en": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV", "source_name": "Pakistan National", "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TVA0NmtZYXUyVEJJMUFYVnV4OHBXanBuSXAyU2J6XzB6VEI3cDVpOERwTnhFVXBFVjZCSVh3Tjl1aUZVZk02TDlJQ0JQMmotcmd4RnowMVNpU1FFRkwyekxfdTEzRzBhbU9qTDF3ZkMzQVk?oc=5"}, {"desk": "MAGAZINE", "region": "Pakistan, AJK & Global Diaspora", "date": "2026-12-24", "title_en": "Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time", "title_ur": "انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن", "summary_en": "From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.", "summary_ur": "مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔", "body_en": "Regional decision-makers rarely suffer from a lack of headlines; they suffer from fragmented timelines. A currency move hits in Karachi, a hydro or tourism policy shifts in Muzaffarabad, and remittance sentiment surfaces hours earlier across diaspora feeds in the Gulf and Britain. INDUSVALE is structured as a single bilingual desk to compress that gap: automated ingestion every three hours, live client-side FX ticks every sixty seconds, explicit delta tracking against prior snapshots, and a dedicated SOCIAL desk that surfaces community signals without laundering unverified rumors into fact.", "source_name": "INDUSVALE Editorial Board", "source_url": "https://indusvale.gt.tc"}];
+    const CITIES = {"ALL": {"lat": "", "lon": "", "label": "All Cities", "keywords": ["all"]}, "Karachi": {"lat": "24.8607", "lon": "67.0011", "label": "Karachi (Sindh)", "keywords": ["karachi", "sindh", "hyderabad", "psx", "kse"]}, "Lahore": {"lat": "31.5204", "lon": "74.3587", "label": "Lahore (Punjab)", "keywords": ["lahore", "punjab", "multan", "faisalabad", "sialkot", "gujranwala"]}, "Islamabad": {"lat": "33.6844", "lon": "73.0479", "label": "Islamabad (Federal)", "keywords": ["islamabad", "rawalpindi", "capital", "federal", "ict"]}, "Quetta": {"lat": "30.1798", "lon": "66.9750", "label": "Quetta (Balochistan)", "keywords": ["quetta", "balochistan", "gwadar"]}, "Peshawar": {"lat": "34.0151", "lon": "71.5249", "label": "Peshawar (KP)", "keywords": ["peshawar", "khyber", "kp", "kpk", "swat", "chitral"]}, "Muzaffarabad": {"lat": "34.3700", "lon": "73.4711", "label": "Muzaffarabad (AJK, Valley, Ladakh & Leh)", "keywords": ["muzaffarabad", "ajk", "azad kashmir", "kashmir valley", "srinagar", "jammu", "ladakh", "leh", "poonch", "bagh", "rawalakot", "kargil", "kashmir"]}, "Mirpur": {"lat": "33.1478", "lon": "73.7518", "label": "Mirpur (AJK, Poonch & Jammu)", "keywords": ["mirpur", "ajk", "azad kashmir", "poonch", "kotli", "bhimber", "jammu", "kashmir"]}, "Singapore": {"lat": "1.3521", "lon": "103.8198", "label": "Singapore", "keywords": ["singapore"]}, "Dubai": {"lat": "25.2048", "lon": "55.2708", "label": "Dubai", "keywords": ["dubai", "uae", "emirates"]}, "Kuala Lumpur": {"lat": "3.1390", "lon": "101.6869", "label": "Kuala Lumpur", "keywords": ["kuala lumpur", "malaysia"]}, "Sydney": {"lat": "-33.8688", "lon": "151.2093", "label": "Sydney", "keywords": ["sydney", "australia"]}, "Auckland": {"lat": "-36.8485", "lon": "174.7633", "label": "Auckland", "keywords": ["auckland", "new zealand"]}, "Tokyo": {"lat": "35.6762", "lon": "139.6503", "label": "Tokyo", "keywords": ["tokyo", "japan"]}, "Berlin": {"lat": "52.5200", "lon": "13.4050", "label": "Berlin", "keywords": ["berlin", "germany"]}, "Paris": {"lat": "48.8566", "lon": "2.3522", "label": "Paris", "keywords": ["paris", "france"]}, "London": {"lat": "51.5072", "lon": "-0.1276", "label": "London", "keywords": ["london", "uk", "britain"]}, "Oslo": {"lat": "59.9139", "lon": "10.7522", "label": "Oslo", "keywords": ["oslo", "norway"]}, "Barcelona": {"lat": "41.3874", "lon": "2.1686", "label": "Barcelona", "keywords": ["barcelona", "spain"]}, "New York": {"lat": "40.7128", "lon": "-74.0060", "label": "New York", "keywords": ["new york", "nyc", "usa", "us"]}, "Houston": {"lat": "29.7604", "lon": "-95.3698", "label": "Houston", "keywords": ["houston", "texas", "usa"]}, "Las Vegas": {"lat": "36.1699", "lon": "-115.1398", "label": "Las Vegas", "keywords": ["las vegas", "vegas", "nevada"]}, "Rio de Janeiro": {"lat": "-22.9068", "lon": "-43.1729", "label": "Rio de Janeiro", "keywords": ["rio de janeiro", "rio", "brazil"]}, "Cairo": {"lat": "30.0444", "lon": "31.2357", "label": "Cairo", "keywords": ["cairo", "egypt"]}, "Moscow": {"lat": "55.7558", "lon": "37.6173", "label": "Moscow", "keywords": ["moscow", "russia"]}, "Tel Aviv": {"lat": "32.0853", "lon": "34.7818", "label": "Tel Aviv", "keywords": ["tel aviv", "israel"]}};
     const SIGNUP_ENDPOINT = "https://script.google.com/macros/s/AKfycbyeM_NKhfUCLEs2Qfyi7JXHc9vbMKIxUJnTxOfN3ym8hGfKa6K8eXsNZMEkUAgWhOMn6g/exec";
     let activeDesk = 'ALL';
     let activeCity = 'ALL';
     let currentDrawerIdx = 0;
+
+    // Theme switcher (dark default, light editorial option)
+    const themeBtn = document.getElementById('theme-toggle');
+    function applyTheme(t) {
+      document.documentElement.dataset.theme = t;
+      themeBtn.textContent = t === 'light' ? 'Dark Mode' : 'Light Mode';
+      try { localStorage.setItem('indusvale_theme', t); } catch (_) {}
+    }
+    try {
+      const savedTheme = localStorage.getItem('indusvale_theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') applyTheme(savedTheme);
+    } catch (_) {}
+    themeBtn.addEventListener('click', () => {
+      applyTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light');
+    });
 
     function showToast(text, warn = false) {
       const toast = document.getElementById('receipt-toast');
@@ -850,7 +841,7 @@
       } else {
         bannerWrap.classList.remove('hidden');
         document.getElementById('city-banner-text').textContent =
-          `Showing ${visible} ${visible === 1 ? 'story' : 'stories'} related to ${cityInfo.label}`;
+          `Showing ${visible} ${visible === 1 ? 'story' : 'stories'} for ${cityInfo.label}`;
       }
       document.getElementById('empty-state').classList.toggle('hidden', visible > 0);
     }
@@ -877,6 +868,25 @@
       btn.classList.add('active');
       activeDesk = btn.dataset.desk;
       applyFilters();
+    });
+
+    document.querySelectorAll('[data-jump-desk]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeDesk = btn.dataset.jumpDesk;
+        document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.desk === activeDesk));
+        applyFilters();
+        document.getElementById('grid').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    document.querySelectorAll('[data-jump-city]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeCity = btn.dataset.jumpCity;
+        document.getElementById('city-select').value = activeCity;
+        loadWeather(activeCity);
+        applyFilters();
+        document.getElementById('grid').scrollIntoView({ behavior: 'smooth' });
+      });
     });
 
     const nlModal = document.getElementById('nl-modal');
@@ -993,7 +1003,7 @@
     async function submitSignup(payload, modalEl, formEl, successText) {
       if (!SIGNUP_ENDPOINT || !SIGNUP_ENDPOINT.startsWith('https://script.google.com/')) {
         modalEl.classList.remove('open');
-        showToast('Signup endpoint not baked yet—verify SIGNUP_ENDPOINT secret and re-run workflow.', true);
+        showToast('Signup endpoint not baked yet—check SIGNUP_ENDPOINT secret and re-run workflow.', true);
         return;
       }
       try {

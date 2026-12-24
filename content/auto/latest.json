@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 19:53 PKT",
+  "generated_at": "2026-12-24 20:05 PKT",
   "counts": {
     "news": 47,
     "social": 21,
@@ -62,6 +62,23 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-24",
+      "title_en": "Rawalpindi court partly accepts suit against use of the name 'Bahria' for Malik Riaz's housing society",
+      "title_ur": "Rawalpindi court partly accepts suit against use of the name 'Bahria' for Malik Riaz's housing society",
+      "summary_en": "<p>ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town.</p>\n<p>The case centres on the use of the name “Bahria” for Riaz’s housing society.<",
+      "summary_ur": "<p>ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town.</p>\n<p>The case centres on the use of the name “Bahria” for Riaz’s housing society.<",
+      "body_en": "<p>ISLAMABAD: A Rawalpindi civil court on Thursday partly accepted a decades-old suit filed by naval subsidiary Bahria Foundation against property tycoon Malik Riaz’s property firm, Hussain Global Associates (Pvt) Ltd, and Bahria Town.</p>\n<p>The case centres on the use of the name “Bahria” for Riaz’s housing society.<",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053499/rawalpindi-court-partly-accepts-suit-against-use-of-the-name-bahria-for-malik-riazs-housing-society",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-4",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-24",
       "title_en": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
       "title_ur": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
       "summary_en": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.</p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"",
@@ -75,7 +92,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-4",
+      "id": "wire-2026-12-24-5",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-24",
@@ -92,24 +109,24 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-5",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "id": "wire-2026-12-24-6",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-24",
-      "title_en": "Defence production bill sails through Senate following passage by NA",
-      "title_ur": "Defence production bill sails through Senate following passage by NA",
-      "summary_en": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly</a>.</p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ",
-      "summary_ur": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly</a>.</p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ",
-      "body_en": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly</a>.</p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ",
-      "source_name": "Dawn",
-      "source_url": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na",
+      "title_en": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "title_ur": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "summary_en": "<p><strong>KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire.</strong></p>\n<p>Ukrainian President Volodymyr Zelenskiy said most of the ",
+      "summary_ur": "<p><strong>KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire.</strong></p>\n<p>Ukrainian President Volodymyr Zelenskiy said most of the ",
+      "body_en": "<p><strong>KYIV: Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire.</strong></p>\n<p>Ukrainian President Volodymyr Zelenskiy said most of the ",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455182/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
       "tags": [
-        "wire",
+        "markets",
         "auto-wire"
       ]
     },
     {
-      "id": "wire-2026-12-24-6",
+      "id": "wire-2026-12-24-7",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -126,7 +143,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-7",
+      "id": "wire-2026-12-24-8",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -143,7 +160,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-8",
+      "id": "wire-2026-12-24-9",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -160,7 +177,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-9",
+      "id": "wire-2026-12-24-10",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -177,7 +194,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-10",
+      "id": "wire-2026-12-24-11",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -188,23 +205,6 @@
       "body_en": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices</strong></a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of",
       "source_name": "Business Recorder",
       "source_url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
-      "tags": [
-        "markets",
-        "auto-wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-24-11",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-24",
-      "title_en": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
-      "title_ur": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
-      "summary_en": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee</a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.</strong></p>\n<p>The Indian ",
-      "summary_ur": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee</a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.</strong></p>\n<p>The Indian ",
-      "body_en": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee</a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.</strong></p>\n<p>The Indian ",
-      "source_name": "Business Recorder",
-      "source_url": "https://www.brecorder.com/news/40455176/oil-prices-corporate-flows-push-indian-rupee-to-sharpest-weekly-fall-in-sixteen",
       "tags": [
         "markets",
         "auto-wire"
@@ -232,6 +232,23 @@
       "desk": "WIRE",
       "region": "Pakistan National",
       "date": "2026-12-24",
+      "title_en": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
+      "title_ur": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-14",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
       "title_en": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK",
       "title_ur": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK",
       "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"",
@@ -245,7 +262,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-14",
+      "id": "wire-2026-12-24-15",
       "desk": "WIRE",
       "region": "Pakistan National",
       "date": "2026-12-24",
@@ -262,7 +279,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-15",
+      "id": "wire-2026-12-24-16",
       "desk": "WIRE",
       "region": "Pakistan National",
       "date": "2026-12-24",
@@ -279,34 +296,17 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-16",
-      "desk": "WIRE",
-      "region": "Pakistan National",
-      "date": "2026-12-24",
-      "title_en": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
-      "title_ur": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
-      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
-      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
-      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
-      "source_name": "Pakistan National",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-      "tags": [
-        "wire",
-        "auto-wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-24-17",
       "desk": "WIRE",
       "region": "Pakistan National",
       "date": "2026-12-24",
-      "title_en": "Hyderabad's GCBHS School to face Karachi's Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)",
-      "title_ur": "Hyderabad's GCBHS School to face Karachi's Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)",
-      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU",
-      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU",
-      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU",
+      "title_en": "India and Pakistan close 2026 with old rows, new accusations - DW.com",
+      "title_ur": "India and Pakistan close 2026 with old rows, new accusations - DW.com",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TV",
       "source_name": "Pakistan National",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSUYza2diaGhMSVRfX1EzUDZ2MXZ4QnQ1dk14TQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ2luVmtRN1loX0FSSUxvNmg4MkNsYkM1Y0ZxYkhnVDBlVHBDbGo4TXUwSkRNQlRic25xem5vc1NPbTBOUnprbHlIVmtCR28wYmZDY3NCS3BldldzUWxWc3NNZEZSM3NxS2Q0VFlRSEhhTmlGUlF6SWQtbGlJWjdqTWtYR2RuaUdadWc4QW1SX1Y4cVViWDZN0gGXAUFVX3lxTE15SG00dzFqV1BGVUFPVzlyMG85NjZubVJiczN2OXlDLVFMRWY1TVA0NmtZYXUyVEJJMUFYVnV4OHBXanBuSXAyU2J6XzB6VEI3cDVpOERwTnhFVXBFVjZCSVh3Tjl1aUZVZk02TDlJQ0JQMmotcmd4RnowMVNpU1FFRkwyekxfdTEzRzBhbU9qTDF3ZkMzQVk?oc=5",
       "tags": [
         "wire",
         "auto-wire"
