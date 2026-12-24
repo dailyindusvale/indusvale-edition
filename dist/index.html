@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INDUSVALE — Pakistan, Kashmir & Markets</title>
+  <meta name="description" content="Bilingual digital broadsheet covering Pakistan, Azad Jammu & Kashmir, markets, and global diaspora affairs." />
+  <meta property="og:title" content="INDUSVALE — Live Digital Edition" />
+  <meta property="og:description" content="Updated every 3 hours across Pakistan, Kashmir, Business, and Global Diaspora desks." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@500;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --red: #C8102E; --ink: #111317; --green: #2E6F2B;
+      --paper: #F7F7F8; --mist: #DCE0E5; --slate: #5B6270;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Inter', sans-serif; line-height: 1.65; }
+    .ticker { background: var(--ink); color: #fff; font-size: 13px; padding: 8px 16px; font-variant-numeric: tabular-nums; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .live-pill { background: var(--red); padding: 2px 8px; border-radius: 3px; font-weight: 700; font-size: 11px; letter-spacing: .04em; }
+    header { background: #fff; border-bottom: 1px solid var(--mist); padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .wordmark { font-family: 'Montserrat', sans-serif; font-size: 26px; letter-spacing: -0.02em; }
+    .wordmark .indus { font-weight: 800; color: var(--ink); }
+    .wordmark .vale { font-weight: 500; color: var(--red); }
+    .controls button { border: 1px solid var(--mist); background: #fff; color: var(--ink); padding: 6px 12px; cursor: pointer; font-weight: 600; border-radius: 4px; }
+    main { max-width: 1180px; margin: 28px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+    .card { background: #fff; border: 1px solid var(--mist); padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .meta { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--slate); flex-wrap: wrap; }
+    .badge { color: #fff; font-size: 10px; font-weight: 700; padding: 2px 7px; letter-spacing: .05em; }
+    .pin { background: var(--ink); color: #fff; font-size: 10px; font-weight: 700; padding: 2px 7px; }
+    h2 { margin: 0; font-size: 19px; line-height: 1.35; }
+    .lang-ur { font-family: 'Noto Nastaliq Urdu', serif; line-height: 2.1; display: none; }
+    body.urdu .lang-en { display: none; }
+    body.urdu .lang-ur { display: block; }
+    .src { margin-top: auto; color: var(--red); text-decoration: none; font-size: 13px; font-weight: 600; }
+    footer { text-align: center; padding: 28px 16px; color: var(--slate); font-size: 13px; border-top: 1px solid var(--mist); margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <div class="ticker">
+    <span><span class="live-pill">LIVE</span> &nbsp;USD/PKR Rs 276.59  •  GBP/PKR Rs 352.73  •  AED/PKR Rs 75.31  •  SAR/PKR Rs 73.76  •  KSE-100 167,471.18  •  24K Gold Rs 382,736  •  Petrol Rs 303.00</span>
+    <span>Updated: 2026-12-24 17:33 PKT</span>
+  </div>
+  <header>
+    <div class="wordmark"><span class="indus">INDUS</span><span class="vale">VALE</span></div>
+    <div class="controls">
+      <button onclick="document.body.classList.toggle('urdu')">EN / اردو</button>
+    </div>
+  </header>
+  <main>
+    
+    <article class="card">
+      <div class="meta">
+        <span class="badge" style="background:#B46A21">MAGAZINE</span>
+        <span class="pin">EXCLUSIVE</span>
+        <span>AJK &amp; Pakistan · 2026-12-24</span>
+      </div>
+      <h2 class="lang-en">Why INDUSVALE: Connecting the Mountain-to-Sea Corridor</h2>
+      <h2 class="lang-ur" dir="rtl">انڈس ویل کیوں: پہاڑوں سے سمندر تک کا نیا صحافتی سفر</h2>
+      <p class="lang-en">From Muzaffarabad and Islamabad to the global diaspora, INDUSVALE brings verification-first reporting across markets, regional governance, and heritage.</p>
+      <p class="lang-ur" dir="rtl">مظفرآباد اور اسلام آباد سے عالمی ڈائاسپورا تک، انڈس ویل معیشت، علاقائی گورننس اور تہذیبی ورثے پر تصدیق شدہ صحافت پیش کرتا ہے۔</p>
+      <a class="src" href="https://indusvale.gt.tc" target="_blank" rel="noopener">INDUSVALE Editorial Board →</a>
+    </article>
+    
+  </main>
+  <footer>
+    INDUSVALE — Digital Broadcast & Bilingual Edition · FX rates via open.er-api.com · <a href="https://indusvale.gt.tc" style="color:inherit;">About</a>
+  </footer>
+</body>
+</html>
