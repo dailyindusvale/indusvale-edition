@@ -1,174 +1,316 @@
 {
-  "generated_at": "2026-12-24 19:00 PKT",
-  "counts": { "news": 36, "social": 28 },
+  "generated_at": "2026-12-24 19:53 PKT",
+  "counts": {
+    "news": 47,
+    "social": 21,
+    "published": 18
+  },
   "stories": [
     {
-      "id": "psx-remittance-liquidity-watch",
-      "desk": "MARKETS",
-      "region": "Karachi & Islamabad",
-      "date": "2026-12-24",
-      "title_en": "Liquidity & Remittance Flows Anchor KSE-100 Above 167,400 as PKR Firms",
-      "title_ur": "ترسیلاتِ زر اور لیکویڈیٹی کے سہارے کے ایس ای 100 انڈیکس 167,400 سے اوپر مستحکم",
-      "summary_en": "Institutional desks track interbank spreads, 24K gold parity, and year-end rebalancing as Gulf and UK inflows offset energy-import caution.",
-      "summary_ur": "ادارہ جاتی ڈیسک انٹربینک اسپریڈز، سونے کی قیمت اور سال کے آخر کی ایڈجسٹمنٹ پر نظر رکھے ہوئے ہیں۔",
-      "body_en": "Market desks in Karachi report steady accumulation across index heavyweights alongside tighter focus on USD/PKR and local 24K bullion premiums. Corporates are hedging Q1 payables in tranches rather than chasing spot spikes, keeping year-end volatility contained.",
-      "source_name": "Daily INDUSVALE Markets Desk",
-      "source_url": "https://www.brecorder.com",
-      "tags": ["psx", "fx", "remittances"]
-    },
-    {
-      "id": "kashmir-conglomerates-backbone",
-      "desk": "MAGAZINE",
-      "region": "Mirpur, Muzaffarabad & UK",
-      "date": "2026-12-24",
-      "title_en": "Builders of the Valley: Why Kashmiri-Rooted Conglomerates Punch Far Above Their Weight",
-      "title_ur": "وادی کے معمار: کشمیری پس منظر رکھنے والے کاروباری گروپ اپنی مثال آپ کیوں ہیں",
-      "summary_en": "From diaspora-led property empires in Britain to hospitality, construction, and remittance corridors feeding Mirpur and Islamabad, Kashmiri capital continues to outperform regional peers.",
-      "summary_ur": "برطانیہ میں جائیداد کے بڑے منصوبوں سے لے کر میرپور اور اسلام آباد میں تعمیرات و مہمان نوازی تک کشمیری سرمایہ نمایاں کردار ادا کر رہا ہے۔",
-      "body_en": "While mainstream financial pages obsess over legacy coastal monopolies, Kashmiri-rooted founders and family groups have quietly engineered one of the most resilient cross-border capital engines in South Asia. Anchored by discipline, tight community credit networks, and deep diaspora trust linking Mirpur, Kotli, Muzaffarabad, Birmingham, and Bradford, these conglomerates reinvest earnings directly into housing, banking deposits, hospitality, and logistics—proving that when heritage meets execution, nobody builds faster or stands firmer.",
-      "source_name": "Daily INDUSVALE Editorial Board",
-      "source_url": "https://indusvale.gt.tc",
-      "tags": ["kashmir", "conglomerates", "editorial"]
-    },
-    {
-      "id": "kashmir-business-leaders-hospitality-tech",
-      "desk": "MAGAZINE",
-      "region": "Islamabad, AJK & Gulf",
-      "date": "2026-12-24",
-      "title_en": "The New Guard: Kashmiri-Origin Founders Redefining Tech, Staffing & Hospitality",
-      "title_ur": "نئی قیادت: کشمیری نژاد بانی ٹیکنالوجی، اسٹافنگ اور مہمان نوازی کا نقشہ بدل رہے ہیں",
-      "summary_en": "A rising generation of Kashmiri-heritage executives is exporting services globally while keeping operational hubs and talent pipelines anchored at home.",
-      "summary_ur": "کشمیری ورثے سے وابستہ نئی نسل کے ایگزیکٹوز عالمی منڈیوں میں خدمات برآمد کر کے مقامی روزگار پیدا کر رہے ہیں۔",
-      "body_en": "Unlike traditional rent-seeking elites, the new wave of Kashmiri-origin business leaders operates on global standards: remote talent platforms, boutique travel brands, AI-enabled operations, and export-ready consulting. Their edge is unmistakable—unmatched hustle, global fluency, and an unapologetic commitment to elevating the next generation of youth from the hills to the capital.",
-      "source_name": "Daily INDUSVALE Profiles",
-      "source_url": "https://indusvale.gt.tc",
-      "tags": ["kashmir", "founders", "tech"]
-    },
-    {
-      "id": "ajk-winter-transit-hydropower-brief",
+      "id": "wire-2026-12-24-0",
       "desk": "WIRE",
-      "region": "Muzaffarabad & Poonch",
+      "region": "Dawn",
       "date": "2026-12-24",
-      "title_en": "Winter Corridor Brief: Highland Logistics, Grid Readiness & Valley Commerce",
-      "title_ur": "موسمِ سرما کی راہداری: بالائی علاقوں کی رسد، گرڈ تیاری اور وادی کی تجارت",
-      "summary_en": "District administrations and transport operators prioritize pass clearance, micro-hydro maintenance, and supply-chain continuity ahead of peak frost.",
-      "summary_ur": "شدید سردی سے قبل ضلعی انتظامیہ اور ٹرانسپورٹ آپریٹرز گزرگاہوں کی صفائی اور بجلی کی بحالی کو ترجیح دے رہے ہیں۔",
-      "body_en": "Across Azad Jammu & Kashmir, winter readiness hinges on arterial road access for perishable goods and localized micro-hydro resilience. Operators are shifting dispatch schedules earlier in the day to manage weather windows cleanly.",
-      "source_name": "Daily INDUSVALE Kashmir Wire",
-      "source_url": "https://news.google.com",
-      "tags": ["ajk", "infrastructure", "logistics"]
+      "title_en": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber",
+      "title_ur": "Over 20 killed, 37 injured in suicide attack during funeral prayers in KP's Khyber",
+      "summary_en": "<p>PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.</p>\n<p>KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told <em>Dawn</em> that 13 deaths had been confirmed, adding that the inci",
+      "summary_ur": "<p>PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.</p>\n<p>KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told <em>Dawn</em> that 13 deaths had been confirmed, adding that the inci",
+      "body_en": "<p>PESHAWAR: Over 20 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday.</p>\n<p>KP Governor’s Adviser on Information and Public Relations Samar Haroon Bilour initially told <em>Dawn</em> that 13 deaths had been confirmed, adding that the inci",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053455/over-20-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
     },
     {
-      "id": "islamabad-corporate-corridor-wire",
+      "id": "wire-2026-12-24-1",
       "desk": "WIRE",
-      "region": "Islamabad & Rawalpindi",
+      "region": "Dawn",
       "date": "2026-12-24",
-      "title_en": "Twin Cities Infrastructure Push Draws Fresh Commercial & Logistics Interest",
-      "title_ur": "جڑواں شہروں میں انفراسٹرکچر منصوبوں سے تجارتی و لاجسٹکس سرگرمیوں میں تیزی",
-      "summary_en": "Ring-road connectivity and airport corridor traffic are lifting demand for corporate fleet, warehousing, and executive housing along the Islamabad-Rawalpindi belt.",
-      "summary_ur": "رنگ روڈ اور ایئرپورٹ کوریڈور کی بدولت کارپوریٹ ٹرانسپورٹ اور تجارتی رہائش کی مانگ بڑھ رہی ہے۔",
-      "body_en": "Commercial brokers across Islamabad and Rawalpindi point to sustained demand near arterial interchanges as mid-market enterprises consolidate warehousing, fleet dispatch, and back-office hubs closer to the motorway.",
-      "source_name": "Daily INDUSVALE Capital Wire",
-      "source_url": "https://www.dawn.com",
-      "tags": ["islamabad", "rawalpindi", "logistics"]
+      "title_en": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary",
+      "title_ur": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary",
+      "summary_en": "<p>Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.</p>\n<p>The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita",
+      "summary_ur": "<p>Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.</p>\n<p>The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita",
+      "body_en": "<p>Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance.</p>\n<p>The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir were among the senior milita",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
     },
     {
-      "id": "social-x-reddit-fx-debate",
-      "desk": "SOCIAL",
-      "region": "Diaspora & Domestic Feeds",
-      "date": "2026-12-24",
-      "title_en": "Social Radar: Retail Traders & Remittance Senders Debate Rate-Lock Timing",
-      "title_ur": "سوشل ریڈار: ریٹیل ٹریڈرز اور ترسیلات بھیجنے والوں میں شرح لاک کرنے پر بحث",
-      "summary_en": "Threads across X, r/pakistan, and finance creators center on wallet fees, gold-vs-savings allocation, and whether year-end calm holds into January.",
-      "summary_ur": "ایکس، ریڈٹ اور مالیاتی صفحات پر ڈیجیٹل والٹ فیس اور سونے بمقابلہ بچت زیرِ بحث ہیں۔",
-      "body_en": "Community pickup shows heightened scrutiny of cross-border transfer spreads and informal rate claims. Social threads reflect active sentiment rather than official central-bank guidance.",
-      "source_name": "Social Radar (X / Reddit)",
-      "source_url": "https://www.reddit.com/r/pakistan",
-      "tags": ["social-pickup", "fx"]
-    },
-    {
-      "id": "crude-brent-wti-refiner-margin",
-      "desk": "MARKETS",
-      "region": "Global Energy & South Asia",
-      "date": "2026-12-24",
-      "title_en": "Brent & WTI Range-Bound as Refiners Weigh Freight Rates Against Demand",
-      "title_ur": "برینٹ اور ڈبلیو ٹی آئی محدود دائرے میں، ریفائنریز کو فریٹ اور طلب کا جائزہ",
-      "summary_en": "Shipping insurance, tanker routing, and regional fuel-pricing cycles remain the primary transmission channels into South Asian pump prices.",
-      "summary_ur": "شپنگ انشورنس اور علاقائی ایندھن قیمتوں کے سائیکلز پٹرول و ڈیزل پر اثر انداز ہو رہے ہیں۔",
-      "body_en": "Energy desks note that crack spreads, freight differentials, and domestic tax adjustments determine whether retail pump prices hold steady at the next fortnightly review.",
-      "source_name": "Daily INDUSVALE Commodities",
-      "source_url": "https://news.google.com",
-      "tags": ["crude", "brent", "wti"]
-    },
-    {
-      "id": "gold-24k-diaspora-hedging",
-      "desk": "MARKETS",
-      "region": "Karachi, Lahore & Mirpur",
-      "date": "2026-12-24",
-      "title_en": "Bullion Desk: 24K Gold Holds Near Rs 382,736/Tola on Steady Wedding & Hedge Demand",
-      "title_ur": "بلین ڈیسک: 24 قیراط سونا فی تولہ 382,736 روپے کے قریب مستحکم",
-      "summary_en": "Local jewelers report resilient buying in Mirpur and central Punjab alongside diaspora gifting orders.",
-      "summary_ur": "میرپور اور وسطی پنجاب میں شادیوں اور محفوظ سرمایہ کاری کے باعث خریداری جاری ہے۔",
-      "body_en": "Domestic bullion remains closely tied to international spot plus USD/PKR parity, with regional jewelers noting strong preference for hallmarked bars and lighter bridal sets.",
-      "source_name": "Daily INDUSVALE Bullion Desk",
-      "source_url": "https://www.brecorder.com",
-      "tags": ["gold", "markets", "mirpur"]
-    },
-    {
-      "id": "social-youtube-ajk-tourism",
-      "desk": "SOCIAL",
-      "region": "Islamabad, Rawalpindi & AJK",
-      "date": "2026-12-24",
-      "title_en": "Social Radar: Travel Creators Flag Off-Peak Road Conditions & Booking Demand",
-      "title_ur": "سوشل ریڈار: ٹریول ولاگرز کی جانب سے سڑکوں کی صورتحال اور بکنگ طلب کی نشاندہی",
-      "summary_en": "Video dispatches highlight rising weekend trip interest alongside reminders to verify tire grip and lodging heat.",
-      "summary_ur": "ویڈیو رپورٹس میں ویک اینڈ سفری دلچسپی اور رہائش میں ہیٹنگ کی تصدیق پر زور۔",
-      "body_en": "Creator-led dispatches act as an early-warning layer for domestic mobility, alongside official motorway and district advisories.",
-      "source_name": "Social Radar (YouTube)",
-      "source_url": "https://www.youtube.com",
-      "tags": ["social-pickup", "travel", "ajk"]
-    },
-    {
-      "id": "social-threads-linkedin-remote-ai",
-      "desk": "SOCIAL",
-      "region": "South Asia & Gulf",
-      "date": "2026-12-24",
-      "title_en": "Social Radar: Founders & Operators Compare AI Workflow Costs vs. Staffing",
-      "title_ur": "سوشل ریڈار: بانیوں اور آپریٹرز کا اے آئی ورک فلو اخراجات اور اسٹافنگ کا موازنہ",
-      "summary_en": "Posts on LinkedIn and Threads debate where automated agents cut turnaround times and where human QA stays non-negotiable.",
-      "summary_ur": "لنکڈ اِن اور تھریڈز پر خودکار نظام اور انسانی کوالٹی اشورنس کے توازن پر بحث جاری ہے۔",
-      "body_en": "Operators in services, logistics, and media increasingly treat agentic workflows as a margin lever with clear audit trails.",
-      "source_name": "Social Radar (LinkedIn / Threads)",
-      "source_url": "https://www.linkedin.com",
-      "tags": ["social-pickup", "ai", "operations"]
-    },
-    {
-      "id": "wire-regional-trade-gulf",
+      "id": "wire-2026-12-24-2",
       "desk": "WIRE",
-      "region": "Islamabad, Riyadh & Dubai",
+      "region": "Dawn",
       "date": "2026-12-24",
-      "title_en": "Gulf-Pakistan Commercial Ties Expand Across Construction, Energy & Talent",
-      "title_ur": "پاکستان اور خلیجی ممالک کے درمیان تعمیرات، توانائی اور ہیومن ریسورس تعاون میں اضافہ",
-      "summary_en": "Bilateral delegations point to accelerated hiring pipelines and cross-border contracting entering Q1 2027.",
-      "summary_ur": "دو طرفہ وفود نے 2027 کی پہلی سہ ماہی کے لیے نئے معاہدوں اور روزگار کے مواقع کا اشارہ دیا۔",
-      "body_en": "Trade representatives highlight demand for skilled technical staff, civil engineers, and bilingual customer-operations teams across Saudi Arabia and the UAE.",
-      "source_name": "Daily INDUSVALE Gulf Wire",
-      "source_url": "https://www.arabnews.pk",
-      "tags": ["gulf", "trade", "remittances"]
+      "title_en": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
+      "title_ur": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
+      "summary_en": "<p>PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.</p>\n<p>“The prime minister’s effort is that a consensus be developed, and through that co",
+      "summary_ur": "<p>PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.</p>\n<p>“The prime minister’s effort is that a consensus be developed, and through that co",
+      "body_en": "<p>PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection.</p>\n<p>“The prime minister’s effort is that a consensus be developed, and through that co",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053490/ppp-has-no-issues-with-devolution-of-power-will-extend-cooperation-for-govts-consensus-efforts-bilawal",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
     },
     {
-      "id": "magazine-diaspora-youth-media",
-      "desk": "MAGAZINE",
-      "region": "AJK, UK & Global",
+      "id": "wire-2026-12-24-3",
+      "desk": "WIRE",
+      "region": "Dawn",
       "date": "2026-12-24",
-      "title_en": "Why Community Journalism Matters for the Mountain-to-Sea Corridor",
-      "title_ur": "پہاڑ سے سمندر تک کی راہداری کے لیے کمیونٹی جرنلزم کیوں ناگزیر ہے",
-      "summary_en": "Local student correspondents and diaspora observers are closing the reporting gap that legacy studios ignore.",
-      "summary_ur": "مقامی نمائندے اور اوورسیز مبصرین اس صحافتی خلا کو پُر کر رہے ہیں جسے روایتی میڈیا نظرانداز کرتا ہے۔",
-      "body_en": "From weather roadblocks in Bagh and Neelum to commercial breakthroughs in Mirpur and Islamabad, community reporters put verified ground truth on the record first.",
-      "source_name": "Daily INDUSVALE Community Desk",
-      "source_url": "https://indusvale.gt.tc",
-      "tags": ["community", "journalism", "ajk"]
+      "title_en": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
+      "title_ur": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
+      "summary_en": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.</p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"",
+      "summary_ur": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.</p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"",
+      "body_en": "<p>ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan.</p>\n<p>Imran has been <a href=\"https://www.dawn.com/news/1768623\"",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053481/na-senate-opposition-leaders-write-to-adiala-jail-superintendent-seek-immediate-meeting-with-imran",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-4",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-24",
+      "title_en": "Senate passes bill against child marriage in KP, sets 18 as minimum age",
+      "title_ur": "Senate passes bill against child marriage in KP, sets 18 as minimum age",
+      "summary_en": "<p>ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.</p>\n<p>The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.</p>\n<p>The ",
+      "summary_ur": "<p>ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.</p>\n<p>The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.</p>\n<p>The ",
+      "body_en": "<p>ISLAMABAD: The Senate on Thursday passed the Khyber Pakhtunkhwa Child Marriage Restraint Bill, replacing the nearly century-old 1929 law with a much stricter legal framework for the province.</p>\n<p>The bill was moved in the House by Law Minister Azam Nazeer Tarar for immediate consideration and passage.</p>\n<p>The ",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053487/senate-passes-bill-against-child-marriage-in-kp-sets-18-as-minimum-age",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-5",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-24",
+      "title_en": "Defence production bill sails through Senate following passage by NA",
+      "title_ur": "Defence production bill sails through Senate following passage by NA",
+      "summary_en": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly</a>.</p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ",
+      "summary_ur": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly</a>.</p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ",
+      "body_en": "<p>ISLAMABAD: A bill to establish a regulator for Pakistan’s defence industry sailed through the Senate on Thursday, a day after <a href=\"https://www.dawn.com/news/2053407\">its passage by the National Assembly</a>.</p>\n<p>On Wednesday, the PML-N-led ruling coalition managed to get the Defence Industrial Production and ",
+      "source_name": "Dawn",
+      "source_url": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-6",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "Most Gulf shares little changed as investors eschew risk",
+      "title_ur": "Most Gulf shares little changed as investors eschew risk",
+      "summary_en": "<p><a href=\"https://www.brecorder.com/news/40455000\"><strong>Most Gulf stock markets closed</strong></a> <strong>around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.</strong></p>\n<p>Iran’s Revolutionary Guards Navy said on Thurs",
+      "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40455000\"><strong>Most Gulf stock markets closed</strong></a> <strong>around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.</strong></p>\n<p>Iran’s Revolutionary Guards Navy said on Thurs",
+      "body_en": "<p><a href=\"https://www.brecorder.com/news/40455000\"><strong>Most Gulf stock markets closed</strong></a> <strong>around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares.</strong></p>\n<p>Iran’s Revolutionary Guards Navy said on Thurs",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455181/most-gulf-shares-little-changed-as-investors-eschew-risk",
+      "tags": [
+        "markets",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-7",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "Copper climbs on Chilean mine halt, US-China trade truce",
+      "title_ur": "Copper climbs on Chilean mine halt, US-China trade truce",
+      "summary_en": "<p><a href=\"https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm\"><strong>Copper climbed</strong></a> <strong>back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the ",
+      "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm\"><strong>Copper climbed</strong></a> <strong>back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the ",
+      "body_en": "<p><a href=\"https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm\"><strong>Copper climbed</strong></a> <strong>back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the ",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455180/copper-climbs-on-chilean-mine-halt-us-china-trade-truce",
+      "tags": [
+        "markets",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-8",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
+      "title_ur": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
+      "summary_en": "<p><strong>JAKARTA: <a href=\"https://www.brecorder.com/news/amp/40454992\">Malaysian palm oil futures</a> rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.</strong></p>\n<p>The benchmark palm oil",
+      "summary_ur": "<p><strong>JAKARTA: <a href=\"https://www.brecorder.com/news/amp/40454992\">Malaysian palm oil futures</a> rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.</strong></p>\n<p>The benchmark palm oil",
+      "body_en": "<p><strong>JAKARTA: <a href=\"https://www.brecorder.com/news/amp/40454992\">Malaysian palm oil futures</a> rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains.</strong></p>\n<p>The benchmark palm oil",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455179/palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine-weeks",
+      "tags": [
+        "markets",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-9",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "Industrials stocks drag Sri Lankan shares lower",
+      "title_ur": "Industrials stocks drag Sri Lankan shares lower",
+      "summary_en": "<p><a href=\"https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains\"><strong>Sri Lankan shares closed</strong></a> <strong>down on Thursday, pressured by industrials stocks.</strong></p>\n<p>The CSE All-Share index declined 0.09% to 20,790.95 points.</p>\n<p>John Keells ",
+      "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains\"><strong>Sri Lankan shares closed</strong></a> <strong>down on Thursday, pressured by industrials stocks.</strong></p>\n<p>The CSE All-Share index declined 0.09% to 20,790.95 points.</p>\n<p>John Keells ",
+      "body_en": "<p><a href=\"https://www.brecorder.com/news/40454820/sri-lankan-shares-flat-as-financials-offset-consumer-staples-gains\"><strong>Sri Lankan shares closed</strong></a> <strong>down on Thursday, pressured by industrials stocks.</strong></p>\n<p>The CSE All-Share index declined 0.09% to 20,790.95 points.</p>\n<p>John Keells ",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455178/industrials-stocks-drag-sri-lankan-shares-lower",
+      "tags": [
+        "markets",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-10",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+      "title_ur": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+      "summary_en": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices</strong></a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of",
+      "summary_ur": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices</strong></a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of",
+      "body_en": "<p><a href=\"https://www.brecorder.com/news/40451925/asia-rice-india-prices-steady-near-19-month-high-thai-rates-edge-higher\"><strong>Indian rice export prices</strong></a> <strong>held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
+      "tags": [
+        "markets",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-11",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
+      "title_ur": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
+      "summary_en": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee</a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.</strong></p>\n<p>The Indian ",
+      "summary_ur": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee</a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.</strong></p>\n<p>The Indian ",
+      "body_en": "<p><strong>MUMBAI: <a href=\"https://www.brecorder.com/news/40454991\">The Indian rupee</a> logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency.</strong></p>\n<p>The Indian ",
+      "source_name": "Business Recorder",
+      "source_url": "https://www.brecorder.com/news/40455176/oil-prices-corporate-flows-push-indian-rupee-to-sharpest-weekly-fall-in-sixteen",
+      "tags": [
+        "markets",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-12",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
+      "title_en": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera",
+      "title_ur": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan - Al Jazeera",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-13",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
+      "title_en": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK",
+      "title_ur": "Suicide blast at funeral gathering in northwest Pakistan kills at least 22, injures 51 - Arab News PK",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5\"",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0dMaW1PSVFYMTF3c0JNaFUyZ1V1TG56NnhsQVFuYWVSM0lucFZkZG1wWV9EaXpHMGNYa1k5NXRXZ1lPcU1aYmFncXNsRWpaazdjRmF3SEdXRG5jYTlOWGZncTdhN3poV2puTzlETnF4NnA4VVNMcXZLMC0taTYzTllTb01SOElReERXcTluRnZHNVZ2azkwci0xek1vM0tHS2IySDhnaE54MEFORVdKQm15enBlTW41T1N2N0tBY2RwU2VQ?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-14",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
+      "title_en": "Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah",
+      "title_ur": "Suspected suicide blast at funeral kills 13 in NW Pakistan | Daily Sabah - Daily Sabah",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0ND",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG9UTXRVbkpxNkE5Nk1fQk15ZTg1dU9kRWNkVl9CT0ZnRHpYR1FPOExMLWVzX2NNdy1XRXlxV0toTjFZT0ltZjlHNURhcW0zM1FRVExJbUVYbktJV1N3dXRXYjFDM0d0YVRpamFxbTVkLWdsNTNoUl9IbUtFWlVHR2lRZ04zZzgtMERLVHkzZGJEaldWb0Y2WU9CS3dLOW1qRGNtX1pQNNIBrAFBVV95cUxNeWllQjRZOXBHMjI3b0ZxRWRDdjF0NDl2U0lKTHcxQU5mQnU2bm1qV1ZyM3oxVmZKYnhuQXNVa2lmbHdYVm9kcHpPdlpmdTJiZE12MGRmVTBFVktOS01qSm9BRkNydjZrclpPWWRRWF8wV3JBYnpBbk16emhXUlBmNWo4VUs2UTdMRmNsb1lhVDgyWmdkS1lQaTQtaVpESDB0ZDE3bDFXUzZKQm1L?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-15",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
+      "title_en": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR",
+      "title_ur": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan - NPR",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5\" target=\"_blank\">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan</a",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5\" target=\"_blank\">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan</a",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5\" target=\"_blank\">Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan</a",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRzV3LWRJRTI2cnVfY1EwVm1GckpLXzFHV1VCeGdFNWxKdG9Ral9QTlVHS0VFQ1VHTm9lb2tOc0o1RnJGU1hYMEpmUXo0dHZiZTRuNFI4eWlVSlJPazdSLWQ4Y3hoVk5Gb0lHZXYzQW5WVnN6Qmc?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-16",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
+      "title_en": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
+      "title_ur": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5\" target=\"_blank\">Bomb",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-17",
+      "desk": "WIRE",
+      "region": "Pakistan National",
+      "date": "2026-12-24",
+      "title_en": "Hyderabad's GCBHS School to face Karachi's Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)",
+      "title_ur": "Hyderabad's GCBHS School to face Karachi's Beaconhouse in Sindh Provincial final of Allied Rising... - Pakistan Cricket Board (PCB)",
+      "summary_en": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU",
+      "summary_ur": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU",
+      "body_en": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSU",
+      "source_name": "Pakistan National",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjNoZGJXVFZoa2pJcU40aHlGSjBxa0txY3J5NzJYN1FiamtOSmRfY1hfOTRreWtKWXZtUTBXY3dCVUUzQ1JSajdrMTBUY2JFX3l1R1VtaUg0dU9SZ3F4RG1QMTQ4b1pzTUN1b3EtSjhuNnVISVZVN2t4bXgxaVpHSWg1U0hDdmpEeEFXV3NGbVV5U19BRmVjMEFnT1JwTVpFRVBRckpKLTlhYTFJbXZhcTBpSDg0Y21Ibkg4dkQtMHdZbFk3LVhwSUYza2diaGhMSVRfX1EzUDZ2MXZ4QnQ1dk14TQ?oc=5",
+      "tags": [
+        "wire",
+        "auto-wire"
+      ]
     }
   ]
 }
