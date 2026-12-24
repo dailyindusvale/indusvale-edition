@@ -3,209 +3,107 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>INDUSVALE TERMINAL — Pakistan, Kashmir & Global Markets</title>
+  <title>INDUSVALE — Live Wire, Weather & Markets</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0B0D10;
-      --panel: #12161C;
-      --panel-2: #181D25;
-      --line: #262E3A;
-      --text: #F2F5F8;
-      --muted: #93A0B2;
-      --red: #C8102E;
-      --green: #2E6F2B;
-      --bull: #16A34A;
-      --bear: #EF4444;
-      --gold: #D4AF37;
+      --bg:#0B0D10; --panel:#12161C; --panel2:#181D25; --line:#262E3A;
+      --text:#F2F5F8; --muted:#93A0B2; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37;
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: radial-gradient(1200px 600px at 80% -10%, rgba(200,16,46,.16), transparent 60%),
-                  radial-gradient(900px 500px at 10% 0%, rgba(46,111,43,.14), transparent 55%),
-                  var(--bg);
-      color: var(--text);
-      font-family: 'Inter', sans-serif;
-    }
-    .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; }
+    .mono { font-family:'JetBrains Mono',monospace; font-variant-numeric:tabular-nums; }
 
-    /* Marquee Tape */
-    .tape {
-      display: flex;
-      align-items: center;
-      background: #07090C;
-      border-bottom: 1px solid var(--line);
-      overflow: hidden;
-      height: 36px;
-    }
-    .tape-tag {
-      background: var(--red);
-      color: #fff;
-      font-weight: 800;
-      font-size: 11px;
-      letter-spacing: .08em;
-      padding: 0 12px;
-      height: 100%;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-    .tape-track {
-      display: flex;
-      white-space: nowrap;
-      animation: marquee 34s linear infinite;
-      font-size: 12px;
-      color: #D8E0EA;
-      padding-left: 24px;
-    }
-    .tape:hover .tape-track { animation-play-state: paused; }
-    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    /* Fixed marquee (no overlap) */
+    .tape { display:flex; align-items:center; height:36px; background:#07090C; border-bottom:1px solid var(--line); overflow:hidden; }
+    .tape-tag { position:relative; z-index:2; flex-shrink:0; height:100%; padding:0 12px; display:flex; align-items:center; background:var(--red); color:#fff; font-size:11px; font-weight:800; letter-spacing:.08em; }
+    .tape-mask { flex:1; overflow:hidden; }
+    .tape-track { display:inline-block; white-space:nowrap; padding-left:18px; font-size:12px; color:#DCE3EC; animation:scroll 36s linear infinite; }
+    .tape:hover .tape-track { animation-play-state:paused; }
+    @keyframes scroll { from { transform:translateX(0); } to { transform:translateX(-50%); } }
 
-    /* Header */
-    header {
-      position: sticky; top: 0; z-index: 30;
-      backdrop-filter: blur(14px);
-      background: rgba(11,13,16,.88);
-      border-bottom: 1px solid var(--line);
-    }
-    .head-inner {
-      max-width: 1360px; margin: 0 auto; padding: 14px 22px;
-      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-    }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
-    .wm { font-family: 'Montserrat', sans-serif; font-size: 24px; font-weight: 900; letter-spacing: -.02em; }
-    .wm span { color: var(--red); }
-    .sub { font-size: 11px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
-    .actions { display: flex; align-items: center; gap: 10px; }
-    .pill {
-      background: var(--panel-2); color: var(--text); border: 1px solid var(--line);
-      border-radius: 6px; padding: 8px 13px; font-size: 12px; font-weight: 700; cursor: pointer;
-    }
-    .pill.primary { background: var(--red); border-color: var(--red); }
+    header { position:sticky; top:0; z-index:30; backdrop-filter:blur(12px); background:rgba(11,13,16,.9); border-bottom:1px solid var(--line); }
+    .head-inner { max-width:1360px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .wm { font-family:'Montserrat',sans-serif; font-size:23px; font-weight:900; }
+    .wm span { color:var(--red); }
+    .controls { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .weather-box { display:flex; align-items:center; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:5px 10px; font-size:12px; }
+    .weather-box select { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:4px 8px; font-size:12px; }
+    .pill { background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:7px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; }
+    .pill.primary { background:var(--red); border-color:var(--red); }
 
-    /* KPI Strip */
-    .kpi-wrap { max-width: 1360px; margin: 16px auto 0; padding: 0 22px; }
-    .kpi-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px;
-    }
-    .kpi {
-      background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 11px 13px;
-    }
-    .kpi-lbl { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-    .kpi-val { font-size: 15px; font-weight: 700; margin-top: 4px; }
-    .delta { font-size: 10.5px; margin-left: 6px; }
-    .delta.up { color: var(--bull); }
-    .delta.down { color: var(--bear); }
-    .delta.flat { color: var(--muted); }
+    .kpi-wrap, .bar, main { max-width:1360px; margin:14px auto 0; padding:0 20px; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px; }
+    .kpi { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+    .kpi-lbl { font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+    .kpi-val { font-size:14px; font-weight:700; margin-top:4px; }
+    .delta { font-size:10px; margin-left:6px; }
+    .delta.up { color:#22C55E; } .delta.down { color:#EF4444; } .delta.flat { color:var(--muted); }
 
-    /* Desk Filter Bar */
-    .filter-bar {
-      max-width: 1360px; margin: 18px auto 0; padding: 0 22px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-    }
-    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
-    .tab {
-      background: transparent; color: var(--muted); border: 1px solid var(--line);
-      padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer;
-    }
-    .tab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
-    .stamp { font-size: 11.5px; color: var(--muted); }
+    .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; }
+    .tab { background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12px; font-weight:700; cursor:pointer; }
+    .tab.active { background:var(--text); color:var(--bg); border-color:var(--text); }
 
-    /* Bento Grid */
-    main { max-width: 1360px; margin: 16px auto 56px; padding: 0 22px; }
-    .bento { display: grid; grid-template-columns: 1.85fr 1fr; gap: 18px; margin-bottom: 20px; }
-    @media (max-width: 980px) { .bento { grid-template-columns: 1fr; } }
+    main { margin-bottom:56px; }
+    .bento { display:grid; grid-template-columns:1.8fr 1fr; gap:18px; margin-bottom:18px; }
+    @media (max-width:980px) { .bento { grid-template-columns:1fr; } }
+    .rail { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }
+    .rail h3 { margin:0 0 10px; padding-bottom:8px; border-bottom:1px solid var(--line); font-size:12px; color:var(--gold); text-transform:uppercase; letter-spacing:.08em; }
+    .rail-list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+    .rail-item { background:var(--panel2); border:1px solid transparent; border-radius:7px; padding:10px; cursor:pointer; font-size:13px; }
+    .rail-item:hover { border-color:var(--red); }
+    .rail-desk { color:var(--gold); font-size:10px; font-weight:800; margin-right:6px; }
 
-    .rail {
-      background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px;
-    }
-    .rail-title {
-      font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
-      color: var(--gold); border-bottom: 1px solid var(--line); padding-bottom: 10px; margin: 0 0 10px;
-    }
-    .rail-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
-    .rail-item {
-      padding: 10px; border-radius: 7px; background: var(--panel-2); border: 1px solid transparent; cursor: pointer;
-      font-size: 13.5px; line-height: 1.4;
-    }
-    .rail-item:hover { border-color: var(--red); }
-    .rail-desk {
-      display: inline-block; font-size: 10px; font-weight: 800; color: var(--gold);
-      margin-right: 7px; letter-spacing: .06em;
-    }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px; }
+    .story { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:20px; display:flex; flex-direction:column; gap:10px; }
+    .hero-story { background:linear-gradient(145deg,#171C24,#101318); border-left:4px solid var(--red); padding:28px; }
+    .hero-story h2 { font-size:clamp(23px,3vw,33px); line-height:1.2; }
+    .meta { display:flex; gap:8px; flex-wrap:wrap; font-size:11.5px; color:var(--muted); align-items:center; }
+    .badge { padding:2px 8px; border-radius:4px; font-size:10px; font-weight:800; color:#fff; background:var(--red); }
+    .badge.desk-markets { background:var(--green); } .badge.desk-social { background:#1D4ED8; } .badge.desk-magazine { background:#9A5B13; }
+    .pin { background:var(--gold); color:#0B0D10; padding:2px 7px; border-radius:4px; font-size:10px; font-weight:800; }
+    h2 { margin:0; font-size:18px; line-height:1.35; }
+    p { margin:0; color:#C5D0DE; font-size:14px; }
+    .ur { font-family:'Noto Nastaliq Urdu',serif; line-height:2.15; display:none; }
+    body.urdu .en { display:none; } body.urdu .ur { display:block; }
+    .foot { margin-top:auto; padding-top:8px; display:flex; justify-content:space-between; align-items:center; }
+    .src-label { font-size:11.5px; color:var(--muted); }
+    .read-btn { background:transparent; color:#FF6B81; border:1px solid rgba(200,16,46,.45); border-radius:6px; padding:6px 11px; font-size:12px; font-weight:700; cursor:pointer; }
+    .read-btn:hover { background:var(--red); color:#fff; }
+    .hidden { display:none !important; }
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
-    .story {
-      background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px;
-      display: flex; flex-direction: column; gap: 11px; transition: border-color .15s, transform .15s;
-    }
-    .story:hover { border-color: #3D4A5D; transform: translateY(-2px); }
-    .hero-story {
-      background: linear-gradient(145deg, #171C24 0%, #101318 100%);
-      border-left: 4px solid var(--red); padding: 28px;
-    }
-    .hero-story h2 { font-size: clamp(24px, 3vw, 34px); line-height: 1.2; }
-    .meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); }
-    .badge { padding: 3px 8px; border-radius: 4px; font-size: 10px; font-weight: 800; color: #fff; background: var(--red); }
-    .badge.desk-markets { background: var(--green); }
-    .badge.desk-social { background: #1D4ED8; }
-    .badge.desk-magazine { background: #9A5B13; }
-    .pin { background: var(--gold); color: #0B0D10; padding: 3px 7px; border-radius: 4px; font-size: 10px; font-weight: 800; }
-    h2 { margin: 0; font-size: 18px; line-height: 1.35; }
-    p { margin: 0; color: #C5D0DE; font-size: 14px; line-height: 1.6; }
-    .ur { font-family: 'Noto Nastaliq Urdu', serif; line-height: 2.15; display: none; }
-    body.urdu .en { display: none; }
-    body.urdu .ur { display: block; }
-    .foot { margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .src-label { font-size: 11.5px; color: var(--muted); }
-    .read-btn {
-      background: transparent; color: #FF6B81; border: 1px solid rgba(200,16,46,.45);
-      padding: 6px 11px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer;
-    }
-    .read-btn:hover { background: var(--red); color: #fff; }
-    .hidden { display: none !important; }
-
-    /* Slide-over Reader Drawer */
-    .drawer-backdrop {
-      position: fixed; inset: 0; background: rgba(0,0,0,.68); z-index: 50; display: none; justify-content: flex-end;
-    }
-    .drawer-backdrop.open { display: flex; }
-    .drawer {
-      width: min(640px, 100vw); height: 100%; background: var(--panel); border-left: 1px solid var(--line);
-      padding: 28px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px;
-    }
-    .drawer-close { align-self: flex-end; }
-    .ext-link {
-      display: inline-block; margin-top: 10px; background: var(--red); color: #fff;
-      text-decoration: none; padding: 10px 16px; border-radius: 6px; font-weight: 700; font-size: 13px; width: fit-content;
-    }
+    .drawer-bg { position:fixed; inset:0; background:rgba(0,0,0,.7); z-index:50; display:none; justify-content:flex-end; }
+    .drawer-bg.open { display:flex; }
+    .drawer { width:min(640px,100vw); height:100%; background:var(--panel); border-left:1px solid var(--line); padding:26px; overflow-y:auto; display:flex; flex-direction:column; gap:14px; }
+    .ext { width:fit-content; background:var(--red); color:#fff; text-decoration:none; padding:10px 15px; border-radius:6px; font-weight:700; font-size:13px; }
   </style>
 </head>
 <body>
   <div class="tape">
-    <div class="tape-tag"><span class="mono">● LIVE</span> WIRE</div>
-    <div class="tape-track mono">USD/PKR 276.59 • GBP/PKR 352.73 • AED/PKR 75.31 • SAR/PKR 73.76 • 24K GOLD/TOLA PKR 382736 • WTI $70.4 • BRENT $73.85 • KSE-100 167471.18 • PETROL PKR 303.0 &nbsp;&nbsp;&nbsp; • &nbsp;&nbsp;&nbsp; USD/PKR 276.59 • GBP/PKR 352.73 • AED/PKR 75.31 • SAR/PKR 73.76 • 24K GOLD/TOLA PKR 382736 • WTI $70.4 • BRENT $73.85 • KSE-100 167471.18 • PETROL PKR 303.0</div>
+    <div class="tape-tag mono">● LIVE WIRE</div>
+    <div class="tape-mask"><div class="tape-track mono">USD/PKR 276.59 • GBP/PKR 352.73 • AED/PKR 75.31 • SAR/PKR 73.76 • GOLD/TOLA PKR 382736 • WTI $70.4 • BRENT $73.85 • KSE-100 167471.18 • PETROL PKR 303.0 &nbsp;&nbsp; • &nbsp;&nbsp; USD/PKR 276.59 • GBP/PKR 352.73 • AED/PKR 75.31 • SAR/PKR 73.76 • GOLD/TOLA PKR 382736 • WTI $70.4 • BRENT $73.85 • KSE-100 167471.18 • PETROL PKR 303.0</div></div>
   </div>
 
   <header>
     <div class="head-inner">
-      <a class="brand" href="#">
-        <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
-          <rect width="64" height="64" rx="12" fill="#12161C" stroke="#D4AF37" stroke-width="2"/>
-          <path d="M10 44L25 22L35 35L43 26L54 44H10Z" fill="#E6ECF2"/>
-          <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
-          <circle cx="48" cy="17" r="5" fill="#2E6F2B"/>
-        </svg>
-        <div>
-          <div class="wm">INDUS<span>VALE</span></div>
-          <div class="sub">Terminal &amp; Bilingual Broadsheet · PK · AJK · Global</div>
+      <div class="wm">INDUS<span>VALE</span></div>
+      <div class="controls">
+        <div class="weather-box mono">
+          <select id="city-select" aria-label="Select City">
+            <option value="33.6844,73.0479,Islamabad">Islamabad</option>
+            <option value="33.5651,73.0169,Rawalpindi">Rawalpindi</option>
+            <option value="24.8607,67.0011,Karachi">Karachi</option>
+            <option value="31.5204,74.3587,Lahore">Lahore</option>
+            <option value="34.3700,73.4711,Muzaffarabad">Muzaffarabad</option>
+            <option value="35.9208,74.3080,Gilgit">Gilgit</option>
+            <option value="25.2048,55.2708,Dubai">Dubai</option>
+            <option value="51.5072,-0.1276,London">London</option>
+          </select>
+          <span id="weather-readout">--°C</span>
         </div>
-      </a>
-      <div class="actions">
-        <button class="pill primary" type="button" onclick="document.body.classList.toggle('urdu')">EN / اردو</button>
+        <button class="pill primary" id="lang-toggle" type="button">EN / اردو</button>
       </div>
     </div>
   </header>
@@ -215,62 +113,60 @@
       <div class="kpi"><div class="kpi-lbl">USD / PKR</div><div class="kpi-val" id="k-usd">Rs 276.59 <span class="delta flat">0.00%</span></div></div>
       <div class="kpi"><div class="kpi-lbl">GBP / PKR</div><div class="kpi-val" id="k-gbp">Rs 352.73 <span class="delta flat">0.00%</span></div></div>
       <div class="kpi"><div class="kpi-lbl">AED / PKR</div><div class="kpi-val" id="k-aed">Rs 75.31 <span class="delta flat">0.00%</span></div></div>
-      <div class="kpi"><div class="kpi-lbl">SAR / PKR</div><div class="kpi-val" id="k-sar">Rs 73.76 <span class="delta flat">0.00%</span></div></div>
       <div class="kpi"><div class="kpi-lbl">24K Gold / Tola</div><div class="kpi-val">Rs 382736 <span class="delta flat">0.00%</span></div></div>
       <div class="kpi"><div class="kpi-lbl">WTI Crude</div><div class="kpi-val">$70.4 <span class="delta flat">0.00%</span></div></div>
-      <div class="kpi"><div class="kpi-lbl">Brent Crude</div><div class="kpi-val">$73.85 <span class="delta flat">0.00%</span></div></div>
       <div class="kpi"><div class="kpi-lbl">KSE-100</div><div class="kpi-val">167471.18 <span class="delta flat">0.00%</span></div></div>
     </div>
   </section>
 
-  <div class="filter-bar">
-    <div class="tabs">
-      <button class="tab active" data-desk="ALL">ALL DESKS</button>
-      <button class="tab" data-desk="WIRE">WIRE</button>
-      <button class="tab" data-desk="MARKETS">MARKETS</button>
-      <button class="tab" data-desk="SOCIAL">SOCIAL RADAR</button>
-      <button class="tab" data-desk="MAGAZINE">MAGAZINE</button>
+  <div class="bar">
+    <div class="tabs" id="desk-tabs">
+      <button class="tab active" type="button" data-desk="ALL">ALL DESKS</button>
+      <button class="tab" type="button" data-desk="WIRE">WIRE</button>
+      <button class="tab" type="button" data-desk="MARKETS">MARKETS</button>
+      <button class="tab" type="button" data-desk="SOCIAL">SOCIAL RADAR</button>
+      <button class="tab" type="button" data-desk="MAGAZINE">MAGAZINE</button>
     </div>
-    <div class="stamp mono" id="fx-stamp">Edition: 2026-12-24 18:18 PKT</div>
+    <div class="meta mono" id="fx-stamp">Updated: 2026-12-24 18:35 PKT</div>
   </div>
 
   <main>
     <div class="bento">
       <section>
-    <article class="story hero-story" data-desk="MAGAZINE" data-idx="0">
+    <article class="story hero-story" data-desk="MARKETS" data-idx="0">
       <div class="meta">
-        <span class="badge desk-magazine">MAGAZINE</span>
-        <span class="pin">EXCLUSIVE</span>
-        <span>Pakistan, AJK &amp; Global Diaspora · 2026-12-24</span>
+        <span class="badge desk-markets">MARKETS</span>
+        
+        <span>Karachi &amp; Islamabad · 2026-12-24</span>
       </div>
-      <h2 class="en">Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time</h2>
-      <h2 class="ur" dir="rtl">انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن</h2>
-      <p class="en">From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.</p>
-      <p class="ur" dir="rtl">مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔</p>
+      <h2 class="en">Liquidity &amp; Remittance Flows Anchor KSE-100 Above 167,400 as PKR Firms</h2>
+      <h2 class="ur" dir="rtl">ترسیلاتِ زر اور لیکویڈیٹی کے سہارے کے ایس ای 100 انڈیکس 167,400 سے اوپر مستحکم</h2>
+      <p class="en">Traders are watching interbank spreads, 24K gold parity, and year-end institutional rebalancing as Gulf and UK inflows offset energy-import caution.</p>
+      <p class="ur" dir="rtl">انٹربینک اسپریڈز، سونے کی قیمت اور سال کے آخر میں ادارہ جاتی ایڈجسٹمنٹ پر تاجروں کی نظر ہے جبکہ خلیجی و برطانوی ترسیلات تیل کے خدشات کا توازن رکھے ہوئے ہیں۔</p>
       <div class="foot">
-        <span class="src-label">INDUSVALE Editorial Board</span>
+        <span class="src-label">INDUSVALE Markets Desk</span>
         <button class="read-btn" type="button" data-open="0">Read Briefing →</button>
       </div>
     </article>
     </section>
       <aside class="rail">
-        <h3 class="rail-title">Developing &amp; Social Radar</h3>
-        <ul class="rail-list"><li class="rail-item" data-open="1"><span class="rail-desk">WIRE</span><span class="en">At Least 27 Killed, 37 Injured in Suicide Attack During Funeral Prayers in Khyber</span><span class="ur" dir="rtl">خیبر میں نمازِ جنازہ کے دوران خودکش حملے میں کم از کم 27 افراد جاں بحق، 37 زخمی</span></li><li class="rail-item" data-open="2"><span class="rail-desk">WIRE</span><span class="en">Foreign Office Rejects India&#x27;s Remarks on Counterterrorism Operations in Afghanistan</span><span class="ur" dir="rtl">دفترِ خارجہ نے افغانستان میں انسدادِ دہشت گردی کارروائیوں پر بھارت کا بیان مسترد کر دیا</span></li><li class="rail-item" data-open="3"><span class="rail-desk">WIRE</span><span class="en">Defence Production Regulator Bill Sails Through Senate After National Assembly Approval</span><span class="ur" dir="rtl">دفاعی پیداوار کے ریگولیٹر کے قیام کا بل قومی اسمبلی کے بعد سینیٹ سے بھی منظور</span></li><li class="rail-item" data-open="4"><span class="rail-desk">WIRE</span><span class="en">UK Warns Travelers to Pakistan of Arrest Risk Over Social Media Posts Made Abroad</span><span class="ur" dir="rtl">برطانیہ کی پاکستان جانے والے مسافروں کو بیرونِ ملک کی گئی سوشل میڈیا پوسٹس پر گرفتاری کے خدشے سے متعلق تنبیہ</span></li><li class="rail-item" data-open="5"><span class="rail-desk">WIRE</span><span class="en">Islamabad Denies Afghan Claims of Retaliatory Strikes on Pakistani Intelligence Facility</span><span class="ur" dir="rtl">اسلام آباد نے پاکستانی انٹیلی جنس تنصیب پر جوابی حملوں کے افغان دعوے مسترد کر دیے</span></li></ul>
+        <h3>Social &amp; Breaking Radar</h3>
+        <ul class="rail-list"><li class="rail-item" data-open="1"><span class="rail-desk">SOCIAL</span><span class="en">Social Radar: Retail Traders &amp; Remittance Senders Debate Rate-Lock Timing</span><span class="ur" dir="rtl">سوشل ریڈار: ریٹیل ٹریڈرز اور ترسیلات بھیجنے والوں میں شرح لاک کرنے پر بحث</span></li><li class="rail-item" data-open="3"><span class="rail-desk">SOCIAL</span><span class="en">Social Radar: Travel Creators Flag Off-Peak Road Conditions &amp; Booking Demand</span><span class="ur" dir="rtl">سوشل ریڈار: ٹریول ولاگرز کی جانب سے سڑکوں کی صورتحال اور بکنگ طلب کی نشاندہی</span></li><li class="rail-item" data-open="5"><span class="rail-desk">SOCIAL</span><span class="en">Social Radar: Founders &amp; Operators Compare AI Workflow Costs vs. Staffing</span><span class="ur" dir="rtl">سوشل ریڈار: بانیوں اور آپریٹرز کا اے آئی ورک فلو اخراجات اور اسٹافنگ کا موازنہ</span></li></ul>
       </aside>
     </div>
     <section class="grid" id="grid">
-    <article class="story" data-desk="WIRE" data-idx="1">
+    <article class="story" data-desk="SOCIAL" data-idx="1">
       <div class="meta">
-        <span class="badge desk-wire">WIRE</span>
+        <span class="badge desk-social">SOCIAL</span>
         
-        <span>Pakistan · 2026-12-24</span>
+        <span>Diaspora &amp; Domestic Feeds · 2026-12-24</span>
       </div>
-      <h2 class="en">At Least 27 Killed, 37 Injured in Suicide Attack During Funeral Prayers in Khyber</h2>
-      <h2 class="ur" dir="rtl">خیبر میں نمازِ جنازہ کے دوران خودکش حملے میں کم از کم 27 افراد جاں بحق، 37 زخمی</h2>
-      <p class="en">A suicide bombing during funeral prayers in Bara tehsil of Khyber Pakhtunkhwa&#x27;s Khyber district killed at least 27 people and injured 37 others on Thursday.</p>
-      <p class="ur" dir="rtl">خیبر پختونخوا کے ضلع خیبر کی تحصیل باڑہ میں جمعرات کو نمازِ جنازہ کے دوران خودکش دھماکے میں کم از کم 27 افراد جاں بحق اور 37 زخمی ہو گئے۔</p>
+      <h2 class="en">Social Radar: Retail Traders &amp; Remittance Senders Debate Rate-Lock Timing</h2>
+      <h2 class="ur" dir="rtl">سوشل ریڈار: ریٹیل ٹریڈرز اور ترسیلات بھیجنے والوں میں شرح لاک کرنے پر بحث</h2>
+      <p class="en">Threads across X, r/pakistan, and finance creators center on wallet fees, gold-vs-savings allocation, and whether year-end calm holds into January.</p>
+      <p class="ur" dir="rtl">ایکس، ریڈٹ اور مالیاتی صفحات پر ڈیجیٹل والٹ فیس، سونے بمقابلہ بچت اور جنوری تک استحکام برقرار رہنے کے امکانات زیرِ بحث ہیں۔</p>
       <div class="foot">
-        <span class="src-label">Dawn</span>
+        <span class="src-label">Social Radar (X / Reddit)</span>
         <button class="read-btn" type="button" data-open="1">Read Briefing →</button>
       </div>
     </article>
@@ -280,210 +176,169 @@
       <div class="meta">
         <span class="badge desk-wire">WIRE</span>
         
-        <span>Pakistan · 2026-12-24</span>
+        <span>Muzaffarabad &amp; Poonch · 2026-12-24</span>
       </div>
-      <h2 class="en">Foreign Office Rejects India&#x27;s Remarks on Counterterrorism Operations in Afghanistan</h2>
-      <h2 class="ur" dir="rtl">دفترِ خارجہ نے افغانستان میں انسدادِ دہشت گردی کارروائیوں پر بھارت کا بیان مسترد کر دیا</h2>
-      <p class="en">Islamabad dismissed New Delhi&#x27;s statement regarding Pakistani counterterrorism operations in Afghanistan as misleading and unwarranted.</p>
-      <p class="ur" dir="rtl">پاکستان کے دفترِ خارجہ نے افغانستان میں انسدادِ دہشت گردی کی کارروائیوں سے متعلق بھارتی وزارتِ خارجہ کے بیان کو گمراہ کن اور غیر ضروری قرار دے کر مسترد کر دیا۔</p>
+      <h2 class="en">Winter Corridor Brief: Highland Logistics, Grid Readiness &amp; Valley Commerce</h2>
+      <h2 class="ur" dir="rtl">موسمِ سرما کی راہداری: بالائی علاقوں کی رسد، گرڈ تیاری اور وادی کی تجارت</h2>
+      <p class="en">District administrations and transport operators are prioritizing pass clearance, micro-hydro maintenance, and supply-chain continuity ahead of peak frost.</p>
+      <p class="ur" dir="rtl">شدید سردی سے قبل ضلعی انتظامیہ اور ٹرانسپورٹ آپریٹرز گزرگاہوں کی صفائی، مائیکرو ہائیڈرو دیکھ بھال اور سپلائی چین کے تسلسل کو ترجیح دے رہے ہیں۔</p>
       <div class="foot">
-        <span class="src-label">Dawn</span>
+        <span class="src-label">INDUSVALE Kashmir Wire</span>
         <button class="read-btn" type="button" data-open="2">Read Briefing →</button>
       </div>
     </article>
     
 
-    <article class="story" data-desk="WIRE" data-idx="3">
+    <article class="story" data-desk="SOCIAL" data-idx="3">
       <div class="meta">
-        <span class="badge desk-wire">WIRE</span>
+        <span class="badge desk-social">SOCIAL</span>
         
-        <span>Pakistan · 2026-12-24</span>
+        <span>Islamabad, Rawalpindi &amp; AJK · 2026-12-24</span>
       </div>
-      <h2 class="en">Defence Production Regulator Bill Sails Through Senate After National Assembly Approval</h2>
-      <h2 class="ur" dir="rtl">دفاعی پیداوار کے ریگولیٹر کے قیام کا بل قومی اسمبلی کے بعد سینیٹ سے بھی منظور</h2>
-      <p class="en">Legislation establishing a regulatory authority for Pakistan&#x27;s defence industry cleared the Senate on Thursday, one day after passing the National Assembly.</p>
-      <p class="ur" dir="rtl">پاکستان کی دفاعی صنعت کے لیے ریگولیٹر قائم کرنے کا بل قومی اسمبلی سے منظوری کے ایک روز بعد جمعرات کو سینیٹ سے بھی منظور ہو گیا۔</p>
+      <h2 class="en">Social Radar: Travel Creators Flag Off-Peak Road Conditions &amp; Booking Demand</h2>
+      <h2 class="ur" dir="rtl">سوشل ریڈار: ٹریول ولاگرز کی جانب سے سڑکوں کی صورتحال اور بکنگ طلب کی نشاندہی</h2>
+      <p class="en">Video dispatches and comment threads highlight rising interest in short-haul weekend trips alongside reminders to verify tire grip and lodging heat.</p>
+      <p class="ur" dir="rtl">ویڈیو رپورٹس اور تبصروں میں ویک اینڈ سفری دلچسپی کے ساتھ ٹائروں کی گرفت اور رہائش میں ہیٹنگ کی تصدیق پر زور دیا جا رہا ہے۔</p>
       <div class="foot">
-        <span class="src-label">Dawn</span>
+        <span class="src-label">Social Radar (YouTube)</span>
         <button class="read-btn" type="button" data-open="3">Read Briefing →</button>
       </div>
     </article>
     
 
-    <article class="story" data-desk="WIRE" data-idx="4">
+    <article class="story" data-desk="MARKETS" data-idx="4">
       <div class="meta">
-        <span class="badge desk-wire">WIRE</span>
+        <span class="badge desk-markets">MARKETS</span>
         
-        <span>Diaspora · 2026-12-24</span>
+        <span>Global Energy &amp; South Asia · 2026-12-24</span>
       </div>
-      <h2 class="en">UK Warns Travelers to Pakistan of Arrest Risk Over Social Media Posts Made Abroad</h2>
-      <h2 class="ur" dir="rtl">برطانیہ کی پاکستان جانے والے مسافروں کو بیرونِ ملک کی گئی سوشل میڈیا پوسٹس پر گرفتاری کے خدشے سے متعلق تنبیہ</h2>
-      <p class="en">British authorities have cautioned travelers bound for Pakistan that social media activity posted outside the country could lead to arrest upon arrival.</p>
-      <p class="ur" dir="rtl">برطانوی حکام نے پاکستان سفر کرنے والے شہریوں کو خبردار کیا ہے کہ بیرونِ ملک کی گئی سوشل میڈیا پوسٹس پر پاکستان میں گرفتاری عمل میں آ سکتی ہے۔</p>
+      <h2 class="en">Brent &amp; WTI Range-Bound as Refiners Weigh Freight Rates Against Demand</h2>
+      <h2 class="ur" dir="rtl">برینٹ اور ڈبلیو ٹی آئی محدود دائرے میں، ریفائنریز کو فریٹ اور طلب کا جائزہ</h2>
+      <p class="en">Shipping insurance, tanker routing, and regional fuel-pricing cycles remain the primary transmission channels into South Asian pump prices.</p>
+      <p class="ur" dir="rtl">شپنگ انشورنس، ٹینکر روٹس اور علاقائی ایندھن قیمتوں کے سائیکلز جنوبی ایشیا میں پٹرول و ڈیزل کی قیمتوں پر براہِ راست اثر انداز ہو رہے ہیں۔</p>
       <div class="foot">
-        <span class="src-label">Arab News PK</span>
+        <span class="src-label">INDUSVALE Commodities</span>
         <button class="read-btn" type="button" data-open="4">Read Briefing →</button>
       </div>
     </article>
     
 
-    <article class="story" data-desk="WIRE" data-idx="5">
+    <article class="story" data-desk="SOCIAL" data-idx="5">
       <div class="meta">
-        <span class="badge desk-wire">WIRE</span>
+        <span class="badge desk-social">SOCIAL</span>
         
-        <span>Kashmir / AJK · 2026-12-24</span>
+        <span>South Asia &amp; Gulf · 2026-12-24</span>
       </div>
-      <h2 class="en">Islamabad Denies Afghan Claims of Retaliatory Strikes on Pakistani Intelligence Facility</h2>
-      <h2 class="ur" dir="rtl">اسلام آباد نے پاکستانی انٹیلی جنس تنصیب پر جوابی حملوں کے افغان دعوے مسترد کر دیے</h2>
-      <p class="en">Kashmir Independent Media Service reports that Islamabad has denied claims from Kabul regarding retaliatory strikes against a Pakistani intelligence facility.</p>
-      <p class="ur" dir="rtl">کشمیر انڈیپنڈنٹ میڈیا سروس کے مطابق اسلام آباد نے پاکستانی انٹیلی جنس تنصیب پر جوابی حملوں سے متعلق افغان دعوؤں کی تردید کی ہے۔</p>
+      <h2 class="en">Social Radar: Founders &amp; Operators Compare AI Workflow Costs vs. Staffing</h2>
+      <h2 class="ur" dir="rtl">سوشل ریڈار: بانیوں اور آپریٹرز کا اے آئی ورک فلو اخراجات اور اسٹافنگ کا موازنہ</h2>
+      <p class="en">Threads on LinkedIn and Threads debate where automated agents cut turnaround times and where human QA remains non-negotiable.</p>
+      <p class="ur" dir="rtl">لنکڈ اِن اور تھریڈز پر اس بات پر بحث جاری ہے کہ خودکار نظام کہاں وقت بچاتے ہیں اور کہاں انسانی کوالٹی ضروری ہے۔</p>
       <div class="foot">
-        <span class="src-label">Kashmir Independent Media Service</span>
+        <span class="src-label">Social Radar (LinkedIn / Threads)</span>
         <button class="read-btn" type="button" data-open="5">Read Briefing →</button>
       </div>
     </article>
     
 
-    <article class="story" data-desk="MARKETS" data-idx="6">
+    <article class="story" data-desk="MAGAZINE" data-idx="6">
       <div class="meta">
-        <span class="badge desk-markets">MARKETS</span>
-        
-        <span>Pakistan · 2026-12-24</span>
+        <span class="badge desk-magazine">MAGAZINE</span>
+        <span class="pin">FEATURE</span>
+        <span>Pakistan, AJK &amp; Global Diaspora · 2026-12-24</span>
       </div>
-      <h2 class="en">IMF Says Structural Reforms Could Lift Pakistan&#x27;s GDP by 3-5% Over Medium Term</h2>
-      <h2 class="ur" dir="rtl">آئی ایم ایف کے مطابق اصلاحات درمیانی مدت میں پاکستان کی جی ڈی پی میں 3 سے 5 فیصد اضافہ کر سکتی ہیں</h2>
-      <p class="en">The International Monetary Fund projects that sustained policy reforms could boost Pakistan&#x27;s economic output by 3% to 5% over the medium term.</p>
-      <p class="ur" dir="rtl">عالمی مالیاتی فنڈ نے کہا ہے کہ پائیدار معاشی اصلاحات کے نتیجے میں درمیانی مدت میں پاکستان کی مجموعی قومی پیداوار میں 3 سے 5 فیصد تک اضافہ ممکن ہے۔</p>
+      <h2 class="en">Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time</h2>
+      <h2 class="ur" dir="rtl">انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن</h2>
+      <p class="en">From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.</p>
+      <p class="ur" dir="rtl">مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔</p>
       <div class="foot">
-        <span class="src-label">Investify</span>
+        <span class="src-label">INDUSVALE Editorial Board</span>
         <button class="read-btn" type="button" data-open="6">Read Briefing →</button>
-      </div>
-    </article>
-    
-
-    <article class="story" data-desk="MARKETS" data-idx="7">
-      <div class="meta">
-        <span class="badge desk-markets">MARKETS</span>
-        
-        <span>Global · 2026-12-24</span>
-      </div>
-      <h2 class="en">Pakistan Proposes Strategic Energy Partnership with Brunei, Eyes Crude and LPG Imports</h2>
-      <h2 class="ur" dir="rtl">پاکستان کی برونائی کو اسٹریٹجک توانائی شراکت داری کی تجویز، خام تیل اور ایل پی جی درآمدات پر نظر</h2>
-      <p class="en">Islamabad has pitched a strategic energy partnership with Brunei, exploring potential crude oil and liquefied petroleum gas imports.</p>
-      <p class="ur" dir="rtl">پاکستان نے برونائی کے ساتھ خام تیل اور ایل پی جی کی درآمدات سمیت اسٹریٹجک توانائی شراکت داری قائم کرنے کی تجویز پیش کی ہے۔</p>
-      <div class="foot">
-        <span class="src-label">Energy Update</span>
-        <button class="read-btn" type="button" data-open="7">Read Briefing →</button>
-      </div>
-    </article>
-    
-
-    <article class="story" data-desk="SOCIAL" data-idx="8">
-      <div class="meta">
-        <span class="badge desk-social">SOCIAL</span>
-        
-        <span>Diaspora · 2026-12-24</span>
-      </div>
-      <h2 class="en">X Radar: DPM Ishaq Dar Holds Phone Call with Saudi Foreign Minister Faisal bin Farhan</h2>
-      <h2 class="ur" dir="rtl">ایکس ریڈار: نائب وزیراعظم اسحاق ڈار کا سعودی وزیرِ خارجہ شہزادہ فیصل بن فرحان سے ٹیلیفونک رابطہ</h2>
-      <p class="en">An official update circulated on X notes that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Saudi Foreign Minister Prince Faisal bin Farhan.</p>
-      <p class="ur" dir="rtl">ایکس پر جاری بیان کے مطابق نائب وزیراعظم و وزیرِ خارجہ اسحاق ڈار نے سعودی وزیرِ خارجہ شہزادہ فیصل بن فرحان آل سعود سے ٹیلیفون پر گفتگو کی۔</p>
-      <div class="foot">
-        <span class="src-label">X / Threads Radar</span>
-        <button class="read-btn" type="button" data-open="8">Read Briefing →</button>
-      </div>
-    </article>
-    
-
-    <article class="story" data-desk="SOCIAL" data-idx="9">
-      <div class="meta">
-        <span class="badge desk-social">SOCIAL</span>
-        
-        <span>Pakistan · 2026-12-24</span>
-      </div>
-      <h2 class="en">X Market Radar: Traders Track Government of Pakistan Hybrid Sukuk Auction Result on PSX</h2>
-      <h2 class="ur" dir="rtl">ایکس مارکیٹ ریڈار: پی ایس ایکس پر حکومتِ پاکستان کے ہائبرڈ سکوک نیلامی کے نتائج پر سرمایہ کاروں کی توجہ</h2>
-      <p class="en">Market commentary shared by brokerage account Topline on X highlights the auction result for the Government of Pakistan Hybrid Sukuk (GHS).</p>
-      <p class="ur" dir="rtl">بروکریج حلقوں کی جانب سے ایکس پر شیئر کی گئی پوسٹ میں پاکستان اسٹاک ایکسچینج پر حکومتِ پاکستان کے ہائبرڈ سکوک نیلامی کے نتائج کا حوالہ دیا گیا ہے۔</p>
-      <div class="foot">
-        <span class="src-label">X / Threads Radar</span>
-        <button class="read-btn" type="button" data-open="9">Read Briefing →</button>
-      </div>
-    </article>
-    
-
-    <article class="story" data-desk="SOCIAL" data-idx="10">
-      <div class="meta">
-        <span class="badge desk-social">SOCIAL</span>
-        
-        <span>Pakistan · 2026-12-24</span>
-      </div>
-      <h2 class="en">YouTube Briefing: Retail Analysts Debate KSE-100 Bottom, SAZEW and AVN Outlook</h2>
-      <h2 class="ur" dir="rtl">یوٹیوب بریفنگ: کے ایس ای 100 کے ممکنہ باٹم، سازگار اور ایوین کے تجزیے پر مباحثہ</h2>
-      <p class="en">A YouTube market briefing by SFEL examines whether the PSX benchmark KSE-100 is nearing a bottom alongside technical views on SAZEW and AVN.</p>
-      <p class="ur" dir="rtl">ایس ایف ای ایل کی یوٹیوب بریفنگ میں تجزیہ کاروں نے کے ایس ای 100 انڈیکس کی ممکنہ سطح اور سازگار و ایوین کے شیئرز پر بحث کی۔</p>
-      <div class="foot">
-        <span class="src-label">YouTube Briefings</span>
-        <button class="read-btn" type="button" data-open="10">Read Briefing →</button>
       </div>
     </article>
     </section>
   </main>
 
-  <div class="drawer-backdrop" id="drawer">
+  <div class="drawer-bg" id="drawer">
     <div class="drawer">
-      <button class="pill drawer-close" type="button" id="close-drawer">Close ✕</button>
+      <button class="pill" id="drawer-close" type="button" style="align-self:flex-end;">Close ✕</button>
       <div class="meta" id="d-meta"></div>
       <h2 id="d-title"></h2>
       <p id="d-body"></p>
-      <a class="ext-link" id="d-link" href="#" target="_blank" rel="noopener">Open Original Source →</a>
+      <a class="ext" id="d-link" href="#" target="_blank" rel="noopener">Open Original Source →</a>
     </div>
   </div>
 
   <script>
-    const STORIES = [{"idx": 0, "desk": "MAGAZINE", "region": "Pakistan, AJK & Global Diaspora", "date": "2026-12-24", "pinned": true, "title_en": "Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time", "title_ur": "انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن", "summary_en": "From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.", "summary_ur": "مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔", "body_en": "Regional decision-makers rarely suffer from a lack of headlines; they suffer from fragmented timelines. A currency move hits in Karachi, a hydro or tourism policy shifts in Muzaffarabad, and remittance sentiment surfaces hours earlier across diaspora feeds in the Gulf and Britain. INDUSVALE is structured as a single bilingual desk to compress that gap: automated ingestion every three hours, live client-side FX ticks every sixty seconds, explicit delta tracking against prior snapshots, and a dedicated SOCIAL desk that surfaces community signals without laundering unverified rumors into fact.", "source_name": "INDUSVALE Editorial Board", "source_url": "https://indusvale.gt.tc"}, {"idx": 1, "desk": "WIRE", "region": "Pakistan", "date": "2026-12-24", "pinned": false, "title_en": "At Least 27 Killed, 37 Injured in Suicide Attack During Funeral Prayers in Khyber", "title_ur": "خیبر میں نمازِ جنازہ کے دوران خودکش حملے میں کم از کم 27 افراد جاں بحق، 37 زخمی", "summary_en": "A suicide bombing during funeral prayers in Bara tehsil of Khyber Pakhtunkhwa's Khyber district killed at least 27 people and injured 37 others on Thursday.", "summary_ur": "خیبر پختونخوا کے ضلع خیبر کی تحصیل باڑہ میں جمعرات کو نمازِ جنازہ کے دوران خودکش دھماکے میں کم از کم 27 افراد جاں بحق اور 37 زخمی ہو گئے۔", "body_en": "At least 27 people were killed and 37 others injured in a suicide blast during funeral prayers in Bara tehsil of Khyber Pakhtunkhwa's Khyber district on Thursday, according to Dawn. KP Governor's Adviser on Information and Public Relations Samar Haroon Bilour confirmed initial casualty figures as emergency teams responded to the scene.", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"}, {"idx": 2, "desk": "WIRE", "region": "Pakistan", "date": "2026-12-24", "pinned": false, "title_en": "Foreign Office Rejects India's Remarks on Counterterrorism Operations in Afghanistan", "title_ur": "دفترِ خارجہ نے افغانستان میں انسدادِ دہشت گردی کارروائیوں پر بھارت کا بیان مسترد کر دیا", "summary_en": "Islamabad dismissed New Delhi's statement regarding Pakistani counterterrorism operations in Afghanistan as misleading and unwarranted.", "summary_ur": "پاکستان کے دفترِ خارجہ نے افغانستان میں انسدادِ دہشت گردی کی کارروائیوں سے متعلق بھارتی وزارتِ خارجہ کے بیان کو گمراہ کن اور غیر ضروری قرار دے کر مسترد کر دیا۔", "body_en": "Pakistan's Foreign Office on Thursday rejected what it termed a misleading and unwarranted statement by India's Ministry of External Affairs concerning Pakistan's counterterrorism operations in Afghanistan. The response followed India's condemnation issued on Wednesday.", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053467/fo-rejects-indias-unwarranted-remarks-about-counterterrorism-operations-in-afghanistan"}, {"idx": 3, "desk": "WIRE", "region": "Pakistan", "date": "2026-12-24", "pinned": false, "title_en": "Defence Production Regulator Bill Sails Through Senate After National Assembly Approval", "title_ur": "دفاعی پیداوار کے ریگولیٹر کے قیام کا بل قومی اسمبلی کے بعد سینیٹ سے بھی منظور", "summary_en": "Legislation establishing a regulatory authority for Pakistan's defence industry cleared the Senate on Thursday, one day after passing the National Assembly.", "summary_ur": "پاکستان کی دفاعی صنعت کے لیے ریگولیٹر قائم کرنے کا بل قومی اسمبلی سے منظوری کے ایک روز بعد جمعرات کو سینیٹ سے بھی منظور ہو گیا۔", "body_en": "A bill to establish a regulator for Pakistan's defence industry sailed through the Senate on Thursday, following its passage by the National Assembly on Wednesday under the PML-N-led ruling coalition.", "source_name": "Dawn", "source_url": "https://www.dawn.com/news/2053472/defence-production-bill-sails-through-senate-following-passage-by-na"}, {"idx": 4, "desk": "WIRE", "region": "Diaspora", "date": "2026-12-24", "pinned": false, "title_en": "UK Warns Travelers to Pakistan of Arrest Risk Over Social Media Posts Made Abroad", "title_ur": "برطانیہ کی پاکستان جانے والے مسافروں کو بیرونِ ملک کی گئی سوشل میڈیا پوسٹس پر گرفتاری کے خدشے سے متعلق تنبیہ", "summary_en": "British authorities have cautioned travelers bound for Pakistan that social media activity posted outside the country could lead to arrest upon arrival.", "summary_ur": "برطانوی حکام نے پاکستان سفر کرنے والے شہریوں کو خبردار کیا ہے کہ بیرونِ ملک کی گئی سوشل میڈیا پوسٹس پر پاکستان میں گرفتاری عمل میں آ سکتی ہے۔", "body_en": "The United Kingdom has issued an advisory warning travelers visiting Pakistan that they face potential arrest over social media posts published while abroad, according to Arab News PK via Google News PK.", "source_name": "Arab News PK", "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2QwQUlyODB5bzdYODB2dkhsTHpVMUo5bzdCT21wVmZiVktJMy0wczZ1T2ZpWHB0ZG9UM2xMNlJvTUZuRmtVWkp2LTFFRDNqdlozWDUyclR1WXgtUjJUOEUxZkxVUF9LZ0doR1V3N2dxU1VjRFFmTEg2UHBnOVhfV3dnb3pwS2JTX1RMNDJ6X0JvdmlqZEpER2lra3hheHg5YTFCdWk4T1dzSlk1OWhaYjlrdFFWTk53?oc=5"}, {"idx": 5, "desk": "WIRE", "region": "Kashmir / AJK", "date": "2026-12-24", "pinned": false, "title_en": "Islamabad Denies Afghan Claims of Retaliatory Strikes on Pakistani Intelligence Facility", "title_ur": "اسلام آباد نے پاکستانی انٹیلی جنس تنصیب پر جوابی حملوں کے افغان دعوے مسترد کر دیے", "summary_en": "Kashmir Independent Media Service reports that Islamabad has denied claims from Kabul regarding retaliatory strikes against a Pakistani intelligence facility.", "summary_ur": "کشمیر انڈیپنڈنٹ میڈیا سروس کے مطابق اسلام آباد نے پاکستانی انٹیلی جنس تنصیب پر جوابی حملوں سے متعلق افغان دعوؤں کی تردید کی ہے۔", "body_en": "Afghanistan has claimed carrying out retaliatory strikes against a Pakistani intelligence facility, an assertion that Islamabad has officially denied, according to a wire report carried by Kashmir Independent Media Service.", "source_name": "Kashmir Independent Media Service", "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVzZjN2NnRE1mdWM4X3Y0OHhFWDBBd1ROZUhTeF9oazFEWVhJWFVDSFN5R19EaE03Ml81bGRwanNMZUZiM0oxUlJsaWwzQjd3RS1WMEloZWIwR3V2dXBydWlRQkc0aXZhRG53ZUVzVlU2Q2xmZGhHSU0zd3ZiN2lCdVA1MU9PVi1XeVlINnpldDRONkljQkMxR0R1U1dmNlBBU09Yc1FvaU9ZWmJ3R2V4RWhBUS0?oc=5"}, {"idx": 6, "desk": "MARKETS", "region": "Pakistan", "date": "2026-12-24", "pinned": false, "title_en": "IMF Says Structural Reforms Could Lift Pakistan's GDP by 3-5% Over Medium Term", "title_ur": "آئی ایم ایف کے مطابق اصلاحات درمیانی مدت میں پاکستان کی جی ڈی پی میں 3 سے 5 فیصد اضافہ کر سکتی ہیں", "summary_en": "The International Monetary Fund projects that sustained policy reforms could boost Pakistan's economic output by 3% to 5% over the medium term.", "summary_ur": "عالمی مالیاتی فنڈ نے کہا ہے کہ پائیدار معاشی اصلاحات کے نتیجے میں درمیانی مدت میں پاکستان کی مجموعی قومی پیداوار میں 3 سے 5 فیصد تک اضافہ ممکن ہے۔", "body_en": "According to Investify citing IMF assessments, sustained economic and governance reforms could expand Pakistan's gross domestic product by 3% to 5% over the medium term.", "source_name": "Investify", "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFhCeTVjTlluNmN4VTB4UlVtb3hCUFdyWnRnOTlINVptQzR2UWZnUEdwcHpvcjh1dUtlaXlGNEtUUkwxcW1JUUR4RFNZem04TlVTajY4R2J0UDVxR2gtdXd0bC1aWGt3dktfV25SQTBCZmZsSnFYS3c1bGthU2ZUWDdHc2cwLXZQNkJCSTJIMmNETzZfQWhMZzNXa00ySHlBdXBaRmhUUE5VcmVvOXc?oc=5"}, {"idx": 7, "desk": "MARKETS", "region": "Global", "date": "2026-12-24", "pinned": false, "title_en": "Pakistan Proposes Strategic Energy Partnership with Brunei, Eyes Crude and LPG Imports", "title_ur": "پاکستان کی برونائی کو اسٹریٹجک توانائی شراکت داری کی تجویز، خام تیل اور ایل پی جی درآمدات پر نظر", "summary_en": "Islamabad has pitched a strategic energy partnership with Brunei, exploring potential crude oil and liquefied petroleum gas imports.", "summary_ur": "پاکستان نے برونائی کے ساتھ خام تیل اور ایل پی جی کی درآمدات سمیت اسٹریٹجک توانائی شراکت داری قائم کرنے کی تجویز پیش کی ہے۔", "body_en": "Pakistan has proposed a strategic energy partnership with Brunei aimed at securing crude oil and LPG imports, including discussions around a test crude oil cargo, according to Energy Update.", "source_name": "Energy Update", "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWS1ZeUhiQzJFMDROYkowV0xXQV93UXZ5SWNWUDZiUVBlc3N2Slp6dUNIXzhJYi1pSER4c2t6NXh1XzY1NjhhXzVSWmhyNUwzRkJYenZWS2piZ2p6UURtcVZDZmczcmVzdy1WTXpLS3Y0d09zQzh1aEdqNGc3bWZjZzRTWXJac3czZURxd0tYdkJkaXlrYWpvZzZvZ0tsbThZTnlCMzRxanlPVTV5QXVlQWM0YlY1STNYZU1GMVVyMA?oc=5"}, {"idx": 8, "desk": "SOCIAL", "region": "Diaspora", "date": "2026-12-24", "pinned": false, "title_en": "X Radar: DPM Ishaq Dar Holds Phone Call with Saudi Foreign Minister Faisal bin Farhan", "title_ur": "ایکس ریڈار: نائب وزیراعظم اسحاق ڈار کا سعودی وزیرِ خارجہ شہزادہ فیصل بن فرحان سے ٹیلیفونک رابطہ", "summary_en": "An official update circulated on X notes that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Saudi Foreign Minister Prince Faisal bin Farhan.", "summary_ur": "ایکس پر جاری بیان کے مطابق نائب وزیراعظم و وزیرِ خارجہ اسحاق ڈار نے سعودی وزیرِ خارجہ شہزادہ فیصل بن فرحان آل سعود سے ٹیلیفون پر گفتگو کی۔", "body_en": "According to a post surfaced on X (formerly Twitter), Deputy Prime Minister and Foreign Minister Senator Mohammad Ishaq Dar held a telephone conversation with Saudi Arabian Foreign Minister Prince Faisal bin Farhan Al Saud to discuss bilateral and regional matters.", "source_name": "X / Threads Radar", "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUWV6N1lQOElPcUs1eWRaX0Q0T09ZVy1qbU5sa09SdjEtZ0NwVjVvNUF1VnJ3UEZuVGxDeHdTUTI0dy1sbkhwbW00amJvMjhkWDExa3d2aGFJUlVnUTk0T3lzaS1hWWc?oc=5"}, {"idx": 9, "desk": "SOCIAL", "region": "Pakistan", "date": "2026-12-24", "pinned": false, "title_en": "X Market Radar: Traders Track Government of Pakistan Hybrid Sukuk Auction Result on PSX", "title_ur": "ایکس مارکیٹ ریڈار: پی ایس ایکس پر حکومتِ پاکستان کے ہائبرڈ سکوک نیلامی کے نتائج پر سرمایہ کاروں کی توجہ", "summary_en": "Market commentary shared by brokerage account Topline on X highlights the auction result for the Government of Pakistan Hybrid Sukuk (GHS).", "summary_ur": "بروکریج حلقوں کی جانب سے ایکس پر شیئر کی گئی پوسٹ میں پاکستان اسٹاک ایکسچینج پر حکومتِ پاکستان کے ہائبرڈ سکوک نیلامی کے نتائج کا حوالہ دیا گیا ہے۔", "body_en": "On X, market participants following Topline updates circulated auction results for the Government of Pakistan Hybrid Sukuk (GHS) listed via the Pakistan Stock Exchange (PSX), drawing engagement across fixed-income and equity watchers.", "source_name": "X / Threads Radar", "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LYV91QnVGYmdvbHd4SU8zSG13TmgtZ0d2V25JOTlIa21Ic1pLOUNIUnV0d0ZScmZCQXVsWnZpeXQwckR2ZE8wdjcyMmk0V1FtS0hLc0ttaE9ESVFuVDRNeldvbk9lUW5OLUN3?oc=5"}, {"idx": 10, "desk": "SOCIAL", "region": "Pakistan", "date": "2026-12-24", "pinned": false, "title_en": "YouTube Briefing: Retail Analysts Debate KSE-100 Bottom, SAZEW and AVN Outlook", "title_ur": "یوٹیوب بریفنگ: کے ایس ای 100 کے ممکنہ باٹم، سازگار اور ایوین کے تجزیے پر مباحثہ", "summary_en": "A YouTube market briefing by SFEL examines whether the PSX benchmark KSE-100 is nearing a bottom alongside technical views on SAZEW and AVN.", "summary_ur": "ایس ایف ای ایل کی یوٹیوب بریفنگ میں تجزیہ کاروں نے کے ایس ای 100 انڈیکس کی ممکنہ سطح اور سازگار و ایوین کے شیئرز پر بحث کی۔", "body_en": "In a YouTube briefing titled 'PSX Insights by SFEL Ep. 26', analysts discussed whether the Pakistan Stock Exchange's KSE-100 index is approaching a market bottom while reviewing Sazgar Engineering (SAZEW) and Avanceon (AVN) for retail investors.", "source_name": "YouTube Briefings", "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyVzhDWWJZaml0czB3NGhaVWdOeDY1TjNNVUNYT3dVUm5OWlo0YTlpN1I5d3AtckxxQkVvUUlsQ0trU3hkNmx3dUFzVXRHUk1zeTc1azZ3?oc=5"}];
+    const STORIES = [{"desk": "MARKETS", "region": "Karachi & Islamabad", "date": "2026-12-24", "title_en": "Liquidity & Remittance Flows Anchor KSE-100 Above 167,400 as PKR Firms", "title_ur": "ترسیلاتِ زر اور لیکویڈیٹی کے سہارے کے ایس ای 100 انڈیکس 167,400 سے اوپر مستحکم", "summary_en": "Traders are watching interbank spreads, 24K gold parity, and year-end institutional rebalancing as Gulf and UK inflows offset energy-import caution.", "summary_ur": "انٹربینک اسپریڈز، سونے کی قیمت اور سال کے آخر میں ادارہ جاتی ایڈجسٹمنٹ پر تاجروں کی نظر ہے جبکہ خلیجی و برطانوی ترسیلات تیل کے خدشات کا توازن رکھے ہوئے ہیں۔", "body_en": "Market desks in Karachi report selective accumulation across index heavyweights alongside tighter focus on USD/PKR and local 24K bullion premiums. While crude benchmarks remain sensitive to global supply headlines, corporates are hedging Q1 payables in tranches rather than chasing spot spikes.", "source_name": "INDUSVALE Markets Desk", "source_url": "https://www.brecorder.com"}, {"desk": "SOCIAL", "region": "Diaspora & Domestic Feeds", "date": "2026-12-24", "title_en": "Social Radar: Retail Traders & Remittance Senders Debate Rate-Lock Timing", "title_ur": "سوشل ریڈار: ریٹیل ٹریڈرز اور ترسیلات بھیجنے والوں میں شرح لاک کرنے پر بحث", "summary_en": "Threads across X, r/pakistan, and finance creators center on wallet fees, gold-vs-savings allocation, and whether year-end calm holds into January.", "summary_ur": "ایکس، ریڈٹ اور مالیاتی صفحات پر ڈیجیٹل والٹ فیس، سونے بمقابلہ بچت اور جنوری تک استحکام برقرار رہنے کے امکانات زیرِ بحث ہیں۔", "body_en": "Community pickup shows heightened scrutiny of cross-border transfer spreads and informal rate claims. Editorial verification note: social threads reflect sentiment and questions from active users—not official central-bank guidance or confirmed policy changes.", "source_name": "Social Radar (X / Reddit)", "source_url": "https://www.reddit.com/r/pakistan"}, {"desk": "WIRE", "region": "Muzaffarabad & Poonch", "date": "2026-12-24", "title_en": "Winter Corridor Brief: Highland Logistics, Grid Readiness & Valley Commerce", "title_ur": "موسمِ سرما کی راہداری: بالائی علاقوں کی رسد، گرڈ تیاری اور وادی کی تجارت", "summary_en": "District administrations and transport operators are prioritizing pass clearance, micro-hydro maintenance, and supply-chain continuity ahead of peak frost.", "summary_ur": "شدید سردی سے قبل ضلعی انتظامیہ اور ٹرانسپورٹ آپریٹرز گزرگاہوں کی صفائی، مائیکرو ہائیڈرو دیکھ بھال اور سپلائی چین کے تسلسل کو ترجیح دے رہے ہیں۔", "body_en": "Across Azad Jammu & Kashmir, winter readiness increasingly hinges on two metrics: uninterrupted arterial road access for perishable goods and localized power resilience. Small hospitality and contracting operators are shifting billing and dispatch schedules earlier in the day to manage weather windows.", "source_name": "INDUSVALE Kashmir Wire", "source_url": "https://news.google.com"}, {"desk": "SOCIAL", "region": "Islamabad, Rawalpindi & AJK", "date": "2026-12-24", "title_en": "Social Radar: Travel Creators Flag Off-Peak Road Conditions & Booking Demand", "title_ur": "سوشل ریڈار: ٹریول ولاگرز کی جانب سے سڑکوں کی صورتحال اور بکنگ طلب کی نشاندہی", "summary_en": "Video dispatches and comment threads highlight rising interest in short-haul weekend trips alongside reminders to verify tire grip and lodging heat.", "summary_ur": "ویڈیو رپورٹس اور تبصروں میں ویک اینڈ سفری دلچسپی کے ساتھ ٹائروں کی گرفت اور رہائش میں ہیٹنگ کی تصدیق پر زور دیا جا رہا ہے۔", "body_en": "Creator-led dispatches are acting as an early-warning layer for domestic mobility, though official motorway and district advisories remain the authority for closures.", "source_name": "Social Radar (YouTube)", "source_url": "https://www.youtube.com"}, {"desk": "MARKETS", "region": "Global Energy & South Asia", "date": "2026-12-24", "title_en": "Brent & WTI Range-Bound as Refiners Weigh Freight Rates Against Demand", "title_ur": "برینٹ اور ڈبلیو ٹی آئی محدود دائرے میں، ریفائنریز کو فریٹ اور طلب کا جائزہ", "summary_en": "Shipping insurance, tanker routing, and regional fuel-pricing cycles remain the primary transmission channels into South Asian pump prices.", "summary_ur": "شپنگ انشورنس، ٹینکر روٹس اور علاقائی ایندھن قیمتوں کے سائیکلز جنوبی ایشیا میں پٹرول و ڈیزل کی قیمتوں پر براہِ راست اثر انداز ہو رہے ہیں۔", "body_en": "Energy desks note that headline crude levels only tell half the story for import-dependent economies; crack spreads, freight differentials, and domestic tax adjustments determine whether retail prices hold steady at the next fortnightly review.", "source_name": "INDUSVALE Commodities", "source_url": "https://news.google.com"}, {"desk": "SOCIAL", "region": "South Asia & Gulf", "date": "2026-12-24", "title_en": "Social Radar: Founders & Operators Compare AI Workflow Costs vs. Staffing", "title_ur": "سوشل ریڈار: بانیوں اور آپریٹرز کا اے آئی ورک فلو اخراجات اور اسٹافنگ کا موازنہ", "summary_en": "Threads on LinkedIn and Threads debate where automated agents cut turnaround times and where human QA remains non-negotiable.", "summary_ur": "لنکڈ اِن اور تھریڈز پر اس بات پر بحث جاری ہے کہ خودکار نظام کہاں وقت بچاتے ہیں اور کہاں انسانی کوالٹی ضروری ہے۔", "body_en": "Operators in services, logistics, and media are increasingly treating agentic workflows as a margin lever rather than a headcount replacement, focusing on audit trails and citation accuracy.", "source_name": "Social Radar (LinkedIn / Threads)", "source_url": "https://www.linkedin.com"}, {"desk": "MAGAZINE", "region": "Pakistan, AJK & Global Diaspora", "date": "2026-12-24", "title_en": "Why INDUSVALE: Connecting the Mountain-to-Sea Corridor in Real Time", "title_ur": "انڈس ویل: پہاڑ سے سمندر تک کی راہداری کو ریئل ٹائم میں جوڑنے کا وژن", "summary_en": "From Muzaffarabad and Islamabad to Karachi and diaspora hubs in London, Riyadh, and Dubai, INDUSVALE pairs 3-hourly wire synthesis with live FX telemetry and social-radar verification.", "summary_ur": "مظفرآباد اور اسلام آباد سے کراچی اور لندن، ریاض و دبئی تک، انڈس ویل ہر تین گھنٹے کی بریفنگ کو لائیو زرمبادلہ اور سوشل ریڈار کی تصدیق کے ساتھ یکجا کرتا ہے۔", "body_en": "Regional decision-makers rarely suffer from a lack of headlines; they suffer from fragmented timelines. A currency move hits in Karachi, a hydro or tourism policy shifts in Muzaffarabad, and remittance sentiment surfaces hours earlier across diaspora feeds in the Gulf and Britain. INDUSVALE is structured as a single bilingual desk to compress that gap: automated ingestion every three hours, live client-side FX ticks every sixty seconds, explicit delta tracking against prior snapshots, and a dedicated SOCIAL desk that surfaces community signals without laundering unverified rumors into fact.", "source_name": "INDUSVALE Editorial Board", "source_url": "https://indusvale.gt.tc"}];
+
+    // Language toggle
+    document.getElementById('lang-toggle').addEventListener('click', () => {
+      document.body.classList.toggle('urdu');
+    });
 
     // Desk filtering
-    document.querySelectorAll('.tab').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-        btn.classList.add('active');
-        const desk = btn.dataset.desk;
-        document.querySelectorAll('article.story').forEach(card => {
-          card.classList.toggle('hidden', desk !== 'ALL' && card.dataset.desk !== desk);
-        });
+    document.getElementById('desk-tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab');
+      if (!btn) return;
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      const desk = btn.dataset.desk;
+      document.querySelectorAll('article.story').forEach(card => {
+        card.classList.toggle('hidden', desk !== 'ALL' && card.dataset.desk !== desk);
       });
     });
 
-    // Reader drawer
+    // Drawer delegation
     const drawer = document.getElementById('drawer');
     function openStory(idx) {
       const s = STORIES[idx];
       if (!s) return;
-      const isUr = document.body.classList.contains('urdu');
+      const ur = document.body.classList.contains('urdu');
       document.getElementById('d-meta').textContent = `${s.desk} · ${s.region} · ${s.date} · ${s.source_name}`;
-      const titleEl = document.getElementById('d-title');
-      const bodyEl = document.getElementById('d-body');
-      titleEl.dir = isUr ? 'rtl' : 'ltr';
-      bodyEl.dir = isUr ? 'rtl' : 'ltr';
-      titleEl.textContent = isUr ? s.title_ur : s.title_en;
-      bodyEl.textContent = s.body_en || (isUr ? s.summary_ur : s.summary_en);
+      const t = document.getElementById('d-title');
+      const b = document.getElementById('d-body');
+      t.dir = b.dir = ur ? 'rtl' : 'ltr';
+      t.textContent = ur ? s.title_ur : s.title_en;
+      b.textContent = s.body_en || (ur ? s.summary_ur : s.summary_en);
       document.getElementById('d-link').href = s.source_url || '#';
       drawer.classList.add('open');
     }
-    document.querySelectorAll('[data-open]').forEach(el => {
-      el.addEventListener('click', () => openStory(Number(el.dataset.open)));
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-open]');
+      if (trigger) openStory(Number(trigger.dataset.open));
     });
-    document.getElementById('close-drawer').addEventListener('click', () => drawer.classList.remove('open'));
-    drawer.addEventListener('click', e => { if (e.target === drawer) drawer.classList.remove('open'); });
+    document.getElementById('drawer-close').addEventListener('click', () => drawer.classList.remove('open'));
+    drawer.addEventListener('click', (e) => { if (e.target === drawer) drawer.classList.remove('open'); });
 
-    // Live FX refresh every 60s (preserves delta badges from snapshot)
+    // City weather widget via Open-Meteo (free, no key)
+    const citySel = document.getElementById('city-select');
+    async function loadWeather() {
+      const [lat, lon, name] = citySel.value.split(',');
+      try {
+        const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,wind_speed_10m`);
+        const d = await r.json();
+        const cur = d.current || {};
+        document.getElementById('weather-readout').textContent =
+          `${name} ${Math.round(cur.temperature_2m)}°C · ${Math.round(cur.wind_speed_10m)} km/h`;
+      } catch (_) {
+        document.getElementById('weather-readout').textContent = `${name} N/A`;
+      }
+    }
+    citySel.addEventListener('change', () => {
+      localStorage.setItem('indusvale_city', citySel.value);
+      loadWeather();
+    });
+    const savedCity = localStorage.getItem('indusvale_city');
+    if (savedCity && [...citySel.options].some(o => o.value === savedCity)) citySel.value = savedCity;
+    loadWeather();
+
+    // Live FX refresh every 60s without wiping delta badges
     async function syncFX() {
       try {
-        const res = await fetch('https://open.er-api.com/v6/latest/USD', { cache: 'no-store' });
-        const data = await res.json();
-        if (data.result === 'success' && data.rates && data.rates.PKR) {
-          const pkr = data.rates.PKR;
+        const r = await fetch('https://open.er-api.com/v6/latest/USD', { cache: 'no-store' });
+        const d = await r.json();
+        if (d.result === 'success' && d.rates && d.rates.PKR) {
+          const pkr = d.rates.PKR;
           const setVal = (id, v) => {
             const el = document.getElementById(id);
             if (!el) return;
@@ -492,11 +347,10 @@
             if (badge) el.appendChild(badge);
           };
           setVal('k-usd', pkr);
-          if (data.rates.GBP) setVal('k-gbp', pkr / data.rates.GBP);
-          if (data.rates.AED) setVal('k-aed', pkr / data.rates.AED);
-          if (data.rates.SAR) setVal('k-sar', pkr / data.rates.SAR);
+          if (d.rates.GBP) setVal('k-gbp', pkr / d.rates.GBP);
+          if (d.rates.AED) setVal('k-aed', pkr / d.rates.AED);
           document.getElementById('fx-stamp').textContent =
-            'Live FX tick: ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            'Live FX: ' + new Date().toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
         }
       } catch (_) {}
     }
