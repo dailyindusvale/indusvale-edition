@@ -1,0 +1,40 @@
+name: INDUSVALE 3-Hourly Edition
+
+on:
+  schedule:
+    # UTC hours mapped to 01:00, 04:00, 07:00, 10:00, 13:00, 16:00, 19:00, 22:00 PKT
+    - cron: '0 2,5,8,11,14,17,20,23 * * *'
+  workflow_dispatch: # Manual breaking-news trigger
+
+permissions:
+  contents: write
+
+jobs:
+  update-edition:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai requests feedparser
+
+      - name: Generate 3-hourly news & market snapshot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/generate_edition.py
+
+      - name: Build static site
+        run: python3 scripts/build_site.py
+
+      - name: Commit and push updated edition
+        run: |
+          git config user.name "INDUSVALE Wire"
+          git config user.email "dailyindusvale@gmail.com"
+          git add content/auto/ data/market.json dist/
+          git diff --staged --quiet || (git commit -m "edition: 3-hour update $(date -u +'%Y-%m-%d %H:%M UTC')" && git push)
