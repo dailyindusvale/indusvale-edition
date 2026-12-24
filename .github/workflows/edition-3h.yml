@@ -2,12 +2,15 @@ name: INDUSVALE 3-Hourly Edition
 
 on:
   schedule:
-    # UTC hours mapped to 01:00, 04:00, 07:00, 10:00, 13:00, 16:00, 19:00, 22:00 PKT
     - cron: '0 2,5,8,11,14,17,20,23 * * *'
-  workflow_dispatch: # Manual breaking-news trigger
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: indusvale-edition-main
+  cancel-in-progress: true
 
 jobs:
   update-edition:
@@ -17,6 +20,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Set up Python
@@ -36,15 +40,21 @@ jobs:
       - name: Build static site
         env:
           SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
-        run: python3 scripts/build_site.py
+        run: |
+          python3 -c 'import os; v = os.environ.get("SIGNUP_ENDPOINT", "").strip(); print("SIGNUP_ENDPOINT_LEN:", len(v))'
+          python3 scripts/build_site.py
+          grep -n "const SIGNUP_ENDPOINT" dist/index.html | head -n 1
 
       - name: Commit and push updated edition
         run: |
           git config user.name "INDUSVALE Wire"
           git config user.email "dailyindusvale@gmail.com"
           git add content/auto/ data/market.json dist/
-          if ! git diff --staged --quiet; then
-            git commit -m "edition: 3-hour update $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git pull --rebase --autostash origin main
-            git push origin main
+          if git diff --staged --quiet; then
+            echo "No edition changes to commit."
+            exit 0
           fi
+          git commit -m "edition: 3-hour update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
