@@ -11,34 +11,42 @@ ROOT = Path(__file__).resolve().parent.parent
 AUTO_DIR = ROOT / "content" / "auto"
 MARKET_FILE = ROOT / "data" / "market.json"
 
-# Standard news RSS feeds
-RSS_FEEDS = [
-    ("Pakistan", "https://www.dawn.com/feeds/home"),
-    ("Business", "https://www.brecorder.com/feeds/latest-news"),
-    ("Kashmir", "https://news.google.com/rss/search?q=Kashmir+OR+AJK+OR+Muzaffarabad&hl=en-PK&gl=PK&ceid=PK:en"),
+NEWS_FEEDS = [
+    ("WIRE", "Dawn", "https://www.dawn.com/feeds/home"),
+    ("MARKETS", "Business Recorder", "https://www.brecorder.com/feeds/latest-news"),
+    ("WIRE", "Google News PK", "https://news.google.com/rss/search?q=Pakistan+OR+Islamabad+OR+Karachi+when:1d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("WIRE", "Kashmir/AJK Wire", "https://news.google.com/rss/search?q=Kashmir+OR+AJK+OR+Muzaffarabad+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("MARKETS", "Global Markets", "https://news.google.com/rss/search?q=(PSX+OR+SBP+OR+IMF+OR+crude+oil+OR+gold)+Pakistan+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
 ]
 
-# Social media pickup feeds (no paid API keys required)
 SOCIAL_FEEDS = [
-    ("Social-X", "https://news.google.com/rss/search?q=site:x.com+(Pakistan+OR+Kashmir+OR+AJK+OR+Islamabad+OR+PSX)&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("Social-Reddit-PK", "https://www.reddit.com/r/pakistan/hot/.rss?limit=6"),
-    ("Social-Reddit-Kashmir", "https://www.reddit.com/r/Kashmir/hot/.rss?limit=6"),
-    ("Social-YouTube", "https://news.google.com/rss/search?q=site:youtube.com+(Pakistan+news+OR+AJK+OR+Muzaffarabad)&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("Social-Meta", "https://news.google.com/rss/search?q=(site:facebook.com+OR+site:instagram.com+OR+site:threads.net)+(Pakistan+OR+Kashmir+OR+AJK)&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("SOCIAL", "Reddit PK+AJK", "https://www.reddit.com/r/pakistan+Kashmir+karachi+islamabad/hot/.rss?limit=20"),
+    ("SOCIAL", "X / Threads Radar", "https://news.google.com/rss/search?q=(site:x.com+OR+site:threads.net)+(Pakistan+OR+AJK+OR+PSX+OR+Islamabad)+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("SOCIAL", "YouTube Briefings", "https://news.google.com/rss/search?q=site:youtube.com+(Pakistan+economy+OR+AJK+OR+Muzaffarabad)+when:3d&hl=en-US&gl=US&ceid=US:en"),
+    ("SOCIAL", "LinkedIn / Substack", "https://news.google.com/rss/search?q=(site:linkedin.com+OR+site:substack.com)+(Pakistan+markets+OR+South+Asia)+when:5d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; INDUSVALE-Bot/1.0; +https://indusvale.gt.tc)"
+    "User-Agent": "INDUSVALE-Wire/3.0 (+https://indusvale.gt.tc; contact@indusvale.gt.tc)",
+    "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
 
-def update_fx_rates():
+def update_market_snapshot():
     market = json.loads(MARKET_FILE.read_text(encoding="utf-8")) if MARKET_FILE.exists() else {}
+    prev = dict(market.get("prev", {}))
+
+    tracked = ["usd_pkr", "gbp_pkr", "aed_pkr", "sar_pkr", "gold_pkr_tola", "wti_usd", "brent_usd", "kse100", "petrol_pkr"]
+    for k in tracked:
+        if isinstance(market.get(k), (int, float)):
+            prev[k] = market[k]
+
     try:
-        res = requests.get("https://open.er-api.com/v6/latest/USD", timeout=10)
+        res = requests.get("https://open.er-api.com/v6/latest/USD", timeout=12)
+        res.raise_for_status()
         data = res.json()
-        if data.get("result") == "success" and data.get("rates", {}).get("PKR"):
-            rates = data["rates"]
+        rates = data.get("rates") or {}
+        if data.get("result") == "success" and rates.get("PKR"):
             pkr = float(rates["PKR"])
             market["usd_pkr"] = round(pkr, 2)
             for code in ("GBP", "AED", "SAR", "INR"):
@@ -47,112 +55,119 @@ def update_fx_rates():
     except Exception as exc:
         print(f"FX update skipped: {exc}")
 
+    # Optional external commodities endpoint if configured in GitHub Secrets/env
+    commodities_url = os.environ.get("COMMODITIES_JSON_URL", "").strip()
+    if commodities_url:
+        try:
+            c_res = requests.get(commodities_url, headers=HEADERS, timeout=12)
+            c_res.raise_for_status()
+            c_data = c_res.json()
+            for key in ("gold_pkr_tola", "wti_usd", "brent_usd", "kse100", "petrol_pkr"):
+                if isinstance(c_data.get(key), (int, float)):
+                    market[key] = c_data[key]
+        except Exception as exc:
+            print(f"Commodities feed skipped: {exc}")
+
     pkt_now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5)))
+    market["prev"] = prev
     market["updated_at"] = pkt_now.strftime("%Y-%m-%d %H:%M PKT")
     MARKET_FILE.write_text(json.dumps(market, indent=2), encoding="utf-8")
 
 
-def fetch_feed_entries(feeds, max_per_feed=5, source_type="news"):
-    items = []
-    for desk, url in feeds:
+def fetch_feeds(feeds, limit_per_feed=6, channel="news"):
+    out = []
+    seen_links = set()
+    for desk, label, url in feeds:
         try:
-            res = requests.get(url, headers=HEADERS, timeout=12)
-            feed = feedparser.parse(res.content)
-            for entry in feed.entries[:max_per_feed]:
-                title = entry.get("title", "").strip()
-                link = entry.get("link", "").strip()
-                if not title or not link:
+            res = requests.get(url, headers=HEADERS, timeout=14)
+            res.raise_for_status()
+            parsed = feedparser.parse(res.content)
+            for entry in parsed.entries[:limit_per_feed]:
+                title = (entry.get("title") or "").strip()
+                link = (entry.get("link") or "").strip()
+                if not title or not link or link in seen_links:
                     continue
-                items.append({
-                    "source_type": source_type,
+                seen_links.add(link)
+                out.append({
+                    "channel": channel,
                     "desk": desk,
+                    "source": label,
                     "title": title,
                     "link": link,
-                    "summary": entry.get("summary", "")[:240].strip(),
+                    "snippet": (entry.get("summary") or "")[:260].strip(),
                 })
         except Exception as exc:
-            print(f"Feed error ({desk}): {exc}")
-    return items
+            print(f"Feed skipped ({label}): {exc}")
+    return out
 
 
-def collect_all_sources():
-    news_items = fetch_feed_entries(RSS_FEEDS, max_per_feed=5, source_type="news")
-    social_items = fetch_feed_entries(SOCIAL_FEEDS, max_per_feed=4, source_type="social")
-    print(f"Collected {len(news_items)} news items and {len(social_items)} social items.")
-    return news_items + social_items
-
-
-def generate_stories(raw_items):
+def synthesize_edition(items):
     api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key or not raw_items:
+    if not api_key or not items:
         return []
 
     prompt = (
-        "You are the senior editor of INDUSVALE (bilingual EN/UR Pakistan, Kashmir/AJK & Business digital broadsheet). "
-        "Select the 8 most important stories from the news RSS and social media items below "
-        "(include at least 2 verified, high-interest stories picked up from social media alongside core news). "
-        "Ignore memes, spam, or unverified rumors. "
-        "Return ONLY a valid JSON array (no markdown fences) where each object has keys: "
-        "id (slug), desk (WIRE | MARKETS | MAGAZINE), region, date (YYYY-MM-DD), "
+        "You are the executive editor of INDUSVALE, a bilingual (English/Urdu) market & news terminal "
+        "covering Pakistan, Azad Jammu & Kashmir, and global diaspora affairs. "
+        "From the items below, curate 10 high-signal stories: at least 6 wire/market stories and "
+        "at least 3 social-radar pickups (clearly attributed to the platform/community, never stating unverified rumors as fact). "
+        "Return ONLY a raw JSON array (no markdown fences) of objects with keys: "
+        "id, desk (WIRE|MARKETS|SOCIAL|MAGAZINE), region, date (YYYY-MM-DD), "
         "title_en, title_ur, summary_en, summary_ur, body_en, source_name, source_url.\n\n"
-        f"Items:\n{json.dumps(raw_items, ensure_ascii=False)}"
+        f"Items:\n{json.dumps(items[:45], ensure_ascii=False)}"
     )
 
     client = genai.Client(api_key=api_key)
     text = ""
     try:
-        interaction = client.interactions.create(
-            model="gemini-4-hydrogen",
-            input=prompt,
-        )
+        interaction = client.interactions.create(model="gemini-4-hydrogen", input=prompt)
         text = (getattr(interaction, "output_text", "") or "").strip()
     except Exception as exc:
-        print(f"interactions.create failed, trying generate_content: {exc}")
+        print(f"interactions.create failed, fallback to generate_content: {exc}")
         try:
-            response = client.models.generate_content(
+            resp = client.models.generate_content(
                 model="gemini-4-hydrogen",
                 contents=prompt,
-                config=types.GenerateContentConfig(temperature=0.3),
+                config=types.GenerateContentConfig(temperature=0.25),
             )
-            text = (response.text or "").strip()
+            text = (resp.text or "").strip()
         except Exception as exc2:
-            print(f"generate_content fallback also failed: {exc2}")
+            print(f"generate_content fallback failed: {exc2}")
             return []
     finally:
         client.close()
 
-    if not text:
-        return []
     if text.startswith("```"):
         text = text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
 
     try:
-        return json.loads(text)
+        data = json.loads(text)
+        return data if isinstance(data, list) else []
     except Exception as exc:
-        print(f"JSON parse failed: {exc}\nRaw output snippet: {text[:300]}")
+        print(f"JSON parse failed: {exc}")
         return []
 
 
 def main():
     AUTO_DIR.mkdir(parents=True, exist_ok=True)
-    update_fx_rates()
-    raw_items = collect_all_sources()
-    stories = generate_stories(raw_items)
+    update_market_snapshot()
+    news = fetch_feeds(NEWS_FEEDS, limit_per_feed=6, channel="news")
+    social = fetch_feeds(SOCIAL_FEEDS, limit_per_feed=8, channel="social")
+    print(f"Ingested {len(news)} news items and {len(social)} social items.")
+
+    stories = synthesize_edition(news + social)
     if stories:
         now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5)))
         payload = {
             "generated_at": now.strftime("%Y-%m-%d %H:%M PKT"),
+            "counts": {"news": len(news), "social": len(social)},
             "stories": stories,
         }
-        (AUTO_DIR / "latest.json").write_text(
-            json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
-        )
-        (AUTO_DIR / f"{now.strftime('%Y-%m-%d')}.json").write_text(
-            json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
-        )
-        print(f"Wrote {len(stories)} stories to content/auto/")
+        (AUTO_DIR / "latest.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+        (AUTO_DIR / f"{now.strftime('%Y-%m-%d')}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+        print(f"Saved {len(stories)} stories.")
     else:
-        print("No new stories generated; keeping previous edition.")
+        print("No new stories synthesized; retaining existing edition.")
 
 
 if __name__ == "__main__":
