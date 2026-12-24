@@ -12,8 +12,8 @@ DIST_DIR = ROOT / "dist"
 
 SIGNUP_ENDPOINT = os.environ.get("SIGNUP_ENDPOINT", "").strip()
 
-# Original Daily INDUSVALE Brand Book v3.0 Emblem (Himalayan peaks, Indus wave, green Chinar leaf, obsidian/red/gold)
-LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true">
+# Daily INDUSVALE Brand Book v3.0 Emblem (Himalayan peaks, Indus wave, green Chinar leaf, obsidian/red/gold)
+LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true" style="flex-shrink:0;display:block;">
   <rect width="64" height="64" rx="12" fill="#111317" stroke="#D4AF37" stroke-width="2.5"/>
   <path d="M10 44L25 22L35 35L43 26L54 44H10Z" fill="#E6ECF2"/>
   <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
@@ -205,7 +205,6 @@ def main():
     :root {{
       --bg:#0B0D10; --panel:#12161C; --panel2:#181D25; --line:#262E3A;
       --text:#F2F5F8; --muted:#93A0B2; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37;
-      --pop-pink:#FF3E6C; --pop-violet:#7C3AED; --pop-cyan:#06B6D4; --pop-amber:#F59E0B;
     }}
     * {{ box-sizing:border-box; }}
     body {{
@@ -239,7 +238,7 @@ def main():
     .pill {{ background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:7px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; }}
     .pill.primary {{ background:var(--red); border-color:var(--red); color:#fff; }}
 
-    .kpi-wrap, .bar, .city-banner-wrap, main, .engage-wrap {{ max-width:1380px; margin:16px auto 0; padding:0 20px; }}
+    .kpi-wrap, .bar, .city-banner-wrap, main {{ max-width:1380px; margin:16px auto 0; padding:0 20px; }}
     .kpi-grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr)); gap:10px; }}
     .kpi {{ background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 12px; }}
     .kpi-lbl {{ font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }}
@@ -263,6 +262,7 @@ def main():
       padding:28px; text-align:center; color:var(--muted);
     }}
 
+    main {{ margin-bottom:54px; }}
     .content-layout {{ display:grid; grid-template-columns:2.25fr 1fr; gap:18px; align-items:start; }}
     @media (max-width:980px) {{ .content-layout {{ grid-template-columns:1fr; }} }}
     .grid {{ display:grid; grid-template-columns:repeat(auto-fill,minmax(285px,1fr)); gap:16px; }}
@@ -282,7 +282,6 @@ def main():
     .src-label {{ font-size:11px; color:var(--muted); }}
     .read-btn {{ background:transparent; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:6px 11px; font-size:12px; font-weight:700; cursor:pointer; }}
     .share-btn {{ background:var(--red); color:#fff; border:none; border-radius:6px; padding:6px 12px; font-size:12px; font-weight:700; cursor:pointer; }}
-    .share-btn:hover {{ opacity:.9; }}
     .hidden {{ display:none !important; }}
 
     .rail {{ position:sticky; top:78px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }}
@@ -292,67 +291,73 @@ def main():
     .rail-item:hover {{ border-color:var(--red); }}
     .rail-desk {{ color:var(--gold); font-size:10px; font-weight:800; margin-right:6px; }}
 
-    /* Gen-Z Vibrant Signup Forms (No emojis; uses Brand Book v3.0 logo) */
-    .engage-wrap {{ margin-top:38px; margin-bottom:50px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }}
-    @media (max-width:860px) {{ .engage-wrap {{ grid-template-columns:1fr; }} }}
-    .box-shell {{
-      padding:2px; border-radius:18px;
-      box-shadow:0 18px 40px rgba(0,0,0,.38);
+    /* Brand Book Footer + Action Buttons (No inline forms) */
+    footer {{
+      background:linear-gradient(180deg, #0E1117 0%, #07090C 100%);
+      border-top:2px solid var(--gold);
+      padding:28px 20px;
+      color:var(--muted);
+      font-size:12.5px;
     }}
-    .box-shell.nl-shell {{ background:linear-gradient(135deg, #FF3E6C 0%, #F59E0B 50%, #C8102E 100%); }}
-    .box-shell.vol-shell {{ background:linear-gradient(135deg, #06B6D4 0%, #7C3AED 55%, #2E6F2B 100%); }}
-    .box {{
-      height:100%; background:linear-gradient(160deg, #141923 0%, #0E1117 100%);
-      border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:14px;
+    .footer-inner {{
+      max-width:1380px; margin:0 auto;
+      display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap;
     }}
-    .box-head {{ display:flex; align-items:center; justify-content:space-between; gap:12px; }}
-    .box-brand {{ display:flex; align-items:center; gap:10px; }}
-    .tag-chip {{
-      font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase;
-      padding:5px 10px; border-radius:999px; color:#0B0D10;
+    .footer-brand {{ display:flex; align-items:center; gap:12px; color:var(--text); }}
+    .footer-actions {{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; }}
+    .brand-btn {{
+      display:inline-flex; align-items:center; gap:9px;
+      padding:11px 18px; border-radius:10px; font-size:12.5px; font-weight:800;
+      letter-spacing:.04em; cursor:pointer; border:1px solid var(--gold);
+      transition:transform .12s, box-shadow .12s;
     }}
-    .nl-chip {{ background:linear-gradient(90deg, #F59E0B, #FF3E6C); }}
-    .vol-chip {{ background:linear-gradient(90deg, #22D3EE, #A78BFA); }}
-    .box h3 {{ margin:0; font-family:'Montserrat',sans-serif; font-size:21px; letter-spacing:-.02em; }}
-    .box p {{ margin:0; font-size:13.5px; color:#B7C3D4; }}
-    .form-grid {{ display:grid; gap:11px; margin-top:4px; }}
-    .form-grid input, .form-grid select {{
-      width:100%; background:rgba(255,255,255,.05); color:var(--text);
-      border:1px solid rgba(255,255,255,.14); border-radius:12px;
-      padding:12px 14px; font-size:13.5px; font-family:inherit; outline:none; transition:border-color .15s, background .15s;
-    }}
-    .form-grid input:focus, .form-grid select:focus {{
-      border-color:var(--gold); background:rgba(255,255,255,.09);
-    }}
-    .form-grid select option {{ background:#111317; color:#fff; }}
-    .cta-btn {{
-      border:none; border-radius:12px; padding:13px 18px; font-size:14px; font-weight:800;
-      letter-spacing:.02em; cursor:pointer; color:#0B0D10; transition:transform .12s, opacity .12s;
-    }}
-    .cta-btn:hover {{ transform:translateY(-1px); opacity:.94; }}
-    .nl-cta {{ background:linear-gradient(90deg, #F59E0B, #FF3E6C); }}
-    .vol-cta {{ background:linear-gradient(90deg, #06B6D4, #A78BFA); }}
-    .privacy-note {{ font-size:11.5px; color:#7F8EA3; }}
-    .msg {{ font-size:12.5px; font-weight:600; color:#4ADE80; min-height:18px; }}
+    .brand-btn:hover {{ transform:translateY(-1px); box-shadow:0 8px 22px rgba(0,0,0,.45); }}
+    .brand-btn.nl {{ background:var(--red); border-color:var(--red); color:#fff; }}
+    .brand-btn.vol {{ background:var(--green); border-color:var(--gold); color:#fff; }}
 
-    footer {{ background:#07090C; border-top:1px solid var(--line); padding:24px 20px; text-align:center; color:var(--muted); font-size:12.5px; }}
-    .footer-brand {{ display:inline-flex; align-items:center; gap:8px; margin-bottom:8px; color:var(--text); font-weight:800; }}
-
-    /* Reader Drawer & Share Modal */
-    .drawer-bg, .share-modal-bg {{ position:fixed; inset:0; background:rgba(0,0,0,.74); z-index:50; display:none; }}
+    /* Drawers & Modals */
+    .drawer-bg, .modal-bg {{ position:fixed; inset:0; background:rgba(0,0,0,.76); z-index:50; display:none; }}
     .drawer-bg.open {{ display:flex; justify-content:flex-end; }}
     .drawer {{ width:min(640px,100vw); height:100%; background:var(--panel); border-left:1px solid var(--line); padding:26px; overflow-y:auto; display:flex; flex-direction:column; gap:14px; }}
 
-    .share-modal-bg.open {{ display:flex; align-items:center; justify-content:center; padding:16px; }}
-    .share-modal {{
-      width:min(380px,100%); background:var(--panel); border:1px solid var(--line);
-      border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:12px;
+    .modal-bg.open {{ display:flex; align-items:center; justify-content:center; padding:16px; }}
+    .modal-card {{
+      width:min(440px,100%);
+      background:linear-gradient(160deg, #151A23 0%, #0D1016 100%);
+      border:1.5px solid var(--gold); border-radius:16px; padding:24px;
+      display:flex; flex-direction:column; gap:12px; box-shadow:0 24px 60px rgba(0,0,0,.6);
     }}
+    .modal-head {{ display:flex; align-items:center; justify-content:space-between; gap:10px; }}
+    .form-grid {{ display:grid; gap:10px; }}
+    .form-grid input, .form-grid select {{
+      width:100%; background:var(--panel2); color:var(--text); border:1px solid var(--line);
+      border-radius:10px; padding:11px 13px; font-size:13.5px; font-family:inherit; outline:none;
+    }}
+    .form-grid input:focus, .form-grid select:focus {{ border-color:var(--gold); }}
+    .submit-btn {{
+      border:none; border-radius:10px; padding:12px 16px; font-size:13.5px; font-weight:800; cursor:pointer;
+    }}
+    .submit-btn.nl {{ background:var(--red); color:#fff; }}
+    .submit-btn.vol {{ background:var(--green); color:#fff; border:1px solid var(--gold); }}
+
     .share-links {{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }}
     .share-links a, .share-links button {{
       text-align:center; text-decoration:none; background:var(--panel2); color:var(--text);
       border:1px solid var(--line); border-radius:8px; padding:10px; font-size:12.5px; font-weight:700; cursor:pointer;
     }}
+
+    /* Post-submit Pop-Up Toast */
+    .receipt-toast {{
+      position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
+      z-index:80; opacity:0; pointer-events:none;
+      display:flex; align-items:center; gap:12px;
+      background:#111317; color:var(--text); border:1.5px solid var(--gold);
+      border-left:5px solid var(--green); border-radius:12px; padding:14px 18px;
+      box-shadow:0 18px 40px rgba(0,0,0,.6); transition:opacity .2s, transform .2s;
+      max-width:min(92vw,520px); font-size:13px; font-weight:600;
+    }}
+    .receipt-toast.show {{ opacity:1; transform:translateX(-50%) translateY(0); }}
+    .receipt-toast.warn {{ border-left-color:var(--red); }}
   </style>
 </head>
 <body>
@@ -430,70 +435,87 @@ def main():
     </div>
   </main>
 
-  <section class="engage-wrap">
-    <div class="box-shell nl-shell">
-      <div class="box">
-        <div class="box-head">
-          <div class="box-brand">{LOGO_SVG}<div class="brand-text"><span class="brand-daily">DAILY</span><span class="wm" style="font-size:16px;">INDUS<span>VALE</span></span></div></div>
-          <span class="tag-chip nl-chip">Morning Drop</span>
-        </div>
-        <h3>Stay ahead of the timeline.</h3>
-        <p>Zero fluff. One sharp briefing covering Pakistan, AJK, markets, and the global diaspora—straight to you.</p>
-        <form class="form-grid" id="newsletter-form">
-          <input type="text" id="nl-name" placeholder="Full Name" required />
-          <input type="email" id="nl-email" placeholder="Email Address" required />
-          <input type="tel" id="nl-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
-          <select id="nl-city" required>
-            <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
-            <option value="Muzaffarabad / AJK">Muzaffarabad / AJK</option>
-            <option value="Mirpur / Kotli">Mirpur / Kotli</option>
-            <option value="Karachi">Karachi</option>
-            <option value="Lahore">Lahore</option>
-            <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
-            <option value="UK / Europe">UK / Europe</option>
-            <option value="Gulf / Middle East">Gulf / Middle East</option>
-            <option value="North America">North America</option>
-          </select>
-          <button class="cta-btn nl-cta" type="submit">Join the Daily Drop</button>
-          <div class="privacy-note">Your details go straight to our private editorial sheet—never stored publicly in the browser.</div>
-          <div class="msg" id="nl-msg"></div>
-        </form>
-      </div>
-    </div>
-
-    <div class="box-shell vol-shell">
-      <div class="box">
-        <div class="box-head">
-          <div class="box-brand">{LOGO_SVG}<div class="brand-text"><span class="brand-daily">DAILY</span><span class="wm" style="font-size:16px;">INDUS<span>VALE</span></span></div></div>
-          <span class="tag-chip vol-chip">Creator &amp; Reporter</span>
-        </div>
-        <h3>Build the next voice from the Valley.</h3>
-        <p>Campus reporters, Urdu editors, market watchers, and mobile storytellers—put verified ground truth on the record.</p>
-        <form class="form-grid" id="volunteer-form">
-          <input type="text" id="vol-name" placeholder="Full Name" required />
-          <input type="email" id="vol-email" placeholder="Email Address" required />
-          <input type="tel" id="vol-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
-          <input type="text" id="vol-location" placeholder="City / District / Country" required />
-          <select id="vol-beat" required>
-            <option value="Kashmir & AJK Ground Wire">Kashmir &amp; AJK Ground Wire</option>
-            <option value="Business & Markets">Business &amp; Markets</option>
-            <option value="Urdu Translation / Editing">Urdu Translation / Editing</option>
-            <option value="Video / Social Radar">Video / Social Radar</option>
-          </select>
-          <input type="text" id="vol-portfolio" placeholder="Social or Portfolio Link (optional)" />
-          <button class="cta-btn vol-cta" type="submit">Join the Newsroom</button>
-          <div class="privacy-note">Applications go directly to our private team sheet.</div>
-          <div class="msg" id="vol-msg"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
   <footer>
-    <div class="footer-brand">{LOGO_SVG}<span>DAILY INDUSVALE</span></div>
-    <div>Bilingual Digital Broadsheet &amp; Market Terminal · Pakistan, Azad Jammu &amp; Kashmir &amp; Global Diaspora</div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        {LOGO_SVG}
+        <div class="brand-text">
+          <span class="brand-daily">DAILY</span>
+          <span class="wm" style="font-size:18px;">INDUS<span>VALE</span></span>
+        </div>
+        <span>· Pakistan, Azad Jammu &amp; Kashmir &amp; Global Diaspora</span>
+      </div>
+      <div class="footer-actions">
+        <button class="brand-btn nl" type="button" id="open-nl-modal">Newsletter Signup</button>
+        <button class="brand-btn vol" type="button" id="open-vol-modal">Community Journalism Volunteers</button>
+      </div>
+    </div>
   </footer>
 
+  <!-- Newsletter Pop-Up Modal -->
+  <div class="modal-bg" id="nl-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="brand-brand" style="display:flex;align-items:center;gap:10px;">
+          {LOGO_SVG}
+          <div>
+            <div class="brand-daily">DAILY INDUSVALE</div>
+            <strong style="font-size:16px;">Newsletter Signup</strong>
+          </div>
+        </div>
+        <button class="pill" type="button" data-close="nl-modal">Close</button>
+      </div>
+      <form class="form-grid" id="newsletter-form">
+        <input type="text" id="nl-name" placeholder="Full Name" required />
+        <input type="email" id="nl-email" placeholder="Email Address" required />
+        <input type="tel" id="nl-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
+        <select id="nl-city" required>
+          <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
+          <option value="Muzaffarabad / AJK">Muzaffarabad / AJK</option>
+          <option value="Mirpur / Kotli">Mirpur / Kotli</option>
+          <option value="Karachi">Karachi</option>
+          <option value="Lahore">Lahore</option>
+          <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
+          <option value="UK / Europe">UK / Europe</option>
+          <option value="Gulf / Middle East">Gulf / Middle East</option>
+          <option value="North America">North America</option>
+        </select>
+        <button class="submit-btn nl" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Volunteer Pop-Up Modal -->
+  <div class="modal-bg" id="vol-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div style="display:flex;align-items:center;gap:10px;">
+          {LOGO_SVG}
+          <div>
+            <div class="brand-daily">DAILY INDUSVALE</div>
+            <strong style="font-size:16px;">Community Journalism Volunteers</strong>
+          </div>
+        </div>
+        <button class="pill" type="button" data-close="vol-modal">Close</button>
+      </div>
+      <form class="form-grid" id="volunteer-form">
+        <input type="text" id="vol-name" placeholder="Full Name" required />
+        <input type="email" id="vol-email" placeholder="Email Address" required />
+        <input type="tel" id="vol-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
+        <input type="text" id="vol-location" placeholder="City / District / Country" required />
+        <select id="vol-beat" required>
+          <option value="Kashmir & AJK Ground Wire">Kashmir &amp; AJK Ground Wire</option>
+          <option value="Business & Markets">Business &amp; Markets</option>
+          <option value="Urdu Translation / Editing">Urdu Translation / Editing</option>
+          <option value="Video / Social Radar">Video / Social Radar</option>
+        </select>
+        <input type="text" id="vol-portfolio" placeholder="Social or Portfolio Link (optional)" />
+        <button class="submit-btn vol" type="submit">Apply</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Reader Drawer -->
   <div class="drawer-bg" id="drawer">
     <div class="drawer">
       <div style="display:flex;justify-content:space-between;align-items:center;">
@@ -509,11 +531,12 @@ def main():
     </div>
   </div>
 
-  <div class="share-modal-bg" id="share-modal">
-    <div class="share-modal">
-      <div style="display:flex;justify-content:space-between;align-items:center;">
+  <!-- Share Modal -->
+  <div class="modal-bg" id="share-modal">
+    <div class="modal-card" style="width:min(380px,100%);">
+      <div class="modal-head">
         <strong>Share Story</strong>
-        <button class="pill" type="button" id="share-close">Close</button>
+        <button class="pill" type="button" data-close="share-modal">Close</button>
       </div>
       <div id="share-title" style="font-size:13px;color:var(--muted);"></div>
       <div class="share-links">
@@ -525,6 +548,12 @@ def main():
     </div>
   </div>
 
+  <!-- Post-Submit Pop-Up Confirmation -->
+  <div class="receipt-toast" id="receipt-toast" role="status" aria-live="polite">
+    {LOGO_SVG}
+    <span id="receipt-text"></span>
+  </div>
+
   <script>
     const STORIES = {stories_json};
     const CITIES = {city_meta_js};
@@ -532,6 +561,15 @@ def main():
     let activeDesk = 'ALL';
     let activeCity = 'ALL';
     let currentDrawerIdx = 0;
+
+    function showToast(text, warn = false) {{
+      const toast = document.getElementById('receipt-toast');
+      document.getElementById('receipt-text').textContent = text;
+      toast.classList.toggle('warn', warn);
+      toast.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove('show'), 4200);
+    }}
 
     function applyFilters() {{
       const q = document.getElementById('search-input').value.trim().toLowerCase();
@@ -584,8 +622,20 @@ def main():
       applyFilters();
     }});
 
-    const drawer = document.getElementById('drawer');
+    const nlModal = document.getElementById('nl-modal');
+    const volModal = document.getElementById('vol-modal');
     const shareModal = document.getElementById('share-modal');
+    const drawer = document.getElementById('drawer');
+
+    document.getElementById('open-nl-modal').addEventListener('click', () => nlModal.classList.add('open'));
+    document.getElementById('open-vol-modal').addEventListener('click', () => volModal.classList.add('open'));
+
+    document.querySelectorAll('[data-close]').forEach(btn => {{
+      btn.addEventListener('click', () => document.getElementById(btn.dataset.close).classList.remove('open'));
+    }});
+    [nlModal, volModal, shareModal].forEach(m => {{
+      m.addEventListener('click', (e) => {{ if (e.target === m) m.classList.remove('open'); }});
+    }});
 
     function openStory(idx) {{
       const s = STORIES[idx];
@@ -635,10 +685,7 @@ def main():
     document.getElementById('drawer-share-btn').addEventListener('click', () => shareStory(currentDrawerIdx));
     document.getElementById('drawer-close').addEventListener('click', () => drawer.classList.remove('open'));
     drawer.addEventListener('click', (e) => {{ if (e.target === drawer) drawer.classList.remove('open'); }});
-    document.getElementById('share-close').addEventListener('click', () => shareModal.classList.remove('open'));
-    shareModal.addEventListener('click', (e) => {{ if (e.target === shareModal) shareModal.classList.remove('open'); }});
 
-    // City selector: updates weather AND filters stories related to that city
     const citySel = document.getElementById('city-select');
     async function loadWeather(cityKey) {{
       const info = CITIES[cityKey];
@@ -662,7 +709,6 @@ def main():
       applyFilters();
     }});
 
-    // Live FX refresh every 60s
     async function syncFX() {{
       try {{
         const r = await fetch('https://open.er-api.com/v6/latest/USD', {{ cache: 'no-store' }});
@@ -687,15 +733,12 @@ def main():
     syncFX();
     setInterval(syncFX, 60000);
 
-    // Privacy-first signup: send directly to Google Sheet (no localStorage PII, no CSV export)
-    async function submitSignup(payload, msgEl, formEl, successText) {{
-      if (!SIGNUP_ENDPOINT) {{
-        msgEl.style.color = '#F59E0B';
-        msgEl.textContent = 'SIGNUP_ENDPOINT is not configured yet in GitHub Secrets.';
+    async function submitSignup(payload, modalEl, formEl, successText) {{
+      if (!SIGNUP_ENDPOINT || !SIGNUP_ENDPOINT.startsWith('https://script.google.com/')) {{
+        modalEl.classList.remove('open');
+        showToast('Signup endpoint not baked yet—verify SIGNUP_ENDPOINT secret and re-run workflow.', true);
         return;
       }}
-      msgEl.style.color = '#93A0B2';
-      msgEl.textContent = 'Submitting...';
       try {{
         await fetch(SIGNUP_ENDPOINT, {{
           method: 'POST',
@@ -703,12 +746,12 @@ def main():
           headers: {{ 'Content-Type': 'text/plain' }},
           body: JSON.stringify(payload)
         }});
-        msgEl.style.color = '#4ADE80';
-        msgEl.textContent = successText;
         formEl.reset();
+        modalEl.classList.remove('open');
+        showToast(successText, false);
       }} catch (_) {{
-        msgEl.style.color = '#F87171';
-        msgEl.textContent = 'Network issue—please try again in a moment.';
+        modalEl.classList.remove('open');
+        showToast('Submission failed—check Google Apps Script access (Anyone).', true);
       }}
     }}
 
@@ -721,7 +764,7 @@ def main():
         phone: document.getElementById('nl-phone').value.trim(),
         city: document.getElementById('nl-city').value,
         ts: new Date().toISOString()
-      }}, document.getElementById('nl-msg'), e.target, 'Subscribed. Welcome to Daily INDUSVALE.');
+      }}, nlModal, e.target, 'Subscribed to Daily INDUSVALE.');
     }});
 
     document.getElementById('volunteer-form').addEventListener('submit', (e) => {{
@@ -735,7 +778,7 @@ def main():
         beat: document.getElementById('vol-beat').value,
         portfolio: document.getElementById('vol-portfolio').value.trim(),
         ts: new Date().toISOString()
-      }}, document.getElementById('vol-msg'), e.target, 'Application received. Our team will reach out shortly.');
+      }}, volModal, e.target, 'Volunteer application sent to the newsroom.');
     }});
   </script>
 </body>
