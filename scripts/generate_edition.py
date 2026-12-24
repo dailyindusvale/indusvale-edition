@@ -21,19 +21,19 @@ MAX_STORIES = 16
 NEWS_FEEDS = [
     ("WIRE", "Dawn", "https://www.dawn.com/feeds/home"),
     ("MARKETS", "Business Recorder", "https://www.brecorder.com/feeds/latest-news"),
-    ("WIRE", "Pakistan", "https://news.google.com/rss/search?q=Pakistan+(economy+OR+parliament+OR+trade+OR+infrastructure)+when:1d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("WIRE", "Kashmir", "https://news.google.com/rss/search?q=(Srinagar+OR+Muzaffarabad+OR+Gilgit+OR+Skardu)+Kashmir+when:3d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("WIRE", "Pakistan", "https://news.google.com/rss/search?q=Pakistan+(economy+OR+parliament+OR+trade+OR+infrastructure+OR+Karachi+OR+Lahore+OR+Islamabad+OR+Quetta+OR+Peshawar)+when:1d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("WIRE", "Kashmir", "https://news.google.com/rss/search?q=(Srinagar+OR+Muzaffarabad+OR+Mirpur+OR+Gilgit+OR+Skardu)+Kashmir+when:3d&hl=en-PK&gl=PK&ceid=PK:en"),
     ("MARKETS", "Markets", "https://news.google.com/rss/search?q=(PSX+OR+KSE-100+OR+SBP+OR+IMF+OR+gold+OR+crude+OR+remittances)+Pakistan+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
     ("MAGAZINE", "Enterprise", "https://news.google.com/rss/search?q=(Kashmir+enterprise+OR+South+Asia+trade+OR+global+capital)+when:7d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 SOCIAL_FEEDS = [
     ("SOCIAL", "Reddit", "https://www.reddit.com/r/pakistan+Kashmir/hot/.rss?limit=20"),
-    ("SOCIAL", "Global Wire", "https://news.google.com/rss/search?q=(Singapore+OR+Dubai+OR+London+OR+Tokyo+OR+Berlin+OR+Paris+OR+New+York)+(markets+OR+policy+OR+trade)+when:2d&hl=en-US&gl=US&ceid=US:en"),
+    ("SOCIAL", "Global Wire", "https://news.google.com/rss/search?q=(Singapore+OR+Dubai+OR+London+OR+Tokyo+OR+Berlin+OR+Paris+OR+New+York+OR+Sydney)+(markets+OR+policy+OR+trade)+when:2d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 HEADERS = {
-    "User-Agent": "DailyINDUSVALE-Wire/5.0 (+https://indusvale.gt.tc)",
+    "User-Agent": "DailyINDUSVALE-Wire/6.0 (+https://indusvale.gt.tc)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
@@ -59,7 +59,7 @@ def scrub_prose(raw, max_len=420):
     text = FORBIDDEN_TERMS_RE.sub("Kashmir", text)
     text = WS_RE.sub(" ", text).strip(" -–—:;\"'<>")
     if max_len and len(text) > max_len:
-        text = text[:max_len].rsplit(" ", 1)[0].rstrip(".,;:") + "..."
+        text = text[:max_len].rsplit(" ", 1)[0].rstrip(".,;:") + "."
     return text
 
 
@@ -130,7 +130,7 @@ def fetch_feeds(feeds, limit_per_feed=5, channel="news"):
                 if not title or len(fp) < 8 or fp in seen:
                     continue
                 seen.add(fp)
-                summary = scrub_prose(entry.get("summary") or "", 300)
+                summary = scrub_prose(entry.get("summary") or "", 360)
                 if summary.lower() == title.lower():
                     summary = ""
                 out.append({
@@ -160,8 +160,11 @@ def fallback_stories(items, today_str):
         source = scrub_prose(item.get("source", "INDUSVALE"), 30)
         summary = scrub_prose(item.get("summary", ""), 280)
         if not summary:
-            summary = f"{title}. Full coverage continues across the {source} desk with verified market and policy context."
-        body = f"{summary} Correspondents are tracking downstream liquidity, municipal execution, and cross-border trade implications across the edition cycle."
+            summary = f"{title}. Correspondents on the {source} desk are tracking official filings, market reactions, and policy developments."
+        body = (
+            f"{summary} Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus "
+            f"continue verifying primary records, institutional statements, and cross-border trade impacts for this edition."
+        )
         stories.append({
             "id": f"wire-{today_str}-{i}",
             "desk": desk,
@@ -184,7 +187,7 @@ def _normalize(data, today_str):
     for i, s in enumerate(data[:MAX_STORIES]):
         if not isinstance(s, dict):
             continue
-        title_en = scrub_prose(s.get("title_en") or "", 130)
+        title_en = scrub_prose(s.get("title_en") or "", 135)
         fp = fingerprint(title_en)
         if not title_en or fp in seen:
             continue
@@ -193,9 +196,9 @@ def _normalize(data, today_str):
         if desk not in {"WIRE", "MARKETS", "SOCIAL", "MAGAZINE"}:
             desk = "WIRE"
         summary_en = scrub_prose(s.get("summary_en") or "", 300)
-        body_en = scrub_prose(s.get("body_en") or summary_en, 950)
-        title_ur = scrub_prose(s.get("title_ur") or title_en, 150)
-        summary_ur = scrub_prose(s.get("summary_ur") or summary_en, 340)
+        body_en = scrub_prose(s.get("body_en") or summary_en, 1100)
+        title_ur = scrub_prose(s.get("title_ur") or title_en, 155)
+        summary_ur = scrub_prose(s.get("summary_ur") or summary_en, 360)
         stories.append({
             "id": str(s.get("id") or f"edition-{today_str}-{i}"),
             "desk": desk,
@@ -214,15 +217,19 @@ def _normalize(data, today_str):
 
 def _call_gemini(api_key, items, today_str):
     prompt = (
-        "You are the Editor-in-Chief of Daily INDUSVALE, a global broadsheet and markets terminal modeled on "
-        "Reuters and Financial Times rigor. Write complete, calm, authoritative journalism from the inputs.\n"
+        "You are the Editor-in-Chief of Daily INDUSVALE, a global broadsheet and markets terminal built to "
+        "Reuters and Financial Times standards. Rewrite the raw inputs into 16 complete, authoritative, "
+        "non-duplicate dispatches.\n"
         "Strict rules:\n"
         "- Zero HTML tags, zero URLs, zero links, zero raw source suffixes.\n"
-        "- Never use the words AJK or Ladakh or Leh; refer to the region as Kashmir (covering Skardu, Gilgit, Muzaffarabad, Srinagar).\n"
-        "- Every story must have a complete, self-contained summary_en (2-3 sentences), matching summary_ur (Urdu), and a full body_en (2 paragraphs).\n"
-        "- Deduplicate overlapping items.\n"
-        "Return ONLY a raw JSON array of objects with keys: id, desk, region, date, title_en, title_ur, summary_en, summary_ur, body_en, source_name, tags.\n\n"
-        f"Inputs:\n{json.dumps(items[:36], ensure_ascii=False)}"
+        "- Never use the words AJK, Azad Jammu & Kashmir, Ladakh, or Leh; refer to the region strictly as Kashmir "
+        "(covering Skardu, Gilgit, Muzaffarabad, Mirpur, Srinagar).\n"
+        "- Every story must have a crisp, complete summary_en (2-3 sentences), natural Urdu summary_ur, and a "
+        "complete two-paragraph body_en.\n"
+        "- Balance WIRE, MARKETS, SOCIAL, and MAGAZINE across Pakistan cities, Kashmir, and global capitals.\n"
+        "Return ONLY a raw JSON array of objects with keys: id, desk, region, date, title_en, title_ur, "
+        "summary_en, summary_ur, body_en, source_name, tags.\n\n"
+        f"Inputs:\n{json.dumps(items[:42], ensure_ascii=False)}"
     )
     client = genai.Client(api_key=api_key)
     try:
