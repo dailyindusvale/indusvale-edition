@@ -27,6 +27,7 @@ jobs:
       - name: Generate 3-hourly news & market snapshot
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COMMODITIES_JSON_URL: ${{ secrets.COMMODITIES_JSON_URL }}
         run: python3 scripts/generate_edition.py
 
       - name: Build static site
