@@ -21,7 +21,7 @@
     "kse100": 167471.18,
     "petrol_pkr": 303.0
   },
-  "updated_at": "2026-12-24 20:05 PKT",
+  "updated_at": "2026-12-24 20:20 PKT",
   "notes": {
     "fx_source": "open.er-api.com (60s browser sync + 3h snapshot)",
     "commodities_mode": "snapshot + optional COMMODITIES_JSON_URL override"
