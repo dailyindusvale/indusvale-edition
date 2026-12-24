@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 20:53 PKT",
+  "generated_at": "2026-12-24 22:28 PKT",
   "counts": {
     "news": 28,
     "social": 5,
@@ -11,11 +11,11 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-24",
-      "title_en": "Over 20 killed, 50 injured in suicide attack during funeral prayers in KP's Khyber",
-      "title_ur": "Over 20 killed, 50 injured in suicide attack during funeral prayers in KP's Khyber",
-      "summary_en": "PESHAWAR: Over 20 people were killed and 50 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the.",
-      "summary_ur": "PESHAWAR: Over 20 people were killed and 50 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the.",
-      "body_en": "PESHAWAR: Over 20 people were killed and 50 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+      "title_ur": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+      "summary_en": "PESHAWAR: Over 20 people were killed and 30 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the.",
+      "summary_ur": "PESHAWAR: Over 20 people were killed and 30 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the.",
+      "body_en": "PESHAWAR: Over 20 people were killed and 30 injured in a suicide blast during funeral prayers in Bara tehsil of Khyber district on Thursday, officials said. Area Development Secretariat’s Adviser on Information Mehmood Jan Babar told Dawn that 22 people were killed in the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -23,6 +23,21 @@
     },
     {
       "id": "wire-2026-12-24-1",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-24",
+      "title_en": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314",
+      "title_ur": "Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314",
+      "summary_en": "& · ● ●",
+      "summary_ur": "& · ● ●",
+      "body_en": "& · ● ● Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-2",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-24",
@@ -37,7 +52,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-2",
+      "id": "wire-2026-12-24-3",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-24",
@@ -52,7 +67,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-3",
+      "id": "wire-2026-12-24-4",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-24",
@@ -67,22 +82,37 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-4",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "id": "wire-2026-12-24-5",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-24",
-      "title_en": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
-      "title_ur": "NA, Senate opposition leaders write to Adiala jail superintendent, seek 'immediate' meeting with Imran",
-      "summary_en": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been imprisoned.",
-      "summary_ur": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been imprisoned.",
-      "body_en": "ISLAMABAD: Opposition leaders in the National Assembly (NA) and Senate on Thursday dispatched a letter to the superintendent of Rawalpindi’s Adiala jail, seeking a “immediate” meeting with incarcerated PTI founder and former prime minister Imran Khan. Imran has been imprisoned. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "title_en": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
+      "title_ur": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
+      "summary_en": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday.",
+      "summary_ur": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday.",
+      "body_en": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
-      "id": "wire-2026-12-24-5",
+      "id": "wire-2026-12-24-6",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-24",
+      "title_en": "SBP to issue Rs150 commemorative coin to mark Quaid-i-Azam’s 150th birth anniversary",
+      "title_ur": "SBP to issue Rs150 commemorative coin to mark Quaid-i-Azam’s 150th birth anniversary",
+      "summary_en": "The State Bank of Pakistan (SBP) said on Thursday it would issue a commemorative coin of Rs150 to mark the 150th birth anniversary of the Father of the Nation, Quaid-i-Azam Muhammad Ali Jinnah. Muhammad Ali Jinnah was the founder of Pakistan and its first Governor-General. Born.",
+      "summary_ur": "The State Bank of Pakistan (SBP) said on Thursday it would issue a commemorative coin of Rs150 to mark the 150th birth anniversary of the Father of the Nation, Quaid-i-Azam Muhammad Ali Jinnah. Muhammad Ali Jinnah was the founder of Pakistan and its first Governor-General. Born.",
+      "body_en": "The State Bank of Pakistan (SBP) said on Thursday it would issue a commemorative coin of Rs150 to mark the 150th birth anniversary of the Father of the Nation, Quaid-i-Azam Muhammad Ali Jinnah. Muhammad Ali Jinnah was the founder of Pakistan and its first Governor-General. Born. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-7",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -97,7 +127,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-6",
+      "id": "wire-2026-12-24-8",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -112,7 +142,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-7",
+      "id": "wire-2026-12-24-9",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-24",
@@ -121,36 +151,6 @@
       "summary_en": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thursday it had destroyed a US GARC drone boat in the Strait.",
       "summary_ur": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thursday it had destroyed a US GARC drone boat in the Strait.",
       "body_en": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thursday it had destroyed a US GARC drone boat in the Strait. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-24-8",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-24",
-      "title_en": "Copper climbs on Chilean mine halt, US-China trade truce",
-      "title_ur": "Copper climbs on Chilean mine halt, US-China trade truce",
-      "summary_en": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the US-China trade truce lifted broader market sentiment. Benchmark three-month copper on the London.",
-      "summary_ur": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the US-China trade truce lifted broader market sentiment. Benchmark three-month copper on the London.",
-      "body_en": "Copper climbed back above $12,000 on Thursday after Anglo American confirmed a longer suspension of operations at a major copper mine in Chile, while a six-month extension of the US-China trade truce lifted broader market sentiment. Benchmark three-month copper on the London. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-24-9",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-24",
-      "title_en": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
-      "title_ur": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
-      "summary_en": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil contract for March delivery on the Bursa.",
-      "summary_ur": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil contract for March delivery on the Bursa.",
-      "body_en": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil contract for March delivery on the Bursa. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -176,11 +176,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-24",
-      "title_en": "Suicide attack kills several at funeral in Pakistan",
-      "title_ur": "Suicide attack kills several at funeral in Pakistan",
-      "summary_en": "Suicide attack kills several at funeral in Pakistan Al Jazeera",
-      "summary_ur": "Suicide attack kills several at funeral in Pakistan Al Jazeera",
-      "body_en": "Suicide attack kills several at funeral in Pakistan Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Ordinance placing Islamabad under digital surveillance regime lands in Senate",
+      "title_ur": "Ordinance placing Islamabad under digital surveillance regime lands in Senate",
+      "summary_en": "Ordinance placing Islamabad under digital surveillance regime lands in Senate Dawn",
+      "summary_ur": "Ordinance placing Islamabad under digital surveillance regime lands in Senate Dawn",
+      "body_en": "Ordinance placing Islamabad under digital surveillance regime lands in Senate Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -188,6 +188,21 @@
     },
     {
       "id": "wire-2026-12-24-12",
+      "desk": "WIRE",
+      "region": "Pakistan",
+      "date": "2026-12-24",
+      "title_en": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+      "title_ur": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+      "summary_en": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera",
+      "summary_ur": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera",
+      "body_en": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-24-13",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-24",
@@ -202,7 +217,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-24-13",
+      "id": "wire-2026-12-24-14",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-24",
@@ -211,21 +226,6 @@
       "summary_en": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan The Express Tribune",
       "summary_ur": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan The Express Tribune",
       "body_en": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan The Express Tribune Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-24-14",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-24",
-      "title_en": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the.",
-      "title_ur": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the.",
-      "summary_en": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway Huawei",
-      "summary_ur": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway Huawei",
-      "body_en": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway Huawei Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
