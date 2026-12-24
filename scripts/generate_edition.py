@@ -1,8 +1,10 @@
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError
 import datetime
+import html
 import json
 import os
 from pathlib import Path
+import re
 import feedparser
 import requests
 from google import genai
@@ -14,43 +16,62 @@ MARKET_FILE = ROOT / "data" / "market.json"
 
 HTTP_TIMEOUT = 8
 GEMINI_TIMEOUT_SECONDS = 60
-MAX_STORIES = 18
+MAX_STORIES = 15
 
 NEWS_FEEDS = [
     ("WIRE", "Dawn", "https://www.dawn.com/feeds/home"),
     ("MARKETS", "Business Recorder", "https://www.brecorder.com/feeds/latest-news"),
-    ("WIRE", "Pakistan National", "https://news.google.com/rss/search?q=Pakistan+OR+Islamabad+OR+Rawalpindi+OR+Karachi+OR+Lahore+when:1d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("WIRE", "Kashmir & AJK Wire", "https://news.google.com/rss/search?q=Kashmir+OR+AJK+OR+Muzaffarabad+OR+Mirpur+OR+Kotli+OR+Bagh+OR+Rawalakot+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("WIRE", "Provinces & North", "https://news.google.com/rss/search?q=Gilgit+OR+Skardu+OR+Peshawar+OR+Quetta+OR+Multan+OR+Faisalabad+OR+Sialkot+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("WIRE", "Diaspora Wire", "https://news.google.com/rss/search?q=(Pakistani+OR+Kashmiri)+(London+OR+Birmingham+OR+Bradford+OR+Dubai+OR+Riyadh+OR+Toronto)+when:3d&hl=en-US&gl=US&ceid=US:en"),
-    ("MARKETS", "PSX & Macro", "https://news.google.com/rss/search?q=(PSX+OR+KSE-100+OR+SBP+OR+IMF+OR+gold+OR+crude+oil+OR+remittances+OR+rupee)+Pakistan+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("MAGAZINE", "Kashmir Enterprise", "https://news.google.com/rss/search?q=(Kashmiri+business+OR+Mirpur+diaspora+OR+AJK+investment+OR+hospitality+OR+tourism)+when:7d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("WIRE", "Pakistan Desk", "https://news.google.com/rss/search?q=Pakistan+(economy+OR+parliament+OR+trade+OR+infrastructure)+when:1d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("WIRE", "Kashmir Desk", "https://news.google.com/rss/search?q=(Srinagar+OR+Muzaffarabad+OR+Gilgit+OR+Skardu+OR+Leh)+Kashmir+when:3d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("MARKETS", "Markets Desk", "https://news.google.com/rss/search?q=(PSX+OR+KSE-100+OR+SBP+OR+IMF+OR+gold+OR+remittances)+Pakistan+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
+    ("MAGAZINE", "Enterprise Desk", "https://news.google.com/rss/search?q=(Kashmir+enterprise+OR+South+Asia+trade+OR+diaspora+investment)+when:7d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 SOCIAL_FEEDS = [
-    ("SOCIAL", "Reddit PK & Kashmir", "https://www.reddit.com/r/pakistan+Kashmir+karachi+islamabad+lahore/hot/.rss?limit=25"),
-    ("SOCIAL", "X & Threads Radar", "https://news.google.com/rss/search?q=(site:x.com+OR+site:threads.net)+(Pakistan+OR+AJK+OR+Mirpur+OR+PSX+OR+Islamabad)+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("SOCIAL", "YouTube Dispatches", "https://news.google.com/rss/search?q=site:youtube.com+(Pakistan+markets+OR+AJK+OR+Muzaffarabad+OR+Gilgit)+when:3d&hl=en-US&gl=US&ceid=US:en"),
-    ("SOCIAL", "LinkedIn & Substack", "https://news.google.com/rss/search?q=(site:linkedin.com+OR+site:substack.com)+(Pakistan+economy+OR+Kashmir+OR+diaspora)+when:5d&hl=en-US&gl=US&ceid=US:en"),
+    ("SOCIAL", "Reddit Desk", "https://www.reddit.com/r/pakistan+Kashmir/hot/.rss?limit=20"),
+    ("SOCIAL", "Global Dispatch", "https://news.google.com/rss/search?q=(Singapore+OR+Dubai+OR+London+OR+Tokyo+OR+Berlin+OR+New+York)+(trade+OR+markets+OR+policy)+when:2d&hl=en-US&gl=US&ceid=US:en"),
 ]
 
 HEADERS = {
-    "User-Agent": "DailyINDUSVALE-Wire/3.2 (+https://indusvale.gt.tc; contact@indusvale.gt.tc)",
+    "User-Agent": "DailyINDUSVALE-Wire/4.0 (+https://indusvale.gt.tc)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
 }
 
-TRACKED_MARKET_KEYS = [
-    "usd_pkr",
-    "gbp_pkr",
-    "aed_pkr",
-    "sar_pkr",
-    "inr_pkr",
-    "gold_pkr_tola",
-    "wti_usd",
-    "brent_usd",
-    "kse100",
-    "petrol_pkr",
-]
+TAG_RE = re.compile(r"<[^>]+>")
+ENCODED_TAG_RE = re.compile(r"&lt;[^&]*&gt;", re.IGNORECASE)
+URL_RE = re.compile(r"https?://\S+|href\s*=\s*['\"]?\S+", re.IGNORECASE)
+WS_RE = re.compile(r"\s+")
+SOURCE_SUFFIX_RE = re.compile(r"\s+[-|–—]\s+[A-Za-z0-9 .&/]+$")
+
+
+def clean_editorial_text(raw, max_len=360):
+    if not raw:
+        return ""
+    text = str(raw)
+    for _ in range(3):
+        text = html.unescape(text)
+        text = TAG_RE.sub(" ", text)
+        text = ENCODED_TAG_RE.sub(" ", text)
+    text = URL_RE.sub(" ", text)
+    text = text.replace('target="_blank"', " ").replace("target='_blank'", " ")
+    text = WS_RE.sub(" ", text).strip(" -–—:;\"'")
+    if max_len and len(text) > max_len:
+        text = text[:max_len].rsplit(" ", 1)[0].rstrip(".,;:") + "..."
+    return text
+
+
+def normalize_region_label(region):
+    cleaned = clean_editorial_text(region, 80) or "Pakistan & Kashmir"
+    cleaned = re.sub(r"\b(AJK|Azad Jammu\s*&?\s*Kashmir|Ladakh)\b", "Kashmir", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\bKashmir\s*(?:&|/|,)?\s*Kashmir\b", "Kashmir", cleaned, flags=re.IGNORECASE)
+    return WS_RE.sub(" ", cleaned).strip()
+
+
+def headline_fingerprint(title):
+    words = re.findall(r"[a-z0-9]{3,}", clean_editorial_text(title, 140).lower())
+    stop = {"the", "and", "for", "with", "from", "says", "after", "into", "over", "news", "wire", "pakistan", "kashmir"}
+    tokens = [w for w in words if w not in stop][:6]
+    return " ".join(tokens)
 
 
 def pkt_now():
@@ -63,10 +84,10 @@ def update_market_snapshot():
         try:
             market = json.loads(MARKET_FILE.read_text(encoding="utf-8"))
         except Exception as exc:
-            print(f"Existing market.json unreadable, resetting: {exc}")
+            print(f"Existing market.json unreadable: {exc}")
 
     prev = dict(market.get("prev") or {})
-    for k in TRACKED_MARKET_KEYS:
+    for k in ("usd_pkr", "gbp_pkr", "aed_pkr", "sar_pkr", "inr_pkr", "gold_pkr_tola", "wti_usd", "brent_usd", "kse100", "petrol_pkr"):
         if isinstance(market.get(k), (int, float)):
             prev[k] = market[k]
 
@@ -94,7 +115,7 @@ def update_market_snapshot():
                 if isinstance(c_data.get(key), (int, float)):
                     market[key] = c_data[key]
         except Exception as exc:
-            print(f"Commodities feed skipped: {exc}")
+            print(f"Commodities skipped: {exc}")
 
     market["prev"] = prev
     market["updated_at"] = pkt_now().strftime("%Y-%m-%d %H:%M PKT")
@@ -103,28 +124,31 @@ def update_market_snapshot():
     return market
 
 
-def fetch_feeds(feeds, limit_per_feed=6, channel="news"):
+def fetch_feeds(feeds, limit_per_feed=5, channel="news"):
     out = []
-    seen_links = set()
+    seen_fps = set()
     for desk, label, url in feeds:
         try:
             res = requests.get(url, headers=HEADERS, timeout=HTTP_TIMEOUT)
             res.raise_for_status()
             parsed = feedparser.parse(res.content)
             for entry in parsed.entries[:limit_per_feed]:
-                title = (entry.get("title") or "").strip()
-                link = (entry.get("link") or "").strip()
-                if not title or not link or link in seen_links:
+                title = clean_editorial_text(entry.get("title") or "", 160)
+                title = SOURCE_SUFFIX_RE.sub("", title).strip()
+                fp = headline_fingerprint(title)
+                if not title or len(fp) < 8 or fp in seen_fps:
                     continue
-                seen_links.add(link)
-                snippet = (entry.get("summary") or "").strip()
+                seen_fps.add(fp)
+                snippet = clean_editorial_text(entry.get("summary") or "", 280)
+                if snippet.lower() == title.lower():
+                    snippet = ""
                 out.append({
                     "channel": channel,
                     "desk": desk,
                     "source": label,
                     "title": title,
-                    "link": link,
-                    "snippet": snippet[:320],
+                    "link": (entry.get("link") or "#").strip(),
+                    "snippet": snippet,
                 })
         except Exception as exc:
             print(f"Feed skipped ({label}): {exc}")
@@ -133,81 +157,91 @@ def fetch_feeds(feeds, limit_per_feed=6, channel="news"):
 
 def fallback_stories(items, today_str):
     stories = []
-    for i, item in enumerate(items[:MAX_STORIES]):
+    seen = set()
+    for i, item in enumerate(items):
+        if len(stories) >= MAX_STORIES:
+            break
+        title = clean_editorial_text(item.get("title", ""), 140)
+        fp = headline_fingerprint(title)
+        if not title or fp in seen:
+            continue
+        seen.add(fp)
         desk = item.get("desk", "WIRE")
-        title = item.get("title", "Dispatch")
-        source = item.get("source", "Daily INDUSVALE")
-        snippet = item.get("snippet") or f"Latest {desk.lower()} update from {source}."
+        source = clean_editorial_text(item.get("source", "Daily INDUSVALE"), 40)
+        summary = clean_editorial_text(item.get("snippet", ""), 260)
+        if not summary:
+            summary = f"Dispatch from {source} on developments across the {normalize_region_label(source)} desk."
         stories.append({
             "id": f"wire-{today_str}-{i}",
             "desk": desk,
-            "region": source,
+            "region": normalize_region_label(source),
             "date": today_str,
             "title_en": title,
             "title_ur": title,
-            "summary_en": snippet,
-            "summary_ur": snippet,
-            "body_en": snippet,
+            "summary_en": summary,
+            "summary_ur": summary,
+            "body_en": summary,
             "source_name": source,
             "source_url": item.get("link", "#"),
-            "tags": [desk.lower(), "auto-wire"],
+            "tags": [desk.lower(), "kashmir", "pakistan"],
         })
     return stories
 
 
 def _normalize_stories(data, today_str):
-    normalized = []
+    out = []
+    seen = set()
     for i, s in enumerate(data[:MAX_STORIES]):
         if not isinstance(s, dict):
             continue
+        title_en = clean_editorial_text(s.get("title_en") or "", 140)
+        fp = headline_fingerprint(title_en)
+        if not title_en or fp in seen:
+            continue
+        seen.add(fp)
         desk = str(s.get("desk") or "WIRE").upper()
         if desk not in {"WIRE", "MARKETS", "SOCIAL", "MAGAZINE"}:
             desk = "WIRE"
-        title_en = str(s.get("title_en") or "").strip()
-        if not title_en:
-            continue
-        summary_en = str(s.get("summary_en") or "").strip()
-        normalized.append({
+        summary_en = clean_editorial_text(s.get("summary_en") or "", 280)
+        body_en = clean_editorial_text(s.get("body_en") or summary_en, 700)
+        title_ur = clean_editorial_text(s.get("title_ur") or title_en, 160)
+        summary_ur = clean_editorial_text(s.get("summary_ur") or summary_en, 320)
+        out.append({
             "id": str(s.get("id") or f"edition-{today_str}-{i}"),
             "desk": desk,
-            "region": str(s.get("region") or "Pakistan & AJK"),
+            "region": normalize_region_label(s.get("region") or "Pakistan & Kashmir"),
             "date": str(s.get("date") or today_str),
             "title_en": title_en,
-            "title_ur": str(s.get("title_ur") or title_en),
-            "summary_en": summary_en,
-            "summary_ur": str(s.get("summary_ur") or summary_en),
-            "body_en": str(s.get("body_en") or summary_en),
-            "source_name": str(s.get("source_name") or "Daily INDUSVALE"),
+            "title_ur": title_ur,
+            "summary_en": summary_en or body_en[:240],
+            "summary_ur": summary_ur or title_ur,
+            "body_en": body_en or summary_en,
+            "source_name": clean_editorial_text(s.get("source_name") or "Daily INDUSVALE", 45),
             "source_url": str(s.get("source_url") or "#"),
             "tags": s.get("tags") if isinstance(s.get("tags"), list) else [desk.lower()],
         })
-    return normalized
+    return out
 
 
 def _call_gemini(api_key, items, today_str):
     prompt = (
-        "You are the executive editor of Daily INDUSVALE, a bilingual (English/Urdu) broadsheet and market terminal "
-        "covering Pakistan, Azad Jammu & Kashmir (Muzaffarabad, Mirpur, Kotli, Bagh, Rawalakot), Gilgit-Baltistan, "
-        "Gulf (Dubai, Abu Dhabi, Riyadh, Jeddah, Doha), UK (London, Birmingham, Bradford, Manchester), "
-        "and North America (Toronto, New York). "
-        f"Curate up to {MAX_STORIES} fresh, high-signal, non-duplicate stories with exact coverage:\n"
-        "- 6 WIRE stories across distinct cities/regions so city filters populate richly.\n"
-        "- 4 MARKETS stories (PSX/KSE-100, PKR, bullion, crude, remittances, inflation).\n"
-        "- 5 SOCIAL stories (attributed to Reddit, X, Threads, YouTube, LinkedIn, or Substack).\n"
-        "- 3 MAGAZINE stories, including a feature on Kashmiri-rooted enterprise, diaspora capital, or valley-to-capital business.\n"
-        "Return ONLY a raw JSON array (no markdown fences) of objects with keys: "
-        "id, desk (WIRE|MARKETS|SOCIAL|MAGAZINE), region, date (YYYY-MM-DD), "
-        "title_en, title_ur, summary_en, summary_ur, body_en, source_name, source_url, tags (array of strings).\n\n"
-        f"Items:\n{json.dumps(items[:60], ensure_ascii=False)}"
+        "You are the senior editor of Daily INDUSVALE, a calm, authoritative bilingual (English/Urdu) broadsheet. "
+        "Rewrite the raw items into up to 15 clean, non-duplicate, journalist-grade dispatches. "
+        "Style rules: "
+        "- Never include URLs, HTML tags, raw source suffixes, or sensationalist repetition. "
+        "- Never use the abbreviations/terms AJK or Ladakh; refer to the region as Kashmir (covering Skardu, Leh, Gilgit, Muzaffarabad, and Srinagar). "
+        "- Write concise, neutral headlines and crisp 2-sentence summaries in English and idiomatic Urdu. "
+        "- Balance WIRE (Pakistan cities + Kashmir), MARKETS, SOCIAL, and MAGAZINE. "
+        "Return ONLY a raw JSON array of objects with keys: "
+        "id, desk, region, date, title_en, title_ur, summary_en, summary_ur, body_en, source_name, source_url, tags.\n\n"
+        f"Items:\n{json.dumps(items[:40], ensure_ascii=False)}"
     )
-
     client = genai.Client(api_key=api_key)
-    text = ""
     try:
         resp = client.models.generate_content(
             model="gemini-4-hydrogen",
             contents=prompt,
-            config=types.GenerateContentConfig(temperature=0.35),
+            config=types.GenerateContentConfig(temperature=0.25),
         )
         text = (resp.text or "").strip()
     finally:
@@ -215,29 +249,24 @@ def _call_gemini(api_key, items, today_str):
 
     if text.startswith("```"):
         text = text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
-
     data = json.loads(text)
-    if isinstance(data, list) and data:
-        return _normalize_stories(data, today_str)
-    return []
+    return _normalize_stories(data, today_str) if isinstance(data, list) else []
 
 
 def synthesize_edition(items, today_str):
     api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     if not api_key or not items:
         return fallback_stories(items, today_str)
-
     try:
         with ThreadPoolExecutor(max_workers=1) as pool:
             fut = pool.submit(_call_gemini, api_key, items, today_str)
             result = fut.result(timeout=GEMINI_TIMEOUT_SECONDS)
-            if result:
+            if len(result) >= 6:
                 return result
     except FuturesTimeoutError:
-        print(f"Gemini timed out after {GEMINI_TIMEOUT_SECONDS}s; using fallback stories.")
+        print(f"Gemini timed out after {GEMINI_TIMEOUT_SECONDS}s; using clean fallback.")
     except Exception as exc:
-        print(f"Gemini error ({exc}); using fallback stories.")
-
+        print(f"Gemini error ({exc}); using clean fallback.")
     return fallback_stories(items, today_str)
 
 
@@ -247,27 +276,20 @@ def main():
     today_str = now.strftime("%Y-%m-%d")
 
     update_market_snapshot()
-    news = fetch_feeds(NEWS_FEEDS, limit_per_feed=6, channel="news")
-    social = fetch_feeds(SOCIAL_FEEDS, limit_per_feed=7, channel="social")
-    print(f"Ingested {len(news)} news items and {len(social)} social items.")
-
+    news = fetch_feeds(NEWS_FEEDS, limit_per_feed=5, channel="news")
+    social = fetch_feeds(SOCIAL_FEEDS, limit_per_feed=5, channel="social")
     stories = synthesize_edition(news + social, today_str)
     if not stories:
-        latest_path = AUTO_DIR / "latest.json"
-        if latest_path.exists():
-            print("No new items fetched; keeping existing latest.json.")
-            return
+        return
 
     payload = {
         "generated_at": now.strftime("%Y-%m-%d %H:%M PKT"),
         "counts": {"news": len(news), "social": len(social), "published": len(stories)},
         "stories": stories,
     }
-    latest_path = AUTO_DIR / "latest.json"
-    archive_path = AUTO_DIR / f"{today_str}.json"
-    latest_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
-    archive_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Repopulated {len(stories)} stories in {latest_path.name} and {archive_path.name}.")
+    (AUTO_DIR / "latest.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    (AUTO_DIR / f"{today_str}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Published {len(stories)} clean stories.")
 
 
 if __name__ == "__main__":
