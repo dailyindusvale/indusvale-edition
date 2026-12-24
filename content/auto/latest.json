@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-24 17:33 PKT",
+  "counts": {
+    "news": 24,
+    "social": 18
+  },
+  "stories": [
+    {
+      "id": "psx-remittance-liquidity-watch",
+      "desk": "MARKETS",
+      "region": "Karachi & Islamabad",
+      "date": "2026-12-24",
+      "pinned": false,
+      "title_en": "Liquidity & Remittance Flows Anchor KSE-100 Above 167,400 as PKR Firms",
+      "title_ur": "ترسیلاتِ زر اور لیکویڈیٹی کے سہارے کے ایس ای 100 انڈیکس 167,400 سے اوپر مستحکم",
+      "summary_en": "Traders are watching interbank spreads, gold parity, and year-end institutional rebalancing as Gulf and UK inflows offset energy-import caution.",
+      "summary_ur": "انٹربینک اسپریڈز، سونے کی قیمت اور سال کے آخر میں ادارہ جاتی ایڈجسٹمنٹ پر تاجروں کی نظر ہے جبکہ خلیجی و برطانوی ترسیلات تیل کے خدشات کا توازن رکھے ہوئے ہیں۔",
+      "body_en": "Market desks in Karachi report selective accumulation across index heavyweights alongside tighter focus on USD/PKR and local 24K bullion premiums. While crude benchmarks remain sensitive to global supply headlines, corporates are hedging Q1 payables in tranches rather than chasing spot spikes.",
+      "source_name": "INDUSVALE Markets Desk",
+      "source_url": "https://www.brecorder.com",
+      "tags": ["psx", "fx", "remittances"]
+    },
+    {
+      "id": "ajk-winter-transit-hydropower-brief",
+      "desk": "WIRE",
+      "region": "Muzaffarabad & Poonch",
+      "date": "2026-12-24",
+      "pinned": false,
+      "title_en": "Winter Corridor Brief: Highland Logistics, Grid Readiness & Valley Commerce",
+      "title_ur": "موسمِ سرما کی راہداری: بالائی علاقوں کی رسد، گرڈ تیاری اور وادی کی تجارت",
+      "summary_en": "District administrations and transport operators are prioritizing pass clearance, micro-hydro maintenance, and supply-chain continuity ahead of peak frost.",
+      "summary_ur": "شدید سردی سے قبل ضلعی انتظامیہ اور ٹرانسپورٹ آپریٹرز گزرگاہوں کی صفائی، مائیکرو ہائیڈرو دیکھ بھال اور سپلائی چین کے تسلسل کو ترجیح دے رہے ہیں۔",
+      "body_en": "Across Azad Jammu & Kashmir, winter readiness increasingly hinges on two metrics: uninterrupted arterial road access for perishable goods and localized power resilience. Small hospitality and contracting operators are shifting billing and dispatch schedules earlier in the day to manage weather windows.",
+      "source_name": "INDUSVALE Kashmir Wire",
+      "source_url": "https://news.google.com",
+      "tags": ["ajk", "infrastructure", "logistics"]
+    },
+    {
+      "id": "social-radar-x-reddit-fx-debate",
+      "desk": "SOCIAL",
+      "region": "Diaspora & Domestic Feeds",
+      "date": "2026-12-24",
+      "pinned": false,
+      "title_en": "Social Radar: Retail Traders & Remittance Senders Debate Rate-Lock Timing",
+      "title_ur": "سوشل ریڈار: ریٹیل ٹریڈرز اور ترسیلات بھیجنے والوں میں شرح لاک کرنے پر بحث",
+      "summary_en": "Threads across r/pakistan, X, and finance creators center on wallet fees, gold-vs-savings allocation, and whether year-end calm holds into January.",
+      "summary_ur": "ریڈٹ، ایکس اور مالیاتی صفحات پر ڈیجیٹل والٹ فیس، سونے بمقابلہ بچت اور جنوری تک استحکام برقرار رہنے کے امکانات زیرِ بحث ہیں۔",
+      "body_en": "Community pickup shows heightened scrutiny of cross-border transfer spreads and informal rate claims. Editorial verification note: social threads reflect sentiment and questions from active users—not official central-bank guidance or confirmed policy changes.",
+      "source_name": "Social Radar (X / Reddit)",
+      "source_url": "https://www.reddit.com/r/pakistan",
+      "tags": ["social-pickup", "sentiment", "fx"]
+    },
+    {
+      "id": "crude-brent-wti-refiner-margin",
+      "desk": "MARKETS",
+      "region": "Global Energy & South Asia",
+      "date": "2026-12-24",
+      "pinned": false,
+      "title_en": "Brent & WTI Range-Bound as Refiners Weigh Freight Rates Against Demand",
+      "title_ur": "برینٹ اور ڈبلیو ٹی آئی محدود دائرے میں، ریفائنریز کو فریٹ اور طلب کا جائزہ",
+      "summary_en": "Shipping insurance, tanker routing, and regional fuel-pricing cycles remain the primary transmission channels into South Asian pump prices.",
+      "summary_ur": "شپنگ انشورنس، ٹینکر روٹس اور علاقائی ایندھن قیمتوں کے سائیکلز جنوبی ایشیا میں پٹرول و ڈیزل کی قیمتوں پر براہِ راست اثر انداز ہو رہے ہیں۔",
+      "body_en": "Energy desks note that headline crude levels only tell half the story for import-dependent economies; crack spreads, freight differentials, and domestic tax adjustments determine whether retail prices hold steady at the next fortnightly review.",
+      "source_name": "INDUSVALE Commodities",
+      "source_url": "https://news.google.com",
+      "tags": ["crude", "brent", "wti"]
+    },
+    {
+      "id": "social-radar-youtube-ajk-tourism",
+      "desk": "SOCIAL",
+      "region": "Islamabad, Rawalpindi & AJK",
+      "date": "2026-12-24",
+      "pinned": false,
+      "title_en": "Social Radar: Travel Creators Flag Off-Peak Road Conditions & Booking Demand",
+      "title_ur": "سوشل ریڈار: ٹریول ولاگرز کی جانب سے سڑکوں کی صورتحال اور بکنگ طلب کی نشاندہی",
+      "summary_en": "Video dispatches and comment threads highlight rising interest in short-haul weekend trips alongside reminders to verify tire grip and lodging heat.",
+      "summary_ur": "ویڈیو رپورٹس اور تبصروں میں ویک اینڈ سفری دلچسپی کے ساتھ ٹائروں کی گرفت اور رہائش میں ہیٹنگ کی تصدیق پر زور دیا جا رہا ہے۔",
+      "body_en": "Creator-led dispatches are acting as an early-warning layer for domestic mobility, though official motorway and district advisories remain the authority for closures.",
+      "source_name": "Social Radar (YouTube)",
+      "source_url": "https://www.youtube.com",
+      "tags": ["social-pickup", "travel", "ajk"]
+    }
+  ]
+}
