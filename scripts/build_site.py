@@ -10,9 +10,9 @@ AUTO_LATEST = ROOT / "content" / "auto" / "latest.json"
 MARKET_FILE = ROOT / "data" / "market.json"
 DIST_DIR = ROOT / "dist"
 
-# Set via GitHub Actions Secret (SIGNUP_ENDPOINT) or paste your Apps Script /exec URL as the default
 SIGNUP_ENDPOINT = os.environ.get("SIGNUP_ENDPOINT", "").strip()
 
+# Original Daily INDUSVALE Brand Book v3.0 Emblem (Himalayan peaks, Indus wave, green Chinar leaf, obsidian/red/gold)
 LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true">
   <rect width="64" height="64" rx="12" fill="#111317" stroke="#D4AF37" stroke-width="2.5"/>
   <path d="M10 44L25 22L35 35L43 26L54 44H10Z" fill="#E6ECF2"/>
@@ -20,6 +20,38 @@ LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width=
   <path d="M47 11C51 14 52 19 48 23C44 20 43 15 47 11Z" fill="#2E6F2B"/>
 </svg>"""
 FAVICON_URI = "data:image/svg+xml," + quote(LOGO_SVG)
+
+CITIES = [
+    ("ALL", "", "", "All Cities", ["all"]),
+    ("Islamabad", "33.6844", "73.0479", "Islamabad", ["islamabad", "twin cities", "capital", "isb", "pakistan"]),
+    ("Rawalpindi", "33.5651", "73.0169", "Rawalpindi", ["rawalpindi", "pindi", "twin cities", "rwp"]),
+    ("Muzaffarabad", "34.3700", "73.4711", "Muzaffarabad", ["muzaffarabad", "ajk", "kashmir", "azad"]),
+    ("Mirpur", "33.1478", "73.7518", "Mirpur", ["mirpur", "ajk", "kashmir"]),
+    ("Kotli", "33.5184", "73.9022", "Kotli", ["kotli", "ajk", "kashmir"]),
+    ("Bagh", "33.9811", "73.7761", "Bagh", ["bagh", "ajk", "kashmir"]),
+    ("Rawalakot", "33.8578", "73.7604", "Rawalakot", ["rawalakot", "poonch", "ajk", "kashmir"]),
+    ("Karachi", "24.8607", "67.0011", "Karachi", ["karachi", "psx", "kse", "sindh"]),
+    ("Lahore", "31.5204", "74.3587", "Lahore", ["lahore", "punjab"]),
+    ("Peshawar", "34.0151", "71.5249", "Peshawar", ["peshawar", "khyber", "kp"]),
+    ("Quetta", "30.1798", "66.9750", "Quetta", ["quetta", "balochistan"]),
+    ("Faisalabad", "31.4504", "73.1350", "Faisalabad", ["faisalabad", "punjab"]),
+    ("Multan", "30.1575", "71.5249", "Multan", ["multan", "punjab"]),
+    ("Sialkot", "32.4945", "74.5229", "Sialkot", ["sialkot", "punjab"]),
+    ("Gujranwala", "32.1877", "74.1945", "Gujranwala", ["gujranwala", "punjab"]),
+    ("Gilgit", "35.9208", "74.3080", "Gilgit", ["gilgit", "gb", "northern"]),
+    ("Skardu", "35.2971", "75.6333", "Skardu", ["skardu", "baltistan", "gb"]),
+    ("Dubai", "25.2048", "55.2708", "Dubai", ["dubai", "uae", "gulf", "diaspora"]),
+    ("Abu Dhabi", "24.4539", "54.3773", "Abu Dhabi", ["abu dhabi", "uae", "gulf", "diaspora"]),
+    ("Riyadh", "24.7136", "46.6753", "Riyadh", ["riyadh", "saudi", "gulf", "diaspora"]),
+    ("Jeddah", "21.4858", "39.1925", "Jeddah", ["jeddah", "saudi", "gulf", "diaspora"]),
+    ("Doha", "25.2854", "51.5310", "Doha", ["doha", "qatar", "gulf", "diaspora"]),
+    ("London", "51.5072", "-0.1276", "London", ["london", "uk", "britain", "diaspora"]),
+    ("Birmingham", "52.4862", "-1.8904", "Birmingham", ["birmingham", "uk", "britain", "diaspora", "mirpur"]),
+    ("Bradford", "53.7960", "-1.7594", "Bradford", ["bradford", "uk", "britain", "diaspora", "kashmir"]),
+    ("Manchester", "53.4808", "-2.2426", "Manchester", ["manchester", "uk", "britain", "diaspora"]),
+    ("Toronto", "43.6532", "-79.3832", "Toronto", ["toronto", "canada", "diaspora"]),
+    ("New York", "40.7128", "-74.0060", "New York", ["new york", "usa", "us", "diaspora"]),
+]
 
 
 def load_stories():
@@ -66,8 +98,9 @@ def render_story(s, idx):
     region = html.escape(s.get("region", "Pakistan & AJK"))
     date = html.escape(s.get("date", ""))
     src = html.escape(s.get("source_name", "Daily INDUSVALE"))
+    tags = " ".join(str(t) for t in s.get("tags", []))
     tag = '<span class="pin">FEATURE</span>' if s.get("manual") else ""
-    search_blob = html.escape(f"{title_en} {sum_en} {region} {desk} {src}".lower())
+    search_blob = html.escape(f"{title_en} {sum_en} {region} {desk} {src} {tags}".lower())
     return f"""
     <article class="story" data-desk="{desk}" data-idx="{idx}" data-search="{search_blob}">
       <div class="meta">
@@ -82,8 +115,8 @@ def render_story(s, idx):
       <div class="foot">
         <span class="src-label">{src}</span>
         <div class="foot-actions">
-          <button class="icon-btn" type="button" data-save="{idx}" title="Bookmark story">☆</button>
-          <button class="read-btn" type="button" data-open="{idx}">Read Briefing →</button>
+          <button class="read-btn" type="button" data-open="{idx}">Read</button>
+          <button class="share-btn" type="button" data-share="{idx}">Share</button>
         </div>
       </div>
     </article>"""
@@ -117,6 +150,15 @@ def main():
         for i, s in rail_source
     )
     grid_html = "\n".join(render_story(s, i) for i, s in enumerate(stories))
+
+    city_options_html = "\n".join(
+        f'<option value="{html.escape(val)}">{html.escape(label)}</option>'
+        for val, _, _, label, _ in CITIES
+    )
+    city_meta_js = json.dumps({
+        val: {"lat": lat, "lon": lon, "label": label, "keywords": kw}
+        for val, lat, lon, label, kw in CITIES
+    })
 
     ticker_text = " • ".join([
         f"USD/PKR {market.get('usd_pkr', '-')}",
@@ -163,22 +205,23 @@ def main():
     :root {{
       --bg:#0B0D10; --panel:#12161C; --panel2:#181D25; --line:#262E3A;
       --text:#F2F5F8; --muted:#93A0B2; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37;
+      --pop-pink:#FF3E6C; --pop-violet:#7C3AED; --pop-cyan:#06B6D4; --pop-amber:#F59E0B;
     }}
     * {{ box-sizing:border-box; }}
     body {{
       margin:0;
       background:
-        radial-gradient(1200px 550px at 85% -10%, rgba(200,16,46,.14), transparent 60%),
-        radial-gradient(900px 500px at 8% 0%, rgba(46,111,43,.12), transparent 55%),
+        radial-gradient(1200px 550px at 85% -10%, rgba(200,16,46,.16), transparent 60%),
+        radial-gradient(900px 500px at 8% 0%, rgba(46,111,43,.14), transparent 55%),
         var(--bg);
       color:var(--text); font-family:'Inter',sans-serif;
     }}
     .mono {{ font-family:'JetBrains Mono',monospace; font-variant-numeric:tabular-nums; }}
 
     .tape {{ display:flex; align-items:center; height:36px; background:#07090C; border-bottom:1px solid var(--line); overflow:hidden; }}
-    .tape-tag {{ position:relative; z-index:2; flex-shrink:0; height:100%; padding:0 13px; display:flex; align-items:center; gap:6px; background:var(--red); color:#fff; font-size:11px; font-weight:800; letter-spacing:.08em; }}
+    .tape-tag {{ position:relative; z-index:2; flex-shrink:0; height:100%; padding:0 13px; display:flex; align-items:center; background:var(--red); color:#fff; font-size:11px; font-weight:800; letter-spacing:.08em; }}
     .tape-mask {{ flex:1; overflow:hidden; }}
-    .tape-track {{ display:inline-block; white-space:nowrap; padding-left:20px; font-size:12px; color:#DCE3EC; animation:scroll 40s linear infinite; }}
+    .tape-track {{ display:inline-block; white-space:nowrap; padding-left:20px; font-size:12px; color:#DCE3EC; animation:scroll 42s linear infinite; }}
     .tape:hover .tape-track {{ animation-play-state:paused; }}
     @keyframes scroll {{ from {{ transform:translateX(0); }} to {{ transform:translateX(-50%); }} }}
 
@@ -194,9 +237,9 @@ def main():
     .weather-box {{ display:flex; align-items:center; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:5px 10px; font-size:12px; }}
     .weather-box select {{ background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:4px 8px; font-size:12px; }}
     .pill {{ background:var(--panel2); color:var(--text); border:1px solid var(--line); border-radius:7px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; }}
-    .pill.primary {{ background:var(--red); border-color:var(--red); }}
+    .pill.primary {{ background:var(--red); border-color:var(--red); color:#fff; }}
 
-    .kpi-wrap, .bar, main, .engage-wrap {{ max-width:1380px; margin:16px auto 0; padding:0 20px; }}
+    .kpi-wrap, .bar, .city-banner-wrap, main, .engage-wrap {{ max-width:1380px; margin:16px auto 0; padding:0 20px; }}
     .kpi-grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(148px,1fr)); gap:10px; }}
     .kpi {{ background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 12px; }}
     .kpi-lbl {{ font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }}
@@ -208,7 +251,17 @@ def main():
     .tabs {{ display:flex; gap:8px; flex-wrap:wrap; }}
     .tab {{ background:transparent; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12px; font-weight:700; cursor:pointer; }}
     .tab.active {{ background:var(--text); color:var(--bg); border-color:var(--text); }}
-    .search-box {{ background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12.5px; width:230px; }}
+    .search-box {{ background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:12.5px; width:220px; }}
+
+    .city-banner {{
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      background:linear-gradient(90deg, rgba(46,111,43,.22), rgba(200,16,46,.18));
+      border:1px solid var(--line); border-radius:10px; padding:10px 14px; font-size:13px;
+    }}
+    .empty-state {{
+      grid-column:1/-1; background:var(--panel); border:1px dashed var(--line); border-radius:10px;
+      padding:28px; text-align:center; color:var(--muted);
+    }}
 
     .content-layout {{ display:grid; grid-template-columns:2.25fr 1fr; gap:18px; align-items:start; }}
     @media (max-width:980px) {{ .content-layout {{ grid-template-columns:1fr; }} }}
@@ -227,9 +280,9 @@ def main():
     .foot {{ margin-top:auto; padding-top:8px; display:flex; justify-content:space-between; align-items:center; gap:8px; }}
     .foot-actions {{ display:flex; align-items:center; gap:6px; }}
     .src-label {{ font-size:11px; color:var(--muted); }}
-    .icon-btn {{ background:transparent; color:var(--gold); border:1px solid var(--line); border-radius:6px; padding:5px 8px; cursor:pointer; font-size:13px; }}
-    .read-btn {{ background:transparent; color:#FF6B81; border:1px solid rgba(200,16,46,.45); border-radius:6px; padding:6px 11px; font-size:12px; font-weight:700; cursor:pointer; }}
-    .read-btn:hover {{ background:var(--red); color:#fff; }}
+    .read-btn {{ background:transparent; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:6px 11px; font-size:12px; font-weight:700; cursor:pointer; }}
+    .share-btn {{ background:var(--red); color:#fff; border:none; border-radius:6px; padding:6px 12px; font-size:12px; font-weight:700; cursor:pointer; }}
+    .share-btn:hover {{ opacity:.9; }}
     .hidden {{ display:none !important; }}
 
     .rail {{ position:sticky; top:78px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; }}
@@ -239,26 +292,67 @@ def main():
     .rail-item:hover {{ border-color:var(--red); }}
     .rail-desk {{ color:var(--gold); font-size:10px; font-weight:800; margin-right:6px; }}
 
-    .engage-wrap {{ margin-top:34px; margin-bottom:44px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }}
+    /* Gen-Z Vibrant Signup Forms (No emojis; uses Brand Book v3.0 logo) */
+    .engage-wrap {{ margin-top:38px; margin-bottom:50px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }}
     @media (max-width:860px) {{ .engage-wrap {{ grid-template-columns:1fr; }} }}
-    .box {{ background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:22px; }}
-    .box h3 {{ margin:0 0 6px; font-size:18px; }}
-    .box p {{ margin:0 0 14px; font-size:13px; color:var(--muted); }}
-    .form-grid {{ display:grid; gap:10px; }}
-    .form-grid input, .form-grid select {{
-      width:100%; background:var(--panel2); color:var(--text); border:1px solid var(--line);
-      border-radius:7px; padding:10px 12px; font-size:13px; font-family:inherit;
+    .box-shell {{
+      padding:2px; border-radius:18px;
+      box-shadow:0 18px 40px rgba(0,0,0,.38);
     }}
-    .msg {{ font-size:12px; color:#22C55E; margin-top:6px; min-height:18px; }}
+    .box-shell.nl-shell {{ background:linear-gradient(135deg, #FF3E6C 0%, #F59E0B 50%, #C8102E 100%); }}
+    .box-shell.vol-shell {{ background:linear-gradient(135deg, #06B6D4 0%, #7C3AED 55%, #2E6F2B 100%); }}
+    .box {{
+      height:100%; background:linear-gradient(160deg, #141923 0%, #0E1117 100%);
+      border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:14px;
+    }}
+    .box-head {{ display:flex; align-items:center; justify-content:space-between; gap:12px; }}
+    .box-brand {{ display:flex; align-items:center; gap:10px; }}
+    .tag-chip {{
+      font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase;
+      padding:5px 10px; border-radius:999px; color:#0B0D10;
+    }}
+    .nl-chip {{ background:linear-gradient(90deg, #F59E0B, #FF3E6C); }}
+    .vol-chip {{ background:linear-gradient(90deg, #22D3EE, #A78BFA); }}
+    .box h3 {{ margin:0; font-family:'Montserrat',sans-serif; font-size:21px; letter-spacing:-.02em; }}
+    .box p {{ margin:0; font-size:13.5px; color:#B7C3D4; }}
+    .form-grid {{ display:grid; gap:11px; margin-top:4px; }}
+    .form-grid input, .form-grid select {{
+      width:100%; background:rgba(255,255,255,.05); color:var(--text);
+      border:1px solid rgba(255,255,255,.14); border-radius:12px;
+      padding:12px 14px; font-size:13.5px; font-family:inherit; outline:none; transition:border-color .15s, background .15s;
+    }}
+    .form-grid input:focus, .form-grid select:focus {{
+      border-color:var(--gold); background:rgba(255,255,255,.09);
+    }}
+    .form-grid select option {{ background:#111317; color:#fff; }}
+    .cta-btn {{
+      border:none; border-radius:12px; padding:13px 18px; font-size:14px; font-weight:800;
+      letter-spacing:.02em; cursor:pointer; color:#0B0D10; transition:transform .12s, opacity .12s;
+    }}
+    .cta-btn:hover {{ transform:translateY(-1px); opacity:.94; }}
+    .nl-cta {{ background:linear-gradient(90deg, #F59E0B, #FF3E6C); }}
+    .vol-cta {{ background:linear-gradient(90deg, #06B6D4, #A78BFA); }}
+    .privacy-note {{ font-size:11.5px; color:#7F8EA3; }}
+    .msg {{ font-size:12.5px; font-weight:600; color:#4ADE80; min-height:18px; }}
 
-    footer {{ background:#07090C; border-top:1px solid var(--line); padding:22px 20px; text-align:center; color:var(--muted); font-size:12.5px; }}
+    footer {{ background:#07090C; border-top:1px solid var(--line); padding:24px 20px; text-align:center; color:var(--muted); font-size:12.5px; }}
     .footer-brand {{ display:inline-flex; align-items:center; gap:8px; margin-bottom:8px; color:var(--text); font-weight:800; }}
 
-    .drawer-bg {{ position:fixed; inset:0; background:rgba(0,0,0,.72); z-index:50; display:none; justify-content:flex-end; }}
-    .drawer-bg.open {{ display:flex; }}
+    /* Reader Drawer & Share Modal */
+    .drawer-bg, .share-modal-bg {{ position:fixed; inset:0; background:rgba(0,0,0,.74); z-index:50; display:none; }}
+    .drawer-bg.open {{ display:flex; justify-content:flex-end; }}
     .drawer {{ width:min(640px,100vw); height:100%; background:var(--panel); border-left:1px solid var(--line); padding:26px; overflow-y:auto; display:flex; flex-direction:column; gap:14px; }}
-    .drawer-actions {{ display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }}
-    .ext {{ background:var(--red); color:#fff; text-decoration:none; padding:10px 15px; border-radius:6px; font-weight:700; font-size:13px; }}
+
+    .share-modal-bg.open {{ display:flex; align-items:center; justify-content:center; padding:16px; }}
+    .share-modal {{
+      width:min(380px,100%); background:var(--panel); border:1px solid var(--line);
+      border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:12px;
+    }}
+    .share-links {{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }}
+    .share-links a, .share-links button {{
+      text-align:center; text-decoration:none; background:var(--panel2); color:var(--text);
+      border:1px solid var(--line); border-radius:8px; padding:10px; font-size:12.5px; font-weight:700; cursor:pointer;
+    }}
   </style>
 </head>
 <body>
@@ -279,19 +373,10 @@ def main():
       <div class="controls">
         <div class="weather-box mono">
           <select id="city-select" aria-label="Select City">
-            <option value="33.6844,73.0479,Islamabad">Islamabad</option>
-            <option value="33.5651,73.0169,Rawalpindi">Rawalpindi</option>
-            <option value="24.8607,67.0011,Karachi">Karachi</option>
-            <option value="31.5204,74.3587,Lahore">Lahore</option>
-            <option value="34.3700,73.4711,Muzaffarabad">Muzaffarabad</option>
-            <option value="33.1478,73.7518,Mirpur">Mirpur</option>
-            <option value="35.9208,74.3080,Gilgit">Gilgit</option>
-            <option value="25.2048,55.2708,Dubai">Dubai</option>
-            <option value="51.5072,-0.1276,London">London</option>
+            {city_options_html}
           </select>
-          <span id="weather-readout">--°C</span>
+          <span id="weather-readout">All Regions</span>
         </div>
-        <button class="pill" id="saved-tab" type="button">★ Saved (<span id="saved-count">0</span>)</button>
         <button class="pill primary" id="lang-toggle" type="button">EN / اردو</button>
       </div>
     </div>
@@ -323,9 +408,21 @@ def main():
     </div>
   </div>
 
+  <div class="city-banner-wrap hidden" id="city-banner-wrap">
+    <div class="city-banner">
+      <span id="city-banner-text">Showing stories</span>
+      <button class="pill" type="button" id="reset-city-btn">Show All Cities</button>
+    </div>
+  </div>
+
   <main>
     <div class="content-layout">
-      <section class="grid" id="grid">{grid_html}</section>
+      <section class="grid" id="grid">
+        {grid_html}
+        <div class="empty-state hidden" id="empty-state">
+          No stories match this city/filter yet. <button class="pill" type="button" id="empty-reset">Show All Stories</button>
+        </div>
+      </section>
       <aside class="rail">
         <h3>Social &amp; Breaking Radar</h3>
         <ul class="rail-list">{rail_html}</ul>
@@ -334,51 +431,61 @@ def main():
   </main>
 
   <section class="engage-wrap">
-    <div class="box">
-      <h3>Daily INDUSVALE Morning Brief</h3>
-      <p>Pakistan, Kashmir &amp; Markets delivered to your inbox.</p>
-      <form class="form-grid" id="newsletter-form">
-        <input type="text" id="nl-name" placeholder="Full Name" required />
-        <input type="email" id="nl-email" placeholder="Email Address" required />
-        <input type="tel" id="nl-phone" placeholder="Phone / WhatsApp Number (e.g. +92 300 1234567)" required />
-        <select id="nl-city">
-          <option value="Islamabad/Rawalpindi">Islamabad / Rawalpindi</option>
-          <option value="Muzaffarabad/AJK">Muzaffarabad / AJK</option>
-          <option value="Mirpur">Mirpur</option>
-          <option value="Karachi">Karachi</option>
-          <option value="Lahore">Lahore</option>
-          <option value="UK/Diaspora">UK / Diaspora</option>
-          <option value="Gulf/Diaspora">Gulf / Diaspora</option>
-        </select>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="pill primary" type="submit">Subscribe Free</button>
-          <button class="pill" type="button" id="export-nl">Export CSV</button>
+    <div class="box-shell nl-shell">
+      <div class="box">
+        <div class="box-head">
+          <div class="box-brand">{LOGO_SVG}<div class="brand-text"><span class="brand-daily">DAILY</span><span class="wm" style="font-size:16px;">INDUS<span>VALE</span></span></div></div>
+          <span class="tag-chip nl-chip">Morning Drop</span>
         </div>
-        <div class="msg" id="nl-msg"></div>
-      </form>
+        <h3>Stay ahead of the timeline.</h3>
+        <p>Zero fluff. One sharp briefing covering Pakistan, AJK, markets, and the global diaspora—straight to you.</p>
+        <form class="form-grid" id="newsletter-form">
+          <input type="text" id="nl-name" placeholder="Full Name" required />
+          <input type="email" id="nl-email" placeholder="Email Address" required />
+          <input type="tel" id="nl-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
+          <select id="nl-city" required>
+            <option value="Islamabad / Rawalpindi">Islamabad / Rawalpindi</option>
+            <option value="Muzaffarabad / AJK">Muzaffarabad / AJK</option>
+            <option value="Mirpur / Kotli">Mirpur / Kotli</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Gilgit-Baltistan">Gilgit-Baltistan</option>
+            <option value="UK / Europe">UK / Europe</option>
+            <option value="Gulf / Middle East">Gulf / Middle East</option>
+            <option value="North America">North America</option>
+          </select>
+          <button class="cta-btn nl-cta" type="submit">Join the Daily Drop</button>
+          <div class="privacy-note">Your details go straight to our private editorial sheet—never stored publicly in the browser.</div>
+          <div class="msg" id="nl-msg"></div>
+        </form>
+      </div>
     </div>
 
-    <div class="box">
-      <h3>Call for Community Journalism Volunteers</h3>
-      <p>Help report verified ground updates from AJK, Pakistan &amp; the diaspora.</p>
-      <form class="form-grid" id="volunteer-form">
-        <input type="text" id="vol-name" placeholder="Full Name" required />
-        <input type="email" id="vol-email" placeholder="Email Address" required />
-        <input type="tel" id="vol-phone" placeholder="Phone / WhatsApp Number (e.g. +92 300 1234567)" required />
-        <input type="text" id="vol-location" placeholder="City / District / Country" required />
-        <select id="vol-beat">
-          <option value="Kashmir & AJK Ground Wire">Kashmir &amp; AJK Ground Wire</option>
-          <option value="Business & Markets">Business &amp; Markets</option>
-          <option value="Urdu Translation / Editing">Urdu Translation / Editing</option>
-          <option value="Video / Social Radar">Video / Social Radar</option>
-        </select>
-        <input type="text" id="vol-portfolio" placeholder="Social/Portfolio Link (optional)" />
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="pill primary" type="submit">Apply to Volunteer</button>
-          <button class="pill" type="button" id="export-vol">Export CSV</button>
+    <div class="box-shell vol-shell">
+      <div class="box">
+        <div class="box-head">
+          <div class="box-brand">{LOGO_SVG}<div class="brand-text"><span class="brand-daily">DAILY</span><span class="wm" style="font-size:16px;">INDUS<span>VALE</span></span></div></div>
+          <span class="tag-chip vol-chip">Creator &amp; Reporter</span>
         </div>
-        <div class="msg" id="vol-msg"></div>
-      </form>
+        <h3>Build the next voice from the Valley.</h3>
+        <p>Campus reporters, Urdu editors, market watchers, and mobile storytellers—put verified ground truth on the record.</p>
+        <form class="form-grid" id="volunteer-form">
+          <input type="text" id="vol-name" placeholder="Full Name" required />
+          <input type="email" id="vol-email" placeholder="Email Address" required />
+          <input type="tel" id="vol-phone" placeholder="WhatsApp / Phone (e.g. +92 300 1234567)" required />
+          <input type="text" id="vol-location" placeholder="City / District / Country" required />
+          <select id="vol-beat" required>
+            <option value="Kashmir & AJK Ground Wire">Kashmir &amp; AJK Ground Wire</option>
+            <option value="Business & Markets">Business &amp; Markets</option>
+            <option value="Urdu Translation / Editing">Urdu Translation / Editing</option>
+            <option value="Video / Social Radar">Video / Social Radar</option>
+          </select>
+          <input type="text" id="vol-portfolio" placeholder="Social or Portfolio Link (optional)" />
+          <button class="cta-btn vol-cta" type="submit">Join the Newsroom</button>
+          <div class="privacy-note">Applications go directly to our private team sheet.</div>
+          <div class="msg" id="vol-msg"></div>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -391,52 +498,82 @@ def main():
     <div class="drawer">
       <div style="display:flex;justify-content:space-between;align-items:center;">
         <div class="brand-text"><span class="brand-daily">DAILY</span><span class="wm" style="font-size:16px;">INDUS<span>VALE</span></span></div>
-        <button class="pill" id="drawer-close" type="button">Close ✕</button>
+        <button class="pill" id="drawer-close" type="button">Close</button>
       </div>
       <div class="meta" id="d-meta"></div>
       <h2 id="d-title"></h2>
       <p id="d-body"></p>
-      <div class="drawer-actions">
-        <a class="ext" id="d-link" href="#" target="_blank" rel="noopener">Open Source →</a>
-        <a class="pill" id="d-wa" href="#" target="_blank" rel="noopener">Share WhatsApp</a>
-        <a class="pill" id="d-x" href="#" target="_blank" rel="noopener">Share X</a>
+      <div style="margin-top:8px;">
+        <button class="share-btn" id="drawer-share-btn" type="button" style="padding:10px 18px;font-size:13px;">Share</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="share-modal-bg" id="share-modal">
+    <div class="share-modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong>Share Story</strong>
+        <button class="pill" type="button" id="share-close">Close</button>
+      </div>
+      <div id="share-title" style="font-size:13px;color:var(--muted);"></div>
+      <div class="share-links">
+        <a id="sh-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="sh-x" href="#" target="_blank" rel="noopener">X / Twitter</a>
+        <a id="sh-li" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <button type="button" id="sh-copy">Copy Link</button>
       </div>
     </div>
   </div>
 
   <script>
     const STORIES = {stories_json};
+    const CITIES = {city_meta_js};
     const SIGNUP_ENDPOINT = {endpoint_js};
     let activeDesk = 'ALL';
-    let savedOnly = false;
-    const savedSet = new Set(JSON.parse(localStorage.getItem('indusvale_saved') || '[]'));
-
-    function refreshSavedUI() {{
-      document.getElementById('saved-count').textContent = savedSet.size;
-      document.querySelectorAll('[data-save]').forEach(btn => {{
-        const on = savedSet.has(Number(btn.dataset.save));
-        btn.textContent = on ? '★' : '☆';
-      }});
-    }}
+    let activeCity = 'ALL';
+    let currentDrawerIdx = 0;
 
     function applyFilters() {{
       const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const cityInfo = CITIES[activeCity] || CITIES['ALL'];
+      const cityKeywords = activeCity === 'ALL' ? [] : (cityInfo.keywords || []);
+      let visible = 0;
+
       document.querySelectorAll('article.story').forEach(card => {{
-        const idx = Number(card.dataset.idx);
+        const blob = card.dataset.search || '';
         const matchDesk = activeDesk === 'ALL' || card.dataset.desk === activeDesk;
-        const matchSearch = !q || (card.dataset.search || '').includes(q);
-        const matchSaved = !savedOnly || savedSet.has(idx);
-        card.classList.toggle('hidden', !(matchDesk && matchSearch && matchSaved));
+        const matchSearch = !q || blob.includes(q);
+        const matchCity = !cityKeywords.length || cityKeywords.some(k => blob.includes(k));
+        const show = matchDesk && matchSearch && matchCity;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
       }});
+
+      const bannerWrap = document.getElementById('city-banner-wrap');
+      if (activeCity === 'ALL') {{
+        bannerWrap.classList.add('hidden');
+      }} else {{
+        bannerWrap.classList.remove('hidden');
+        document.getElementById('city-banner-text').textContent =
+          `Showing ${{visible}} ${{visible === 1 ? 'story' : 'stories'}} related to ${{cityInfo.label}}`;
+      }}
+      document.getElementById('empty-state').classList.toggle('hidden', visible > 0);
+    }}
+
+    function resetAllFilters() {{
+      activeCity = 'ALL';
+      activeDesk = 'ALL';
+      document.getElementById('city-select').value = 'ALL';
+      document.getElementById('search-input').value = '';
+      document.getElementById('weather-readout').textContent = 'All Regions';
+      document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL'));
+      applyFilters();
     }}
 
     document.getElementById('lang-toggle').addEventListener('click', () => document.body.classList.toggle('urdu'));
     document.getElementById('search-input').addEventListener('input', applyFilters);
-    document.getElementById('saved-tab').addEventListener('click', (e) => {{
-      savedOnly = !savedOnly;
-      e.currentTarget.classList.toggle('primary', savedOnly);
-      applyFilters();
-    }});
+    document.getElementById('reset-city-btn').addEventListener('click', resetAllFilters);
+    document.getElementById('empty-reset').addEventListener('click', resetAllFilters);
 
     document.getElementById('desk-tabs').addEventListener('click', (e) => {{
       const btn = e.target.closest('.tab');
@@ -448,9 +585,12 @@ def main():
     }});
 
     const drawer = document.getElementById('drawer');
+    const shareModal = document.getElementById('share-modal');
+
     function openStory(idx) {{
       const s = STORIES[idx];
       if (!s) return;
+      currentDrawerIdx = idx;
       const ur = document.body.classList.contains('urdu');
       const title = ur ? s.title_ur : s.title_en;
       document.getElementById('d-meta').textContent = `${{s.desk}} · ${{s.region}} · ${{s.date}} · ${{s.source_name}}`;
@@ -458,45 +598,69 @@ def main():
       t.dir = b.dir = ur ? 'rtl' : 'ltr';
       t.textContent = title;
       b.textContent = s.body_en || (ur ? s.summary_ur : s.summary_en);
-      const src = s.source_url || window.location.href;
-      document.getElementById('d-link').href = src;
-      document.getElementById('d-wa').href = `https://wa.me/?text=${{encodeURIComponent(title + ' — ' + src)}}`;
-      document.getElementById('d-x').href = `https://twitter.com/intent/tweet?text=${{encodeURIComponent(title)}}&url=${{encodeURIComponent(src)}}`;
       drawer.classList.add('open');
     }}
 
-    document.addEventListener('click', (e) => {{
-      const saveBtn = e.target.closest('[data-save]');
-      if (saveBtn) {{
-        const id = Number(saveBtn.dataset.save);
-        savedSet.has(id) ? savedSet.delete(id) : savedSet.add(id);
-        localStorage.setItem('indusvale_saved', JSON.stringify([...savedSet]));
-        refreshSavedUI();
-        if (savedOnly) applyFilters();
-        return;
+    async function shareStory(idx) {{
+      const s = STORIES[idx];
+      if (!s) return;
+      const ur = document.body.classList.contains('urdu');
+      const title = ur ? s.title_ur : s.title_en;
+      const url = (s.source_url && s.source_url !== '#') ? s.source_url : window.location.href;
+      if (navigator.share) {{
+        try {{
+          await navigator.share({{ title: 'Daily INDUSVALE — ' + title, text: title, url }});
+          return;
+        }} catch (_) {{}}
       }}
+      document.getElementById('share-title').textContent = title;
+      document.getElementById('sh-wa').href = `https://wa.me/?text=${{encodeURIComponent(title + ' — ' + url)}}`;
+      document.getElementById('sh-x').href = `https://twitter.com/intent/tweet?text=${{encodeURIComponent(title)}}&url=${{encodeURIComponent(url)}}`;
+      document.getElementById('sh-li').href = `https://www.linkedin.com/sharing/share-offsite/?url=${{encodeURIComponent(url)}}`;
+      document.getElementById('sh-copy').onclick = () => {{
+        navigator.clipboard.writeText(url).then(() => {{
+          document.getElementById('sh-copy').textContent = 'Copied!';
+          setTimeout(() => document.getElementById('sh-copy').textContent = 'Copy Link', 1500);
+        }});
+      }};
+      shareModal.classList.add('open');
+    }}
+
+    document.addEventListener('click', (e) => {{
+      const shBtn = e.target.closest('[data-share]');
+      if (shBtn) {{ shareStory(Number(shBtn.dataset.share)); return; }}
       const trigger = e.target.closest('[data-open]');
       if (trigger) openStory(Number(trigger.dataset.open));
     }});
+    document.getElementById('drawer-share-btn').addEventListener('click', () => shareStory(currentDrawerIdx));
     document.getElementById('drawer-close').addEventListener('click', () => drawer.classList.remove('open'));
     drawer.addEventListener('click', (e) => {{ if (e.target === drawer) drawer.classList.remove('open'); }});
+    document.getElementById('share-close').addEventListener('click', () => shareModal.classList.remove('open'));
+    shareModal.addEventListener('click', (e) => {{ if (e.target === shareModal) shareModal.classList.remove('open'); }});
 
-    // City weather widget (Open-Meteo, persisted)
+    // City selector: updates weather AND filters stories related to that city
     const citySel = document.getElementById('city-select');
-    async function loadWeather() {{
-      const [lat, lon, name] = citySel.value.split(',');
+    async function loadWeather(cityKey) {{
+      const info = CITIES[cityKey];
+      if (!info || cityKey === 'ALL') {{
+        document.getElementById('weather-readout').textContent = 'All Regions';
+        return;
+      }}
       try {{
-        const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${{lat}}&longitude=${{lon}}&current=temperature_2m,wind_speed_10m`);
+        const r = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${{info.lat}}&longitude=${{info.lon}}&current=temperature_2m,wind_speed_10m`);
         const d = await r.json();
         const cur = d.current || {{}};
         document.getElementById('weather-readout').textContent =
-          `${{name}} ${{Math.round(cur.temperature_2m)}}°C · ${{Math.round(cur.wind_speed_10m)}} km/h`;
-      }} catch (_) {{ document.getElementById('weather-readout').textContent = `${{name}} N/A`; }}
+          `${{Math.round(cur.temperature_2m)}}°C · ${{Math.round(cur.wind_speed_10m)}} km/h`;
+      }} catch (_) {{
+        document.getElementById('weather-readout').textContent = 'Weather N/A';
+      }}
     }}
-    citySel.addEventListener('change', () => {{ localStorage.setItem('indusvale_city', citySel.value); loadWeather(); }});
-    const savedCity = localStorage.getItem('indusvale_city');
-    if (savedCity && [...citySel.options].some(o => o.value === savedCity)) citySel.value = savedCity;
-    loadWeather();
+    citySel.addEventListener('change', () => {{
+      activeCity = citySel.value;
+      loadWeather(activeCity);
+      applyFilters();
+    }});
 
     // Live FX refresh every 60s
     async function syncFX() {{
@@ -523,56 +687,47 @@ def main():
     syncFX();
     setInterval(syncFX, 60000);
 
-    // Central (Google Sheets Web App) + local signup storage
-    async function saveRecord(key, record, msgEl) {{
-      const list = JSON.parse(localStorage.getItem(key) || '[]');
-      list.push(record);
-      localStorage.setItem(key, JSON.stringify(list));
-
+    // Privacy-first signup: send directly to Google Sheet (no localStorage PII, no CSV export)
+    async function submitSignup(payload, msgEl, formEl, successText) {{
       if (!SIGNUP_ENDPOINT) {{
-        msgEl.textContent = 'Saved locally (add SIGNUP_ENDPOINT secret to sync to Google Sheets).';
+        msgEl.style.color = '#F59E0B';
+        msgEl.textContent = 'SIGNUP_ENDPOINT is not configured yet in GitHub Secrets.';
         return;
       }}
+      msgEl.style.color = '#93A0B2';
+      msgEl.textContent = 'Submitting...';
       try {{
         await fetch(SIGNUP_ENDPOINT, {{
           method: 'POST',
           mode: 'no-cors',
           headers: {{ 'Content-Type': 'text/plain' }},
-          body: JSON.stringify({{ type: key, ...record }})
+          body: JSON.stringify(payload)
         }});
-        msgEl.textContent = 'Submitted & synced centrally!';
+        msgEl.style.color = '#4ADE80';
+        msgEl.textContent = successText;
+        formEl.reset();
       }} catch (_) {{
-        msgEl.textContent = 'Saved locally; central sync will retry later.';
+        msgEl.style.color = '#F87171';
+        msgEl.textContent = 'Network issue—please try again in a moment.';
       }}
-    }}
-
-    function downloadCSV(key, filename) {{
-      const rows = JSON.parse(localStorage.getItem(key) || '[]');
-      if (!rows.length) return alert('No records saved in this browser yet.');
-      const cols = Object.keys(rows[0]);
-      const csv = [cols.join(','), ...rows.map(r => cols.map(c => `"${{String(r[c]||'').replace(/"/g,'""')}}"`).join(','))].join('\\n');
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(new Blob([csv], {{ type:'text/csv' }}));
-      a.download = filename;
-      a.click();
     }}
 
     document.getElementById('newsletter-form').addEventListener('submit', (e) => {{
       e.preventDefault();
-      saveRecord('daily_indusvale_newsletter', {{
+      submitSignup({{
+        type: 'daily_indusvale_newsletter',
         name: document.getElementById('nl-name').value.trim(),
         email: document.getElementById('nl-email').value.trim(),
         phone: document.getElementById('nl-phone').value.trim(),
         city: document.getElementById('nl-city').value,
         ts: new Date().toISOString()
-      }}, document.getElementById('nl-msg'));
-      e.target.reset();
+      }}, document.getElementById('nl-msg'), e.target, 'Subscribed. Welcome to Daily INDUSVALE.');
     }});
-    document.getElementById('export-nl').addEventListener('click', () => downloadCSV('daily_indusvale_newsletter', 'daily-indusvale-newsletter.csv'));
 
     document.getElementById('volunteer-form').addEventListener('submit', (e) => {{
       e.preventDefault();
-      saveRecord('daily_indusvale_volunteers', {{
+      submitSignup({{
+        type: 'daily_indusvale_volunteers',
         name: document.getElementById('vol-name').value.trim(),
         email: document.getElementById('vol-email').value.trim(),
         phone: document.getElementById('vol-phone').value.trim(),
@@ -580,17 +735,13 @@ def main():
         beat: document.getElementById('vol-beat').value,
         portfolio: document.getElementById('vol-portfolio').value.trim(),
         ts: new Date().toISOString()
-      }}, document.getElementById('vol-msg'));
-      e.target.reset();
+      }}, document.getElementById('vol-msg'), e.target, 'Application received. Our team will reach out shortly.');
     }});
-    document.getElementById('export-vol').addEventListener('click', () => downloadCSV('daily_indusvale_volunteers', 'daily-indusvale-volunteers.csv'));
-
-    refreshSavedUI();
   </script>
 </body>
 </html>"""
     (DIST_DIR / "index.html").write_text(page, encoding="utf-8")
-    print(f"Built Daily INDUSVALE dist/index.html with {len(stories)} stories.")
+    print(f"Built Daily INDUSVALE dist/index.html with {len(stories)} stories and {len(CITIES)-1} cities.")
 
 
 if __name__ == "__main__":
