@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25 16:27 PKT",
+  "generated_at": "2026-12-25 19:35 PKT",
   "counts": {
-    "news": 29,
-    "social": 5,
+    "news": 30,
+    "social": 0,
     "published": 16
   },
   "stories": [
@@ -26,6 +26,21 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-25",
+      "title_en": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
+      "title_ur": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
+      "summary_en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari.",
+      "summary_ur": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari.",
+      "body_en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-2",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-25",
       "title_en": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
       "title_ur": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
       "summary_en": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a.",
@@ -37,7 +52,22 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-2",
+      "id": "wire-2026-12-25-3",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-25",
+      "title_en": "Bangladesh ex-PM Hasina to return home via land border on Monday: party",
+      "title_ur": "Bangladesh ex-PM Hasina to return home via land border on Monday: party",
+      "summary_en": "Bangladesh’s former prime minister Sheikh Hasina, deposed in a 2024 uprising, will return from exile in India on Monday, her party said, urging supporters to assemble in huge numbers. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly.",
+      "summary_ur": "Bangladesh’s former prime minister Sheikh Hasina, deposed in a 2024 uprising, will return from exile in India on Monday, her party said, urging supporters to assemble in huge numbers. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly.",
+      "body_en": "Bangladesh’s former prime minister Sheikh Hasina, deposed in a 2024 uprising, will return from exile in India on Monday, her party said, urging supporters to assemble in huge numbers. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-4",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-25",
@@ -52,45 +82,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-3",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
-      "title_ur": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
-      "summary_en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari.",
-      "summary_ur": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari.",
-      "body_en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-4",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
-      "title_ur": "Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
-      "summary_en": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to.",
-      "summary_ur": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to.",
-      "body_en": "Punjab Chief Minister Maryam Nawaz on Friday announced that the provincial government would distribute Apple laptops among university students under its laptop scheme. CM Maryam made the announcement while addressing an event in at Punjab University in Lahore, held to. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-25-5",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "Shorter PSL season, family time lure Marsh away from IPL",
-      "title_ur": "Shorter PSL season, family time lure Marsh away from IPL",
-      "summary_en": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s shorter schedule was a key factor behind his decision to leave the Indian Premier League and ​sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million.",
-      "summary_ur": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s shorter schedule was a key factor behind his decision to leave the Indian Premier League and ​sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million.",
-      "body_en": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s shorter schedule was a key factor behind his decision to leave the Indian Premier League and ​sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47 ‌million. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "UAE markets subdued as US interest rate expectations weigh",
+      "title_ur": "UAE markets subdued as US interest rate expectations weigh",
+      "summary_en": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January. Traders are largely pricing in a quarter-point rate increase at the US Federal Reserve’s January meeting, CME’s FedWatch Tool.",
+      "summary_ur": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January. Traders are largely pricing in a quarter-point rate increase at the US Federal Reserve’s January meeting, CME’s FedWatch Tool.",
+      "body_en": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January. Traders are largely pricing in a quarter-point rate increase at the US Federal Reserve’s January meeting, CME’s FedWatch Tool. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -101,11 +101,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "PM Shehbaz arrives in Karachi, chairs special federal cabinet meeting at Mazar-e-Quaid",
-      "title_ur": "PM Shehbaz arrives in Karachi, chairs special federal cabinet meeting at Mazar-e-Quaid",
-      "summary_en": "Prime Minister Shehbaz Sharif arrived in Karachi on Friday on a day-long visit to mark the 150th birth anniversary of the founder of Pakistan, Quaid-e-Azam Muhammad Ali Jinnah. Upon his arrival at Faisal Air Base, the prime minister was received by Sindh Governor Nihal Hashmi.",
-      "summary_ur": "Prime Minister Shehbaz Sharif arrived in Karachi on Friday on a day-long visit to mark the 150th birth anniversary of the founder of Pakistan, Quaid-e-Azam Muhammad Ali Jinnah. Upon his arrival at Faisal Air Base, the prime minister was received by Sindh Governor Nihal Hashmi.",
-      "body_en": "Prime Minister Shehbaz Sharif arrived in Karachi on Friday on a day-long visit to mark the 150th birth anniversary of the founder of Pakistan, Quaid-e-Azam Muhammad Ali Jinnah. Upon his arrival at Faisal Air Base, the prime minister was received by Sindh Governor Nihal Hashmi. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
+      "title_ur": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
+      "summary_en": "NEW DELHI/DHAKA: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her party said on Friday. Bangladesh has demanded that India extradite Hasina “as a.",
+      "summary_ur": "NEW DELHI/DHAKA: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her party said on Friday. Bangladesh has demanded that India extradite Hasina “as a.",
+      "body_en": "NEW DELHI/DHAKA: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her party said on Friday. Bangladesh has demanded that India extradite Hasina “as a. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -116,11 +116,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
-      "title_ur": "NORAD tracks Santa's Christmas Eve sleigh ride for 71st year",
-      "summary_en": "DENVER: Santa Claus launched his reindeer-powered sleigh skyward on Thursday to deliver toys to children the world over, as North American air-defense radar tracked his progress in a Yuletide surveillance ​tradition dating back over seven decades. The Colorado-based North.",
-      "summary_ur": "DENVER: Santa Claus launched his reindeer-powered sleigh skyward on Thursday to deliver toys to children the world over, as North American air-defense radar tracked his progress in a Yuletide surveillance ​tradition dating back over seven decades. The Colorado-based North.",
-      "body_en": "DENVER: Santa Claus launched his reindeer-powered sleigh skyward on Thursday to deliver toys to children the world over, as North American air-defense radar tracked his progress in a Yuletide surveillance ​tradition dating back over seven decades. The Colorado-based North. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
+      "title_ur": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
+      "summary_en": "SANDRINGHAM: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day church service on Friday, without Queen Camilla, who is recovering from flu. Wearing a dark double-breasted.",
+      "summary_ur": "SANDRINGHAM: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day church service on Friday, without Queen Camilla, who is recovering from flu. Wearing a dark double-breasted.",
+      "body_en": "SANDRINGHAM: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day church service on Friday, without Queen Camilla, who is recovering from flu. Wearing a dark double-breasted. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -131,11 +131,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "China shares lab findings on MERS cases: WHO",
-      "title_ur": "China shares lab findings on MERS cases: WHO",
-      "summary_en": "GENEVA: China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Organization said Thursday. The cases – confirmed in Urumqi, the capital of China’s arid northwestern Xinjiang region – were the.",
-      "summary_ur": "GENEVA: China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Organization said Thursday. The cases – confirmed in Urumqi, the capital of China’s arid northwestern Xinjiang region – were the.",
-      "body_en": "GENEVA: China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Organization said Thursday. The cases – confirmed in Urumqi, the capital of China’s arid northwestern Xinjiang region – were the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "title_ur": "Russia and Ukraine swap accusations over Christmas ceasefire",
+      "summary_en": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce. Previous ceasefires have had mixed success, with each side accusing the other of violations, and.",
+      "summary_ur": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce. Previous ceasefires have had mixed success, with each side accusing the other of violations, and.",
+      "body_en": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce. Previous ceasefires have had mixed success, with each side accusing the other of violations, and. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -146,11 +146,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "Pope hopes 'peace of Christmas' will spread around the world",
-      "title_ur": "Pope hopes 'peace of Christmas' will spread around the world",
-      "summary_en": "VATICAN CITY: Pope Leo XIV prayed for the “peace of Christmas” to spread around the world on Thursday, while people in Bethlehem celebrated the festivity with hopes for a better future after years of war. Christmas has also brought a pause in fighting in Ukraine as Moscow and.",
-      "summary_ur": "VATICAN CITY: Pope Leo XIV prayed for the “peace of Christmas” to spread around the world on Thursday, while people in Bethlehem celebrated the festivity with hopes for a better future after years of war. Christmas has also brought a pause in fighting in Ukraine as Moscow and.",
-      "body_en": "VATICAN CITY: Pope Leo XIV prayed for the “peace of Christmas” to spread around the world on Thursday, while people in Bethlehem celebrated the festivity with hopes for a better future after years of war. Christmas has also brought a pause in fighting in Ukraine as Moscow and. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Finland says object it shot down was a Russian cruise missile",
+      "title_ur": "Finland says object it shot down was a Russian cruise missile",
+      "summary_en": "HELSINKI: An unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland’s President Alexander Stubb said on Friday. If confirmed, it would be the first downing of a Russian cruise missile.",
+      "summary_ur": "HELSINKI: An unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland’s President Alexander Stubb said on Friday. If confirmed, it would be the first downing of a Russian cruise missile.",
+      "body_en": "HELSINKI: An unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland’s President Alexander Stubb said on Friday. If confirmed, it would be the first downing of a Russian cruise missile. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -161,11 +161,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
-      "title_en": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive",
-      "title_ur": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive",
-      "summary_en": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive Arab News PK",
-      "summary_ur": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive Arab News PK",
-      "body_en": "At 147-year-old Lahore bakery, Muslim family keeps Victorian Christmas tradition alive Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar",
+      "title_ur": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar",
+      "summary_en": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar Arab News PK",
+      "summary_ur": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar Arab News PK",
+      "body_en": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -176,11 +176,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
-      "title_en": "Pakistan: Mastung residents stage protest over gas crisis, block Quetta-Karachi Highway",
-      "title_ur": "Pakistan: Mastung residents stage protest over gas crisis, block Quetta-Karachi Highway",
-      "summary_en": "Pakistan: Mastung residents stage protest over gas crisis, block Quetta-Karachi Highway ANI News",
-      "summary_ur": "Pakistan: Mastung residents stage protest over gas crisis, block Quetta-Karachi Highway ANI News",
-      "body_en": "Pakistan: Mastung residents stage protest over gas crisis, block Quetta-Karachi Highway ANI News Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit",
+      "title_ur": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit",
+      "summary_en": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit The Friday Times",
+      "summary_ur": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit The Friday Times",
+      "body_en": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit The Friday Times Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -191,11 +191,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
-      "title_en": "Businesses urged to enhance Pakistan-South Africa trade volume",
-      "title_ur": "Businesses urged to enhance Pakistan-South Africa trade volume",
-      "summary_en": "Businesses urged to enhance Pakistan-South Africa trade volume Business Recorder",
-      "summary_ur": "Businesses urged to enhance Pakistan-South Africa trade volume Business Recorder",
-      "body_en": "Businesses urged to enhance Pakistan-South Africa trade volume Business Recorder Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "In pictures: Churches across Pakistan mark Christmas with special services",
+      "title_ur": "In pictures: Churches across Pakistan mark Christmas with special services",
+      "summary_en": "In pictures: Churches across Pakistan mark Christmas with special services Dawn",
+      "summary_ur": "In pictures: Churches across Pakistan mark Christmas with special services Dawn",
+      "body_en": "In pictures: Churches across Pakistan mark Christmas with special services Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -206,11 +206,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
-      "title_en": "PM Shehbaz due in Karachi today to visit Mazar-i-Quaid",
-      "title_ur": "PM Shehbaz due in Karachi today to visit Mazar-i-Quaid",
-      "summary_en": "PM Shehbaz due in Karachi today to visit Mazar-i-Quaid Dawn",
-      "summary_ur": "PM Shehbaz due in Karachi today to visit Mazar-i-Quaid Dawn",
-      "body_en": "PM Shehbaz due in Karachi today to visit Mazar-i-Quaid Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision",
+      "title_ur": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision",
+      "summary_en": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune",
+      "summary_ur": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune",
+      "body_en": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -221,11 +221,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
-      "title_en": "Opinion: Central Asia Trade Routes Need Greater Diversity",
-      "title_ur": "Opinion: Central Asia Trade Routes Need Greater Diversity",
-      "summary_en": "Opinion: Central Asia Trade Routes Need Greater Diversity The Times Of Central Asia",
-      "summary_ur": "Opinion: Central Asia Trade Routes Need Greater Diversity The Times Of Central Asia",
-      "body_en": "Opinion: Central Asia Trade Routes Need Greater Diversity The Times Of Central Asia Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "In pictures: Christmas joy sweeps across Pakistan",
+      "title_ur": "In pictures: Christmas joy sweeps across Pakistan",
+      "summary_en": "In pictures: Christmas joy sweeps across Pakistan Geo News",
+      "summary_ur": "In pictures: Christmas joy sweeps across Pakistan Geo News",
+      "body_en": "In pictures: Christmas joy sweeps across Pakistan Geo News Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -236,11 +236,11 @@
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-25",
-      "title_en": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
-      "title_ur": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
-      "summary_en": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir The Indian Express",
-      "summary_ur": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir The Indian Express",
-      "body_en": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir The Indian Express Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official",
+      "title_ur": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official",
+      "summary_en": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official The Global Kashmir",
+      "summary_ur": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official The Global Kashmir",
+      "body_en": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official The Global Kashmir Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Kashmir",
       "tags": [
         "wire"
