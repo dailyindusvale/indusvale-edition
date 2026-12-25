@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25 19:35 PKT",
+  "generated_at": "2026-12-26 01:24 PKT",
   "counts": {
-    "news": 30,
-    "social": 0,
+    "news": 29,
+    "social": 5,
     "published": 16
   },
   "stories": [
     {
-      "id": "wire-2026-12-25-0",
+      "id": "wire-2026-12-26-0",
       "desk": "WIRE",
       "region": "Dawn",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "title_en": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
       "title_ur": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
       "summary_en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday paid tribute to the nation’s founder Quaid-i-Azam Muhammad Ali Jinnah as the country marked his 150th birth anniversary, reaffirming their pledge to demonstrate a practical commitment to his ideals. Jinnah.",
@@ -22,10 +22,10 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-1",
+      "id": "wire-2026-12-26-1",
       "desk": "WIRE",
       "region": "Dawn",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "title_en": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
       "title_ur": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
       "summary_en": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas. In a message posted on X, President Zardari.",
@@ -37,55 +37,100 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-2",
+      "id": "wire-2026-12-26-2",
       "desk": "WIRE",
       "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
-      "title_ur": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
-      "summary_en": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a.",
-      "summary_ur": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a.",
-      "body_en": "KHYBER: Police said on Friday that 12 suspects had been arrested and a case had been registered with the Counter-Terrorism Department (CTD) in connection with the suicide attack in Khyber district’s Bara tehsil a day earlier. Over 20 people were killed and 30 injured in a. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "date": "2026-12-26",
+      "title_en": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
+      "title_ur": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
+      "summary_en": "ISLAMABAD: The federal government has withdrawn the permission granted to Al Jazeera , a Qatari media network, to operate in the country for failing to meet regulatory requirements, it emerged on Friday. “This office is bound to intimate that the permission granted to M/s Al.",
+      "summary_ur": "ISLAMABAD: The federal government has withdrawn the permission granted to Al Jazeera , a Qatari media network, to operate in the country for failing to meet regulatory requirements, it emerged on Friday. “This office is bound to intimate that the permission granted to M/s Al.",
+      "body_en": "ISLAMABAD: The federal government has withdrawn the permission granted to Al Jazeera , a Qatari media network, to operate in the country for failing to meet regulatory requirements, it emerged on Friday. “This office is bound to intimate that the permission granted to M/s Al. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
       ]
     },
     {
-      "id": "wire-2026-12-25-3",
+      "id": "wire-2026-12-26-3",
       "desk": "WIRE",
       "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "Bangladesh ex-PM Hasina to return home via land border on Monday: party",
-      "title_ur": "Bangladesh ex-PM Hasina to return home via land border on Monday: party",
-      "summary_en": "Bangladesh’s former prime minister Sheikh Hasina, deposed in a 2024 uprising, will return from exile in India on Monday, her party said, urging supporters to assemble in huge numbers. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly.",
-      "summary_ur": "Bangladesh’s former prime minister Sheikh Hasina, deposed in a 2024 uprising, will return from exile in India on Monday, her party said, urging supporters to assemble in huge numbers. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly.",
-      "body_en": "Bangladesh’s former prime minister Sheikh Hasina, deposed in a 2024 uprising, will return from exile in India on Monday, her party said, urging supporters to assemble in huge numbers. Hasina, 79, was sentenced to death in absentia for crimes against humanity over a deadly. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "date": "2026-12-26",
+      "title_en": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
+      "title_ur": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
+      "summary_en": "ISLAMABAD: A village claimed by both Islamabad and Rawalpindi has now been assigned to the latter for local government elections, with the Election Commission of Pakistan (ECP) directing Islamabad to correct its maps and census data. In an order available on its website, the ECP.",
+      "summary_ur": "ISLAMABAD: A village claimed by both Islamabad and Rawalpindi has now been assigned to the latter for local government elections, with the Election Commission of Pakistan (ECP) directing Islamabad to correct its maps and census data. In an order available on its website, the ECP.",
+      "body_en": "ISLAMABAD: A village claimed by both Islamabad and Rawalpindi has now been assigned to the latter for local government elections, with the Election Commission of Pakistan (ECP) directing Islamabad to correct its maps and census data. In an order available on its website, the ECP. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
       ]
     },
     {
-      "id": "wire-2026-12-25-4",
+      "id": "wire-2026-12-26-4",
       "desk": "WIRE",
       "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL",
-      "title_ur": "Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL",
-      "summary_en": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47.",
-      "summary_ur": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47.",
-      "body_en": "Australia Twenty20 captain Mitchell Marsh said the Pakistan Super League’s (PSL) shorter schedule was a key factor behind his decision to leave the Indian Premier League (IPL) and ​ sign a lucrative three-year contract with Hyderabad Kingsmen. Marsh has signed a deal worth $8.47. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "date": "2026-12-26",
+      "title_en": "138 officials served notices over social media activity",
+      "title_ur": "138 officials served notices over social media activity",
+      "summary_en": "ISLAMABAD: The government on Friday put 138 officers on notice over their use of social media, directing them to delete posts that violated the rules and shut down non-compliant accounts or face misconduct proceedings. According to notices issued by the Establishment Division.",
+      "summary_ur": "ISLAMABAD: The government on Friday put 138 officers on notice over their use of social media, directing them to delete posts that violated the rules and shut down non-compliant accounts or face misconduct proceedings. According to notices issued by the Establishment Division.",
+      "body_en": "ISLAMABAD: The government on Friday put 138 officers on notice over their use of social media, directing them to delete posts that violated the rules and shut down non-compliant accounts or face misconduct proceedings. According to notices issued by the Establishment Division. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
       ]
     },
     {
-      "id": "wire-2026-12-25-5",
+      "id": "wire-2026-12-26-5",
       "desk": "MARKETS",
       "region": "Business Recorder",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "title_en": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+      "title_ur": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+      "summary_en": "Hackers stole payment transaction data, including card details, from Italian payments group Nexi in an incident it detected on December 10, according to a company blog post. “Our investigations enabled us to contain the incident and establish, with a high degree of certainty.",
+      "summary_ur": "Hackers stole payment transaction data, including card details, from Italian payments group Nexi in an incident it detected on December 10, according to a company blog post. “Our investigations enabled us to contain the incident and establish, with a high degree of certainty.",
+      "body_en": "Hackers stole payment transaction data, including card details, from Italian payments group Nexi in an incident it detected on December 10, according to a company blog post. “Our investigations enabled us to contain the incident and establish, with a high degree of certainty. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-6",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-26",
+      "title_en": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+      "title_ur": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+      "summary_en": "At least five workers were killed and several others were feared to be trapped after an explosion at an illegal coal mine in India’s northeastern state of Meghalaya, local media reported on Friday, citing police and district officials. The explosion occurred on Thursday near.",
+      "summary_ur": "At least five workers were killed and several others were feared to be trapped after an explosion at an illegal coal mine in India’s northeastern state of Meghalaya, local media reported on Friday, citing police and district officials. The explosion occurred on Thursday near.",
+      "body_en": "At least five workers were killed and several others were feared to be trapped after an explosion at an illegal coal mine in India’s northeastern state of Meghalaya, local media reported on Friday, citing police and district officials. The explosion occurred on Thursday near. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-7",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-26",
+      "title_en": "PM Shehbaz reaffirms commitment to equal rights, interfaith harmony",
+      "title_ur": "PM Shehbaz reaffirms commitment to equal rights, interfaith harmony",
+      "summary_en": "Prime Minister Shehbaz Sharif on Friday reaffirmed the government’s commitment to protecting the rights, dignity and security of all citizens, irrespective of their religion, faith or sect, while emphasising the need for dialogue and cooperation to promote global peace.",
+      "summary_ur": "Prime Minister Shehbaz Sharif on Friday reaffirmed the government’s commitment to protecting the rights, dignity and security of all citizens, irrespective of their religion, faith or sect, while emphasising the need for dialogue and cooperation to promote global peace.",
+      "body_en": "Prime Minister Shehbaz Sharif on Friday reaffirmed the government’s commitment to protecting the rights, dignity and security of all citizens, irrespective of their religion, faith or sect, while emphasising the need for dialogue and cooperation to promote global peace. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-8",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
+      "date": "2026-12-26",
       "title_en": "UAE markets subdued as US interest rate expectations weigh",
       "title_ur": "UAE markets subdued as US interest rate expectations weigh",
       "summary_en": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January. Traders are largely pricing in a quarter-point rate increase at the US Federal Reserve’s January meeting, CME’s FedWatch Tool.",
@@ -97,10 +142,10 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-6",
+      "id": "wire-2026-12-26-9",
       "desk": "MARKETS",
       "region": "Business Recorder",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "title_en": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
       "title_ur": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
       "summary_en": "NEW DELHI/DHAKA: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on December 28 through a land port on the India-Bangladesh border after more than two years in exile, her party said on Friday. Bangladesh has demanded that India extradite Hasina “as a.",
@@ -112,70 +157,55 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-7",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-25",
-      "title_en": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
-      "title_ur": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
-      "summary_en": "SANDRINGHAM: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day church service on Friday, without Queen Camilla, who is recovering from flu. Wearing a dark double-breasted.",
-      "summary_ur": "SANDRINGHAM: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day church service on Friday, without Queen Camilla, who is recovering from flu. Wearing a dark double-breasted.",
-      "body_en": "SANDRINGHAM: Britain’s King Charles led his son Prince William, daughter-in-law Princess Kate and their three children to the royal family’s traditional Christmas Day church service on Friday, without Queen Camilla, who is recovering from flu. Wearing a dark double-breasted. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-8",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-25",
-      "title_en": "Russia and Ukraine swap accusations over Christmas ceasefire",
-      "title_ur": "Russia and Ukraine swap accusations over Christmas ceasefire",
-      "summary_en": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce. Previous ceasefires have had mixed success, with each side accusing the other of violations, and.",
-      "summary_ur": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce. Previous ceasefires have had mixed success, with each side accusing the other of violations, and.",
-      "body_en": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce. Previous ceasefires have had mixed success, with each side accusing the other of violations, and. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-9",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-25",
-      "title_en": "Finland says object it shot down was a Russian cruise missile",
-      "title_ur": "Finland says object it shot down was a Russian cruise missile",
-      "summary_en": "HELSINKI: An unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland’s President Alexander Stubb said on Friday. If confirmed, it would be the first downing of a Russian cruise missile.",
-      "summary_ur": "HELSINKI: An unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland’s President Alexander Stubb said on Friday. If confirmed, it would be the first downing of a Russian cruise missile.",
-      "body_en": "HELSINKI: An unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland’s President Alexander Stubb said on Friday. If confirmed, it would be the first downing of a Russian cruise missile. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-10",
+      "id": "wire-2026-12-26-10",
       "desk": "WIRE",
       "region": "Pakistan",
-      "date": "2026-12-25",
-      "title_en": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar",
-      "title_ur": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar",
-      "summary_en": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar Arab News PK",
-      "summary_ur": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar Arab News PK",
-      "body_en": "Pashto Christmas carols spread message of ‘peace, harmony’ among Pakistanis in Peshawar Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "date": "2026-12-26",
+      "title_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "title_ur": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "summary_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera",
+      "summary_ur": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera",
+      "body_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
       ]
     },
     {
-      "id": "wire-2026-12-25-11",
+      "id": "wire-2026-12-26-11",
       "desk": "WIRE",
       "region": "Pakistan",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "title_en": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move - Anadolu Ajansı",
+      "title_ur": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move - Anadolu Ajansı",
+      "summary_en": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move Anadolu Ajansı",
+      "summary_ur": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move Anadolu Ajansı",
+      "body_en": "Pakistan shuts Al Jazeera’s Islamabad bureau, network condemns move Anadolu Ajansı Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-12",
+      "desk": "WIRE",
+      "region": "Pakistan",
+      "date": "2026-12-26",
+      "title_en": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
+      "title_ur": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
+      "summary_en": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network",
+      "summary_ur": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network",
+      "body_en": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-13",
+      "desk": "WIRE",
+      "region": "Pakistan",
+      "date": "2026-12-26",
       "title_en": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit",
       "title_ur": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit",
       "summary_en": "Pakistan’s Economy Of Connections: When Patronage Replaces Merit The Friday Times",
@@ -187,60 +217,30 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-12",
+      "id": "wire-2026-12-26-14",
       "desk": "WIRE",
       "region": "Pakistan",
-      "date": "2026-12-25",
-      "title_en": "In pictures: Churches across Pakistan mark Christmas with special services",
-      "title_ur": "In pictures: Churches across Pakistan mark Christmas with special services",
-      "summary_en": "In pictures: Churches across Pakistan mark Christmas with special services Dawn",
-      "summary_ur": "In pictures: Churches across Pakistan mark Christmas with special services Dawn",
-      "body_en": "In pictures: Churches across Pakistan mark Christmas with special services Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "date": "2026-12-26",
+      "title_en": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row",
+      "title_ur": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row",
+      "summary_en": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row ClashReport",
+      "summary_ur": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row ClashReport",
+      "body_en": "Pakistan Closes Al Jazeera Islamabad Office After Reko Diq Row ClashReport Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
       ]
     },
     {
-      "id": "wire-2026-12-25-13",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-25",
-      "title_en": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision",
-      "title_ur": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision",
-      "summary_en": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune",
-      "summary_ur": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune",
-      "body_en": "PM Shehbaz admits country lost precious years to political disputes, drifted from Jinnah's vision The Express Tribune Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-14",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-25",
-      "title_en": "In pictures: Christmas joy sweeps across Pakistan",
-      "title_ur": "In pictures: Christmas joy sweeps across Pakistan",
-      "summary_en": "In pictures: Christmas joy sweeps across Pakistan Geo News",
-      "summary_ur": "In pictures: Christmas joy sweeps across Pakistan Geo News",
-      "body_en": "In pictures: Christmas joy sweeps across Pakistan Geo News Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-15",
+      "id": "wire-2026-12-26-15",
       "desk": "WIRE",
       "region": "Kashmir",
-      "date": "2026-12-25",
-      "title_en": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official",
-      "title_ur": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official",
-      "summary_en": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official The Global Kashmir",
-      "summary_ur": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official The Global Kashmir",
-      "body_en": "Flight Operations At Srinagar Airport Likely To Remain Affected On Saturday: Official The Global Kashmir Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "date": "2026-12-26",
+      "title_en": "Paras Health Srinagar Hosts Mega Blood Donation Camp",
+      "title_ur": "Paras Health Srinagar Hosts Mega Blood Donation Camp",
+      "summary_en": "Paras Health Srinagar Hosts Mega Blood Donation Camp The Global Kashmir",
+      "summary_ur": "Paras Health Srinagar Hosts Mega Blood Donation Camp The Global Kashmir",
+      "body_en": "Paras Health Srinagar Hosts Mega Blood Donation Camp The Global Kashmir Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Kashmir",
       "tags": [
         "wire"
