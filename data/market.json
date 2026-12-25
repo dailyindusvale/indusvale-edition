@@ -1,9 +1,9 @@
 {
-  "usd_pkr": 276.59,
-  "gbp_pkr": 352.73,
-  "aed_pkr": 75.31,
-  "sar_pkr": 73.76,
-  "inr_pkr": 2.98,
+  "usd_pkr": 276.54,
+  "gbp_pkr": 353.48,
+  "aed_pkr": 75.3,
+  "sar_pkr": 73.74,
+  "inr_pkr": 2.97,
   "gold_pkr_tola": 382736,
   "wti_usd": 70.4,
   "brent_usd": 73.85,
@@ -21,7 +21,7 @@
     "kse100": 167471.18,
     "petrol_pkr": 303.0
   },
-  "updated_at": "2026-12-25 04:26 PKT",
+  "updated_at": "2026-12-25 07:37 PKT",
   "notes": {
     "fx_source": "open.er-api.com (60s browser sync + 3h snapshot)",
     "commodities_mode": "snapshot + optional COMMODITIES_JSON_URL override"

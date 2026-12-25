@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 04:26 PKT",
+  "generated_at": "2026-12-25 07:37 PKT",
   "counts": {
     "news": 28,
     "social": 5,
@@ -8,6 +8,21 @@
   "stories": [
     {
       "id": "wire-2026-12-25-0",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-25",
+      "title_en": "Shield investors from red tape, PM orders",
+      "title_ur": "Shield investors from red tape, PM orders",
+      "summary_en": "ISLAMABAD: Prime Minister Shehbaz Sharif on Thursday directed authorities to ease conditions for local and foreign investors and shield them from unnecessary regulations and bureaucratic hurdles. The premier was presiding over a meeting to review the implementation of regulatory.",
+      "summary_ur": "ISLAMABAD: Prime Minister Shehbaz Sharif on Thursday directed authorities to ease conditions for local and foreign investors and shield them from unnecessary regulations and bureaucratic hurdles. The premier was presiding over a meeting to review the implementation of regulatory.",
+      "body_en": "ISLAMABAD: Prime Minister Shehbaz Sharif on Thursday directed authorities to ease conditions for local and foreign investors and shield them from unnecessary regulations and bureaucratic hurdles. The premier was presiding over a meeting to review the implementation of regulatory. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-1",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-25",
@@ -22,7 +37,37 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-1",
+      "id": "wire-2026-12-25-2",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-25",
+      "title_en": "Supreme Court censures Sindh High Court over recall of consent order",
+      "title_ur": "Supreme Court censures Sindh High Court over recall of consent order",
+      "summary_en": "ISLAMABAD: The Supreme Court on Thursday censured the Sindh High Court (SHC) for recalling a consent order in the killing of blasphemy suspect Dr Shahnawaz Kunbhar in an alleged fake encounter, observing that a court could not revoke such an order merely because a party.",
+      "summary_ur": "ISLAMABAD: The Supreme Court on Thursday censured the Sindh High Court (SHC) for recalling a consent order in the killing of blasphemy suspect Dr Shahnawaz Kunbhar in an alleged fake encounter, observing that a court could not revoke such an order merely because a party.",
+      "body_en": "ISLAMABAD: The Supreme Court on Thursday censured the Sindh High Court (SHC) for recalling a consent order in the killing of blasphemy suspect Dr Shahnawaz Kunbhar in an alleged fake encounter, observing that a court could not revoke such an order merely because a party. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-3",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-25",
+      "title_en": "Gilgit-Baltistan govt launches health insurance programme for civil servants",
+      "title_ur": "Gilgit-Baltistan govt launches health insurance programme for civil servants",
+      "summary_en": "ISLAMABAD: The Gilgit-Baltistan (GB) government has launched the Civil Servants Health Insur­ance Programme extending cashless medical coverage to 100pc of its serving civil servants, making it the first region in Pakistan to achieve full coverage for government employees.",
+      "summary_ur": "ISLAMABAD: The Gilgit-Baltistan (GB) government has launched the Civil Servants Health Insur­ance Programme extending cashless medical coverage to 100pc of its serving civil servants, making it the first region in Pakistan to achieve full coverage for government employees.",
+      "body_en": "ISLAMABAD: The Gilgit-Baltistan (GB) government has launched the Civil Servants Health Insur­ance Programme extending cashless medical coverage to 100pc of its serving civil servants, making it the first region in Pakistan to achieve full coverage for government employees. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-4",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-25",
@@ -37,60 +82,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-2",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary",
-      "title_ur": "‘Quaid’s Pakistan is shining’: PM Shehbaz pays tribute to country’s founder ahead of his 150th birth anniversary",
-      "summary_en": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim.",
-      "summary_ur": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim.",
-      "body_en": "Prime Minister Shehbaz Sharif on Wednesday said that the “Quaid’s Pakistan is shining”, thanks to the country’s accomplishments in various fields such as diplomacy, technology and governance. The premier, Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-3",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-      "title_ur": "PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal",
-      "summary_en": "PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be.",
-      "summary_ur": "PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be.",
-      "body_en": "PPP Chairperson Bilawal Bhutto-Zardari said on Thursday that his party had “no issue” with the devolution of powers and it would extend its “full cooperation” to the government’s efforts to build a consensus in this connection. “The prime minister’s effort is that a consensus be. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-4",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-25",
-      "title_en": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-      "title_ur": "Bangladesh signs fighter jet deal with China to acquire J-10CEs",
-      "summary_en": "Bangladesh on Thursday signed an agreement with China to acquire advanced J-10CE multirole fighter jets, marking one of the country’s most significant military procurements in decades. The government-to-government agreement was signed in Dhaka and the military did not disclose.",
-      "summary_ur": "Bangladesh on Thursday signed an agreement with China to acquire advanced J-10CE multirole fighter jets, marking one of the country’s most significant military procurements in decades. The government-to-government agreement was signed in Dhaka and the military did not disclose.",
-      "body_en": "Bangladesh on Thursday signed an agreement with China to acquire advanced J-10CE multirole fighter jets, marking one of the country’s most significant military procurements in decades. The government-to-government agreement was signed in Dhaka and the military did not disclose. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-25-5",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "Bangladesh orders 20 Chinese J-10CE fighter jets",
-      "title_ur": "Bangladesh orders 20 Chinese J-10CE fighter jets",
-      "summary_en": "DHAKA: Bangladesh has signed a deal to buy 20 Chinese fighter jets, the South Asian nation’s military said Thursday, in the latest sign of deepening defence ties between Dhaka and Beijing. The agreement to purchase J-10CE multirole combat aircraft comes as China expands its.",
-      "summary_ur": "DHAKA: Bangladesh has signed a deal to buy 20 Chinese fighter jets, the South Asian nation’s military said Thursday, in the latest sign of deepening defence ties between Dhaka and Beijing. The agreement to purchase J-10CE multirole combat aircraft comes as China expands its.",
-      "body_en": "DHAKA: Bangladesh has signed a deal to buy 20 Chinese fighter jets, the South Asian nation’s military said Thursday, in the latest sign of deepening defence ties between Dhaka and Beijing. The agreement to purchase J-10CE multirole combat aircraft comes as China expands its. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "CM slams blast in Bara",
+      "title_ur": "CM slams blast in Bara",
+      "summary_en": "LAHORE: Punjab Chief Minister Maryam Nawaz Sharif has strongly condemned the blast during funeral prayers in Bara, Khyber district, and expressed deep sorrow over the loss of precious human lives. The chief minister extended her heartfelt sympathies and condolences to the.",
+      "summary_ur": "LAHORE: Punjab Chief Minister Maryam Nawaz Sharif has strongly condemned the blast during funeral prayers in Bara, Khyber district, and expressed deep sorrow over the loss of precious human lives. The chief minister extended her heartfelt sympathies and condolences to the.",
+      "body_en": "LAHORE: Punjab Chief Minister Maryam Nawaz Sharif has strongly condemned the blast during funeral prayers in Bara, Khyber district, and expressed deep sorrow over the loss of precious human lives. The chief minister extended her heartfelt sympathies and condolences to the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -101,11 +101,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "Standard Chartered, Haier Pakistan enter $150mn strategic financial arrangement",
-      "title_ur": "Standard Chartered, Haier Pakistan enter $150mn strategic financial arrangement",
-      "summary_en": "Standard Chartered Bank (Pakistan) Limited has entered into a $150 million strategic financial arrangement with Haier Pakistan to support the company’s inventory procurement, distribution, and supply-chain requirements, strengthening their partnership and facilitating Haier’s.",
-      "summary_ur": "Standard Chartered Bank (Pakistan) Limited has entered into a $150 million strategic financial arrangement with Haier Pakistan to support the company’s inventory procurement, distribution, and supply-chain requirements, strengthening their partnership and facilitating Haier’s.",
-      "body_en": "Standard Chartered Bank (Pakistan) Limited has entered into a $150 million strategic financial arrangement with Haier Pakistan to support the company’s inventory procurement, distribution, and supply-chain requirements, strengthening their partnership and facilitating Haier’s. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Raza Dar gets bail in foreign women case",
+      "title_ur": "Raza Dar gets bail in foreign women case",
+      "summary_en": "LAHORE: A sessions’ court granted bail to an accused Raza Dar in a case of alleged rape and abduction of two foreign women. According to the police report, the allegation of rape against Dar had not been proved. The case against the accused was registered at the Defence C police.",
+      "summary_ur": "LAHORE: A sessions’ court granted bail to an accused Raza Dar in a case of alleged rape and abduction of two foreign women. According to the police report, the allegation of rape against Dar had not been proved. The case against the accused was registered at the Defence C police.",
+      "body_en": "LAHORE: A sessions’ court granted bail to an accused Raza Dar in a case of alleged rape and abduction of two foreign women. According to the police report, the allegation of rape against Dar had not been proved. The case against the accused was registered at the Defence C police. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -116,11 +116,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "SBP-held foreign exchange reserves jump $703mn to $22.55bn",
-      "title_ur": "SBP-held foreign exchange reserves jump $703mn to $22.55bn",
-      "summary_en": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.63 billion as of December 18, 2026.",
-      "summary_ur": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.63 billion as of December 18, 2026.",
-      "body_en": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.63 billion as of December 18, 2026. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "PITB celebrates Christmas with Christian employees",
+      "title_ur": "PITB celebrates Christmas with Christian employees",
+      "summary_en": "LAHORE: The Punjab Information Technology Board (PITB) organised a Christmas cake-cutting ceremony at Arfa Software Technology Park (ASTP) to celebrate the festive occasion with its Christian employees and promote interfaith harmony and inclusivity within the organisation.",
+      "summary_ur": "LAHORE: The Punjab Information Technology Board (PITB) organised a Christmas cake-cutting ceremony at Arfa Software Technology Park (ASTP) to celebrate the festive occasion with its Christian employees and promote interfaith harmony and inclusivity within the organisation.",
+      "body_en": "LAHORE: The Punjab Information Technology Board (PITB) organised a Christmas cake-cutting ceremony at Arfa Software Technology Park (ASTP) to celebrate the festive occasion with its Christian employees and promote interfaith harmony and inclusivity within the organisation. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -131,11 +131,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "PM Shehbaz Sharif and Field Marshal Asim Munir: a shared resolve for a stronger Pakistan",
-      "title_ur": "PM Shehbaz Sharif and Field Marshal Asim Munir: a shared resolve for a stronger Pakistan",
-      "summary_en": "Pakistan has established itself as a country with considerable military strength and a formidable defence capability on the global stage. At the same time, the country is steadily moving towards greater economic stability. The performance of Pakistan’s Armed Forces during.",
-      "summary_ur": "Pakistan has established itself as a country with considerable military strength and a formidable defence capability on the global stage. At the same time, the country is steadily moving towards greater economic stability. The performance of Pakistan’s Armed Forces during.",
-      "body_en": "Pakistan has established itself as a country with considerable military strength and a formidable defence capability on the global stage. At the same time, the country is steadily moving towards greater economic stability. The performance of Pakistan’s Armed Forces during. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "IHC bars hospitals from recycling medical waste",
+      "title_ur": "IHC bars hospitals from recycling medical waste",
+      "summary_en": "ISLAMABAD: The Islamabad High Court (IHC) on Thursday barred hospitals from recycling medical waste or outsourcing its disposal through non-compliant arrangements, amid allegations that infectious waste generated by a major public hospital was illegally sold and transported.",
+      "summary_ur": "ISLAMABAD: The Islamabad High Court (IHC) on Thursday barred hospitals from recycling medical waste or outsourcing its disposal through non-compliant arrangements, amid allegations that infectious waste generated by a major public hospital was illegally sold and transported.",
+      "body_en": "ISLAMABAD: The Islamabad High Court (IHC) on Thursday barred hospitals from recycling medical waste or outsourcing its disposal through non-compliant arrangements, amid allegations that infectious waste generated by a major public hospital was illegally sold and transported. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -146,11 +146,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-25",
-      "title_en": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
-      "title_ur": "Govt increases petrol price by Rs2 per litre, keeps diesel rate unchanged",
-      "summary_en": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday.",
-      "summary_ur": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday.",
-      "body_en": "Pakistan government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre, effective from Friday, December 25, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Growing dog bite cases reviewed at New DC Complex Hyderabad",
+      "title_ur": "Growing dog bite cases reviewed at New DC Complex Hyderabad",
+      "summary_en": "HYDERABAD: A high-level meeting to review and address the growing issue of dog bite cases in District Hyderabad was held at the New DC Complex Hyderabad, chaired by Deputy Commissioner Hyderabad, Zain-ul-Abideen Memon, and co-chaired by District Health Officer Hyderabad, Dr. Pir.",
+      "summary_ur": "HYDERABAD: A high-level meeting to review and address the growing issue of dog bite cases in District Hyderabad was held at the New DC Complex Hyderabad, chaired by Deputy Commissioner Hyderabad, Zain-ul-Abideen Memon, and co-chaired by District Health Officer Hyderabad, Dr. Pir.",
+      "body_en": "HYDERABAD: A high-level meeting to review and address the growing issue of dog bite cases in District Hyderabad was held at the New DC Complex Hyderabad, chaired by Deputy Commissioner Hyderabad, Zain-ul-Abideen Memon, and co-chaired by District Health Officer Hyderabad, Dr. Pir. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -158,6 +158,36 @@
     },
     {
       "id": "wire-2026-12-25-10",
+      "desk": "WIRE",
+      "region": "Pakistan",
+      "date": "2026-12-25",
+      "title_en": "Businesses urged to enhance Pakistan-South Africa trade volume",
+      "title_ur": "Businesses urged to enhance Pakistan-South Africa trade volume",
+      "summary_en": "Businesses urged to enhance Pakistan-South Africa trade volume Business Recorder",
+      "summary_ur": "Businesses urged to enhance Pakistan-South Africa trade volume Business Recorder",
+      "body_en": "Businesses urged to enhance Pakistan-South Africa trade volume Business Recorder Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-11",
+      "desk": "WIRE",
+      "region": "Pakistan",
+      "date": "2026-12-25",
+      "title_en": "Pakistan fines US, British dual nationals over social media posts",
+      "title_ur": "Pakistan fines US, British dual nationals over social media posts",
+      "summary_en": "Pakistan fines US, British dual nationals over social media posts Arab News PK",
+      "summary_ur": "Pakistan fines US, British dual nationals over social media posts Arab News PK",
+      "body_en": "Pakistan fines US, British dual nationals over social media posts Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-25-12",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
@@ -172,22 +202,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-11",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-25",
-      "title_en": "Over 100-foot tree brings festive cheer to Pakistan’s capital on Christmas Eve",
-      "title_ur": "Over 100-foot tree brings festive cheer to Pakistan’s capital on Christmas Eve",
-      "summary_en": "Over 100-foot tree brings festive cheer to Pakistan’s capital on Christmas Eve Arab News PK",
-      "summary_ur": "Over 100-foot tree brings festive cheer to Pakistan’s capital on Christmas Eve Arab News PK",
-      "body_en": "Over 100-foot tree brings festive cheer to Pakistan’s capital on Christmas Eve Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-25-12",
+      "id": "wire-2026-12-25-13",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
@@ -202,7 +217,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-13",
+      "id": "wire-2026-12-25-14",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-25",
@@ -217,30 +232,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-25-14",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-25",
-      "title_en": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan",
-      "title_ur": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan",
-      "summary_en": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan The Express Tribune",
-      "summary_ur": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan The Express Tribune",
-      "body_en": "Pakistan slams India's 'unwarranted' remarks on strikes against terrorist infrastructure in Afghanistan The Express Tribune Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-25-15",
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-25",
-      "title_en": "Srinagar Prepares Five-Year Development Roadmap for 2027–32",
-      "title_ur": "Srinagar Prepares Five-Year Development Roadmap for 2027–32",
-      "summary_en": "Srinagar Prepares Five-Year Development Roadmap for 2027–32 Only Kashmir",
-      "summary_ur": "Srinagar Prepares Five-Year Development Roadmap for 2027–32 Only Kashmir",
-      "body_en": "Srinagar Prepares Five-Year Development Roadmap for 2027–32 Only Kashmir Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Snowfall prompts SNOWTAM at Srinagar Airport; Mumbai-Srinagar flight diverted",
+      "title_ur": "Snowfall prompts SNOWTAM at Srinagar Airport; Mumbai-Srinagar flight diverted",
+      "summary_en": "Snowfall prompts SNOWTAM at Srinagar Airport; Mumbai-Srinagar flight diverted Kashmir Independent Media Service",
+      "summary_ur": "Snowfall prompts SNOWTAM at Srinagar Airport; Mumbai-Srinagar flight diverted Kashmir Independent Media Service",
+      "body_en": "Snowfall prompts SNOWTAM at Srinagar Airport; Mumbai-Srinagar flight diverted Kashmir Independent Media Service Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Kashmir",
       "tags": [
         "wire"
