@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 19:19 PKT",
+  "generated_at": "2026-12-26 22:18 PKT",
   "counts": {
     "news": 28,
     "social": 5,
@@ -8,6 +8,21 @@
   "stories": [
     {
       "id": "wire-2026-12-26-0",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-26",
+      "title_en": "Costly electricity, flour reverse weekly inflation's declining trend",
+      "title_ur": "Costly electricity, flour reverse weekly inflation's declining trend",
+      "summary_en": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI.",
+      "summary_ur": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI.",
+      "body_en": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-1",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-26",
@@ -22,7 +37,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-1",
+      "id": "wire-2026-12-26-2",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-26",
@@ -37,30 +52,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-2",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-26",
-      "title_en": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-      "title_ur": "Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-      "summary_en": "ISLAMABAD: The largest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot.",
-      "summary_ur": "ISLAMABAD: The largest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot.",
-      "body_en": "ISLAMABAD: The largest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-26-3",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-26",
-      "title_en": "Thousands protest in Bangladesh as ousted ex-PM Hasina plans return from exile",
-      "title_ur": "Thousands protest in Bangladesh as ousted ex-PM Hasina plans return from exile",
-      "summary_en": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death sentence for crimes against humanity.",
-      "summary_ur": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death sentence for crimes against humanity.",
-      "body_en": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death sentence for crimes against humanity. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+      "title_ur": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+      "summary_en": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot.",
+      "summary_ur": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot.",
+      "body_en": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the capacity to carry 24,070 twenty-foot. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -71,11 +71,11 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-26",
-      "title_en": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’",
-      "title_ur": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’",
-      "summary_en": "The US Federal Aviation Administration (FAA) on Saturday rerouted certain flights bound for South Florida, citing “special operations”, while the US Navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba amid fears of a possible US.",
-      "summary_ur": "The US Federal Aviation Administration (FAA) on Saturday rerouted certain flights bound for South Florida, citing “special operations”, while the US Navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba amid fears of a possible US.",
-      "body_en": "The US Federal Aviation Administration (FAA) on Saturday rerouted certain flights bound for South Florida, citing “special operations”, while the US Navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba amid fears of a possible US. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+      "title_ur": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+      "summary_en": "PTI Chairman Barrister Gohar Ali Khan on Saturday accused India of fomenting terrorism in Pakistan and called on the federal government to bring all proscribed terrorist groups to justice. The remarks came during Gohar’s visit to Bara tehsil in Khyber district, where he offered.",
+      "summary_ur": "PTI Chairman Barrister Gohar Ali Khan on Saturday accused India of fomenting terrorism in Pakistan and called on the federal government to bring all proscribed terrorist groups to justice. The remarks came during Gohar’s visit to Bara tehsil in Khyber district, where he offered.",
+      "body_en": "PTI Chairman Barrister Gohar Ali Khan on Saturday accused India of fomenting terrorism in Pakistan and called on the federal government to bring all proscribed terrorist groups to justice. The remarks came during Gohar’s visit to Bara tehsil in Khyber district, where he offered. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -86,11 +86,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-      "title_ur": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-      "summary_en": "JESSORE: Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets Saturday with some throwing Molotov cocktails, police said, ratcheting up tensions ahead of her avowed return from exile. Hasina, who faces a death sentence for crimes.",
-      "summary_ur": "JESSORE: Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets Saturday with some throwing Molotov cocktails, police said, ratcheting up tensions ahead of her avowed return from exile. Hasina, who faces a death sentence for crimes.",
-      "body_en": "JESSORE: Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets Saturday with some throwing Molotov cocktails, police said, ratcheting up tensions ahead of her avowed return from exile. Hasina, who faces a death sentence for crimes. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Karachi temperature expected to drop to single digit tomorrow: PMD",
+      "title_ur": "Karachi temperature expected to drop to single digit tomorrow: PMD",
+      "summary_en": "Karachi’s minimum temperature is expected to drop to single digit on Sunday, with the mercury likely to fall to as low as 8°C on Monday, according to the Pakistan Meteorological Department (PMD). The city recorded a minimum temperature of 11°C on Saturday, December 26. The PMD.",
+      "summary_ur": "Karachi’s minimum temperature is expected to drop to single digit on Sunday, with the mercury likely to fall to as low as 8°C on Monday, according to the Pakistan Meteorological Department (PMD). The city recorded a minimum temperature of 11°C on Saturday, December 26. The PMD.",
+      "body_en": "Karachi’s minimum temperature is expected to drop to single digit on Sunday, with the mercury likely to fall to as low as 8°C on Monday, according to the Pakistan Meteorological Department (PMD). The city recorded a minimum temperature of 11°C on Saturday, December 26. The PMD. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -101,11 +101,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Israeli forces kill four in Gaza: civil defence",
-      "title_ur": "Israeli forces kill four in Gaza: civil defence",
-      "summary_en": "GAZA CITY: Israeli forces killed four people in the northern Gaza Strip on Saturday, emergency workers reported, with the Israeli military saying it had targeted “terrorists” in the area. Since a ceasefire in the Gaza war began in October 2025, Israel has continued to strike the.",
-      "summary_ur": "GAZA CITY: Israeli forces killed four people in the northern Gaza Strip on Saturday, emergency workers reported, with the Israeli military saying it had targeted “terrorists” in the area. Since a ceasefire in the Gaza war began in October 2025, Israel has continued to strike the.",
-      "body_en": "GAZA CITY: Israeli forces killed four people in the northern Gaza Strip on Saturday, emergency workers reported, with the Israeli military saying it had targeted “terrorists” in the area. Since a ceasefire in the Gaza war began in October 2025, Israel has continued to strike the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
+      "title_ur": "Two women killed by shrapnel from intercepted Houthi missile in Riyadh region, Saudi authorities say",
+      "summary_en": "Two women were killed and 24 people were injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia’s Riyadh region, the Saudi Civil Defence said on Saturday. The incident came amid escalating fighting between Yemen’s Houthis and Saud-backed Yemeni.",
+      "summary_ur": "Two women were killed and 24 people were injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia’s Riyadh region, the Saudi Civil Defence said on Saturday. The incident came amid escalating fighting between Yemen’s Houthis and Saud-backed Yemeni.",
+      "body_en": "Two women were killed and 24 people were injured after shrapnel from an intercepted Houthi cruise missile fell in Saudi Arabia’s Riyadh region, the Saudi Civil Defence said on Saturday. The incident came amid escalating fighting between Yemen’s Houthis and Saud-backed Yemeni. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -116,11 +116,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Snow disrupts Japan air travel, over 200 flights scrapped",
-      "title_ur": "Snow disrupts Japan air travel, over 200 flights scrapped",
-      "summary_en": "TOKYO: Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely.",
-      "summary_ur": "TOKYO: Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely.",
-      "body_en": "TOKYO: Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images showed, with traffic signs barely. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "title_ur": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "summary_en": "KYIV: Russia attacked Ukraine’s capital, Kyiv, with missiles and drones about an hour after a Christmas ceasefire ended, killing one person, wounding 13 and cutting power, water and heat to parts of the capital, Ukrainian officials said. The first of three planned pauses in.",
+      "summary_ur": "KYIV: Russia attacked Ukraine’s capital, Kyiv, with missiles and drones about an hour after a Christmas ceasefire ended, killing one person, wounding 13 and cutting power, water and heat to parts of the capital, Ukrainian officials said. The first of three planned pauses in.",
+      "body_en": "KYIV: Russia attacked Ukraine’s capital, Kyiv, with missiles and drones about an hour after a Christmas ceasefire ended, killing one person, wounding 13 and cutting power, water and heat to parts of the capital, Ukrainian officials said. The first of three planned pauses in. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -131,11 +131,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Commemorative stamps issued to mark Quaid-e-Azam's birth anniversary",
-      "title_ur": "Commemorative stamps issued to mark Quaid-e-Azam's birth anniversary",
-      "summary_en": "Pakistan Post has issued a special set of 15 commemorative postage stamps to mark the 150th birth anniversary of the Father of the Nation, Quaid-e-Azam Muhammad Ali Jinnah, state media Radio Pakistan reported on Saturday. According to a press release issue by the Pakistan Post.",
-      "summary_ur": "Pakistan Post has issued a special set of 15 commemorative postage stamps to mark the 150th birth anniversary of the Father of the Nation, Quaid-e-Azam Muhammad Ali Jinnah, state media Radio Pakistan reported on Saturday. According to a press release issue by the Pakistan Post.",
-      "body_en": "Pakistan Post has issued a special set of 15 commemorative postage stamps to mark the 150th birth anniversary of the Father of the Nation, Quaid-e-Azam Muhammad Ali Jinnah, state media Radio Pakistan reported on Saturday. According to a press release issue by the Pakistan Post. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "title_ur": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+      "summary_en": "A Houthi drone strike killed seven civilians and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognized government said on X. The strike came amid escalating.",
+      "summary_ur": "A Houthi drone strike killed seven civilians and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognized government said on X. The strike came amid escalating.",
+      "body_en": "A Houthi drone strike killed seven civilians and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognized government said on X. The strike came amid escalating. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -143,17 +143,17 @@
     },
     {
       "id": "wire-2026-12-26-9",
-      "desk": "WIRE",
-      "region": "Pakistan",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-      "title_ur": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage",
-      "summary_en": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage The Guardian",
-      "summary_ur": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage The Guardian",
-      "body_en": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage The Guardian Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
+      "title_en": "President assents to four bills, amendment in Federal Shariat Court service rules",
+      "title_ur": "President assents to four bills, amendment in Federal Shariat Court service rules",
+      "summary_en": "President Asif Ali Zardari has accorded his approval to five summaries comprising four legislative bills and an amendment to the schedule of service rules for employees of the Federal Shariat Court (FSC). The president approved summaries regarding the National Commission on the.",
+      "summary_ur": "President Asif Ali Zardari has accorded his approval to five summaries comprising four legislative bills and an amendment to the schedule of service rules for employees of the Federal Shariat Court (FSC). The president approved summaries regarding the National Commission on the.",
+      "body_en": "President Asif Ali Zardari has accorded his approval to five summaries comprising four legislative bills and an amendment to the schedule of service rules for employees of the Federal Shariat Court (FSC). The president approved summaries regarding the National Commission on the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
@@ -161,11 +161,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
-      "title_en": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
-      "title_ur": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
-      "summary_en": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye",
-      "summary_ur": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye",
-      "body_en": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "title_ur": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+      "summary_en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian",
+      "summary_ur": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian",
+      "body_en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -176,11 +176,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
-      "title_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "title_ur": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "summary_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera",
-      "summary_ur": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera",
-      "body_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
+      "title_ur": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad",
+      "summary_en": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye",
+      "summary_ur": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye",
+      "body_en": "Pakistan bans Al Jazeera as security officials shut down bureau in Islamabad Middle East Eye Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -206,11 +206,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
-      "title_en": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
-      "title_ur": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
-      "summary_en": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network",
-      "summary_ur": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network",
-      "body_en": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal Al Jazeera Media Network Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "title_ur": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "summary_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera",
+      "summary_ur": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera",
+      "body_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -219,14 +219,14 @@
     {
       "id": "wire-2026-12-26-14",
       "desk": "WIRE",
-      "region": "Kashmir",
+      "region": "Pakistan",
       "date": "2026-12-26",
-      "title_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
-      "title_ur": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
-      "summary_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn",
-      "summary_ur": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn",
-      "body_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Kashmir",
+      "title_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "title_ur": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "summary_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
+      "summary_ur": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
+      "body_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
       "tags": [
         "wire"
       ]
@@ -236,11 +236,11 @@
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-26",
-      "title_en": "Deadly avalanche, severe snowfall disrupt life in India-administered Kashmir",
-      "title_ur": "Deadly avalanche, severe snowfall disrupt life in India-administered Kashmir",
-      "summary_en": "Deadly avalanche, severe snowfall disrupt life in India-administered Kashmir TRT World",
-      "summary_ur": "Deadly avalanche, severe snowfall disrupt life in India-administered Kashmir TRT World",
-      "body_en": "Deadly avalanche, severe snowfall disrupt life in India-administered Kashmir TRT World Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
+      "title_ur": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
+      "summary_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn",
+      "summary_ur": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn",
+      "body_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Kashmir",
       "tags": [
         "wire"
