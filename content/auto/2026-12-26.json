@@ -1,163 +1,88 @@
 {
-  "generated_at": "2026-12-26 10:28 PKT",
+  "generated_at": "2026-12-26 13:30 PKT",
   "counts": {
-    "news": 28,
+    "news": 19,
     "social": 5,
     "published": 16
   },
   "stories": [
     {
       "id": "wire-2026-12-26-0",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Over three-quarters of PSDP projects hit by delays",
-      "title_ur": "Over three-quarters of PSDP projects hit by delays",
-      "summary_en": "• 596 of 778 development projects behind schedule, NA told • Average project delay stands at over 40 months • Daniyal Aziz assails government over poor reform implementation ISLAMABAD: The Mini­stry of Planning, Development and Special Initiatives has revealed to the National.",
-      "summary_ur": "• 596 of 778 development projects behind schedule, NA told • Average project delay stands at over 40 months • Daniyal Aziz assails government over poor reform implementation ISLAMABAD: The Mini­stry of Planning, Development and Special Initiatives has revealed to the National.",
-      "body_en": "• 596 of 778 development projects behind schedule, NA told • Average project delay stands at over 40 months • Daniyal Aziz assails government over poor reform implementation ISLAMABAD: The Mini­stry of Planning, Development and Special Initiatives has revealed to the National. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "title_en": "Karachi Port accommodates deepest-draft container vessel in its history",
+      "title_ur": "Karachi Port accommodates deepest-draft container vessel in its history",
+      "summary_en": "Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has described the successful berthing of the container vessel MSC MICOL with a record draft of 15.90 metres at Karachi Port as a significant milestone in maritime development. In a statement on Saturday, the.",
+      "summary_ur": "Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has described the successful berthing of the container vessel MSC MICOL with a record draft of 15.90 metres at Karachi Port as a significant milestone in maritime development. In a statement on Saturday, the.",
+      "body_en": "Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has described the successful berthing of the container vessel MSC MICOL with a record draft of 15.90 metres at Karachi Port as a significant milestone in maritime development. In a statement on Saturday, the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
       "id": "wire-2026-12-26-1",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "World rallies behind Pakistan after deadly KP bombing",
-      "title_ur": "World rallies behind Pakistan after deadly KP bombing",
-      "summary_en": "• Saudi Arabia leads international condemnation of attack on funeral prayer • Qatar, Bahrain, Turkiye, China, Russia express solidarity with Islamabad • UN chief demands accountability for assault on civilians • France, UK reaffirm support for Pakistan against terrorism • OIC.",
-      "summary_ur": "• Saudi Arabia leads international condemnation of attack on funeral prayer • Qatar, Bahrain, Turkiye, China, Russia express solidarity with Islamabad • UN chief demands accountability for assault on civilians • France, UK reaffirm support for Pakistan against terrorism • OIC.",
-      "body_en": "• Saudi Arabia leads international condemnation of attack on funeral prayer • Qatar, Bahrain, Turkiye, China, Russia express solidarity with Islamabad • UN chief demands accountability for assault on civilians • France, UK reaffirm support for Pakistan against terrorism • OIC. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "title_en": "Gold price per tola drops by Rs1,000 in Pakistan",
+      "title_ur": "Gold price per tola drops by Rs1,000 in Pakistan",
+      "summary_en": "Gold prices in Pakistan decreased on Saturday in line with their decline in the international market. In the local market, the gold price per tola fell to Rs386,136 after a Rs1,000 loss during the day. Similarly, 10-gram gold was sold at 331,049 after a decrease of Rs857.",
+      "summary_ur": "Gold prices in Pakistan decreased on Saturday in line with their decline in the international market. In the local market, the gold price per tola fell to Rs386,136 after a Rs1,000 loss during the day. Similarly, 10-gram gold was sold at 331,049 after a decrease of Rs857.",
+      "body_en": "Gold prices in Pakistan decreased on Saturday in line with their decline in the international market. In the local market, the gold price per tola fell to Rs386,136 after a Rs1,000 loss during the day. Similarly, 10-gram gold was sold at 331,049 after a decrease of Rs857. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
       "id": "wire-2026-12-26-2",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Real estate outshines other assets in 2026",
-      "title_ur": "Real estate outshines other assets in 2026",
-      "summary_en": "KARACHI: Real estate emerged as the best-performing asset class in 2026, while bitcoin, gold, and equities remained under pressure. Within real estate, commercial and residential plot prices in Karachi appreciated by 24 per cent and 22pc, respectively, while Lahore saw lower.",
-      "summary_ur": "KARACHI: Real estate emerged as the best-performing asset class in 2026, while bitcoin, gold, and equities remained under pressure. Within real estate, commercial and residential plot prices in Karachi appreciated by 24 per cent and 22pc, respectively, while Lahore saw lower.",
-      "body_en": "KARACHI: Real estate emerged as the best-performing asset class in 2026, while bitcoin, gold, and equities remained under pressure. Within real estate, commercial and residential plot prices in Karachi appreciated by 24 per cent and 22pc, respectively, while Lahore saw lower. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "title_en": "Ecuador landslides triggered by heavy rains kill 17",
+      "title_ur": "Ecuador landslides triggered by heavy rains kill 17",
+      "summary_en": "QUITO: At least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grapples with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames in.",
+      "summary_ur": "QUITO: At least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grapples with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames in.",
+      "body_en": "QUITO: At least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grapples with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames in. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
       "id": "wire-2026-12-26-3",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "LHC says disqualification binding in plea bargain cases",
-      "title_ur": "LHC says disqualification binding in plea bargain cases",
-      "summary_en": "LAHORE: The Lahore High Court (LHC) has held that a person who avails a plea bargain of the National Accountability Bureau (NAB) is deemed convicted and must face a 10-year disqualification from public office, which the court has no discretion to withhold. A division bench.",
-      "summary_ur": "LAHORE: The Lahore High Court (LHC) has held that a person who avails a plea bargain of the National Accountability Bureau (NAB) is deemed convicted and must face a 10-year disqualification from public office, which the court has no discretion to withhold. A division bench.",
-      "body_en": "LAHORE: The Lahore High Court (LHC) has held that a person who avails a plea bargain of the National Accountability Bureau (NAB) is deemed convicted and must face a 10-year disqualification from public office, which the court has no discretion to withhold. A division bench. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "title_en": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "title_ur": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "summary_en": "SEOUL: South Korea will soon begin work on a nuclear-powered submarine as Seoul continues talks with Washington to secure nuclear fuel for the vessel, President Lee Jae Myung said on Saturday. “We have already begun the construction process,” Lee said in an X post. “We are now.",
+      "summary_ur": "SEOUL: South Korea will soon begin work on a nuclear-powered submarine as Seoul continues talks with Washington to secure nuclear fuel for the vessel, President Lee Jae Myung said on Saturday. “We have already begun the construction process,” Lee said in an X post. “We are now.",
+      "body_en": "SEOUL: South Korea will soon begin work on a nuclear-powered submarine as Seoul continues talks with Washington to secure nuclear fuel for the vessel, President Lee Jae Myung said on Saturday. “We have already begun the construction process,” Lee said in an X post. “We are now. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
       "id": "wire-2026-12-26-4",
-      "desk": "WIRE",
-      "region": "Dawn",
+      "desk": "MARKETS",
+      "region": "Business Recorder",
       "date": "2026-12-26",
-      "title_en": "Nikahnama reforms enter final stage of review",
-      "title_ur": "Nikahnama reforms enter final stage of review",
-      "summary_en": "ISLAMABAD: Proposed reforms to the nikahnama (marriage contract) are nearing finalisation, with the ministry of law and justice holding a meeting with legal experts and representatives of the Rawalpindi High Court Bar Association (HCBA) to review amendments aimed at addressing.",
-      "summary_ur": "ISLAMABAD: Proposed reforms to the nikahnama (marriage contract) are nearing finalisation, with the ministry of law and justice holding a meeting with legal experts and representatives of the Rawalpindi High Court Bar Association (HCBA) to review amendments aimed at addressing.",
-      "body_en": "ISLAMABAD: Proposed reforms to the nikahnama (marriage contract) are nearing finalisation, with the ministry of law and justice holding a meeting with legal experts and representatives of the Rawalpindi High Court Bar Association (HCBA) to review amendments aimed at addressing. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "title_en": "US warship spotted off Cuba as fears of military strike mount",
+      "title_ur": "US warship spotted off Cuba as fears of military strike mount",
+      "summary_en": "BUENOS AIRES: The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible US military strike grip the communist-run island. A video shared on social media and verified by Reuters.",
+      "summary_ur": "BUENOS AIRES: The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible US military strike grip the communist-run island. A video shared on social media and verified by Reuters.",
+      "body_en": "BUENOS AIRES: The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible US military strike grip the communist-run island. A video shared on social media and verified by Reuters. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Business Recorder",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
       "id": "wire-2026-12-26-5",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-26",
-      "title_en": "PM calls for resolve for development, economic stability",
-      "title_ur": "PM calls for resolve for development, economic stability",
-      "summary_en": "KARACHI: Prime Minister Muhammad Shehbaz Sharif on Friday called for collective resolve for national development, economic stability, and the promotion of merit, while stating that it was shared responsibility to bridge the gap between the Pakistan envisioned by Quaid-e-Azam.",
-      "summary_ur": "KARACHI: Prime Minister Muhammad Shehbaz Sharif on Friday called for collective resolve for national development, economic stability, and the promotion of merit, while stating that it was shared responsibility to bridge the gap between the Pakistan envisioned by Quaid-e-Azam.",
-      "body_en": "KARACHI: Prime Minister Muhammad Shehbaz Sharif on Friday called for collective resolve for national development, economic stability, and the promotion of merit, while stating that it was shared responsibility to bridge the gap between the Pakistan envisioned by Quaid-e-Azam. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-26-6",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-26",
-      "title_en": "EU condemns KP suicide bomb blast",
-      "title_ur": "EU condemns KP suicide bomb blast",
-      "summary_en": "ISLAMABAD: The European Union has strongly condemned the suicide bombing targeting mourners at a funeral in northwestern Pakistan, expressing solidarity with the victims and their families. In a statement issued by the European External Action Service (EEAS) on Friday, the EU.",
-      "summary_ur": "ISLAMABAD: The European Union has strongly condemned the suicide bombing targeting mourners at a funeral in northwestern Pakistan, expressing solidarity with the victims and their families. In a statement issued by the European External Action Service (EEAS) on Friday, the EU.",
-      "body_en": "ISLAMABAD: The European Union has strongly condemned the suicide bombing targeting mourners at a funeral in northwestern Pakistan, expressing solidarity with the victims and their families. In a statement issued by the European External Action Service (EEAS) on Friday, the EU. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-26-7",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-26",
-      "title_en": "AI and global wars: Pope issues Christmas ‘wake-up’ call",
-      "title_ur": "AI and global wars: Pope issues Christmas ‘wake-up’ call",
-      "summary_en": "VATICAN CITY: Pope Leo exhorted the world in a fervent Christmas message on Friday to “wake up” to risks from artificial intelligence and to human suffering in Ukraine and Gaza. Leo, who has sharply decried the direction of global leadership and placed concerns about AI at the.",
-      "summary_ur": "VATICAN CITY: Pope Leo exhorted the world in a fervent Christmas message on Friday to “wake up” to risks from artificial intelligence and to human suffering in Ukraine and Gaza. Leo, who has sharply decried the direction of global leadership and placed concerns about AI at the.",
-      "body_en": "VATICAN CITY: Pope Leo exhorted the world in a fervent Christmas message on Friday to “wake up” to risks from artificial intelligence and to human suffering in Ukraine and Gaza. Leo, who has sharply decried the direction of global leadership and placed concerns about AI at the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-26-8",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-26",
-      "title_en": "Pakistan’s strength lies in diversity: CDF",
-      "title_ur": "Pakistan’s strength lies in diversity: CDF",
-      "summary_en": "RAWALPINDI: Chief of Army Staff (COAS) and Chief of Defence Forces (CDF) Field Marshal Syed Asim Munir has emphasized the importance of interfaith harmony, mutual respect and national cohesion, saying Pakistan’s strength lies in its diversity and shared constitutional values.",
-      "summary_ur": "RAWALPINDI: Chief of Army Staff (COAS) and Chief of Defence Forces (CDF) Field Marshal Syed Asim Munir has emphasized the importance of interfaith harmony, mutual respect and national cohesion, saying Pakistan’s strength lies in its diversity and shared constitutional values.",
-      "body_en": "RAWALPINDI: Chief of Army Staff (COAS) and Chief of Defence Forces (CDF) Field Marshal Syed Asim Munir has emphasized the importance of interfaith harmony, mutual respect and national cohesion, saying Pakistan’s strength lies in its diversity and shared constitutional values. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-26-9",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-26",
-      "title_en": "PM pledges safety, equality for all",
-      "title_ur": "PM pledges safety, equality for all",
-      "summary_en": "ISLAMABAD: Prime Minister Shehbaz Sharif on Friday pledged equal rights and protection for all Pakistanis regardless of religion or sect, using a Christmas gathering to reaffirm the government’s commitment to religious tolerance while calling for greater international.",
-      "summary_ur": "ISLAMABAD: Prime Minister Shehbaz Sharif on Friday pledged equal rights and protection for all Pakistanis regardless of religion or sect, using a Christmas gathering to reaffirm the government’s commitment to religious tolerance while calling for greater international.",
-      "body_en": "ISLAMABAD: Prime Minister Shehbaz Sharif on Friday pledged equal rights and protection for all Pakistanis regardless of religion or sect, using a Christmas gathering to reaffirm the government’s commitment to religious tolerance while calling for greater international. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-26-10",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
@@ -172,7 +97,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-11",
+      "id": "wire-2026-12-26-6",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
@@ -187,7 +112,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-12",
+      "id": "wire-2026-12-26-7",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
@@ -202,7 +127,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-13",
+      "id": "wire-2026-12-26-8",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-26",
@@ -217,7 +142,22 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-14",
+      "id": "wire-2026-12-26-9",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-26",
+      "title_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
+      "title_ur": "Azad Kashmir PM, president join Christian community to celebrate Christmas",
+      "summary_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn",
+      "summary_ur": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn",
+      "body_en": "Azad Kashmir PM, president join Christian community to celebrate Christmas Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Kashmir",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-10",
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-26",
@@ -232,7 +172,22 @@
       ]
     },
     {
-      "id": "wire-2026-12-26-15",
+      "id": "wire-2026-12-26-11",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-26",
+      "title_en": "Falling Boulder Kills 4 Odisha Tourists on Kashmir Highway",
+      "title_ur": "Falling Boulder Kills 4 Odisha Tourists on Kashmir Highway",
+      "summary_en": "Falling Boulder Kills 4 Odisha Tourists on Kashmir Highway Kashmir Observer",
+      "summary_ur": "Falling Boulder Kills 4 Odisha Tourists on Kashmir Highway Kashmir Observer",
+      "body_en": "Falling Boulder Kills 4 Odisha Tourists on Kashmir Highway Kashmir Observer Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Kashmir",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-12",
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-26",
@@ -244,6 +199,51 @@
       "source_name": "Kashmir",
       "tags": [
         "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-13",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-26",
+      "title_en": "Man Found Dead Under Mysterious Circumstances in Srinagar",
+      "title_ur": "Man Found Dead Under Mysterious Circumstances in Srinagar",
+      "summary_en": "Man Found Dead Under Mysterious Circumstances in Srinagar Kashmir Life",
+      "summary_ur": "Man Found Dead Under Mysterious Circumstances in Srinagar Kashmir Life",
+      "body_en": "Man Found Dead Under Mysterious Circumstances in Srinagar Kashmir Life Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Kashmir",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-14",
+      "desk": "MAGAZINE",
+      "region": "Enterprise",
+      "date": "2026-12-26",
+      "title_en": "Afghanistan | History, Map, Flag, Capital, Population, & Languages",
+      "title_ur": "Afghanistan | History, Map, Flag, Capital, Population, & Languages",
+      "summary_en": "Afghanistan | History, Map, Flag, Capital, Population, & Languages Britannica",
+      "summary_ur": "Afghanistan | History, Map, Flag, Capital, Population, & Languages Britannica",
+      "body_en": "Afghanistan | History, Map, Flag, Capital, Population, & Languages Britannica Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Enterprise",
+      "tags": [
+        "magazine"
+      ]
+    },
+    {
+      "id": "wire-2026-12-26-15",
+      "desk": "MAGAZINE",
+      "region": "Enterprise",
+      "date": "2026-12-26",
+      "title_en": "Kashmir's iconic chinar trees threatened by development boom",
+      "title_ur": "Kashmir's iconic chinar trees threatened by development boom",
+      "summary_en": "Kashmir's iconic chinar trees threatened by development boom Nikkei Asia",
+      "summary_ur": "Kashmir's iconic chinar trees threatened by development boom Nikkei Asia",
+      "body_en": "Kashmir's iconic chinar trees threatened by development boom Nikkei Asia Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Enterprise",
+      "tags": [
+        "magazine"
       ]
     }
   ]
