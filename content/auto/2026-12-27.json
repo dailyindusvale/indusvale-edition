@@ -1,13 +1,43 @@
 {
-  "generated_at": "2026-12-27 16:26 PKT",
+  "generated_at": "2026-12-27 19:22 PKT",
   "counts": {
-    "news": 30,
+    "news": 29,
     "social": 5,
     "published": 16
   },
   "stories": [
     {
       "id": "wire-2026-12-27-0",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-27",
+      "title_en": "President Zardari terms Karachi ‘jugular vein’ of Sindh, says cannot be separated",
+      "title_ur": "President Zardari terms Karachi ‘jugular vein’ of Sindh, says cannot be separated",
+      "summary_en": "In his first public remarks on the ongoing debate on new administrative units, President Asif Ali Zardari voiced his opposition to the possible creation of a Karachi province by separating it from Sindh. President Zardari and his son, PPP Chairman Bilawal Bhutto-Zardari.",
+      "summary_ur": "In his first public remarks on the ongoing debate on new administrative units, President Asif Ali Zardari voiced his opposition to the possible creation of a Karachi province by separating it from Sindh. President Zardari and his son, PPP Chairman Bilawal Bhutto-Zardari.",
+      "body_en": "In his first public remarks on the ongoing debate on new administrative units, President Asif Ali Zardari voiced his opposition to the possible creation of a Karachi province by separating it from Sindh. President Zardari and his son, PPP Chairman Bilawal Bhutto-Zardari. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-27-1",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-27",
+      "title_en": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
+      "title_ur": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
+      "summary_en": "LAHORE: The Chenab river at Marala and Khanki headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. A senior official of the Punjab Irrigation.",
+      "summary_ur": "LAHORE: The Chenab river at Marala and Khanki headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. A senior official of the Punjab Irrigation.",
+      "body_en": "LAHORE: The Chenab river at Marala and Khanki headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. A senior official of the Punjab Irrigation. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-27-2",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-27",
@@ -22,45 +52,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-27-1",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-27",
-      "title_en": "Transparent' LPG bidding process to begin next month, petroleum minister says",
-      "title_ur": "Transparent' LPG bidding process to begin next month, petroleum minister says",
-      "summary_en": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public.",
-      "summary_ur": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public.",
-      "body_en": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-27-2",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-27",
-      "title_en": "Israeli military kills Hezbollah commander, group says",
-      "title_ur": "Israeli military kills Hezbollah commander, group says",
-      "summary_en": "The Israeli military killed Hezbollah’s military commander south of Beirut, the group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s strike in the Mount Lebanon area was the closest to the capital, Beirut, since.",
-      "summary_ur": "The Israeli military killed Hezbollah’s military commander south of Beirut, the group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s strike in the Mount Lebanon area was the closest to the capital, Beirut, since.",
-      "body_en": "The Israeli military killed Hezbollah’s military commander south of Beirut, the group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s strike in the Mount Lebanon area was the closest to the capital, Beirut, since. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-27-3",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-27",
-      "title_en": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
-      "title_ur": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
-      "summary_en": "Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter.",
-      "summary_ur": "Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter.",
-      "body_en": "Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Wave of US military aircraft positioning near Cuba: analysis",
+      "title_ur": "Wave of US military aircraft positioning near Cuba: analysis",
+      "summary_en": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data showed. Meanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys.",
+      "summary_ur": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data showed. Meanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys.",
+      "body_en": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone’s throw from Cuba, over the last day, an AFP review of flight data showed. Meanwhile, three US Air Force search-and-rescue planes were making flights to the Florida Keys. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -71,11 +71,11 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-27",
-      "title_en": "Helicopter crash kills 4 in eastern Nepal: police",
-      "title_ur": "Helicopter crash kills 4 in eastern Nepal: police",
-      "summary_en": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes over the decades. The.",
-      "summary_ur": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes over the decades. The.",
-      "body_en": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himalayan republic has suffered a spate of deadly light plane and helicopter crashes over the decades. The. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "TikToker booked over 'disseminating misinformation' on social media, assaulting NCCIA Lahore team",
+      "title_ur": "TikToker booked over 'disseminating misinformation' on social media, assaulting NCCIA Lahore team",
+      "summary_en": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Sunday booked TikToker Nadeem Mubarak, known as Nadeem Naniwala, and an unidentified user of the X account ‘Balochistan Facts’ over allegedly disseminating misleading information and anti-state content on social.",
+      "summary_ur": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Sunday booked TikToker Nadeem Mubarak, known as Nadeem Naniwala, and an unidentified user of the X account ‘Balochistan Facts’ over allegedly disseminating misleading information and anti-state content on social.",
+      "body_en": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Sunday booked TikToker Nadeem Mubarak, known as Nadeem Naniwala, and an unidentified user of the X account ‘Balochistan Facts’ over allegedly disseminating misleading information and anti-state content on social. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -86,11 +86,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-27",
-      "title_en": "Babar, Rizwan, Shaheen to feature in President’s Cup starting Monday",
-      "title_ur": "Babar, Rizwan, Shaheen to feature in President’s Cup starting Monday",
-      "summary_en": "Pakistan’s leading international cricketers, including Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi, will feature in the President’s Cup One-Day tournament 2026-27, beginning in Karachi on Monday, December 28. The Pakistan Cricket Board (PCB) announced on Sunday that.",
-      "summary_ur": "Pakistan’s leading international cricketers, including Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi, will feature in the President’s Cup One-Day tournament 2026-27, beginning in Karachi on Monday, December 28. The Pakistan Cricket Board (PCB) announced on Sunday that.",
-      "body_en": "Pakistan’s leading international cricketers, including Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi, will feature in the President’s Cup One-Day tournament 2026-27, beginning in Karachi on Monday, December 28. The Pakistan Cricket Board (PCB) announced on Sunday that. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Iran says it will continue nuclear activities 'stronger than before",
+      "title_ur": "Iran says it will continue nuclear activities 'stronger than before",
+      "summary_en": "DUBAI: Iran will continue its nuclear work “stronger than before”, Mohammad Eslami, head of the country’s Atomic Energy Organisation, told state media on Sunday, adding that there had been no reduction in the pace or scale of Tehran’s nuclear activities. US-Israeli strikes.",
+      "summary_ur": "DUBAI: Iran will continue its nuclear work “stronger than before”, Mohammad Eslami, head of the country’s Atomic Energy Organisation, told state media on Sunday, adding that there had been no reduction in the pace or scale of Tehran’s nuclear activities. US-Israeli strikes.",
+      "body_en": "DUBAI: Iran will continue its nuclear work “stronger than before”, Mohammad Eslami, head of the country’s Atomic Energy Organisation, told state media on Sunday, adding that there had been no reduction in the pace or scale of Tehran’s nuclear activities. US-Israeli strikes. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -101,11 +101,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-27",
-      "title_en": "Israeli shelling damages water pumping station in southern Syria",
-      "title_ur": "Israeli shelling damages water pumping station in southern Syria",
-      "summary_en": "DAMASCUS: Israeli artillery shelling damaged a water pumping station in Syria’s southern Quneitra province on Sunday, putting it ​out of service and cutting electricity to three nearby communities, ‌Syria’s energy ministry said. The al-Asbah station, which supplies drinking.",
-      "summary_ur": "DAMASCUS: Israeli artillery shelling damaged a water pumping station in Syria’s southern Quneitra province on Sunday, putting it ​out of service and cutting electricity to three nearby communities, ‌Syria’s energy ministry said. The al-Asbah station, which supplies drinking.",
-      "body_en": "DAMASCUS: Israeli artillery shelling damaged a water pumping station in Syria’s southern Quneitra province on Sunday, putting it ​out of service and cutting electricity to three nearby communities, ‌Syria’s energy ministry said. The al-Asbah station, which supplies drinking. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "India's Kohli slams 'frightening' fans, urges privacy",
+      "title_ur": "India's Kohli slams 'frightening' fans, urges privacy",
+      "summary_en": "NEW DELHI: Indian cricket superstar Virat Kohli lashed out on Sunday at overzealous fans who mobbed his car during a family holiday, saying the experience left his young children “scared and confused”. Kohli, 38, is one of India’s biggest sporting stars and was travelling with.",
+      "summary_ur": "NEW DELHI: Indian cricket superstar Virat Kohli lashed out on Sunday at overzealous fans who mobbed his car during a family holiday, saying the experience left his young children “scared and confused”. Kohli, 38, is one of India’s biggest sporting stars and was travelling with.",
+      "body_en": "NEW DELHI: Indian cricket superstar Virat Kohli lashed out on Sunday at overzealous fans who mobbed his car during a family holiday, saying the experience left his young children “scared and confused”. Kohli, 38, is one of India’s biggest sporting stars and was travelling with. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -116,11 +116,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-27",
-      "title_en": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says",
-      "title_ur": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says",
-      "summary_en": "ZURICH: Swiss textile machinery maker Rieter will close its plant in Heinsberg, western ​Germany, top shareholder and Swiss industrialist ‌Peter Spuhler was quoted as saying on Sunday. Spuhler told the NZZ am Sonntag newspaper that Winterthur-based ​Rieter faced structural.",
-      "summary_ur": "ZURICH: Swiss textile machinery maker Rieter will close its plant in Heinsberg, western ​Germany, top shareholder and Swiss industrialist ‌Peter Spuhler was quoted as saying on Sunday. Spuhler told the NZZ am Sonntag newspaper that Winterthur-based ​Rieter faced structural.",
-      "body_en": "ZURICH: Swiss textile machinery maker Rieter will close its plant in Heinsberg, western ​Germany, top shareholder and Swiss industrialist ‌Peter Spuhler was quoted as saying on Sunday. Spuhler told the NZZ am Sonntag newspaper that Winterthur-based ​Rieter faced structural. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Bazar no more: Historic Paris department store BHV shuts for good",
+      "title_ur": "Bazar no more: Historic Paris department store BHV shuts for good",
+      "summary_en": "PARIS: The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, will shut its doors for good on Sunday after 170 years of business. For many who recall the store in its prime.",
+      "summary_ur": "PARIS: The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, will shut its doors for good on Sunday after 170 years of business. For many who recall the store in its prime.",
+      "body_en": "PARIS: The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, will shut its doors for good on Sunday after 170 years of business. For many who recall the store in its prime. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -131,11 +131,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-27",
-      "title_en": "Congo Ebola cases top 14,000, government data show",
-      "title_ur": "Congo Ebola cases top 14,000, government data show",
-      "summary_en": "Democratic ​Republic of ‌Congo has ​now ​confirmed 14,001 ⁠cases ​of Ebola ​across eight provinces, ​with ​the death ‌toll ⁠reaching 7,066, government ​data ​showed ⁠on Sunday. Congo says Ebola outbreak death toll tops 7,000",
-      "summary_ur": "Democratic ​Republic of ‌Congo has ​now ​confirmed 14,001 ⁠cases ​of Ebola ​across eight provinces, ​with ​the death ‌toll ⁠reaching 7,066, government ​data ​showed ⁠on Sunday. Congo says Ebola outbreak death toll tops 7,000",
-      "body_en": "Democratic ​Republic of ‌Congo has ​now ​confirmed 14,001 ⁠cases ​of Ebola ​across eight provinces, ​with ​the death ‌toll ⁠reaching 7,066, government ​data ​showed ⁠on Sunday. Congo says Ebola outbreak death toll tops 7,000 Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "China completes US trade barrier probes, holds back findings",
+      "title_ur": "China completes US trade barrier probes, holds back findings",
+      "summary_en": "BEIJING: China said on Sunday it had wrapped up two investigations into US trade barriers but did not disclose its findings, keeping Beijing’s next move open just days after the two superpowers extended their trade truce. The announcement comes at a delicate moment for the.",
+      "summary_ur": "BEIJING: China said on Sunday it had wrapped up two investigations into US trade barriers but did not disclose its findings, keeping Beijing’s next move open just days after the two superpowers extended their trade truce. The announcement comes at a delicate moment for the.",
+      "body_en": "BEIJING: China said on Sunday it had wrapped up two investigations into US trade barriers but did not disclose its findings, keeping Beijing’s next move open just days after the two superpowers extended their trade truce. The announcement comes at a delicate moment for the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -146,11 +146,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-27",
-      "title_en": "Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby",
-      "title_ur": "Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby",
-      "summary_en": "Saudi Pro League leaders Al-Hilal said on Saturday that ​coach Simone Inzaghi had undergone ‌emergency surgery, six days before their Riyadh derby against second-placed Al-Nassr. The ​club did not disclose ​the nature of the surgery ⁠but said the Italian was ​awaiting medical.",
-      "summary_ur": "Saudi Pro League leaders Al-Hilal said on Saturday that ​coach Simone Inzaghi had undergone ‌emergency surgery, six days before their Riyadh derby against second-placed Al-Nassr. The ​club did not disclose ​the nature of the surgery ⁠but said the Italian was ​awaiting medical.",
-      "body_en": "Saudi Pro League leaders Al-Hilal said on Saturday that ​coach Simone Inzaghi had undergone ‌emergency surgery, six days before their Riyadh derby against second-placed Al-Nassr. The ​club did not disclose ​the nature of the surgery ⁠but said the Italian was ​awaiting medical. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Iran prioritises military spending as war squeezes finances",
+      "title_ur": "Iran prioritises military spending as war squeezes finances",
+      "summary_en": "DUBAI: Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian said on Sunday, despite mounting financial pressure from the war with the United States. “Allocations for strengthening the defence.",
+      "summary_ur": "DUBAI: Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian said on Sunday, despite mounting financial pressure from the war with the United States. “Allocations for strengthening the defence.",
+      "body_en": "DUBAI: Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian said on Sunday, despite mounting financial pressure from the war with the United States. “Allocations for strengthening the defence. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -158,21 +158,6 @@
     },
     {
       "id": "wire-2026-12-27-10",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-27",
-      "title_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "title_ur": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "summary_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
-      "summary_ur": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
-      "body_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-27-11",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-27",
@@ -187,15 +172,30 @@
       ]
     },
     {
+      "id": "wire-2026-12-27-11",
+      "desk": "WIRE",
+      "region": "Pakistan",
+      "date": "2026-12-27",
+      "title_en": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "title_ur": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "summary_en": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ Al Jazeera",
+      "summary_ur": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ Al Jazeera",
+      "body_en": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Pakistan",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
       "id": "wire-2026-12-27-12",
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-27",
-      "title_en": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "title_ur": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "summary_en": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau Al Jazeera",
-      "summary_ur": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau Al Jazeera",
-      "body_en": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "title_ur": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "summary_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
+      "summary_ur": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times",
+      "body_en": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -206,11 +206,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-27",
-      "title_en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-      "title_ur": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-      "summary_en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian",
-      "summary_ur": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian",
-      "body_en": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’ The Guardian Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Over 25,000 road accidents killed 447 in Pakistan’s Balochistan in 2026— report",
+      "title_ur": "Over 25,000 road accidents killed 447 in Pakistan’s Balochistan in 2026— report",
+      "summary_en": "Over 25,000 road accidents killed 447 in Pakistan’s Balochistan in 2026— report Arab News PK",
+      "summary_ur": "Over 25,000 road accidents killed 447 in Pakistan’s Balochistan in 2026— report Arab News PK",
+      "body_en": "Over 25,000 road accidents killed 447 in Pakistan’s Balochistan in 2026— report Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -236,11 +236,11 @@
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-27",
-      "title_en": "Broken record: The first India-Pakistan war, Gilgit wins freedom, and forced conversions",
-      "title_ur": "Broken record: The first India-Pakistan war, Gilgit wins freedom, and forced conversions",
-      "summary_en": "Broken record: The first India-Pakistan war, Gilgit wins freedom, and forced conversions Dawn",
-      "summary_ur": "Broken record: The first India-Pakistan war, Gilgit wins freedom, and forced conversions Dawn",
-      "body_en": "Broken record: The first India-Pakistan war, Gilgit wins freedom, and forced conversions Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Kashmir: Srinagar sees heaviest snowfall in decades",
+      "title_ur": "Kashmir: Srinagar sees heaviest snowfall in decades",
+      "summary_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
+      "summary_ur": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
+      "body_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Kashmir",
       "tags": [
         "wire"
