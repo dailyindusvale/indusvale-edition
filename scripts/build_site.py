@@ -55,7 +55,7 @@ CITIES = [
     ("ALL", "33.6844", "73.0479", "All Cities", "Asia/Karachi", ["all"]),
     ("Karachi", "24.8607", "67.0011", "Karachi", "Asia/Karachi", ["karachi", "sindh", "psx", "kse", "sbp", "hyderabad", "mqm"]),
     ("Lahore", "31.5204", "74.3587", "Lahore", "Asia/Karachi", ["lahore", "punjab", "multan", "faisalabad", "sialkot", "motorway"]),
-    ("Islamabad", "33.6844", "73.0479", "Islamabad", "Asia/Karachi", ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "cda", "federal"]),
+    ("Islamabad", "33.6844", "73.0479", "Islamabad", "Asia/Karachi", ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "cda", "federal", "taliban", "afghanistan", "kabul"]),
     ("Quetta", "30.1798", "66.9750", "Quetta", "Asia/Karachi", ["quetta", "balochistan", "gwadar", "kalat"]),
     ("Peshawar", "34.0151", "71.5249", "Peshawar", "Asia/Karachi", ["peshawar", "khyber", "kp", "kpk", "swat", "bannu"]),
     ("Muzaffarabad", "34.3700", "73.4711", "Muzaffarabad", "Asia/Karachi", ["muzaffarabad", "neelum", "sharda", "poonch", "bagh", "rawalakot"]),
@@ -74,16 +74,24 @@ CITIES = [
     ("London", "51.5072", "-0.1276", "London", "Europe/London", ["london", "britain", "british", "ftse"]),
     ("Oslo", "59.9139", "10.7522", "Oslo", "Europe/Oslo", ["oslo", "norway", "norwegian"]),
     ("Barcelona", "41.3874", "2.1686", "Barcelona", "Europe/Madrid", ["barcelona", "spain", "spanish"]),
-    ("New York", "40.7128", "-74.0060", "New York", "America/New_York", ["new york", "wall street", "nasdaq", "nyc"]),
+    ("New York", "40.7128", "-74.0060", "New York", "America/New_York", ["new york", "wall street", "nasdaq", "nyc", "trump", "washington", "cuba", "havana"]),
     ("Houston", "29.7604", "-95.3698", "Houston", "America/Chicago", ["houston", "texas"]),
     ("Las Vegas", "36.1699", "-115.1398", "Las Vegas", "America/Los_Angeles", ["las vegas", "nevada"]),
     ("Rio de Janeiro", "-22.9068", "-43.1729", "Rio de Janeiro", "America/Sao_Paulo", ["rio de janeiro", "brazil", "brazilian"]),
     ("Cairo", "30.0444", "31.2357", "Cairo", "Africa/Cairo", ["cairo", "egypt", "egyptian", "suez"]),
-    ("Moscow", "55.7558", "37.6173", "Moscow", "Europe/Moscow", ["moscow", "russia", "russian", "kremlin"]),
+    ("Moscow", "55.7558", "37.6173", "Moscow", "Europe/Moscow", ["moscow", "russia", "russian", "kremlin", "ukraine", "kyiv"]),
     ("Tel Aviv", "32.0853", "34.7818", "Tel Aviv", "Asia/Jerusalem", ["tel aviv", "israel", "israeli"]),
 ]
 
 PULSE_CITIES = ["Islamabad", "Karachi", "Lahore", "Muzaffarabad", "Mirpur", "Skardu", "Srinagar", "Dubai", "London", "New York"]
+
+MARKET_KEYWORDS_RE = re.compile(
+    r"\b(psx|kse-?100|sbp|imf|fbr|ecc|rupee|pkr|dollar|forex|bullion|gold|crude|brent|wti|oil\s+price|"
+    r"petrol|diesel|tariff|tariffs|inflation|gdp|budget|circular\s+debt|tax|exports|imports|trade\s+deficit|"
+    r"stocks|stock\s+market|equities|interest\s+rate|central\s+bank|remittances|privatisation|privatization|"
+    r"revenue|profit|earnings|investor|investors|bond\s+yield|cryptocurrency|bitcoin|economy|economic|lpg|refinery)\b",
+    re.IGNORECASE,
+)
 
 TAG_RE = re.compile(r"<[^>]+>")
 ENCODED_TAG_RE = re.compile(r"&lt;[^&]*&gt;", re.IGNORECASE)
@@ -98,25 +106,33 @@ DANGLING_WORDS = {
     "from", "and", "or", "as", "is", "are", "was", "were", "that", "which", "since",
 }
 
+# STANDALONE final-net purge so zero legacy template text can EVER render
 CANNED_SLOP_RE = re.compile(
     r"(?:"
-    r"Strategists point out that shifts in global energy costs[^.\n]*\.?(?:\s*Looking ahead, investors are watching[^.\n]*\.?)?|"
-    r"Institutional desks and retail investors are closely reassessing risk exposure[^.\n]*\.?|"
-    r"Across South Asian and global trading sessions, pricing benchmarks reflect[^.\n]*\.?|"
-    r"Strategists watching [^\n.]* note that sustained shifts in energy prices[^.\n]*\.?|"
+    r"Strategists point out that shifts in global energy costs[^.\n]*\.?|"
+    r"Looking ahead,\s*investors are watching[^.\n]*\.?|"
+    r"Institutional desks and retail investors are closely reassessing[^.\n]*\.?|"
+    r"Across South Asian and global trading sessions,\s*pricing benchmarks[^.\n]*\.?|"
+    r"Strategists watching [^\n.]* note that sustained shifts[^.\n]*\.?|"
     r"Rapid engagement across [^\n.]* has propelled this topic[^.\n]*\.?|"
     r"Digital verification editors reviewing public threads[^.\n]*\.?|"
     r"The [^\n.]* radar continues tracking verified eyewitness[^.\n]*\.?|"
-    r"Officials, municipal agencies, and local observers in [^\n.]* are responding[^.\n]*\.?|"
-    r"Because regional incidents, weather disruptions, and policy decisions frequently ripple[^.\n]*\.?|"
+    r"Officials,\s*municipal agencies,\s*and local observers in [^\n.]* are responding[^.\n]*\.?|"
+    r"Because regional incidents,\s*weather disruptions,\s*and policy decisions frequently ripple[^.\n]*\.?|"
     r"Daily INDUSVALE'?s [^\n.]* desk will archive subsequent official statements[^.\n]*\.?|"
-    r"Correspondents continue tracking local updates, official advisories, and public response for this dispatch\.?|"
-    r"Daily INDUSVALE bureaus continue tracking primary statements, market liquidity, and local developments for this dispatch\.?|"
-    r"Our regional desks continue monitoring official updates and verified reports\.?|"
-    r"Correspondents across Pakistan, Kashmir, and global bureaus continue tracking this story\.?|"
-    r"Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying[^.\n]*\.?|"
+    r"Documented as part of Daily INDUSVALE'?s permanent long-form archive[^.\n]*\.?|"
+    r"Readers can explore this edition alongside previous weekly dossiers[^.\n]*\.?|"
+    r"Correspondents continue tracking local updates,\s*official advisories[^.\n]*\.?|"
+    r"Daily INDUSVALE bureaus continue tracking primary statements[^.\n]*\.?|"
+    r"Our regional desks continue monitoring official updates[^.\n]*\.?|"
+    r"Correspondents across Pakistan,\s*Kashmir,\s*and global bureaus[^.\n]*\.?|"
+    r"Editorial teams across Islamabad,\s*Karachi,\s*Kashmir[^.\n]*\.?|"
+    r"Reporting teams across Islamabad,\s*Karachi,\s*Lahore[^.\n]*\.?|"
+    r"Bureaus across Pakistan,\s*Kashmir,\s*and international financial centers[^.\n]*\.?|"
     r"Reported across [^\n.]* with verified local desk monitoring\.?|"
-    r"Verified newsroom briefing from [^\n.]*\.?"
+    r"Verified newsroom briefing from [^\n.]*\.?|"
+    r"Full reporting and verified desk context from [^\n.]*\.?|"
+    r"Key developments out of [^\n.]* and regional desks track[^.\n]*\.?"
     r")",
     re.IGNORECASE,
 )
@@ -247,24 +263,21 @@ def _split_sentences(text, urdu=False):
 
 def build_editorial_article(s):
     """
-    Pure, zero-boilerplate article formatter:
+    Pure, zero-boilerplate article renderer:
     - Uses ONLY real story-specific paragraphs (NEVER injects generic templates).
-    - Strictly deduplicates top standfirst (dek) against body paragraphs.
-    - Only renders 'At a Glance' when real story-specific highlights exist.
+    - Deduplicates standfirst (dek) against body so nothing repeats top-to-bottom.
     """
     region = s["region"]
     dateline = region.upper()
     title_en = s["title_en"]
     dek_en = s["summary_en"].strip()
 
-    # Extract real body paragraphs (preserve \n\n written by Gemini / Magazine)
     raw_blocks = [p.strip() for p in (s["body_en"] or "").split("\n\n") if len(p.strip()) >= 20]
     if len(raw_blocks) == 1:
         sents = _split_sentences(raw_blocks[0], urdu=False)
         if len(sents) >= 4:
             raw_blocks = [" ".join(sents[i:i + 2]) for i in range(0, len(sents), 2)]
 
-    # Deduplicate body paragraphs against standfirst & each other
     en_paras = []
     for p in raw_blocks:
         if _is_duplicate(p, dek_en) or _is_duplicate(p, title_en):
@@ -273,8 +286,7 @@ def build_editorial_article(s):
             continue
         en_paras.append(p)
 
-    # If a legacy unexpanded story has no separate body beyond its dek,
-    # promote the dek into the body and suppress the top dek box so NOTHING repeats!
+    # If only 1 factual paragraph exists, promote it into the body and hide the top dek so ZERO text repeats!
     show_dek_en = dek_en
     if not en_paras:
         en_paras = [dek_en or title_en]
@@ -283,7 +295,6 @@ def build_editorial_article(s):
     if en_paras and not re.match(r"^[A-Z\s]{3,24}\s*[—–-]\s+", en_paras[0]):
         en_paras[0] = f"{dateline} — {en_paras[0]}"
 
-    # Urdu deduplication (preserving real multi-paragraph Urdu when present)
     dek_ur = s["summary_ur"].strip()
     ur_blocks = [p.strip() for p in (s["body_ur"] or "").split("\n\n") if len(p.strip()) >= 15]
     ur_paras = []
@@ -299,9 +310,7 @@ def build_editorial_article(s):
         ur_paras = [dek_ur or s["title_ur"]]
         show_dek_ur = ""
 
-    # Only include story-specific highlights (never generic boilerplate)
     takeaways = [h for h in (s.get("highlights_en") or []) if len(h.strip()) >= 12][:3]
-
     word_total = len(show_dek_en.split()) + sum(len(p.split()) for p in en_paras)
     read_min = max(1, round(word_total / 175))
     return show_dek_en, en_paras, show_dek_ur, ur_paras, takeaways, read_min
@@ -316,8 +325,7 @@ def normalize_loaded_story(raw, force_desk=None):
     desk = force_desk or str(raw.get("desk") or "WIRE").upper()
     if desk not in {"WIRE", "MARKETS", "SOCIAL", "MAGAZINE"}:
         desk = "WIRE"
-    region = clean_text(raw.get("region") or "Islamabad", 38) or "Islamabad"
-    src = clean_text(raw.get("source_name") or "INDUSVALE", 38) or "INDUSVALE"
+
     summary_en = clean_text(raw.get("summary_en") or "", 320)
     body_en = clean_multiline(raw.get("body_en") or "", 2800)
     if not summary_en and body_en:
@@ -326,6 +334,13 @@ def normalize_loaded_story(raw, force_desk=None):
         summary_en = title_en
     if not body_en:
         body_en = summary_en
+
+    # Render-time desk sanity guard (prevents diplomacy/world stories from wearing MARKETS badge)
+    if not force_desk and desk == "MARKETS" and not MARKET_KEYWORDS_RE.search(f"{title_en} {summary_en}"):
+        desk = "WIRE"
+
+    region = clean_text(raw.get("region") or "Islamabad", 38) or "Islamabad"
+    src = clean_text(raw.get("source_name") or "INDUSVALE", 38) or "INDUSVALE"
 
     t_ur = clean_text(raw.get("title_ur") or "", 180)
     s_ur = clean_text(raw.get("summary_ur") or "", 460)
@@ -488,7 +503,7 @@ def generate_pwa_assets():
     }
     (DIST_DIR / "manifest.webmanifest").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-    sw_js = """const CACHE_NAME = 'indusvale-pwa-v3';
+    sw_js = """const CACHE_NAME = 'indusvale-pwa-v4';
 const CORE_ASSETS = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -1954,7 +1969,7 @@ def main():
     (DIST_DIR / "index.html").write_text(page, encoding="utf-8")
     ur_ok = sum(1 for s in all_stories if s["has_ur"])
     img_ok = sum(1 for s in all_stories if s["image_url"])
-    print(f"Built dist/index.html + PWA (v3) | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
+    print(f"Built dist/index.html + PWA (v4) | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
 
 
 if __name__ == "__main__":
