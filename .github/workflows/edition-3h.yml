@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update-edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,7 +31,7 @@ jobs:
       - name: Install dependencies
         run: pip install google-genai requests feedparser pillow
 
-      - name: Generate 3-hourly markets, news, weekly magazine & media
+      - name: Generate 3-hourly markets, news, Urdu backfill & AI WebP media
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COMMODITIES_JSON_URL: ${{ secrets.COMMODITIES_JSON_URL }}
@@ -56,7 +56,7 @@ jobs:
             echo "No edition changes to commit."
             exit 0
           fi
-          git commit -m "edition: live markets, permanent archive & site build $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "edition: live markets, Urdu, AI media & archive $(date -u +'%Y-%m-%d %H:%M UTC')"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
