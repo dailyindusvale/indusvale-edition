@@ -1,13 +1,43 @@
 {
-  "generated_at": "2026-12-28 01:18 PKT",
+  "generated_at": "2026-12-28 07:39 PKT",
   "counts": {
     "news": 29,
-    "social": 5,
+    "social": 0,
     "published": 16
   },
   "stories": [
     {
       "id": "wire-2026-12-28-0",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-28",
+      "title_en": "Economy better placed to sustain growth: SBP chief",
+      "title_ur": "Economy better placed to sustain growth: SBP chief",
+      "summary_en": "SBP Governor Jameel Ahmed. —White Star / Fahim Siddiqi • Says important to move beyond stabilisation with burgeoning economy • Lasting growth requires shift towards investment, manufacturing and exports • SBP expects growth to be close to 4pc this year STATE Bank Governor Jameel.",
+      "summary_ur": "SBP Governor Jameel Ahmed. —White Star / Fahim Siddiqi • Says important to move beyond stabilisation with burgeoning economy • Lasting growth requires shift towards investment, manufacturing and exports • SBP expects growth to be close to 4pc this year STATE Bank Governor Jameel.",
+      "body_en": "SBP Governor Jameel Ahmed. —White Star / Fahim Siddiqi • Says important to move beyond stabilisation with burgeoning economy • Lasting growth requires shift towards investment, manufacturing and exports • SBP expects growth to be close to 4pc this year STATE Bank Governor Jameel. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-28-1",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-28",
+      "title_en": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
+      "title_ur": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
+      "summary_en": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera. The two neighbours have been locked in a cycle of.",
+      "summary_ur": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera. The two neighbours have been locked in a cycle of.",
+      "body_en": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera. The two neighbours have been locked in a cycle of. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-28-2",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-28",
@@ -22,7 +52,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-28-1",
+      "id": "wire-2026-12-28-3",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-28",
@@ -37,7 +67,7 @@
       ]
     },
     {
-      "id": "wire-2026-12-28-2",
+      "id": "wire-2026-12-28-4",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-28",
@@ -52,45 +82,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-28-3",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-28",
-      "title_en": "Mercury drops to -12ºC in Kalat, -5°C in Quetta as cold winds sweep through Balochistan",
-      "title_ur": "Mercury drops to -12ºC in Kalat, -5°C in Quetta as cold winds sweep through Balochistan",
-      "summary_en": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological Department’s (PMD) Regional Meteorological Centre.",
-      "summary_ur": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological Department’s (PMD) Regional Meteorological Centre.",
-      "body_en": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological Department’s (PMD) Regional Meteorological Centre. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-4",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-28",
-      "title_en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah commander",
-      "title_ur": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah commander",
-      "summary_en": "Israel carried out a series of airstrikes on Sunday in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, security officials and witnesses told Reuters , a day after it killed the group’s military commander. The strikes mark an escalation in Israeli military action in.",
-      "summary_ur": "Israel carried out a series of airstrikes on Sunday in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, security officials and witnesses told Reuters , a day after it killed the group’s military commander. The strikes mark an escalation in Israeli military action in.",
-      "body_en": "Israel carried out a series of airstrikes on Sunday in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, security officials and witnesses told Reuters , a day after it killed the group’s military commander. The strikes mark an escalation in Israeli military action in. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-28-5",
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "No party should have reservations about seeking public opinion: Tarar",
-      "title_ur": "No party should have reservations about seeking public opinion: Tarar",
-      "summary_en": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari, Pakistan Peoples Party (PPP) Chairman.",
-      "summary_ur": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari, Pakistan Peoples Party (PPP) Chairman.",
-      "body_en": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari, Pakistan Peoples Party (PPP) Chairman. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Trump won't sign China AI chip bill but will let it become law",
+      "title_ur": "Trump won't sign China AI chip bill but will let it become law",
+      "summary_en": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a.",
+      "summary_ur": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a.",
+      "body_en": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -101,11 +101,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "Ukraine says hit Russian factory with domestic ballistic missile",
-      "title_ur": "Ukraine says hit Russian factory with domestic ballistic missile",
-      "summary_en": "KYIV: Ukrainian President Volodymyr Zelensky said on Sunday that Kyiv had, for the first time, used a domestically built ballistic missile to strike a target inside Russia. “An important long-range operation of ours. A military target. A facility in the Bryansk region - the.",
-      "summary_ur": "KYIV: Ukrainian President Volodymyr Zelensky said on Sunday that Kyiv had, for the first time, used a domestically built ballistic missile to strike a target inside Russia. “An important long-range operation of ours. A military target. A facility in the Bryansk region - the.",
-      "body_en": "KYIV: Ukrainian President Volodymyr Zelensky said on Sunday that Kyiv had, for the first time, used a domestically built ballistic missile to strike a target inside Russia. “An important long-range operation of ours. A military target. A facility in the Bryansk region - the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "PPP pledges to continue Benazir’s struggle for democracy",
+      "title_ur": "PPP pledges to continue Benazir’s struggle for democracy",
+      "summary_en": "RAWALPINDI: Pakistan Peoples Party (PPP) Rawalpindi City organised a large public gathering at Liaquat Bagh to mark the 19th death anniversary of former prime minister Benazir Bhutto, with party leaders and workers from Rawalpindi city and all districts and tehsils of the.",
+      "summary_ur": "RAWALPINDI: Pakistan Peoples Party (PPP) Rawalpindi City organised a large public gathering at Liaquat Bagh to mark the 19th death anniversary of former prime minister Benazir Bhutto, with party leaders and workers from Rawalpindi city and all districts and tehsils of the.",
+      "body_en": "RAWALPINDI: Pakistan Peoples Party (PPP) Rawalpindi City organised a large public gathering at Liaquat Bagh to mark the 19th death anniversary of former prime minister Benazir Bhutto, with party leaders and workers from Rawalpindi city and all districts and tehsils of the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -116,11 +116,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "Israel central bank chief to step down, warns of economic challenges",
-      "title_ur": "Israel central bank chief to step down, warns of economic challenges",
-      "summary_en": "OCCUPIED JERUSALEM: Israel’s central bank governor Amir Yaron submitted his resignation to Prime Minister Gadi Eisenkot on Sunday, warning of challenges facing the country’s economy after years of war but offering no reason for his decision to step down. Yaron, 62, has held the.",
-      "summary_ur": "OCCUPIED JERUSALEM: Israel’s central bank governor Amir Yaron submitted his resignation to Prime Minister Gadi Eisenkot on Sunday, warning of challenges facing the country’s economy after years of war but offering no reason for his decision to step down. Yaron, 62, has held the.",
-      "body_en": "OCCUPIED JERUSALEM: Israel’s central bank governor Amir Yaron submitted his resignation to Prime Minister Gadi Eisenkot on Sunday, warning of challenges facing the country’s economy after years of war but offering no reason for his decision to step down. Yaron, 62, has held the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Kashmir observes Benazir’s 19th martyrdom anniversary with reverence",
+      "title_ur": "Kashmir observes Benazir’s 19th martyrdom anniversary with reverence",
+      "summary_en": "MIRPUR: Pakistan Peoples Party (PPP) activists and supporters across Azad Jammu and Kashmir on Sunday observed the 19th martyrdom anniversary of former Prime Minister and party chairperson Benazir Bhutto with solemnity and reverence, paying tribute to her political struggle and.",
+      "summary_ur": "MIRPUR: Pakistan Peoples Party (PPP) activists and supporters across Azad Jammu and Kashmir on Sunday observed the 19th martyrdom anniversary of former Prime Minister and party chairperson Benazir Bhutto with solemnity and reverence, paying tribute to her political struggle and.",
+      "body_en": "MIRPUR: Pakistan Peoples Party (PPP) activists and supporters across Azad Jammu and Kashmir on Sunday observed the 19th martyrdom anniversary of former Prime Minister and party chairperson Benazir Bhutto with solemnity and reverence, paying tribute to her political struggle and. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -131,11 +131,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
-      "title_ur": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
-      "summary_en": "KOLKATA/DHAKA: Indian authorities in the border state of West Bengal will ensure the safety of ousted former Bangladeshi Prime Minister Sheikh Hasina if she travels through the state for her planned return home, the state’s chief minister said on Sunday. Hasina, 79, who fled to.",
-      "summary_ur": "KOLKATA/DHAKA: Indian authorities in the border state of West Bengal will ensure the safety of ousted former Bangladeshi Prime Minister Sheikh Hasina if she travels through the state for her planned return home, the state’s chief minister said on Sunday. Hasina, 79, who fled to.",
-      "body_en": "KOLKATA/DHAKA: Indian authorities in the border state of West Bengal will ensure the safety of ousted former Bangladeshi Prime Minister Sheikh Hasina if she travels through the state for her planned return home, the state’s chief minister said on Sunday. Hasina, 79, who fled to. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "KP launches decisive campaign against pollution",
+      "title_ur": "KP launches decisive campaign against pollution",
+      "summary_en": "PESHAWAR: Prioritising the protection of human life and the preservation of clean and healthy environment bestowed by nature, the government of Khyber Pakhtunkhwa, through its Climate Change, Forestry, Environment & Wildlife Department and the Environmental Protection Agency.",
+      "summary_ur": "PESHAWAR: Prioritising the protection of human life and the preservation of clean and healthy environment bestowed by nature, the government of Khyber Pakhtunkhwa, through its Climate Change, Forestry, Environment & Wildlife Department and the Environmental Protection Agency.",
+      "body_en": "PESHAWAR: Prioritising the protection of human life and the preservation of clean and healthy environment bestowed by nature, the government of Khyber Pakhtunkhwa, through its Climate Change, Forestry, Environment & Wildlife Department and the Environmental Protection Agency. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -146,11 +146,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "Iran says it will continue nuclear activities 'stronger than before",
-      "title_ur": "Iran says it will continue nuclear activities 'stronger than before",
-      "summary_en": "DUBAI: Iran will continue its nuclear work “stronger than before”, Mohammad Eslami, head of the country’s Atomic Energy Organisation, told state media on Sunday, adding that there had been no reduction in the pace or scale of Tehran’s nuclear activities. US-Israeli strikes.",
-      "summary_ur": "DUBAI: Iran will continue its nuclear work “stronger than before”, Mohammad Eslami, head of the country’s Atomic Energy Organisation, told state media on Sunday, adding that there had been no reduction in the pace or scale of Tehran’s nuclear activities. US-Israeli strikes.",
-      "body_en": "DUBAI: Iran will continue its nuclear work “stronger than before”, Mohammad Eslami, head of the country’s Atomic Energy Organisation, told state media on Sunday, adding that there had been no reduction in the pace or scale of Tehran’s nuclear activities. US-Israeli strikes. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "KP introduces surveillance system to protect forests",
+      "title_ur": "KP introduces surveillance system to protect forests",
+      "summary_en": "PESHAWAR: The Khyber Pakhtunkhwa government has decided to introduce a modern surveillance and command system to protect forests from wildfires through advanced technology. Advisor to the Governor Khyber Pakhtunkhwa Tariq Mahmood Pasha said that a comprehensive system has been.",
+      "summary_ur": "PESHAWAR: The Khyber Pakhtunkhwa government has decided to introduce a modern surveillance and command system to protect forests from wildfires through advanced technology. Advisor to the Governor Khyber Pakhtunkhwa Tariq Mahmood Pasha said that a comprehensive system has been.",
+      "body_en": "PESHAWAR: The Khyber Pakhtunkhwa government has decided to introduce a modern surveillance and command system to protect forests from wildfires through advanced technology. Advisor to the Governor Khyber Pakhtunkhwa Tariq Mahmood Pasha said that a comprehensive system has been. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -191,11 +191,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-28",
-      "title_en": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-      "title_ur": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-      "summary_en": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ Al Jazeera",
-      "summary_ur": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ Al Jazeera",
-      "body_en": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’ Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Adopting strategy for solving problems facing Karachi inevitable: PDP",
+      "title_ur": "Adopting strategy for solving problems facing Karachi inevitable: PDP",
+      "summary_en": "Adopting strategy for solving problems facing Karachi inevitable: PDP Business Recorder",
+      "summary_ur": "Adopting strategy for solving problems facing Karachi inevitable: PDP Business Recorder",
+      "body_en": "Adopting strategy for solving problems facing Karachi inevitable: PDP Business Recorder Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -206,11 +206,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-28",
-      "title_en": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province",
-      "title_ur": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province",
-      "summary_en": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province Dawn",
-      "summary_ur": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province Dawn",
-      "body_en": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Economy survives shock, not slump",
+      "title_ur": "Economy survives shock, not slump",
+      "summary_en": "Economy survives shock, not slump The Express Tribune",
+      "summary_ur": "Economy survives shock, not slump The Express Tribune",
+      "body_en": "Economy survives shock, not slump The Express Tribune Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -221,11 +221,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-28",
-      "title_en": "Malaysia, Pakistan Eye Stronger Trade and Investment Ties: Mohd Yunus Ibrahim",
-      "title_ur": "Malaysia, Pakistan Eye Stronger Trade and Investment Ties: Mohd Yunus Ibrahim",
-      "summary_en": "Malaysia, Pakistan Eye Stronger Trade and Investment Ties: Mohd Yunus Ibrahim Biz Today",
-      "summary_ur": "Malaysia, Pakistan Eye Stronger Trade and Investment Ties: Mohd Yunus Ibrahim Biz Today",
-      "body_en": "Malaysia, Pakistan Eye Stronger Trade and Investment Ties: Mohd Yunus Ibrahim Biz Today Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+      "title_ur": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+      "summary_en": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues WHEC.com",
+      "summary_ur": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues WHEC.com",
+      "body_en": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues WHEC.com Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
