@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import sys
 import time
+import requests
 from google import genai
 from google.genai import types
 
@@ -18,14 +19,28 @@ ROOT = SCRIPT_DIR.parent
 ARCHIVE_FILE = ROOT / "content" / "archive" / "stories.json"
 MAGAZINE_DIR = ROOT / "content" / "magazine"
 MANUAL_DIR = ROOT / "content" / "manual"
+MEDIA_DIR = ROOT / "content" / "media"
+MARKET_FILE = ROOT / "data" / "market.json"
 AUDIT_LOG_FILE = ROOT / "content" / "archive" / "editor_audit_log.json"
 
 MAX_AUDIT_PASSES = 3
 LOOP_INTERVAL_SECONDS = 3
-MAX_AI_WRITE_STORIES_PER_RUN = 30
-MAX_AI_GEN_IMAGES_PER_AUDIT = 16
+MAX_AI_GEN_IMAGES_PER_AUDIT = 14
+MAX_STORIES_TO_EXPAND_PER_RUN = 30
+EXPAND_BATCH_SIZE = 6
 
-# Strict 18+, Abusive, Profanity, NSFW & Red-Line Filter
+TEXT_MODELS = ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite")
+
+VALID_CITIES = [
+    "Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar",
+    "Muzaffarabad", "Mirpur", "Skardu", "Gilgit", "Srinagar",
+    "Singapore", "Dubai", "Kuala Lumpur", "Sydney", "Auckland",
+    "Tokyo", "Berlin", "Paris", "London", "Oslo", "Barcelona",
+    "New York", "Houston", "Las Vegas", "Rio de Janeiro",
+    "Cairo", "Moscow", "Tel Aviv",
+]
+
+# Deterministic 18+, Abusive, Profanity & NSFW Red-Line Filter
 RED_LINE_RE = re.compile(
     r"\b("
     r"porn|porno|xxx|nsfw|onlyfans|nude|nudes|naked|hentai|sex\s*tape|escort|prostitut\w*|"
@@ -35,12 +50,33 @@ RED_LINE_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Scrubs all previously injected generic/canned template slop from archive
+CANNED_SLOP_RE = re.compile(
+    r"(?:"
+    r"Strategists point out that shifts in global energy costs[^.\n]*\.?(?:\s*Looking ahead, investors are watching[^.\n]*\.?)?|"
+    r"Institutional desks and retail investors are closely reassessing risk exposure[^.\n]*\.?|"
+    r"Across South Asian and global trading sessions, pricing benchmarks reflect[^.\n]*\.?|"
+    r"Strategists watching [^\n.]* note that sustained shifts in energy prices[^.\n]*\.?|"
+    r"Rapid engagement across [^\n.]* has propelled this topic[^.\n]*\.?|"
+    r"Digital verification editors reviewing public threads[^.\n]*\.?|"
+    r"The [^\n.]* radar continues tracking verified eyewitness[^.\n]*\.?|"
+    r"Officials, municipal agencies, and local observers in [^\n.]* are responding[^.\n]*\.?|"
+    r"Because regional incidents, weather disruptions, and policy decisions frequently ripple[^.\n]*\.?|"
+    r"Daily INDUSVALE'?s [^\n.]* desk will archive subsequent official statements[^.\n]*\.?|"
+    r"Correspondents continue tracking local updates, official advisories, and public response for this dispatch\.?|"
+    r"Daily INDUSVALE bureaus continue tracking primary statements, market liquidity, and local developments for this dispatch\.?|"
+    r"Our regional desks continue monitoring official updates and verified reports\.?|"
+    r"Correspondents across Pakistan, Kashmir, and global bureaus continue tracking this story\.?|"
+    r"Reported across [^\n.]* with verified local desk monitoring\.?|"
+    r"Verified newsroom briefing from [^\n.]*\.?"
+    r")",
+    re.IGNORECASE,
+)
+
 COPYRIGHT_BOILERPLATE_RE = re.compile(
     r"(all rights reserved|copyright\s*©?\s*\d{4}[^.]*\.?|published in [a-z\s]+ on [a-z0-9,\s]+\.?|"
     r"reuters\s*[-—]\s*|associated press\s*[-—]\s*|afp\s*[-—]\s*|click here to read more[^.]*\.?|"
-    r"subscribe to continue reading[^.]*\.?|follow us on [a-z\s,]+|"
-    r"correspondents continue tracking local updates, official advisories, and public response for this dispatch\.?|"
-    r"correspondents on the [a-z0-9\s]+ desk are verifying[^.]*\.?)",
+    r"subscribe to continue reading[^.]*\.?|follow us on [a-z\s,]+)",
     re.IGNORECASE,
 )
 
@@ -48,11 +84,77 @@ FORBIDDEN_TERMS_RE = re.compile(r"\b(ajk|azad jammu\s*&?\s*kashmir|ladakh|leh)\b
 TAG_RE = re.compile(r"<[^>]+>")
 URL_RE = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
 URDU_RE = re.compile(r"[\u0600-\u06FF]{3,}")
-WS_RE = re.compile(r"\s+")
+INLINE_WS_RE = re.compile(r"[ \t\r\f\v]+")
+
+CITY_PHOTO_QUERIES = {
+    "Karachi": "Karachi skyline Pakistan",
+    "Lahore": "Lahore Badshahi Mosque skyline Pakistan",
+    "Islamabad": "Islamabad Faisal Mosque Margalla Hills",
+    "Quetta": "Quetta Balochistan mountains Pakistan",
+    "Peshawar": "Peshawar Khyber Pakhtunkhwa architecture",
+    "Muzaffarabad": "Muzaffarabad Neelum Valley Kashmir mountains",
+    "Mirpur": "Mangla Dam Mirpur Kashmir lake",
+    "Skardu": "Skardu Karakoram mountains valley",
+    "Gilgit": "Gilgit Hunza mountains valley",
+    "Srinagar": "Srinagar Dal Lake Kashmir mountains",
+    "Singapore": "Singapore Marina Bay skyline",
+    "Dubai": "Dubai skyline Burj Khalifa",
+    "Kuala Lumpur": "Kuala Lumpur skyline Petronas Towers",
+    "Sydney": "Sydney Opera House Harbour skyline",
+    "Auckland": "Auckland skyline New Zealand",
+    "Tokyo": "Tokyo skyline Shibuya Japan",
+    "Berlin": "Berlin skyline Brandenburg Gate Germany",
+    "Paris": "Paris skyline Eiffel Tower France",
+    "London": "London skyline Canary Wharf Thames",
+    "Oslo": "Oslo Norway fjord skyline",
+    "Barcelona": "Barcelona Spain aerial skyline",
+    "New York": "New York City Manhattan skyline",
+    "Houston": "Houston Texas skyline",
+    "Las Vegas": "Las Vegas Strip skyline dusk",
+    "Rio de Janeiro": "Rio de Janeiro Sugarloaf skyline",
+    "Cairo": "Cairo Egypt Nile skyline",
+    "Moscow": "Moscow skyline Russia",
+    "Tel Aviv": "Tel Aviv skyline Mediterranean coast",
+}
 
 
 def pkt_now_str():
     return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5))).strftime("%Y-%m-%d %H:%M:%S PKT")
+
+
+def clean_single_line(val, max_len=300):
+    t = str(val or "")
+    t = TAG_RE.sub(" ", t)
+    t = URL_RE.sub(" ", t)
+    t = CANNED_SLOP_RE.sub(" ", t)
+    t = COPYRIGHT_BOILERPLATE_RE.sub(" ", t)
+    t = FORBIDDEN_TERMS_RE.sub("Kashmir", t)
+    t = re.sub(r"\s+", " ", t).strip(" -–—:;\"'<>|&•·")
+    if max_len and len(t) > max_len:
+        t = t[:max_len].rsplit(" ", 1)[0].rstrip(",;:")
+    return t
+
+
+def clean_paragraphs(val, max_len=2400):
+    """Preserve real \n\n paragraph breaks while stripping HTML, URLs, boilerplate & canned slop."""
+    if isinstance(val, list):
+        raw_parts = [str(p) for p in val if str(p).strip()]
+    else:
+        raw_parts = re.split(r"\n\s*\n+", str(val or ""))
+    out = []
+    for part in raw_parts:
+        p = TAG_RE.sub(" ", part)
+        p = URL_RE.sub(" ", p)
+        p = CANNED_SLOP_RE.sub(" ", p)
+        p = COPYRIGHT_BOILERPLATE_RE.sub(" ", p)
+        p = FORBIDDEN_TERMS_RE.sub("Kashmir", p)
+        p = INLINE_WS_RE.sub(" ", p).replace("\n", " ").strip(" -–—:;\"'<>|&•·")
+        if len(p) >= 24:
+            out.append(p)
+    joined = "\n\n".join(out)
+    if max_len and len(joined) > max_len:
+        joined = joined[:max_len].rsplit(".", 1)[0].strip() + "."
+    return joined
 
 
 def is_safe_story(s):
@@ -60,229 +162,164 @@ def is_safe_story(s):
     return not bool(RED_LINE_RE.search(blob))
 
 
-def _token_set(text):
-    return set(re.findall(r"[a-z0-9]{3,}", str(text or "").lower()))
-
-
-def overlap_ratio(a, b):
-    ta, tb = _token_set(a), _token_set(b)
-    if not ta or not tb:
-        return 0.0
-    return len(ta & tb) / max(min(len(ta), len(tb)), 1)
-
-
-def clean_sentence_block(val, is_headline=False):
-    c = TAG_RE.sub(" ", str(val or ""))
-    c = URL_RE.sub(" ", c)
-    c = COPYRIGHT_BOILERPLATE_RE.sub(" ", c)
-    c = FORBIDDEN_TERMS_RE.sub("Kashmir", c)
-    c = re.sub(r"\s*(?:\.{2,}|…)\s*$", "", c)
-    c = WS_RE.sub(" ", c).strip(" -–—:;\"'<>|&•·")
-    if is_headline:
-        return c.rstrip(".…")
-    if c and c[-1] not in ".!?۔":
-        c += "."
-    return c
-
-
-def dedupe_summary_and_body(s):
-    """Hard gate: ensures top dek (summary_en) and bottom body paragraphs NEVER repeat each other."""
+def enforce_copyright_and_scrub(s):
     changed = False
-    title_clean = clean_sentence_block(s.get("title_en", ""), is_headline=True)[:130]
-    if title_clean and title_clean != s.get("title_en"):
-        s["title_en"] = title_clean
+    new_title = clean_single_line(s.get("title_en", ""), 138)
+    new_sum = clean_single_line(s.get("summary_en", ""), 300)
+    new_body = clean_paragraphs(s.get("body_en", ""), 2400)
+
+    if new_title != (s.get("title_en") or ""):
+        s["title_en"] = new_title
+        changed = True
+    if new_sum != (s.get("summary_en") or ""):
+        s["summary_en"] = new_sum
+        changed = True
+    if new_body != (s.get("body_en") or ""):
+        s["body_en"] = new_body
         changed = True
 
-    summary_clean = clean_sentence_block(s.get("summary_en", ""), is_headline=False)
-    if summary_clean and summary_clean != s.get("summary_en"):
-        s["summary_en"] = summary_clean
-        changed = True
-
-    raw_body = str(s.get("body_en") or "").strip()
-    if raw_body:
-        paras = [clean_sentence_block(p, is_headline=False) for p in re.split(r"\n{2,}", raw_body) if p.strip()]
-        deduped = []
-        for idx, p in enumerate(paras):
-            if not p or len(p.split()) < 8:
-                continue
-            # Drop any sentence in paragraph 1 that duplicates the standfirst/dek
-            if idx == 0 and summary_clean:
-                sents = [st.strip() for st in re.split(r"(?<=[.!?])\s+", p) if st.strip()]
-                kept_sents = [st for st in sents if overlap_ratio(st, summary_clean) < 0.68 and st.lower() not in summary_clean.lower()]
-                p = " ".join(kept_sents).strip()
-            if p and len(p.split()) >= 10 and overlap_ratio(p, summary_clean) < 0.72:
-                # Also prevent duplicate paragraphs within the body itself
-                if all(overlap_ratio(p, prev_p) < 0.75 for prev_p in deduped):
-                    deduped.append(p)
-        new_body = "\n\n".join(deduped)
-        if new_body != raw_body:
-            s["body_en"] = new_body
+    # If canned slop got stripped leaving < 2 real paragraphs, mark for fresh Gemini expansion
+    real_paras = [p for p in (s.get("body_en") or "").split("\n\n") if len(p.strip()) >= 40]
+    if len(real_paras) < 2 or not isinstance(s.get("highlights_en"), list) or len(s.get("highlights_en") or []) < 2:
+        if s.get("editorial_expanded"):
+            s["editorial_expanded"] = False
             changed = True
     return changed
 
 
-def needs_editorial_expansion(s):
-    body = str(s.get("body_en") or "").strip()
-    paras = [p for p in body.split("\n\n") if len(p.split()) >= 12]
-    if len(paras) < 3 or len(body.split()) < 95:
-        return True
-    if not s.get("key_points") or len(s.get("key_points")) < 2:
-        return True
-    if int(s.get("editorial_v") or 0) < 2:
-        return True
-    return False
+def sanitize_market_json():
+    """Repair wildly out-of-range index glitches (e.g. KSE-100 showing 400,700) from official PSX feed."""
+    if not MARKET_FILE.exists():
+        return
+    try:
+        m = json.loads(MARKET_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    kse = m.get("kse100")
+    if isinstance(kse, (int, float)) and (kse > 280000 or kse < 50000):
+        fixed = None
+        try:
+            r = requests.get("https://dps.psx.com.pk/timeseries/eod/KSE100", timeout=8)
+            if r.status_code == 200:
+                pts = (r.json() or {}).get("data") or []
+                vals = [float(p[1]) for p in pts[:6] if isinstance(p, list) and len(p) >= 2 and 50000 < float(p[1]) < 280000]
+                if len(vals) >= 2:
+                    curr, prev = vals[0], vals[1]
+                    for v in vals[1:]:
+                        if abs(v - curr) > 1e-6:
+                            prev = v
+                            break
+                    pct = round(((curr - prev) / prev) * 100.0, 2)
+                    m["kse100"] = round(curr, 2)
+                    m.setdefault("prev", {})["kse100"] = round(prev, 2)
+                    m.setdefault("changes", {})["kse100"] = pct
+                    fixed = curr
+        except Exception as exc:
+            print(f"PSX KSE-100 repair warning: {exc}")
+        if fixed is None:
+            prev_k = (m.get("prev") or {}).get("kse100")
+            if isinstance(prev_k, (int, float)) and 50000 < prev_k < 280000:
+                m["kse100"] = round(float(prev_k), 2)
+                m.setdefault("changes", {})["kse100"] = 0.0
+                fixed = prev_k
+        if fixed is not None:
+            MARKET_FILE.write_text(json.dumps(m, indent=2), encoding="utf-8")
+            print(f"Market guard repaired bogus KSE-100 ({kse}) -> {fixed}")
 
 
-def deterministic_expand_story(s):
+def call_gemini_batch(api_key, prompt):
+    client = genai.Client(api_key=api_key)
+    try:
+        for model_id in TEXT_MODELS:
+            try:
+                resp = client.models.generate_content(
+                    model=model_id,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        temperature=0.25,
+                        response_mime_type="application/json",
+                    ),
+                )
+                text = (resp.text or "").strip()
+                if text.startswith("```"):
+                    text = text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
+                data = json.loads(text)
+                if isinstance(data, list):
+                    return data
+            except Exception as exc:
+                print(f"AI Editor model {model_id} skipped: {exc}")
+    finally:
+        client.close()
+    return None
+
+
+def ai_expand_and_audit_stories(api_key, stories):
     """
-    Zero-repetition 3-paragraph Reuters/BBC-structured fallback when Gemini quota is exceeded.
-    Guarantees distinct dek, 3 Key Takeaways, and 3 rich non-overlapping paragraphs.
+    Gemini Chief News Editor:
+    - Writes 3 genuinely unique, story-specific journalistic paragraphs per story (Reuters/BBC/Al Jazeera style).
+    - Zero duplication between standfirst (summary_en) and body paragraphs.
+    - Generates 3 story-specific 'At a Glance' bullet points.
+    - Corrects misclassified desk (WIRE/MARKETS/SOCIAL) and primary city/region.
+    - Enforces 18+/abuse/copyright safety red lines.
+    - Produces matching idiomatic Urdu (title_ur, summary_ur, body_ur).
     """
-    title = clean_sentence_block(s.get("title_en") or "Regional Briefing", is_headline=True)
-    region = s.get("region") or "Islamabad"
-    desk = (s.get("desk") or "WIRE").upper()
-    platform = (s.get("platform") or "").title()
-    src = s.get("source_name") or "INDUSVALE"
-    dek = clean_sentence_block(s.get("summary_en") or "", is_headline=False)
-    low = f"{title} {dek} {region} {desk}".lower()
-
-    if not dek or overlap_ratio(dek, title) > 0.85:
-        dek = f"Fresh reporting from {region} highlights developing shifts around {title.lower()}, drawing close attention from policymakers and local observers."
-
-    # Build topic-specific, non-repetitive analytical paragraphs (zero copy of dek!)
-    if desk == "MARKETS" or any(k in low for k in ("oil", "gold", "stock", "dollar", "psx", "kse", "imf", "inflation", "bank", "petrol", "economy")):
-        p1 = (
-            f"{region.upper()} — Institutional analysts and market participants are assessing the near-term pricing implications of {title}, "
-            f"weighing macro liquidity, commodity benchmarks, and cross-border capital flows across the current trading cycle."
-        )
-        p2 = (
-            "Strategists point out that shifts in global energy costs, sovereign yields, and foreign-exchange spreads quickly transmit into corporate margins, "
-            "import bills, and household inflation expectations—particularly across import-sensitive emerging markets and regional trading hubs."
-        )
-        p3 = (
-            "Looking ahead, investors are watching central-bank policy guidance, quarterly earnings revisions, and physical commodity inventories "
-            "for confirmation on whether current price momentum stabilizes or triggers broader portfolio rebalancing."
-        )
-        kps = [
-            f"Markets focus on macro and sector impact in {region} and connected trading hubs.",
-            "Energy, FX, and rate expectations remain the primary transmission channels to watch.",
-            f"Compiled from verified financial reporting and {src} desk tracking."
-        ]
-    elif desk == "SOCIAL":
-        plat_lbl = platform or "social platforms"
-        p1 = (
-            f"{region.upper()} — Online engagement surged across {plat_lbl} as users, journalists, and civic commentators shared updates and reactions surrounding {title}."
-        )
-        p2 = (
-            f"Public discussion has centered on on-the-ground verification, practical day-to-day impacts for residents in {region}, "
-            "and how official institutions are responding to real-time community feedback circulating in digital feeds."
-        )
-        p3 = (
-            f"Daily INDUSVALE's Social Radar cross-checks viral threads from {plat_lbl} against municipal advisories and primary press dispatches "
-            "to separate verified developments from unconfirmed online speculation."
-        )
-        kps = [
-            f"Trending across {plat_lbl} with rising reader interest linked to {region}.",
-            "Community debate focuses on immediate local impact and official response.",
-            "Cross-checked by the INDUSVALE editorial desk against primary updates."
-        ]
-    elif any(k in low for k in ("snow", "fog", "rain", "earthquake", "traffic", "motorway", "highway", "flight", "road", "weather")):
-        p1 = (
-            f"{region.upper()} — Transport operators, commuters, and emergency management teams across {region} are adjusting schedules and route plans following {title}."
-        )
-        p2 = (
-            "Weather-driven visibility drops and seasonal highway disruptions typically place added pressure on inter-city freight, regional aviation, "
-            "and municipal power distribution, prompting authorities to issue real-time commuter advisories."
-        )
-        p3 = (
-            f"Residents and travelers moving through {region} are advised to check official motorway, aviation, and meteorological bulletins "
-            "before departure while field crews work to keep primary arteries clear."
-        )
-        kps = [
-            f"Active mobility and weather watch affecting key corridors around {region}.",
-            "Inter-city freight, flight schedules, and utility crews remain on high alert.",
-            "Commuters are urged to follow official municipal and meteorological advisories."
-        ]
-    else:
-        p1 = (
-            f"{region.upper()} — Officials, civic stakeholders, and regional observers in {region} are evaluating the immediate fallout from {title}, "
-            "as fresh details emerge through formal briefings and local reporting."
-        )
-        p2 = (
-            "Policy analysts note that developments of this scale carry practical consequences for administrative coordination, institutional accountability, "
-            "and public confidence across both local constituencies and connected international partners."
-        )
-        p3 = (
-            f"Attention now turns to formal follow-up statements, regulatory filings, and implementation timelines over the coming days "
-            f"as the {src} desk tracks verified progress on the ground."
-        )
-        kps = [
-            f"Key regional development centered on {region} with wider policy implications.",
-            "Stakeholders are tracking institutional follow-through and official clarifications.",
-            f"Verified and summarized by the Daily INDUSVALE editorial team ({src})."
-        ]
-
-    s["title_en"] = title
-    s["summary_en"] = dek
-    s["body_en"] = f"{p1}\n\n{p2}\n\n{p3}"
-    s["key_points"] = kps
-    s["editorial_v"] = 2
-
-
-def ai_editorial_expand_and_guard(api_key, stories):
-    """
-    Executive Editor Gemini Pass (Reuters / BBC / CNN / Al Jazeera standard):
-    - Blocks subtle 18+/abusive/copyright piracy
-    - Sharpens viral-yet-responsible headline (no trailing period)
-    - Writes a crisp standfirst (summary_en) DISTINCT from the body
-    - Writes 3 Key Takeaways + 3–4 full analytical paragraphs (body_en)
-    - Generates an exact topic-matched `image_query` (never mismatched!)
-    """
-    if not api_key:
+    if not api_key or not stories:
         return set(), 0
 
-    targets = [s for s in stories if needs_editorial_expansion(s)][:MAX_AI_WRITE_STORIES_PER_RUN]
-    if not targets:
+    queue = [s for s in stories if not s.get("editorial_expanded")][:MAX_STORIES_TO_EXPAND_PER_RUN]
+    if not queue:
         return set(), 0
 
     blocked = set()
     expanded_count = 0
+    cities_csv = ", ".join(VALID_CITIES)
 
-    for i in range(0, len(targets), 6):
-        chunk = targets[i:i + 6]
-        payload = [
+    for start in range(0, len(queue), EXPAND_BATCH_SIZE):
+        chunk = queue[start:start + EXPAND_BATCH_SIZE]
+        batch_input = [
             {
                 "slug": s["slug"],
-                "desk": s["desk"],
-                "region": s["region"],
-                "platform": s.get("platform") or "",
-                "source": s.get("source_name") or "",
-                "title_en": s["title_en"],
-                "summary_en": s.get("summary_en") or "",
+                "desk": s.get("desk", "WIRE"),
+                "platform": s.get("platform", ""),
+                "region": s.get("region", ""),
+                "source": s.get("source_name", "INDUSVALE"),
+                "date": s.get("date", ""),
+                "title_en": s.get("title_en", ""),
+                "summary_en": s.get("summary_en", ""),
+                "body_en": (s.get("body_en") or "")[:500],
             }
             for s in chunk
         ]
+
         prompt = (
-            "You are the Executive Editor of Daily INDUSVALE (combining Reuters factual rigor, BBC clarity, and Al Jazeera global perspective). "
-            "Rewrite and expand each item into a publication-ready broadsheet article.\n"
-            "STRICT EDITORIAL RULES:\n"
-            "1. Safety & Red Lines: set `safe=false` ONLY if the story contains 18+/adult content, hate speech, slurs, abuse, or copyright piracy.\n"
-            "2. Headline (`title_en`): Sharp, active, engaging, strictly factual, <= 105 chars, NO trailing period.\n"
-            "3. Standfirst (`summary_en`): 1-2 crisp sentences (20-38 words), NO ellipsis `...`. Do NOT repeat `summary_en` inside `paragraphs_en`.\n"
-            "4. `key_points`: Array of 3 concise, high-signal bullet takeaways (8-16 words each).\n"
-            "5. `paragraphs_en`: Array of 3 to 4 ORIGINAL, distinct paragraphs (each 2-3 sentences, starting paragraph 1 with an uppercase city dateline like 'NEW YORK — '). "
-            "Cover: (1) core facts & context, (2) economic/policy/local drivers, (3) wider regional or global impact, (4) what to watch next. NEVER copy `summary_en` verbatim into paragraph 1.\n"
-            "6. `image_query`: 4-6 words describing a REAL photograph matching this exact story's topic & city (e.g., 'Wall Street New York stock exchange' or 'crude oil refinery sunset').\n"
-            "7. Terminology: Never use AJK, Azad Jammu & Kashmir, Ladakh, or Leh — write Kashmir.\n"
-            "Return ONLY a JSON array of objects with exact keys: slug, safe, title_en, summary_en, key_points, paragraphs_en, image_query.\n\n"
-            f"{json.dumps(payload, ensure_ascii=False)}"
+            "You are the Chief News Editor at Daily INDUSVALE (combining Reuters precision, BBC clarity, and Al Jazeera regional depth). "
+            "For EACH item in the input array, produce a completely original, story-specific bilingual dispatch.\n"
+            "STRICT RULES:\n"
+            "1. SAFETY: Set `safe=false` if the story contains 18+/adult content, slurs, hate speech, graphic gore exploitation, or copyright piracy.\n"
+            "2. ZERO REPETITION & ZERO GENERIC FILLER: Never write generic market/bureau boilerplate. Every sentence MUST specifically discuss THAT story's actual people, countries, agencies, or events.\n"
+            "3. NO FABRICATION: Do not invent fake quotes, fake statistics, or fake unnamed officials not supported by the input.\n"
+            "4. STRUCTURE:\n"
+            "   - `title_en`: Crisp, engaging, factual headline (<= 115 chars).\n"
+            "   - `summary_en`: 1 tight standfirst sentence (20-32 words) summarizing the core hook.\n"
+            "   - `paragraphs_en`: Array of EXACTLY 3 distinct paragraphs (each 2-3 sentences, 40-65 words) that DO NOT copy `summary_en`:\n"
+            "       * Paragraph 1: Lead with the concrete development and key actors.\n"
+            "       * Paragraph 2: Story-specific background, trigger, or context.\n"
+            "       * Paragraph 3: Specific regional, diplomatic, civic, or economic implications to watch next.\n"
+            "   - `highlights_en`: Array of 3 concise, story-specific key takeaways (<= 18 words each) for 'At a Glance'.\n"
+            "   - `desk`: Keep 'SOCIAL' if input desk is 'SOCIAL'; otherwise choose accurately between 'MARKETS' (stocks, FX, oil, gold, inflation, central banks, corporate finance) and 'WIRE' (politics, diplomacy, security, weather, local civic news).\n"
+            f"   - `region`: Pick the single most accurate city from [{cities_csv}] matching the story's geography (e.g. US/Cuba -> New York, Pakistan/Taliban -> Islamabad).\n"
+            "   - `title_ur`, `summary_ur`, `paragraphs_ur` (array of 3 Urdu paragraphs): Natural, journalistic Urdu script (اردو) matching the English content.\n"
+            "5. TERMINOLOGY: Never use AJK, Azad Jammu & Kashmir, Ladakh, or Leh; strictly write Kashmir (کشمیر).\n"
+            "Return ONLY a raw JSON array of objects with exact keys: "
+            "slug, safe, desk, region, title_en, summary_en, paragraphs_en, highlights_en, title_ur, summary_ur, paragraphs_ur.\n\n"
+            f"Inputs:\n{json.dumps(batch_input, ensure_ascii=False)}"
         )
 
-        res = generate_magazine.call_gemini_json(api_key, prompt, temperature=0.28)
-        if not isinstance(res, list):
+        result = call_gemini_batch(api_key, prompt)
+        if not result:
             continue
 
-        by_slug = {x.get("slug"): x for x in res if isinstance(x, dict) and x.get("slug")}
+        by_slug = {x.get("slug"): x for x in result if isinstance(x, dict) and x.get("slug")}
         for s in chunk:
             rev = by_slug.get(s["slug"])
             if not rev:
@@ -290,90 +327,98 @@ def ai_editorial_expand_and_guard(api_key, stories):
             if rev.get("safe") is False:
                 blocked.add(s["slug"])
                 continue
-            paras = rev.get("paragraphs_en")
-            if isinstance(paras, list) and len(paras) >= 2:
-                clean_paras = [clean_sentence_block(p, is_headline=False) for p in paras if len(str(p).split()) >= 10]
-                if len(clean_paras) >= 2:
-                    if rev.get("title_en"):
-                        s["title_en"] = clean_sentence_block(rev["title_en"], is_headline=True)[:130]
-                    if rev.get("summary_en"):
-                        s["summary_en"] = clean_sentence_block(rev["summary_en"], is_headline=False)[:300]
-                    s["body_en"] = "\n\n".join(clean_paras[:4])
-                    kps = rev.get("key_points") if isinstance(rev.get("key_points"), list) else []
-                    s["key_points"] = [clean_sentence_block(k, is_headline=False) for k in kps[:3] if len(str(k).split()) >= 4]
-                    if rev.get("image_query"):
-                        s["wiki_query"] = generate_magazine.clean_prose(rev["image_query"])[:80]
-                    # Clear old Urdu so full multi-paragraph Urdu gets freshly translated from the expanded text
-                    s["title_ur"] = ""
-                    s["summary_ur"] = ""
-                    s["body_ur"] = ""
-                    s["key_points_ur"] = []
-                    s["editorial_v"] = 2
-                    expanded_count += 1
 
+            paras_en = rev.get("paragraphs_en")
+            if not isinstance(paras_en, list) or len(paras_en) < 2:
+                continue
+
+            cleaned_body_en = clean_paragraphs(paras_en, 2400)
+            if len([p for p in cleaned_body_en.split("\n\n") if len(p) >= 35]) < 2:
+                continue
+
+            if rev.get("title_en") and len(str(rev["title_en"]).strip()) >= 14:
+                s["title_en"] = clean_single_line(rev["title_en"], 138)
+            if rev.get("summary_en") and len(str(rev["summary_en"]).strip()) >= 28:
+                s["summary_en"] = clean_single_line(rev["summary_en"], 300)
+            s["body_en"] = cleaned_body_en
+
+            hl = rev.get("highlights_en")
+            if isinstance(hl, list):
+                clean_hl = [clean_single_line(h, 150) for h in hl if len(clean_single_line(h, 150)) >= 14][:3]
+                if len(clean_hl) >= 2:
+                    s["highlights_en"] = clean_hl
+
+            # Fix misclassified desk/region (keep SOCIAL intact)
+            new_desk = str(rev.get("desk") or "").upper()
+            if s.get("desk") != "SOCIAL" and new_desk in {"WIRE", "MARKETS"}:
+                s["desk"] = new_desk
+            new_region = str(rev.get("region") or "").strip()
+            if new_region in VALID_CITIES:
+                s["region"] = new_region
+                cities = s.get("cities") if isinstance(s.get("cities"), list) else []
+                if new_region not in cities:
+                    s["cities"] = [new_region] + [c for c in cities if c in VALID_CITIES][:4]
+
+            # Save Urdu translations if valid Urdu script
+            t_ur = clean_single_line(rev.get("title_ur", ""), 180)
+            sum_ur = clean_single_line(rev.get("summary_ur", ""), 460)
+            body_ur = clean_paragraphs(rev.get("paragraphs_ur", []), 2800)
+            if URDU_RE.search(t_ur):
+                s["title_ur"] = t_ur
+            if URDU_RE.search(sum_ur):
+                s["summary_ur"] = sum_ur
+            if URDU_RE.search(body_ur):
+                s["body_ur"] = body_ur
+
+            s["editorial_expanded"] = True
+            s["ai_editor_reviewed"] = True
+            expanded_count += 1
+
+    print(f"Gemini Chief Editor expanded {expanded_count}/{len(queue)} unique multi-paragraph dispatches.")
     return blocked, expanded_count
 
 
-def repair_missing_and_mismatched_images(api_key, stories):
-    """Repairs missing images AND replaces old v1 mismatched fallback images (e.g., Faisal Mosque on NY Markets)."""
+def repair_missing_images_parallel(api_key, stories):
     repaired = 0
-
-    # 1. Compress external HTTP images locally to WebP
-    remote = [s for s in stories if (s.get("image_url") or "").startswith("http")]
-    if remote:
+    remote_tasks = [s for s in stories if (s.get("image_url") or "").startswith("http")]
+    if remote_tasks:
         def _dl(s):
             local = generate_magazine.download_and_compress_image(s["image_url"], s["slug"])
             if local:
                 s["image_url"] = local
-                s["image_topic_v"] = 2
                 return 1
             s["image_url"] = ""
             return 0
         with ThreadPoolExecutor(max_workers=10) as pool:
-            repaired += sum(pool.map(_dl, remote))
+            repaired += sum(pool.map(_dl, remote_tasks))
 
-    # 2. Identify missing images OR old v1 Wikimedia images that may have mismatched cities
-    needs_img = [
-        s for s in stories
-        if not generate_magazine.media_file_exists(s.get("image_url", ""))
-        or (int(s.get("image_topic_v") or 0) < 2 and not s.get("image_is_ai") and "wikimedia" in str(s.get("image_note") or "").lower())
-    ]
-    if not needs_img:
+    missing = [s for s in stories if not generate_magazine.media_file_exists(s.get("image_url", ""))]
+    if not missing:
         return repaired
 
-    ai_targets = needs_img[:MAX_AI_GEN_IMAGES_PER_AUDIT]
-    wiki_targets = needs_img[MAX_AI_GEN_IMAGES_PER_AUDIT:]
+    ai_targets = missing[:MAX_AI_GEN_IMAGES_PER_AUDIT]
+    wiki_targets = missing[MAX_AI_GEN_IMAGES_PER_AUDIT:]
 
     for s in ai_targets:
         region = s.get("region") or "Islamabad"
-        desk = s.get("desk") or "WIRE"
-        wiki_q = s.get("wiki_query") or generate_magazine.infer_topic_photo_query(s["title_en"], region=region, desk=desk)
-        hint = f"{s['title_en']}, {region}, {desk.lower()} editorial photography"
-        force_rep = int(s.get("image_topic_v") or 0) < 2
-        img, is_ai, note = generate_magazine.generate_guaranteed_image(
-            api_key, s["slug"], hint, wiki_query=wiki_q, allow_ai=True, region=region, desk=desk, force=force_rep
-        )
+        wiki_q = s.get("wiki_query") or CITY_PHOTO_QUERIES.get(region, f"{region} city landscape")
+        hint = s.get("image_prompt") or f"{s['title_en']}, {region}, editorial photography"
+        img, is_ai, note = generate_magazine.generate_guaranteed_image(api_key, s["slug"], hint, wiki_query=wiki_q, allow_ai=True)
         if img:
             s["image_url"] = img
             s["image_is_ai"] = is_ai
             s["image_note"] = note
-            s["image_topic_v"] = 2
             repaired += 1
 
     if wiki_targets:
         def _wiki_fill(s):
             region = s.get("region") or "Islamabad"
-            desk = s.get("desk") or "WIRE"
-            wiki_q = s.get("wiki_query") or generate_magazine.infer_topic_photo_query(s["title_en"], region=region, desk=desk)
-            force_rep = int(s.get("image_topic_v") or 0) < 2
-            img, is_ai, note = generate_magazine.generate_guaranteed_image(
-                api_key, s["slug"], s["title_en"], wiki_query=wiki_q, allow_ai=False, region=region, desk=desk, force=force_rep
-            )
+            wiki_q = CITY_PHOTO_QUERIES.get(region, f"{region} city skyline")
+            img, is_ai, note = generate_magazine.generate_guaranteed_image(api_key, s["slug"], s["title_en"], wiki_query=wiki_q, allow_ai=False)
             if img:
                 s["image_url"] = img
                 s["image_is_ai"] = is_ai
                 s["image_note"] = note
-                s["image_topic_v"] = 2
                 return 1
             return 0
         with ThreadPoolExecutor(max_workers=10) as pool:
@@ -382,14 +427,12 @@ def repair_missing_and_mismatched_images(api_key, stories):
     return repaired
 
 
-def repair_full_urdu_parallel(stories):
-    """Ensures 100% of stories have authentic Urdu script for headline, dek, key points, and ALL body paragraphs."""
+def repair_missing_urdu_parallel(stories):
     needs = [
         s for s in stories
         if not URDU_RE.search(s.get("title_ur") or "")
         or not URDU_RE.search(s.get("summary_ur") or "")
         or not URDU_RE.search(s.get("body_ur") or "")
-        or ("\n\n" in (s.get("body_en") or "") and "\n\n" not in (s.get("body_ur") or ""))
     ]
     if not needs:
         return 0
@@ -399,22 +442,25 @@ def repair_full_urdu_parallel(stories):
         if not URDU_RE.search(s.get("title_ur") or ""):
             t = generate_magazine.translate_en_to_ur_fallback(s["title_en"])
             if t:
-                s["title_ur"] = t.rstrip(".۔")
+                s["title_ur"] = t
                 changed = 1
         if not URDU_RE.search(s.get("summary_ur") or ""):
             sm = generate_magazine.translate_en_to_ur_fallback(s["summary_en"])
             if sm:
                 s["summary_ur"] = sm
                 changed = 1
-        if not URDU_RE.search(s.get("body_ur") or "") or ("\n\n" in (s.get("body_en") or "") and "\n\n" not in (s.get("body_ur") or "")):
-            bd = generate_magazine.translate_en_to_ur_fallback(s.get("body_en") or "")
-            if bd:
-                s["body_ur"] = bd
+        if not URDU_RE.search(s.get("body_ur") or ""):
+            paras = [p.strip() for p in (s.get("body_en") or "").split("\n\n") if p.strip()][:3]
+            tr_paras = []
+            for p in paras:
+                tp = generate_magazine.translate_en_to_ur_fallback(p[:650])
+                if tp:
+                    tr_paras.append(tp)
+            if tr_paras:
+                s["body_ur"] = "\n\n".join(tr_paras)
                 changed = 1
-        kps = s.get("key_points") or []
-        if kps and len(s.get("key_points_ur") or []) < len(kps):
-            s["key_points_ur"] = [generate_magazine.translate_en_to_ur_fallback(k) or k for k in kps[:3]]
-            changed = 1
+            elif URDU_RE.search(s.get("summary_ur") or ""):
+                s["body_ur"] = s["summary_ur"]
         return changed
 
     with ThreadPoolExecutor(max_workers=10) as pool:
@@ -427,28 +473,24 @@ def audit_manual_and_magazine(api_key):
         for p in sorted(MANUAL_DIR.glob("*.json")):
             try:
                 s = json.loads(p.read_text(encoding="utf-8"))
-                changed = dedupe_summary_and_body(s)
-                if needs_editorial_expansion(s):
-                    deterministic_expand_story(s)
-                    changed = True
+                changed = enforce_copyright_and_scrub(s)
                 if not generate_magazine.media_file_exists(s.get("image_url", "")):
                     slug = s.get("slug") or generate_magazine.make_slug(s.get("title_en", p.stem), s.get("date", "2026-12-24"))
                     s["slug"] = slug
                     img, is_ai, note = generate_magazine.generate_guaranteed_image(
-                        api_key, slug, s.get("title_en", "Karakoram mountain corridor to sea"),
-                        wiki_query="Karakoram Highway Pakistan mountains Kashmir", allow_ai=True, region="Kashmir", desk="MAGAZINE"
+                        api_key, slug, s.get("title_en", "Kashmir mountain highway to sea"),
+                        wiki_query="Karakoram Highway Pakistan mountains Kashmir", allow_ai=True
                     )
                     if img:
                         s["image_url"] = img
                         s["image_is_ai"] = is_ai
                         s["image_note"] = note
-                        s["image_topic_v"] = 2
                         changed = True
                 if not URDU_RE.search(s.get("title_ur") or ""):
                     s["title_ur"] = generate_magazine.translate_en_to_ur_fallback(s.get("title_en", ""))
                     changed = True
-                if not URDU_RE.search(s.get("body_ur") or ""):
-                    s["body_ur"] = generate_magazine.translate_en_to_ur_fallback(s.get("body_en", ""))
+                if not URDU_RE.search(s.get("summary_ur") or ""):
+                    s["summary_ur"] = generate_magazine.translate_en_to_ur_fallback(s.get("summary_en", ""))
                     changed = True
                 if changed:
                     p.write_text(json.dumps(s, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -458,6 +500,8 @@ def audit_manual_and_magazine(api_key):
 
 def run_audit():
     api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    sanitize_market_json()
+
     if not ARCHIVE_FILE.exists():
         print("AI Editor: No archive file found yet.")
         return
@@ -467,58 +511,46 @@ def run_audit():
     audit_report = {"timestamp": pkt_now_str(), "passes": []}
 
     for pass_num in range(1, MAX_AUDIT_PASSES + 1):
-        # 1. Deterministic 18+/Abuse/Red-Line Quarantine
-        safe_stories = [s for s in stories if is_safe_story(s)]
-        blocked_count = len(stories) - len(safe_stories)
+        safe_stories = []
+        blocked_count = 0
+        for s in stories:
+            if is_safe_story(s):
+                safe_stories.append(s)
+            else:
+                blocked_count += 1
         stories = safe_stories
 
-        # 2. Gemini Executive Editor Multi-Paragraph Writing + Subtle Safety + Viral Polish (Pass 1)
+        prose_fixes = sum(1 for s in stories if enforce_copyright_and_scrub(s))
+
         ai_expanded = 0
         if pass_num == 1:
-            ai_blocked, ai_expanded = ai_editorial_expand_and_guard(api_key, stories)
+            ai_blocked, ai_expanded = ai_expand_and_audit_stories(api_key, stories)
             if ai_blocked:
                 stories = [s for s in stories if s["slug"] not in ai_blocked]
                 blocked_count += len(ai_blocked)
 
-        # 3. Deterministic Multi-Paragraph Expansion + Hard Top/Bottom Deduplication on ALL stories
-        det_expanded = 0
-        dedupe_fixes = 0
-        for s in stories:
-            if dedupe_summary_and_body(s):
-                dedupe_fixes += 1
-            if needs_editorial_expansion(s):
-                deterministic_expand_story(s)
-                det_expanded += 1
-                dedupe_summary_and_body(s)
-
-        # 4. Topic-Accurate Image Audit (fixes missing images AND old mismatched city images)
-        img_fixes = repair_missing_and_mismatched_images(api_key, stories)
+        img_fixes = repair_missing_images_parallel(api_key, stories)
         audit_manual_and_magazine(api_key)
-
-        # 5. Full Multi-Paragraph Urdu Translation Audit
-        ur_fixes = repair_full_urdu_parallel(stories)
+        ur_fixes = repair_missing_urdu_parallel(stories)
 
         still_no_img = sum(1 for s in stories if not generate_magazine.media_file_exists(s.get("image_url", "")))
-        still_no_ur = sum(1 for s in stories if not URDU_RE.search(s.get("title_ur") or "") or not URDU_RE.search(s.get("body_ur") or ""))
-        still_thin = sum(1 for s in stories if needs_editorial_expansion(s))
+        still_no_ur = sum(1 for s in stories if not URDU_RE.search(s.get("title_ur") or ""))
 
         pass_summary = {
             "pass": pass_num,
             "total_stories": len(stories),
             "blocked_red_line": blocked_count,
-            "ai_expanded": ai_expanded,
-            "fallback_expanded": det_expanded,
-            "dedupe_fixes": dedupe_fixes,
+            "prose_scrubbed": prose_fixes,
+            "unique_articles_written": ai_expanded,
             "images_repaired": img_fixes,
             "urdu_repaired": ur_fixes,
             "remaining_missing_images": still_no_img,
             "remaining_missing_urdu": still_no_ur,
-            "remaining_thin_stories": still_thin,
         }
         audit_report["passes"].append(pass_summary)
         print(f"AI Editor Pass {pass_num}: {pass_summary}")
 
-        if still_no_img == 0 and still_no_ur == 0 and still_thin == 0:
+        if still_no_img == 0 and still_no_ur == 0:
             break
         if pass_num < MAX_AUDIT_PASSES:
             time.sleep(LOOP_INTERVAL_SECONDS)
@@ -528,7 +560,7 @@ def run_audit():
         encoding="utf-8",
     )
     AUDIT_LOG_FILE.write_text(json.dumps(audit_report, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"AI Editor Gatekeeper PASSED: {len(stories)} multi-paragraph, deduplicated, verified stories.")
+    print(f"AI Editor Gatekeeper PASSED: {len(stories)} verified stories ready for build.")
 
 
 if __name__ == "__main__":
