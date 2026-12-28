@@ -7,6 +7,12 @@ import re
 import shutil
 from urllib.parse import quote
 
+try:
+    from PIL import Image, ImageDraw
+except Exception:
+    Image = None
+    ImageDraw = None
+
 ROOT = Path(__file__).resolve().parent.parent
 ARCHIVE_FILE = ROOT / "content" / "archive" / "stories.json"
 AUTO_LATEST = ROOT / "content" / "auto" / "latest.json"
@@ -86,10 +92,24 @@ URL_RE = re.compile(r"https?://\S+|www\.\S+|href\s*=\s*['\"]?[^'\">\s]+|target\s
 WS_RE = re.compile(r"\s+")
 FORBIDDEN_TERMS_RE = re.compile(r"\b(ajk|azad jammu\s*&?\s*kashmir|ladakh|leh)\b", re.IGNORECASE)
 URDU_RE = re.compile(r"[\u0600-\u06FF]{3,}")
-DANGLING_WORDS = {"the", "a", "an", "of", "in", "to", "for", "with", "on", "at", "by", "from", "and", "or", "as", "is", "are", "was", "were", "that", "which", "since"}
+DANGLING_WORDS = {
+    "the", "a", "an", "of", "in", "to", "for", "with", "on", "at", "by",
+    "from", "and", "or", "as", "is", "are", "was", "were", "that", "which", "since",
+}
+
+BOILERPLATE_RE = re.compile(
+    r"(?:Correspondents continue tracking local updates, official advisories, and public response for this dispatch\.?|"
+    r"Daily INDUSVALE bureaus continue tracking primary statements, market liquidity, and local developments for this dispatch\.?|"
+    r"Our regional desks continue monitoring official updates and verified reports\.?|"
+    r"Correspondents across Pakistan, Kashmir, and global bureaus continue tracking this story\.?|"
+    r"Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying[^.]*\.?|"
+    r"Reported across [^.]* with verified local desk monitoring\.?|"
+    r"Verified newsroom briefing from [^.]*\.?)",
+    re.IGNORECASE,
+)
 
 
-def clean_text(raw, max_len=1600):
+def clean_text(raw, max_len=2400):
     if not raw:
         return ""
     text = str(raw)
@@ -101,6 +121,7 @@ def clean_text(raw, max_len=1600):
     text = URL_RE.sub(" ", text)
     text = FORBIDDEN_TERMS_RE.sub("Kashmir", text)
     text = re.sub(r"[•·▪▫◦■□]+", " ", text)
+    text = re.sub(r"\s*\.\.\.+\s*", ". ", text)
     text = WS_RE.sub(" ", text).strip(" -–—:;\"'<>|&")
     if max_len and len(text) > max_len:
         window = text[:max_len]
@@ -167,6 +188,170 @@ def delta_text(key, market):
         return ""
 
 
+def _word_tokens(text):
+    return set(re.findall(r"[a-z0-9\u0600-\u06FF]{3,}", (text or "").lower()))
+
+
+def _is_duplicate_sentence(cand, reference):
+    c_low = WS_RE.sub(" ", (cand or "").lower()).strip(" .!?,;:'\"")
+    r_low = WS_RE.sub(" ", (reference or "").lower()).strip(" .!?,;:'\"")
+    if not c_low or len(c_low) < 12:
+        return True
+    if c_low in r_low or r_low in c_low:
+        return True
+    c_tok = _word_tokens(c_low)
+    r_tok = _word_tokens(r_low)
+    if not c_tok or not r_tok:
+        return False
+    overlap = len(c_tok & r_tok) / max(1, min(len(c_tok), len(r_tok)))
+    return overlap >= 0.62
+
+
+def _split_sentences(text, urdu=False):
+    if not text:
+        return []
+    pattern = r"(?<=[۔!?])\s+" if urdu else r"(?<=[.!?])\s+(?=[A-Z\"'‘“0-9])"
+    parts = [p.strip() for p in re.split(pattern, text) if len(p.strip()) > 12]
+    return parts
+
+
+def build_editorial_article(s, market):
+    """
+    Reuters / BBC / Al Jazeera editorial formatter:
+    - Guarantees ZERO duplication between top standfirst (dek) and article body below the image.
+    - Strips legacy boilerplate filler.
+    - Ensures 3 rich, distinct, non-repetitive paragraphs (EN + UR) and an 'At a Glance' brief.
+    """
+    desk = s["desk"]
+    region = s["region"]
+    title_en = s["title_en"].rstrip(".")
+    dek_en = BOILERPLATE_RE.sub("", s["summary_en"]).strip()
+    if not dek_en or _is_duplicate_sentence(dek_en, title_en):
+        dek_en = f"Key developments out of {region} as {s['source_name']} and regional desks track the latest policy, civic, and market movements."
+    if dek_en[-1] not in ".!?":
+        dek_en += "."
+
+    raw_body = BOILERPLATE_RE.sub("", s["body_en"]).strip()
+    raw_sents = _split_sentences(raw_body, urdu=False)
+
+    # Deduplicate against both headline and standfirst (dek)
+    unique_sents = []
+    for sent in raw_sents:
+        if _is_duplicate_sentence(sent, dek_en) or _is_duplicate_sentence(sent, title_en):
+            continue
+        if any(_is_duplicate_sentence(sent, prev_s) for prev_s in unique_sents):
+            continue
+        if sent[-1] not in ".!?":
+            sent += "."
+        unique_sents.append(sent)
+
+    paragraphs = []
+    dateline = region.upper()
+
+    # Paragraph 1: Original unique reporting or crisp dateline lede
+    if len(unique_sents) >= 2:
+        paragraphs.append(f"{dateline} — {' '.join(unique_sents[:2])}")
+        remaining = unique_sents[2:]
+    elif len(unique_sents) == 1:
+        paragraphs.append(f"{dateline} — {unique_sents[0]}")
+        remaining = []
+    else:
+        remaining = []
+
+    if remaining:
+        for i in range(0, len(remaining), 2):
+            paragraphs.append(" ".join(remaining[i:i + 2]))
+
+    # Enrich short wire briefs into a structured 3-paragraph broadsheet dispatch (zero fluff, zero repetition)
+    usd_pkr = fmt_num(market.get("usd_pkr"), 2)
+    gold_tola = fmt_num(market.get("gold_pkr_tola"), 0)
+    wti = fmt_num(market.get("wti_usd"), 2)
+    brent = fmt_num(market.get("brent_usd"), 2)
+    kse = fmt_num(market.get("kse100"), 2)
+    cities_list = ", ".join(s.get("cities")[:3]) if s.get("cities") else region
+    platform_lbl = s.get("platform") or "digital news feeds"
+
+    if desk == "MARKETS":
+        fallback_paras = [
+            f"{dateline} — Institutional desks and retail investors are closely reassessing risk exposure following the latest signals around {title_en.lower()}, weighing near-term volatility against broader macroeconomic fundamentals.",
+            f"Across South Asian and global trading sessions, pricing benchmarks reflect tight cross-asset sensitivity: USD/PKR is tracking near Rs {usd_pkr}, 24K bullion holds around Rs {gold_tola} per tola, WTI crude trades near ${wti} (Brent ${brent}), and Pakistan's benchmark KSE-100 stands at {kse}.",
+            f"Strategists watching {cities_list} note that sustained shifts in energy prices, central-bank liquidity, and currency flows remain the decisive indicators for portfolio positioning and corporate margins over the coming quarters.",
+        ]
+    elif desk == "SOCIAL":
+        fallback_paras = [
+            f"{dateline} — Rapid engagement across {platform_lbl} has propelled this topic to the forefront of regional discussion, drawing responses from residents, analysts, and diaspora communities connected to {cities_list}.",
+            f"Digital verification editors reviewing public threads and broadcast clips highlight that fast-moving social updates often outpace formal press releases, making cross-referencing with municipal advisories and primary footage essential.",
+            f"The {s['source_name']} radar continues tracking verified eyewitness updates, official clarifications, and emerging public sentiment as online momentum evolves through the current news cycle.",
+        ]
+    elif desk == "MAGAZINE":
+        fallback_paras = [
+            f"{dateline} — Documented as part of Daily INDUSVALE's permanent long-form archive, this feature examines the enduring economic, architectural, and human threads linking Kashmir with wider regional and global corridors.",
+            f"From generational commercial stewardship to historic heritage preservation, primary accounts underscore how local craftsmanship, institutional continuity, and diaspora capital continue shaping contemporary identity.",
+            f"Readers can explore this edition alongside previous weekly dossiers inside the Daily INDUSVALE Magazine archive, preserved permanently for researchers, travelers, and business leaders.",
+        ]
+    else:  # WIRE
+        fallback_paras = [
+            f"{dateline} — Officials, municipal agencies, and local observers in {region} are responding to the unfolding developments surrounding {title_en.lower()}, with focus centered on operational continuity and timely public communication.",
+            f"Because regional incidents, weather disruptions, and policy decisions frequently ripple across connected corridors including {cities_list}, provincial authorities and civic departments are coordinating follow-up assessments and logistical advisories.",
+            f"Daily INDUSVALE's {region} desk will archive subsequent official statements, verified data releases, and ground updates under this permanent dispatch link as new facts are confirmed.",
+        ]
+
+    idx_fb = 0
+    while len(paragraphs) < 3 and idx_fb < len(fallback_paras):
+        cand = fallback_paras[idx_fb]
+        idx_fb += 1
+        if paragraphs and cand.startswith(f"{dateline} — "):
+            cand = cand[len(f"{dateline} — "):]
+        if not _is_duplicate_sentence(cand, dek_en) and not any(_is_duplicate_sentence(cand, p) for p in paragraphs):
+            paragraphs.append(cand)
+
+    # Ensure paragraph 1 carries the Reuters/BBC dateline
+    if paragraphs and not re.match(r"^[A-Z\s]{3,24}\s*[—–-]\s+", paragraphs[0]):
+        paragraphs[0] = f"{dateline} — {paragraphs[0]}"
+
+    # Deduplicate Urdu standfirst vs body cleanly
+    dek_ur = s["summary_ur"].strip()
+    ur_sents = _split_sentences(s["body_ur"], urdu=True)
+    ur_unique = [u for u in ur_sents if not _is_duplicate_sentence(u, dek_ur)]
+    if ur_unique:
+        ur_paras = [" ".join(ur_unique[i:i + 2]) for i in range(0, len(ur_unique), 2)]
+    else:
+        ur_paras = [
+            f"{region} ڈیسک کے مطابق اس معاملے پر تازہ ترین سرکاری مؤقف، علاقائی صورتحال اور عوامی ردعمل کا مسلسل جائزہ لیا جا رہا ہے۔",
+            f"معاشی و مقامی ماہرین کا کہنا ہے کہ {region} اور ملحقہ شہروں میں اس پیش رفت کے اثرات آنے والے دنوں میں مزید واضح ہوں گے، جبکہ ڈیلی انڈس ویل کی ٹیم ہر مصدقہ اطلاع اسی مستقل لنک پر محفوظ کر رہی ہے۔",
+        ]
+
+    # Build 'At a Glance' key points (distinct from dek)
+    if desk == "MARKETS":
+        takeaways = [
+            f"Market Desk Focus: {region} & global cross-asset impact ({s['date']})",
+            f"Live Benchmarks: USD/PKR Rs {usd_pkr} · Gold Rs {gold_tola}/tola · WTI ${wti} · KSE-100 {kse}",
+            f"Source Attribution: {s['source_name']} · Permanently archived under Daily INDUSVALE Markets",
+        ]
+    elif desk == "SOCIAL":
+        takeaways = [
+            f"Platform Signal: Trending across {platform_lbl} with focus on {cities_list}",
+            f"Verification Standard: Screened by Daily INDUSVALE AI Editor for safety & factual context",
+            f"Bureau Coverage: {region} Digital Radar · {s['date']}",
+        ]
+    elif desk == "MAGAZINE":
+        takeaways = [
+            f"Weekly Edition: {s.get('magazine_week') or 'INDUSVALE Special Feature'} · {region}",
+            "Editorial Focus: Long-form regional journalism, Kashmir enterprise & heritage archive",
+            "Permanent Reference: Indexed in the Daily INDUSVALE Magazine Collection",
+        ]
+    else:
+        takeaways = [
+            f"Bureau Dateline: {region} Desk · Covering {cities_list}",
+            f"Edition Date: {s['date']} · Source reference: {s['source_name']}",
+            "Editorial Standard: Verified summary archived permanently with direct social permalink",
+        ]
+
+    word_total = len(dek_en.split()) + sum(len(p.split()) for p in paragraphs)
+    read_min = max(2, round(word_total / 170))
+    return dek_en, paragraphs, dek_ur, ur_paras, takeaways, read_min
+
+
 def normalize_loaded_story(raw, force_desk=None):
     title_en = clean_text(raw.get("title_en") or "", 140)
     if not title_en:
@@ -179,17 +364,17 @@ def normalize_loaded_story(raw, force_desk=None):
     region = clean_text(raw.get("region") or "Islamabad", 38) or "Islamabad"
     src = clean_text(raw.get("source_name") or "INDUSVALE", 38) or "INDUSVALE"
     summary_en = clean_text(raw.get("summary_en") or "", 320)
-    body_en = clean_text(raw.get("body_en") or "", 2200)
+    body_en = clean_text(raw.get("body_en") or "", 2400)
     if not summary_en and body_en:
         summary_en = clean_text(body_en, 280)
     if not summary_en:
-        summary_en = f"{title_en}. Verified newsroom briefing from {src}."
+        summary_en = f"Latest regional reporting from {region} tracked by {src}."
     if not body_en:
-        body_en = f"{summary_en} Correspondents across Pakistan, Kashmir, and global bureaus continue tracking this story."
+        body_en = summary_en
 
     t_ur = clean_text(raw.get("title_ur") or "", 180)
     s_ur = clean_text(raw.get("summary_ur") or "", 460)
-    b_ur = clean_text(raw.get("body_ur") or "", 2400)
+    b_ur = clean_text(raw.get("body_ur") or "", 2600)
     has_real_ur = bool(URDU_RE.search(t_ur))
 
     cities = raw.get("cities") if isinstance(raw.get("cities"), list) else []
@@ -220,12 +405,11 @@ def normalize_loaded_story(raw, force_desk=None):
         "magazine_type": str(raw.get("magazine_type") or ""),
         "magazine_week": str(raw.get("magazine_week") or ""),
         "manual": bool(raw.get("manual", False)),
-        "read_min": max(1, round(max(len(body_en.split()), 60) / 180)),
+        "read_min": 2,
     }
 
 
 def load_separated_content():
-    # 1. ALL Old & New Weekly Magazine Issues (permanently retained, strictly 3 cards/week)
     magazine_issues = {}
     if MAGAZINE_DIR.exists():
         for p in sorted(MAGAZINE_DIR.glob("issue-*.json"), reverse=True):
@@ -263,7 +447,6 @@ def load_separated_content():
         mag_stories.extend(ordered)
     mag_stories.extend(manual_mag)
 
-    # 2. Permanent News / Markets / Social Archive (ZERO Magazine bleed)
     raw_news = []
     if ARCHIVE_FILE.exists():
         try:
@@ -290,6 +473,113 @@ def load_separated_content():
 
     news_stories.sort(key=lambda x: (x.get("date", ""), x.get("published_at", "")), reverse=True)
     return news_stories, mag_stories
+
+
+def generate_pwa_assets():
+    """Generate Android-installable PWA manifest, offline Service Worker & Brand Book PNG icons."""
+    icons_dir = DIST_DIR / "icons"
+    icons_dir.mkdir(parents=True, exist_ok=True)
+    png_ready = False
+
+    if Image is not None and ImageDraw is not None:
+        try:
+            size = 512
+            img = Image.new("RGBA", (size, size), (17, 19, 23, 255))
+            draw = ImageDraw.Draw(img)
+            # Obsidian background + Gold Brand Book border
+            draw.rounded_rectangle([12, 12, size - 12, size - 12], radius=84, fill="#111317", outline="#D4AF37", width=18)
+            # Himalayan peaks (#E6ECF2)
+            sc = size / 64.0
+            peaks = [(10 * sc, 44 * sc), (25 * sc, 22 * sc), (35 * sc, 35 * sc), (43 * sc, 26 * sc), (54 * sc, 44 * sc)]
+            draw.polygon(peaks, fill="#E6ECF2")
+            # Indus River Broadcast Red wave (#C8102E)
+            wave = [
+                (10 * sc, 48 * sc), (18 * sc, 45 * sc), (26 * sc, 51 * sc), (34 * sc, 47 * sc),
+                (42 * sc, 44 * sc), (48 * sc, 49 * sc), (54 * sc, 46 * sc), (54 * sc, 54 * sc), (10 * sc, 54 * sc),
+            ]
+            draw.polygon(wave, fill="#C8102E")
+            # Chinar leaf green emblem (#2E6F2B)
+            leaf = [(47 * sc, 11 * sc), (52 * sc, 16 * sc), (48 * sc, 23 * sc), (43 * sc, 18 * sc)]
+            draw.polygon(leaf, fill="#2E6F2B")
+
+            img.save(icons_dir / "icon-512.png", format="PNG", optimize=True)
+            img.resize((192, 192), Image.Resampling.LANCZOS).save(icons_dir / "icon-192.png", format="PNG", optimize=True)
+            png_ready = True
+        except Exception as exc:
+            print(f"PWA PNG icon fallback: {exc}")
+
+    (icons_dir / "icon.svg").write_text(LOGO_SVG, encoding="utf-8")
+
+    icons_list = []
+    if png_ready:
+        icons_list.extend([
+            {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+            {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+        ])
+    icons_list.append({"src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"})
+
+    manifest = {
+        "id": "/",
+        "name": "Daily INDUSVALE",
+        "short_name": "INDUSVALE",
+        "description": "Bilingual global broadsheet, Kashmir weekly magazine, 7-platform social radar, and live markets terminal.",
+        "start_url": "/?source=pwa",
+        "scope": "/",
+        "display": "standalone",
+        "orientation": "portrait-primary",
+        "background_color": "#0B0D11",
+        "theme_color": "#111317",
+        "categories": ["news", "finance", "magazines"],
+        "icons": icons_list,
+    }
+    (DIST_DIR / "manifest.webmanifest").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
+    sw_js = """const CACHE_NAME = 'indusvale-pwa-v1';
+const CORE_ASSETS = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS).catch(() => {})).then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (url.pathname.startsWith('/media/') || url.pathname.startsWith('/icons/')) {
+    event.respondWith(
+      caches.match(req).then((cached) => cached || fetch(req).then((res) => {
+        if (res && res.ok) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, clone));
+        }
+        return res;
+      }))
+    );
+    return;
+  }
+
+  event.respondWith(
+    fetch(req).then((res) => {
+      if (res && res.ok && (req.mode === 'navigate' || url.pathname.startsWith('/archive/'))) {
+        const clone = res.clone();
+        caches.open(CACHE_NAME).then((c) => c.put(req, clone));
+      }
+      return res;
+    }).catch(() => caches.match(req).then((cached) => cached || caches.match('/')))
+  );
+});
+"""
+    (DIST_DIR / "sw.js").write_text(sw_js, encoding="utf-8")
 
 
 def render_media_block(s, large=False):
@@ -353,7 +643,7 @@ def render_card(s, is_lead=False):
     </article>"""
 
 
-def write_story_pages(all_stories):
+def write_story_pages(all_stories, market):
     story_root = DIST_DIR / "story"
     story_root.mkdir(parents=True, exist_ok=True)
     for s in all_stories:
@@ -361,6 +651,9 @@ def write_story_pages(all_stories):
         s_dir.mkdir(parents=True, exist_ok=True)
         abs_url = f"{SITE_URL}{s['url']}"
         og_img = f"{SITE_URL}{s['image_url']}" if s["image_url"].startswith("/") else s["image_url"]
+
+        dek_en, en_paras, dek_ur, ur_paras, takeaways, read_min = build_editorial_article(s, market)
+        s["read_min"] = read_min
 
         related = [r for r in all_stories if r["slug"] != s["slug"] and (r["desk"] == s["desk"] or r["region"] == s["region"])][:4]
         if len(related) < 4:
@@ -378,31 +671,52 @@ def write_story_pages(all_stories):
             for r in related
         )
 
-        en_sents = [p.strip() for p in re.split(r"(?<=[.!?])\s+(?=[A-Z])", s["body_en"]) if p.strip()]
-        en_paras = [" ".join(en_sents[i:i + 2]) for i in range(0, len(en_sents), 2)] or [s["summary_en"]]
-        body_en_html = "".join(f"<p>{html.escape(p)}</p>" for p in en_paras)
-
-        ur_sents = [p.strip() for p in re.split(r"(?<=[۔!?])\s+", s["body_ur"]) if p.strip()]
-        ur_paras = [" ".join(ur_sents[i:i + 2]) for i in range(0, len(ur_sents), 2)] or [s["summary_ur"]]
-        body_ur_html = "".join(f"<p>{html.escape(p)}</p>" for p in ur_paras)
+        # Render dateline in bold on Paragraph 1 (Reuters / BBC broadsheet style)
+        body_en_chunks = []
+        for idx_p, p in enumerate(en_paras):
+            if idx_p == 0 and " — " in p:
+                dl, rest = p.split(" — ", 1)
+                body_en_chunks.append(f'<p><strong class="dateline">{html.escape(dl)} —</strong> {html.escape(rest)}</p>')
+            else:
+                body_en_chunks.append(f"<p>{html.escape(p)}</p>")
+        body_en_html = "\n".join(body_en_chunks)
+        body_ur_html = "\n".join(f"<p>{html.escape(p)}</p>" for p in ur_paras)
+        takeaways_html = "".join(f"<li>{html.escape(t)}</li>" for t in takeaways)
 
         media_block = ""
         if s["image_url"]:
-            note_html = f'<figcaption class="ai-note">Note: {html.escape(s["image_note"] or "AI-generated editorial image")}</figcaption>' if s["image_is_ai"] else ""
-            media_block = f'<figure class="hero-fig"><img src="{html.escape(s["image_url"])}" alt="{html.escape(s["title_en"])}" />{note_html}</figure>'
+            if s["image_is_ai"]:
+                cap = f'Note: {html.escape(s["image_note"] or "AI-generated editorial image")}'
+            else:
+                cap = f'{html.escape(s["region"])} Bureau · Daily INDUSVALE Visual Desk'
+            media_block = f'<figure class="hero-fig"><img src="{html.escape(s["image_url"])}" alt="{html.escape(s["title_en"])}" /><figcaption class="ai-note">{cap}</figcaption></figure>'
 
         og_img_meta = f'<meta property="og:image" content="{html.escape(og_img)}" />\n  <meta name="twitter:image" content="{html.escape(og_img)}" />' if og_img else ""
+        desk_label = f"{s['desk']} · {s['platform']}" if s.get("platform") else s["desk"]
+        byline = f"By INDUSVALE {s['desk'].title()} Desk · {s['region']} Bureau"
+
         page = STORY_PAGE_TEMPLATE
         for k, v in {
-            "__TITLE__": html.escape(s["title_en"]), "__TITLE_UR__": html.escape(s["title_ur"]),
-            "__DESC__": html.escape(s["summary_en"]), "__SUMMARY_UR__": html.escape(s["summary_ur"]),
-            "__ABS_URL__": html.escape(abs_url), "__OG_IMAGE_META__": og_img_meta,
-            "__FAVICON__": FAVICON_URI, "__LOGO_SVG__": LOGO_SVG,
-            "__DESK__": html.escape(s["desk"]), "__DESK_LOWER__": html.escape(s["desk"].lower()),
-            "__REGION__": html.escape(s["region"]), "__DATE__": html.escape(s["date"]),
-            "__SOURCE__": html.escape(s["source_name"]), "__READ_MIN__": str(s["read_min"]),
-            "__MEDIA_BLOCK__": media_block, "__BODY_EN_HTML__": body_en_html,
-            "__BODY_UR_HTML__": body_ur_html, "__RELATED_HTML__": rel_html,
+            "__TITLE__": html.escape(s["title_en"]),
+            "__TITLE_UR__": html.escape(s["title_ur"]),
+            "__DESC__": html.escape(dek_en),
+            "__SUMMARY_UR__": html.escape(dek_ur),
+            "__ABS_URL__": html.escape(abs_url),
+            "__OG_IMAGE_META__": og_img_meta,
+            "__FAVICON__": FAVICON_URI,
+            "__LOGO_SVG__": LOGO_SVG,
+            "__DESK__": html.escape(desk_label),
+            "__DESK_LOWER__": html.escape(s["desk"].lower()),
+            "__REGION__": html.escape(s["region"]),
+            "__DATE__": html.escape(s["date"]),
+            "__SOURCE__": html.escape(s["source_name"]),
+            "__BYLINE__": html.escape(byline),
+            "__READ_MIN__": str(read_min),
+            "__MEDIA_BLOCK__": media_block,
+            "__TAKEAWAYS_HTML__": takeaways_html,
+            "__BODY_EN_HTML__": body_en_html,
+            "__BODY_UR_HTML__": body_ur_html,
+            "__RELATED_HTML__": rel_html,
             "__WA_HREF__": f"https://wa.me/?text={quote(s['title_en'] + ' — ' + abs_url)}",
             "__X_HREF__": f"https://twitter.com/intent/tweet?text={quote(s['title_en'])}&url={quote(abs_url)}",
             "__LI_HREF__": f"https://www.linkedin.com/sharing/share-offsite/?url={quote(abs_url)}",
@@ -467,6 +781,10 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
   <title>__TITLE__ — Daily INDUSVALE</title>
   <meta name="description" content="__DESC__" />
   <link rel="canonical" href="__ABS_URL__" />
+  <meta name="theme-color" content="#111317" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="/manifest.webmanifest" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Daily INDUSVALE" />
   <meta property="og:title" content="__TITLE__" />
@@ -477,36 +795,48 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
   <meta name="twitter:title" content="__TITLE__" />
   <meta name="twitter:description" content="__DESC__" />
   <link rel="icon" type="image/svg+xml" href="__FAVICON__" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#0B0D11; --surface:#12161D; --surface2:#181E28; --rule:#262E3B; --ink:#F4F6FA; --ink2:#9CA8BA; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37; }
+    :root { --bg:#0B0D11; --surface:#12161D; --surface2:#181E28; --rule:#262E3B; --ink:#F4F6FA; --ink2:#9CA8BA; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37; --prose-size:16.5px; }
     html[data-theme="light"] { --bg:#F6F4EE; --surface:#FFFFFF; --surface2:#EFECE4; --rule:#DBD5C8; --ink:#111317; --ink2:#505B6A; --gold:#9C7814; }
     * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; line-height:1.7; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; line-height:1.75; }
     .mono { font-family:'JetBrains Mono',monospace; }
-    header { position:sticky; top:0; z-index:20; background:var(--surface); border-bottom:1px solid var(--rule); }
-    .hdr { max-width:980px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .progress { position:fixed; top:0; left:0; height:3px; width:0; background:linear-gradient(90deg, var(--red), var(--gold)); z-index:60; transition:width .08s linear; }
+    header { position:sticky; top:0; z-index:30; background:var(--surface); border-bottom:1px solid var(--rule); }
+    .hdr { max-width:980px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
     .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit; }
     .kicker { font-size:9.5px; font-weight:800; letter-spacing:.24em; color:var(--gold); display:block; }
     .wm { font-family:'Montserrat',sans-serif; font-size:19px; font-weight:900; }
     .wm span { color:var(--red); }
-    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:7px 13px; font-size:12px; font-weight:700; text-decoration:none; cursor:pointer; }
+    .hdr-actions { display:flex; gap:7px; align-items:center; flex-wrap:wrap; }
+    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:7px 12px; font-size:12px; font-weight:700; text-decoration:none; cursor:pointer; }
+    .btn:hover { border-color:var(--gold); }
     .btn.red { background:var(--red); border-color:var(--red); color:#fff; }
-    article.wrap { max-width:860px; margin:28px auto 64px; padding:0 20px; }
+    .btn.gold { border-color:var(--gold); color:var(--gold); }
+    .hidden { display:none !important; }
+    article.wrap { max-width:840px; margin:28px auto 72px; padding:0 20px; }
     .meta { display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:12px; color:var(--ink2); margin-bottom:12px; }
-    .badge { padding:3px 9px; border-radius:4px; font-size:10px; font-weight:800; color:#fff; background:var(--red); }
+    .badge { padding:3px 9px; border-radius:4px; font-size:10px; font-weight:800; color:#fff; background:var(--red); letter-spacing:.06em; }
     .badge.desk-markets { background:var(--green); } .badge.desk-social { background:#1D4ED8; } .badge.desk-magazine { background:#9A5B13; }
-    h1 { margin:0 0 14px; font-family:'Montserrat',sans-serif; font-size:clamp(24px,4vw,36px); line-height:1.25; }
-    .dek { font-size:17px; color:var(--ink2); margin:0 0 20px; line-height:1.68; border-left:3px solid var(--gold); padding-left:14px; }
-    .ur { font-family:'Noto Nastaliq Urdu',serif; line-height:2.3; text-align:right; display:none; }
+    h1 { margin:0 0 14px; font-family:'Montserrat',sans-serif; font-size:clamp(25px,4vw,38px); line-height:1.22; letter-spacing:-.02em; }
+    .dek { font-size:18px; color:var(--ink2); margin:0 0 18px; line-height:1.65; border-left:3px solid var(--gold); padding-left:15px; font-weight:500; }
+    .byline-bar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 0; margin-bottom:20px; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); font-size:12px; color:var(--ink2); }
+    .byline-bar strong { color:var(--ink); }
+    .ur { font-family:'Noto Nastaliq Urdu',serif; line-height:2.35; text-align:right; display:none; }
     body.urdu .en { display:none; } body.urdu .ur { display:block; }
-    body.urdu .dek.ur { border-left:none; border-right:3px solid var(--gold); padding-left:0; padding-right:14px; }
+    body.urdu .dek.ur { border-left:none; border-right:3px solid var(--gold); padding-left:0; padding-right:15px; }
     .hero-fig { margin:0 0 24px; background:var(--surface); border:1px solid var(--rule); border-radius:12px; overflow:hidden; }
     .hero-fig img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
-    .ai-note { padding:8px 14px; font-size:11.5px; color:var(--gold); background:var(--surface2); border-top:1px solid var(--rule); font-weight:600; }
-    .prose p { font-size:16px; margin:0 0 16px; color:var(--ink); }
-    .share-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:28px 0; padding:16px; background:var(--surface); border:1px solid var(--rule); border-radius:12px; }
+    .ai-note { padding:9px 14px; font-size:11.5px; color:var(--gold); background:var(--surface2); border-top:1px solid var(--rule); font-weight:600; }
+    .glance { background:var(--surface); border:1px solid var(--rule); border-left:4px solid var(--red); border-radius:10px; padding:16px 20px; margin:0 0 26px; }
+    .glance-title { font-size:10.5px; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin:0 0 8px; }
+    .glance ul { margin:0; padding-left:18px; display:grid; gap:6px; font-size:13.5px; color:var(--ink2); }
+    .prose p { font-size:var(--prose-size); margin:0 0 18px; color:var(--ink); line-height:1.82; }
+    .dateline { color:var(--gold); font-size:13.5px; letter-spacing:.05em; }
+    .share-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:30px 0; padding:16px; background:var(--surface); border:1px solid var(--rule); border-radius:12px; }
     .share-bar span { font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--gold); text-transform:uppercase; margin-right:6px; }
     .rel-head { font-size:12px; font-weight:800; letter-spacing:.12em; color:var(--gold); text-transform:uppercase; margin:34px 0 12px; }
     .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
@@ -515,11 +845,15 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
   </style>
 </head>
 <body>
+  <div class="progress" id="read-progress"></div>
   <header>
     <div class="hdr">
       <a class="brand" href="/">__LOGO_SVG__<div><span class="kicker">DAILY</span><span class="wm">INDUS<span>VALE</span></span></div></a>
-      <div style="display:flex;gap:8px;align-items:center;">
+      <div class="hdr-actions">
         <a class="btn" href="/">← Front Page</a>
+        <button class="btn gold hidden" id="story-install-btn" type="button">Install App</button>
+        <button class="btn" id="font-dec" type="button" title="Smaller text">A-</button>
+        <button class="btn" id="font-inc" type="button" title="Larger text">A+</button>
         <button class="btn" id="theme-btn" type="button">Light</button>
         <button class="btn red" id="lang-btn" type="button">EN / اردو</button>
       </div>
@@ -531,13 +865,20 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
       <span>__REGION__</span>
       <span class="mono">__DATE__</span>
       <span class="mono">__READ_MIN__ min read</span>
-      <span>Source: __SOURCE__</span>
     </div>
     <h1 class="en">__TITLE__</h1>
     <h1 class="ur" dir="rtl">__TITLE_UR__</h1>
     <p class="dek en">__DESC__</p>
     <p class="dek ur" dir="rtl">__SUMMARY_UR__</p>
+    <div class="byline-bar">
+      <div><strong>__BYLINE__</strong> · Source: __SOURCE__</div>
+      <div class="mono">Permanent Dispatch</div>
+    </div>
     __MEDIA_BLOCK__
+    <aside class="glance en">
+      <div class="glance-title mono">At a Glance</div>
+      <ul>__TAKEAWAYS_HTML__</ul>
+    </aside>
     <div class="prose en">__BODY_EN_HTML__</div>
     <div class="prose ur" dir="rtl">__BODY_UR_HTML__</div>
     <div class="share-bar">
@@ -556,14 +897,40 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     function setTheme(t){ document.documentElement.dataset.theme = t; tb.textContent = t === 'light' ? 'Dark' : 'Light'; try { localStorage.setItem('indusvale_theme', t); } catch(_){} }
     try { const s = localStorage.getItem('indusvale_theme'); if (s === 'light' || s === 'dark') setTheme(s); } catch(_){}
     tb.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'));
+
     function setLang(ur){ document.body.classList.toggle('urdu', ur); try { localStorage.setItem('indusvale_lang', ur ? 'ur' : 'en'); } catch(_){} }
     try { if (localStorage.getItem('indusvale_lang') === 'ur') setLang(true); } catch(_){}
     document.getElementById('lang-btn').addEventListener('click', () => setLang(!document.body.classList.contains('urdu')));
+
+    let fontSize = 16.5;
+    document.getElementById('font-inc').addEventListener('click', () => { fontSize = Math.min(22, fontSize + 1.5); document.documentElement.style.setProperty('--prose-size', fontSize + 'px'); });
+    document.getElementById('font-dec').addEventListener('click', () => { fontSize = Math.max(14, fontSize - 1.5); document.documentElement.style.setProperty('--prose-size', fontSize + 'px'); });
+
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      document.getElementById('read-progress').style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }, { passive: true });
+
     document.getElementById('copy-link').addEventListener('click', () => {
       navigator.clipboard.writeText(window.location.href).then(() => {
         const b = document.getElementById('copy-link'); b.textContent = 'Link Copied';
         setTimeout(() => b.textContent = 'Copy Story Link', 1600);
       });
+    });
+
+    if ('serviceWorker' in navigator) { navigator.serviceWorker.register('/sw.js').catch(() => {}); }
+    let deferredPrompt = null;
+    const stInst = document.getElementById('story-install-btn');
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault(); deferredPrompt = e; stInst.classList.remove('hidden');
+    });
+    stInst.addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      stInst.classList.add('hidden');
     });
   </script>
 </body>
@@ -577,8 +944,14 @@ HOME_TEMPLATE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daily INDUSVALE — Global Broadsheet &amp; Markets Terminal</title>
   <meta name="description" content="Bilingual digital broadsheet, weekly Kashmir magazine, permanent archive, 7-platform social radar, and live markets terminal." />
+  <meta name="theme-color" content="#111317" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="INDUSVALE" />
+  <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="__FAVICON__" />
-  <link rel="apple-touch-icon" href="__FAVICON__" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
   <style>
@@ -628,6 +1001,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:border-color .15s; }
     .btn:hover { border-color:var(--gold); }
     .btn.accent { background:var(--red); border-color:var(--red); color:#fff; }
+    .btn.install-btn { background:linear-gradient(135deg, #2E6F2B, #1F511D); border-color:var(--gold); color:#fff; }
 
     .container { max-width:1560px; margin:0 auto; padding:0 24px; }
     .markets-strip { display:grid; grid-template-columns:repeat(7, minmax(0, 1fr)); gap:10px; margin-top:16px; }
@@ -751,6 +1125,18 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .ftr-cta { display:flex; flex-direction:column; gap:10px; }
     .ftr-base { max-width:1560px; margin:26px auto 0; padding-top:16px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:11.5px; }
 
+    /* Android PWA Install Banner */
+    .pwa-banner {
+      position:fixed; bottom:16px; left:16px; right:16px; max-width:460px; margin:0 auto; z-index:85;
+      background:#111317; color:#F4F6FA; border:1.5px solid var(--gold); border-radius:14px;
+      padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px;
+      box-shadow:0 20px 50px rgba(0,0,0,.65);
+    }
+    .pwa-left { display:flex; align-items:center; gap:12px; }
+    .pwa-copy strong { display:block; font-size:13.5px; color:#fff; }
+    .pwa-copy span { font-size:11.5px; color:#9CA8BA; }
+    .pwa-actions { display:flex; gap:6px; flex-shrink:0; }
+
     .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.76); z-index:70; display:none; backdrop-filter:blur(4px); }
     .modal-bg.open { display:flex; align-items:center; justify-content:center; padding:16px; }
     .modal-card { width:min(450px,100%); background:var(--surface); border:1.5px solid var(--gold); border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:14px; box-shadow:0 24px 64px rgba(0,0,0,.55); }
@@ -783,6 +1169,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
           <span class="city-meta-item" id="city-time">--:--</span>
           <span class="city-temp" id="weather-readout">--°C</span>
         </div>
+        <button class="btn install-btn hidden" id="install-app-btn" type="button">Install App</button>
         <button class="btn" id="theme-toggle" type="button">Light</button>
         <button class="btn accent" id="lang-toggle" type="button">EN / اردو</button>
       </div>
@@ -830,7 +1217,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       <button class="btn" type="button" id="reset-filters">Show All</button>
     </div>
 
-    <!-- Front Page View (Wire + Markets + Social, ZERO Magazine bleed) -->
     <div id="frontpage-view">
       <main class="broadsheet">
         <section class="top-grid" id="grid">
@@ -877,7 +1263,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       </div>
     </div>
 
-    <!-- Instant Full-Archive Filtered View (28 Cities + 7 Social Platforms + Desks) -->
     <section class="filtered-view hidden" id="filtered-view">
       <div class="full-grid" id="filtered-grid"></div>
       <div class="empty-global hidden" id="empty-state">
@@ -886,7 +1271,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       </div>
     </section>
 
-    <!-- Dedicated Weekly Magazine Archive View (All Past & Current Issues) -->
     <section class="mag-view hidden" id="mag-view">
       __MAGAZINE_HTML__
     </section>
@@ -946,13 +1330,45 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       <div class="ftr-cta">
         <button class="cta-nl" type="button" data-open-modal="nl-modal">Join Readers</button>
         <button class="cta-vol" type="button" data-open-modal="vol-modal">Become Correspondent</button>
+        <button class="btn install-btn" id="ftr-install-btn" type="button" style="text-align:center;">Download Android App</button>
       </div>
     </div>
     <div class="ftr-base">
       <span>Daily INDUSVALE · Brand Book v3.0 · Permanent Archive (__TOTAL_STORIES__ dispatches)</span>
-      <span>AI Editor Verified · Privacy-first submissions</span>
+      <span>AI Editor Verified · Installable Web App</span>
     </div>
   </footer>
+
+  <!-- Android Floating Install App Banner -->
+  <div class="pwa-banner hidden" id="pwa-banner">
+    <div class="pwa-left">
+      __LOGO_SVG__
+      <div class="pwa-copy">
+        <strong>Install Daily INDUSVALE</strong>
+        <span>Quick home-screen access on Android</span>
+      </div>
+    </div>
+    <div class="pwa-actions">
+      <button class="btn install-btn" id="pwa-install-go" type="button">Install</button>
+      <button class="btn" id="pwa-dismiss" type="button">Later</button>
+    </div>
+  </div>
+
+  <!-- Android Manual Install Fallback Modal -->
+  <div class="modal-bg" id="pwa-help-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div style="display:flex;align-items:center;gap:10px;">__LOGO_SVG__<strong>Install Daily INDUSVALE App</strong></div>
+        <button class="btn" type="button" data-close="pwa-help-modal">Close</button>
+      </div>
+      <p style="margin:0;color:var(--ink2);font-size:13.5px;line-height:1.6;">Add Daily INDUSVALE directly to your Android home screen for instant full-screen access:</p>
+      <ol style="margin:0;padding-left:18px;display:grid;gap:8px;font-size:13.5px;color:var(--ink);">
+        <li>Tap the <strong>⋮</strong> menu icon in the top-right corner of Chrome.</li>
+        <li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>) and confirm <strong>Install</strong>.</li>
+      </ol>
+      <button class="cta-vol" type="button" data-close="pwa-help-modal" style="width:100%;">Got It</button>
+    </div>
+  </div>
 
   <div class="modal-bg" id="nl-modal">
     <div class="modal-card">
@@ -1029,6 +1445,66 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     let fullArchiveIndex = null;
     const loadedSlugs = new Set(Array.from(document.querySelectorAll('#frontpage-view article.story[data-slug]')).map(el => el.dataset.slug));
 
+    // PWA Service Worker + Android Native Install Prompt
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+    }
+    let deferredInstallPrompt = null;
+    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    const isAndroid = /Android/i.test(navigator.userAgent || '');
+    const hdrInstallBtn = document.getElementById('install-app-btn');
+    const ftrInstallBtn = document.getElementById('ftr-install-btn');
+    const pwaBanner = document.getElementById('pwa-banner');
+    const pwaHelpModal = document.getElementById('pwa-help-modal');
+
+    if (isStandalone) {
+      hdrInstallBtn.classList.add('hidden');
+      ftrInstallBtn.classList.add('hidden');
+    } else if (isAndroid) {
+      hdrInstallBtn.classList.remove('hidden');
+      try {
+        if (!localStorage.getItem('indusvale_pwa_dismissed')) pwaBanner.classList.remove('hidden');
+      } catch (_) { pwaBanner.classList.remove('hidden'); }
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      if (!isStandalone) {
+        hdrInstallBtn.classList.remove('hidden');
+        try {
+          if (!localStorage.getItem('indusvale_pwa_dismissed')) pwaBanner.classList.remove('hidden');
+        } catch (_) { pwaBanner.classList.remove('hidden'); }
+      }
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      hdrInstallBtn.classList.add('hidden');
+      ftrInstallBtn.classList.add('hidden');
+      pwaBanner.classList.add('hidden');
+      toast('Daily INDUSVALE app installed on your device.');
+    });
+
+    async function triggerAppInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        if (choice && choice.outcome === 'accepted') pwaBanner.classList.add('hidden');
+        deferredInstallPrompt = null;
+      } else {
+        pwaHelpModal.classList.add('open');
+      }
+    }
+    hdrInstallBtn.addEventListener('click', triggerAppInstall);
+    ftrInstallBtn.addEventListener('click', triggerAppInstall);
+    document.getElementById('pwa-install-go').addEventListener('click', triggerAppInstall);
+    document.getElementById('pwa-dismiss').addEventListener('click', () => {
+      pwaBanner.classList.add('hidden');
+      try { localStorage.setItem('indusvale_pwa_dismissed', '1'); } catch (_) {}
+    });
+
+    // Theme & Language Persistence
     const themeBtn = document.getElementById('theme-toggle');
     function setTheme(t) {
       document.documentElement.dataset.theme = t;
@@ -1098,7 +1574,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       const urCls = s.has_ur ? 'ur rtl-ur' : 'ur';
       const urDir = s.has_ur ? 'dir="rtl"' : 'dir="ltr"';
       art.innerHTML = `${media}
-        <div class="meta"><span class="badge desk-${esc(s.desk.toLowerCase())}">${esc(s.desk)}</span>${pin}<span>${esc(s.region)}</span><span class="mono">${esc(s.date)}</span><span class="mono meta-read">${s.read_min || 1} min</span></div>
+        <div class="meta"><span class="badge desk-${esc(s.desk.toLowerCase())}">${esc(s.desk)}</span>${pin}<span>${esc(s.region)}</span><span class="mono">${esc(s.date)}</span><span class="mono meta-read">${s.read_min || 2} min</span></div>
         <h2 class="en"><a class="story-link" href="${esc(s.url)}">${esc(s.title_en)}</a></h2>
         <h2 class="${urCls}" ${urDir}><a class="story-link" href="${esc(s.url)}">${esc(s.title_ur || s.title_en)}</a></h2>
         <p class="en story-copy">${esc(s.summary_en)}</p>
@@ -1274,7 +1750,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     const nlModal = document.getElementById('nl-modal'), volModal = document.getElementById('vol-modal'), confirmModal = document.getElementById('confirm-modal');
     document.querySelectorAll('[data-open-modal]').forEach(btn => btn.addEventListener('click', () => document.getElementById(btn.dataset.openModal).classList.add('open')));
     document.querySelectorAll('[data-close]').forEach(btn => btn.addEventListener('click', () => document.getElementById(btn.dataset.close).classList.remove('open')));
-    [nlModal, volModal, shareModal, confirmModal].forEach(m => m.addEventListener('click', e => { if (e.target === m) m.classList.remove('open'); }));
+    [nlModal, volModal, shareModal, confirmModal, pwaHelpModal].forEach(m => m.addEventListener('click', e => { if (e.target === m) m.classList.remove('open'); }));
 
     async function postSignup(payload, modalEl, formEl, submitBtn, defaultLabel, okTitle, okBody) {
       if (!SIGNUP_ENDPOINT || !SIGNUP_ENDPOINT.startsWith('https://script.google.com/')) {
@@ -1359,6 +1835,7 @@ def main():
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     market = json.loads(MARKET_FILE.read_text(encoding="utf-8")) if MARKET_FILE.exists() else {}
     sync_static_assets(market)
+    generate_pwa_assets()
 
     news_stories, mag_stories = load_separated_content()
     if not news_stories:
@@ -1369,11 +1846,11 @@ def main():
             "summary_ur": "لائیو خبریں خودکار طریقے سے شائع ہوتی ہیں۔", "body_en": "Live dispatches populate automatically.",
             "body_ur": "لائیو خبریں خودکار طریقے سے شائع ہوتی ہیں۔", "has_ur": True, "source_name": "INDUSVALE",
             "image_url": "", "image_is_ai": False, "image_note": "", "magazine_type": "", "magazine_week": "",
-            "manual": False, "read_min": 1,
+            "manual": False, "read_min": 2,
         }]
 
     all_stories = news_stories + mag_stories
-    write_story_pages(all_stories)
+    write_story_pages(all_stories, market)
     manifest = write_archive_index_and_shards(news_stories)
 
     front_feed = news_stories[:FRONT_PAGE_LIMIT]
@@ -1383,7 +1860,6 @@ def main():
     top_grid_html = "\n".join(render_card(s, is_lead=(i == 0)) for i, s in enumerate(top_stories))
     lower_grid_html = "\n".join(render_card(s, is_lead=False) for s in lower_stories)
 
-    # Group ALL old & new Weekly Magazine issues separately from standalone Editorial Specials
     weekly_groups = {}
     special_features = []
     for s in mag_stories:
@@ -1492,7 +1968,7 @@ def main():
     (DIST_DIR / "index.html").write_text(page, encoding="utf-8")
     ur_ok = sum(1 for s in all_stories if s["has_ur"])
     img_ok = sum(1 for s in all_stories if s["image_url"])
-    print(f"Built dist/index.html | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
+    print(f"Built dist/index.html + PWA (manifest/sw/icons) | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
 
 
 if __name__ == "__main__":
