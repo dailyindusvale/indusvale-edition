@@ -1,0 +1,80 @@
+name: INDUSVALE Daily Fuel Price (11 PM PKT)
+
+on:
+  schedule:
+    # 18:00 UTC = 11:00 PM PKT, Monday to Friday (skips Saturday & Sunday weekends)
+    - cron: '0 18 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      force_check:
+        description: 'Force check even on weekend/holiday (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indusvale-fuel-11pm
+  cancel-in-progress: false
+
+jobs:
+  update-fuel-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai requests feedparser pillow
+
+      - name: Check Pakistan Fuel Prices (OGRA, OGDCL/Facebook, PSO & Wires)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FORCE_CHECK: ${{ github.event.inputs.force_check || 'false' }}
+        run: python3 scripts/update_fuel_prices.py
+
+      - name: Rebuild static site & /petrol-price-in-pakistan/ SEO page
+        env:
+          SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: python3 scripts/build_site.py
+
+      - name: Commit and push updated fuel rates
+        env:
+          SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          git config user.name "INDUSVALE Energy Desk"
+          git config user.email "dailyindusvale@gmail.com"
+          git add data/fuel.json data/market.json dist/
+          if git diff --staged --quiet; then
+            echo "No fuel price changes to commit."
+            exit 0
+          fi
+          git commit -m "fuel: 11PM PKT Pakistan petrol & diesel update $(date -u +'%Y-%m-%d')"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            BASE_SHA=$(git rev-parse HEAD~1)
+            REMOTE_SHA=$(git rev-parse origin/main)
+            if [ "$BASE_SHA" != "$REMOTE_SHA" ]; then
+              git rebase -X theirs origin/main
+              python3 scripts/build_site.py
+              git add dist/
+              git commit --amend --no-edit
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
