@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update-edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,19 +29,21 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install google-genai requests feedparser
+        run: pip install google-genai requests feedparser pillow
 
-      - name: Generate 3-hourly news & market snapshot
+      - name: Generate 3-hourly markets, news, weekly magazine & media
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COMMODITIES_JSON_URL: ${{ secrets.COMMODITIES_JSON_URL }}
-        run: python3 scripts/generate_edition.py
+        run: |
+          python3 scripts/generate_edition.py
+          python3 -c 'import json; m=json.load(open("data/market.json")); print("MARKETS:", {k: (m.get(k), m.get("changes",{}).get(k)) for k in ("usd_pkr","gbp_pkr","aed_pkr","sar_pkr","gold_pkr_tola","wti_usd","brent_usd","kse100")})'
 
-      - name: Build static site
+      - name: Build static site, permalinks & archive shards
         env:
           SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
+          SITE_URL: ${{ secrets.SITE_URL }}
         run: |
-          python3 -c 'import os; v = os.environ.get("SIGNUP_ENDPOINT", "").strip(); print("SIGNUP_ENDPOINT_LEN:", len(v))'
           python3 scripts/build_site.py
           grep -n "const SIGNUP_ENDPOINT" dist/index.html | head -n 1
 
@@ -49,12 +51,12 @@ jobs:
         run: |
           git config user.name "INDUSVALE Wire"
           git config user.email "dailyindusvale@gmail.com"
-          git add content/auto/ data/market.json dist/
+          git add content/ data/market.json dist/
           if git diff --staged --quiet; then
             echo "No edition changes to commit."
             exit 0
           fi
-          git commit -m "edition: 3-hour update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "edition: live markets, permanent archive & site build $(date -u +'%Y-%m-%d %H:%M UTC')"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
