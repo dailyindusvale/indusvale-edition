@@ -20,7 +20,7 @@ concurrency:
 jobs:
   publish-weekly-magazine:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -36,11 +36,16 @@ jobs:
       - name: Install dependencies
         run: pip install google-genai requests feedparser pillow
 
-      - name: Generate Weekly Magazine Issue & AI WebP Imagery
+      - name: Generate Weekly Magazine Issue (retaining all previous issues)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE_NEW_ISSUE: ${{ github.event.inputs.force_new_issue || 'false' }}
         run: python3 scripts/generate_magazine.py
+
+      - name: Second-Layer AI Editor Audit (3s Verification Loop)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/ai_editor_audit.py
 
       - name: Rebuild static site with Weekly Magazine
         env:
@@ -57,7 +62,7 @@ jobs:
             echo "Weekly magazine already up to date."
             exit 0
           fi
-          git commit -m "magazine: weekly Kashmir issue $(date -u +'%Y-W%V')"
+          git commit -m "magazine: AI-audited weekly Kashmir issue $(date -u +'%Y-W%V')"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
