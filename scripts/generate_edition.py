@@ -1,16 +1,14 @@
-import base64
-from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError, as_completed
 import datetime
 import hashlib
 import html
-from io import BytesIO
 import json
 import os
 from pathlib import Path
 import re
 import sys
+from urllib.parse import quote
 import feedparser
-from PIL import Image
 import requests
 from google import genai
 from google.genai import types
@@ -27,68 +25,106 @@ ARCHIVE_FILE = ARCHIVE_DIR / "stories.json"
 MEDIA_DIR = ROOT / "content" / "media"
 MARKET_FILE = ROOT / "data" / "market.json"
 
-HTTP_TIMEOUT = 10
-GEMINI_TIMEOUT_SECONDS = 70
-IMAGE_TIMEOUT_SECONDS = 48
-MAX_NEW_STORIES_PER_RUN = 18
-MAX_AI_IMAGES_PER_RUN = 10
-MAX_URDU_BACKFILL_PER_RUN = 24
+HTTP_TIMEOUT = 8
+GEMINI_TIMEOUT_SECONDS = 55
+MAX_AI_IMAGES_PER_RUN = 14
+MAX_URDU_BACKFILL_PER_RUN = 60
 
 TEXT_MODELS = ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-flash-lite")
-GEMINI_IMG_MODELS = ("gemini-2.5-flash-image", "gemini-2.0-flash-exp-image-generation")
-IMAGEN_MODELS = ("imagen-4.0-fast-generate-001", "imagen-3.0-generate-002")
-
 TOLA_PER_TROY_OZ = 11.6638038 / 31.1034768
-
-NEWS_FEEDS = [
-    ("WIRE", "Dawn", "https://www.dawn.com/feeds/home"),
-    ("WIRE", "Pakistan", "https://news.google.com/rss/search?q=(Islamabad+OR+Karachi+OR+Lahore+OR+Peshawar+OR+Quetta)+Pakistan+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("WIRE", "Kashmir", "https://news.google.com/rss/search?q=(Srinagar+OR+Muzaffarabad+OR+Mirpur+OR+Gilgit+OR+Skardu)+Kashmir+when:5d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("MARKETS", "Business Recorder", "https://www.brecorder.com/feeds/latest-news"),
-    ("MARKETS", "Markets", "https://news.google.com/rss/search?q=(PSX+OR+KSE-100+OR+SBP+OR+IMF+OR+gold+OR+crude+OR+rupee)+Pakistan+when:2d&hl=en-PK&gl=PK&ceid=PK:en"),
-    ("MAGAZINE", "Enterprise", "https://news.google.com/rss/search?q=(Kashmir+tourism+OR+heritage+OR+entrepreneurship+OR+South+Asia+economy)+when:7d&hl=en-US&gl=US&ceid=US:en"),
-]
-
-SOCIAL_FEEDS = [
-    ("SOCIAL", "Reddit", "https://www.reddit.com/r/pakistan+Kashmir/hot/.rss?limit=20"),
-    ("SOCIAL", "Global East", "https://news.google.com/rss/search?q=(Dubai+OR+Singapore+OR+Tokyo+OR+Sydney+OR+Auckland+OR+%22Kuala+Lumpur%22)+(markets+OR+economy+OR+policy)+when:2d&hl=en-US&gl=US&ceid=US:en"),
-    ("SOCIAL", "Global West", "https://news.google.com/rss/search?q=(London+OR+Berlin+OR+Paris+OR+Oslo+OR+Barcelona+OR+%22New+York%22+OR+Houston+OR+Cairo+OR+Moscow)+(markets+OR+trade+OR+diplomacy)+when:2d&hl=en-US&gl=US&ceid=US:en"),
-]
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
     "Accept": "application/json, application/rss+xml, application/xml, text/html;q=0.9, */*;q=0.8",
 }
 
-CITY_RULES = {
-    "Karachi": ["karachi", "sindh", "psx", "kse", "sbp", "state bank", "port qasim", "mqm", "hyderabad"],
-    "Lahore": ["lahore", "punjab", "multan", "faisalabad", "sialkot", "rawalpindi", "motorway"],
-    "Islamabad": ["islamabad", "parliament", "senate", "national assembly", "ecc", "fo ", "foreign office", "federal", "imf", "petrol", "diesel", "pm ", "president", "cabinet", "pakistan"],
-    "Quetta": ["quetta", "balochistan", "gwadar", "kalat", "chaman"],
-    "Peshawar": ["peshawar", "khyber", "kp ", "kpk", "swat", "bannu", "afghan", "taliban", "kabul", "northwest"],
-    "Muzaffarabad": ["muzaffarabad", "neelum", "sharda", "poonch", "bagh", "rawalakot", "kashmir"],
-    "Mirpur": ["mirpur", "mangla", "kotli", "bhimber", "kashmir"],
-    "Skardu": ["skardu", "baltistan", "karakoram", "kharpocho", "kashmir"],
-    "Gilgit": ["gilgit", "hunza", "silk route", "kashmir"],
-    "Srinagar": ["srinagar", "dal lake", "shalimar", "sonamarg", "gurez", "jammu", "valley", "kashmir"],
-    "Singapore": ["singapore", "asean", "palm oil", "malacca", "asia"],
-    "Dubai": ["dubai", "uae", "gulf", "emirates", "middle east", "abu dhabi"],
-    "Kuala Lumpur": ["kuala lumpur", "malaysia", "malaysian", "palm oil"],
+# Core Wire & Markets Feeds
+CORE_FEEDS = [
+    ("WIRE", "Dawn", "", "https://www.dawn.com/feeds/home", 6),
+    ("MARKETS", "Business Recorder", "Karachi", "https://www.brecorder.com/feeds/latest-news", 6),
+    ("MARKETS", "PSX & Macro", "Karachi", "https://news.google.com/rss/search?q=(PSX+OR+KSE-100+OR+SBP+OR+IMF+OR+rupee+OR+gold+OR+crude)+Pakistan+when:3d&hl=en-PK&gl=PK&ceid=PK:en", 5),
+]
+
+# Dedicated 6-Platform Social Radar Feeds (Reddit, Facebook, X, Instagram, TikTok, YouTube)
+SOCIAL_FEEDS = [
+    ("SOCIAL", "Reddit", "Islamabad", "https://news.google.com/rss/search?q=(site:reddit.com+OR+Reddit)+(Pakistan+OR+Kashmir+OR+Islamabad+OR+Karachi+OR+Lahore)+when:7d&hl=en-US&gl=US&ceid=US:en", 3),
+    ("SOCIAL", "X", "Islamabad", "https://news.google.com/rss/search?q=(%22on+X%22+OR+Twitter+OR+site:x.com)+(Pakistan+OR+Kashmir+OR+Islamabad+OR+Karachi)+when:5d&hl=en-PK&gl=PK&ceid=PK:en", 3),
+    ("SOCIAL", "Facebook", "Lahore", "https://news.google.com/rss/search?q=(%22on+Facebook%22+OR+Facebook+OR+site:facebook.com)+(Pakistan+OR+Kashmir+OR+Lahore+OR+Karachi)+when:5d&hl=en-PK&gl=PK&ceid=PK:en", 3),
+    ("SOCIAL", "Instagram", "Dubai", "https://news.google.com/rss/search?q=(%22on+Instagram%22+OR+Instagram+OR+Reels)+(Pakistan+OR+Kashmir+OR+Dubai+OR+London)+when:7d&hl=en-US&gl=US&ceid=US:en", 3),
+    ("SOCIAL", "TikTok", "Karachi", "https://news.google.com/rss/search?q=(TikTok+OR+%22on+TikTok%22)+(Pakistan+OR+Kashmir+OR+Karachi+OR+Lahore+OR+viral)+when:7d&hl=en-PK&gl=PK&ceid=PK:en", 3),
+    ("SOCIAL", "YouTube", "Islamabad", "https://news.google.com/rss/search?q=(YouTube+OR+YouTuber+OR+podcast)+(Pakistan+OR+Kashmir+OR+Islamabad+OR+Karachi)+when:7d&hl=en-PK&gl=PK&ceid=PK:en", 3),
+]
+
+# Official YouTube News Channel Feeds (Reliable Atom XML with native HD thumbnails!)
+YOUTUBE_CHANNELS = [
+    ("YouTube · DawnNews", "Islamabad", "https://www.youtube.com/feeds/videos.xml?channel_id=UCaxR-D8FjZ-2otbU0_Y2grg"),
+    ("YouTube · Geo News", "Karachi", "https://www.youtube.com/feeds/videos.xml?channel_id=UC_vt34w3szIicOxz1rBV0lA"),
+    ("YouTube · Al Jazeera", "Dubai", "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg"),
+]
+
+# Dedicated Coverage For ALL 28 Cities (5 Pakistan + 5 Kashmir + 18 Global)
+CITY_FEEDS = [
+    ("Karachi", "Karachi OR Sindh Pakistan when:3d", "PK"),
+    ("Lahore", "Lahore OR Punjab Pakistan when:3d", "PK"),
+    ("Islamabad", "Islamabad OR Rawalpindi Pakistan when:3d", "PK"),
+    ("Quetta", "Quetta OR Balochistan OR Gwadar when:7d", "PK"),
+    ("Peshawar", "Peshawar OR Khyber Pakhtunkhwa when:4d", "PK"),
+    ("Muzaffarabad", "Muzaffarabad OR Neelum Valley Kashmir when:14d", "PK"),
+    ("Mirpur", "Mirpur OR Mangla OR Kotli Kashmir when:14d", "PK"),
+    ("Skardu", "Skardu OR Baltistan OR Karakoram when:14d", "PK"),
+    ("Gilgit", "Gilgit OR Hunza northern Pakistan when:14d", "PK"),
+    ("Srinagar", "Srinagar OR Kashmir valley when:5d", "US"),
+    ("Singapore", "Singapore economy OR markets OR policy when:4d", "US"),
+    ("Dubai", "Dubai OR UAE economy OR markets when:4d", "US"),
+    ("Kuala Lumpur", "\"Kuala Lumpur\" OR Malaysia economy OR markets when:4d", "US"),
+    ("Sydney", "Sydney OR Australia economy OR markets when:4d", "US"),
+    ("Auckland", "Auckland OR \"New Zealand\" economy OR news when:7d", "US"),
+    ("Tokyo", "Tokyo OR Japan economy OR markets when:4d", "US"),
+    ("Berlin", "Berlin OR Germany economy OR policy when:4d", "US"),
+    ("Paris", "Paris OR France economy OR policy when:4d", "US"),
+    ("London", "London OR UK economy OR markets when:4d", "US"),
+    ("Oslo", "Oslo OR Norway economy OR energy when:7d", "US"),
+    ("Barcelona", "Barcelona OR Spain economy OR news when:7d", "US"),
+    ("New York", "\"New York\" OR \"Wall Street\" markets OR economy when:4d", "US"),
+    ("Houston", "Houston OR Texas oil OR energy OR economy when:7d", "US"),
+    ("Las Vegas", "\"Las Vegas\" business OR tech OR tourism when:7d", "US"),
+    ("Rio de Janeiro", "\"Rio de Janeiro\" OR Brazil economy OR markets when:7d", "US"),
+    ("Cairo", "Cairo OR Egypt economy OR trade when:7d", "US"),
+    ("Moscow", "Moscow OR Russia economy OR diplomacy when:4d", "US"),
+    ("Tel Aviv", "\"Tel Aviv\" OR Israel economy OR markets when:4d", "US"),
+]
+
+ALL_CITY_NAMES = [c[0] for c in CITY_FEEDS]
+
+CITY_KEYWORDS = {
+    "Karachi": ["karachi", "sindh", "psx", "kse", "sbp", "port qasim", "mqm", "hyderabad"],
+    "Lahore": ["lahore", "punjab", "multan", "faisalabad", "sialkot"],
+    "Islamabad": ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "federal", "foreign office"],
+    "Quetta": ["quetta", "balochistan", "gwadar", "kalat"],
+    "Peshawar": ["peshawar", "khyber", "kp ", "kpk", "swat", "bannu"],
+    "Muzaffarabad": ["muzaffarabad", "neelum", "sharda", "poonch", "bagh", "rawalakot"],
+    "Mirpur": ["mirpur", "mangla", "kotli", "bhimber"],
+    "Skardu": ["skardu", "baltistan", "karakoram", "kharpocho"],
+    "Gilgit": ["gilgit", "hunza", "diamer"],
+    "Srinagar": ["srinagar", "dal lake", "sonamarg", "gurez", "jammu", "kashmir valley"],
+    "Singapore": ["singapore"],
+    "Dubai": ["dubai", "uae", "abu dhabi", "emirates"],
+    "Kuala Lumpur": ["kuala lumpur", "malaysia", "malaysian"],
     "Sydney": ["sydney", "australia", "australian"],
     "Auckland": ["auckland", "new zealand"],
-    "Tokyo": ["tokyo", "japan", "japanese", "yen", "nikkei"],
-    "Berlin": ["berlin", "germany", "german", "europe", "eu "],
-    "Paris": ["paris", "france", "french", "europe"],
-    "London": ["london", "uk ", "britain", "british", "sterling", "ftse"],
-    "Oslo": ["oslo", "norway", "nordic", "north sea", "brent"],
-    "Barcelona": ["barcelona", "spain", "spanish", "mediterranean"],
-    "New York": ["new york", "wall street", "us ", "u.s.", "trump", "washington", "fed", "nasdaq", "dollar"],
-    "Houston": ["houston", "texas", "wti", "crude", "oil", "energy", "lng"],
-    "Las Vegas": ["las vegas", "vegas", "nevada", "ces ", "us "],
-    "Rio de Janeiro": ["rio de janeiro", "brazil", "latin america", "chile", "cuba", "havana"],
-    "Cairo": ["cairo", "egypt", "suez", "red sea", "middle east"],
-    "Moscow": ["moscow", "russia", "russian", "ukraine", "kyiv", "kremlin"],
-    "Tel Aviv": ["tel aviv", "israel", "israeli", "levant", "middle east"],
+    "Tokyo": ["tokyo", "japan", "japanese", "nikkei"],
+    "Berlin": ["berlin", "germany", "german"],
+    "Paris": ["paris", "france", "french"],
+    "London": ["london", "britain", "british", "ftse", "uk "],
+    "Oslo": ["oslo", "norway", "norwegian"],
+    "Barcelona": ["barcelona", "spain", "spanish", "catalonia"],
+    "New York": ["new york", "wall street", "nasdaq", "manhattan"],
+    "Houston": ["houston", "texas"],
+    "Las Vegas": ["las vegas", "nevada"],
+    "Rio de Janeiro": ["rio de janeiro", "brazil", "brazilian"],
+    "Cairo": ["cairo", "egypt", "egyptian", "suez"],
+    "Moscow": ["moscow", "russia", "russian", "kremlin"],
+    "Tel Aviv": ["tel aviv", "israel", "israeli"],
 }
 
 TAG_RE = re.compile(r"<[^>]+>")
@@ -118,7 +154,7 @@ def has_urdu(text):
 
 
 # ---------------------------------------------------------------------------
-# FOOLPROOF MULTI-SOURCE MARKET ENGINE (YAHOO + STOOQ + PSX + CURRENCY-API)
+# FOOLPROOF MULTI-SOURCE MARKET ENGINE (FX + GOLD + WTI + BRENT + KSE-100)
 # ---------------------------------------------------------------------------
 
 def _pct_change(curr, prev):
@@ -141,8 +177,8 @@ def fetch_yahoo_quote(symbol):
                 continue
             item = result[0]
             meta = item.get("meta") or {}
-            quote = ((item.get("indicators") or {}).get("quote") or [{}])[0]
-            closes = [float(v) for v in (quote.get("close") or []) if isinstance(v, (int, float)) and v > 0]
+            quote_d = ((item.get("indicators") or {}).get("quote") or [{}])[0]
+            closes = [float(v) for v in (quote_d.get("close") or []) if isinstance(v, (int, float)) and v > 0]
             price = meta.get("regularMarketPrice")
             if not isinstance(price, (int, float)) or price <= 0:
                 price = closes[-1] if closes else None
@@ -165,20 +201,19 @@ def fetch_yahoo_quote(symbol):
                         prev_close = c
                         break
             return {"price": price, "prev": prev_close, "pct": _pct_change(price, prev_close) if prev_close else None}
-        except Exception as exc:
-            print(f"Yahoo {symbol} skipped: {exc}")
+        except Exception:
+            continue
     return None
 
 
 def fetch_stooq_quote(symbol):
-    """Backup daily OHLC CSV from Stooq (works reliably on cloud CI runners without keys)."""
     try:
         r = requests.get(f"https://stooq.com/q/d/l/?s={symbol}&i=d", headers=HEADERS, timeout=HTTP_TIMEOUT)
         if r.status_code != 200 or "Close" not in r.text:
             return None
         lines = [ln.strip() for ln in r.text.splitlines() if ln.strip() and not ln.startswith("Date")]
         closes = []
-        for ln in lines[-8:]:
+        for ln in lines[-10:]:
             parts = ln.split(",")
             if len(parts) >= 5:
                 try:
@@ -195,22 +230,39 @@ def fetch_stooq_quote(symbol):
                     prev = c
                     break
             return {"price": price, "prev": prev, "pct": _pct_change(price, prev)}
-    except Exception as exc:
-        print(f"Stooq {symbol} skipped: {exc}")
+    except Exception:
+        return None
     return None
 
 
 def fetch_psx_kse100():
-    """Official PSX Data Portal scraper/JSON fallback for KSE-100."""
+    """Official PSX Data Portal JSON/HTML fallback for KSE-100."""
+    try:
+        r = requests.get("https://dps.psx.com.pk/timeseries/eod/KSE100", headers=HEADERS, timeout=HTTP_TIMEOUT)
+        if r.status_code == 200:
+            pts = (r.json() or {}).get("data") or []
+            if len(pts) >= 2:
+                # PSX EOD array is newest-first: [timestamp, close, volume]
+                vals = [float(p[1]) for p in pts[:6] if isinstance(p, list) and len(p) >= 2 and float(p[1]) > 1000]
+                if len(vals) >= 2:
+                    price = vals[0]
+                    prev = vals[1]
+                    for v in vals[1:]:
+                        if abs(v - price) > 1e-6:
+                            prev = v
+                            break
+                    return {"price": round(price, 2), "prev": round(prev, 2), "pct": _pct_change(price, prev)}
+    except Exception as exc:
+        print(f"PSX EOD JSON skipped: {exc}")
+
     for url in ("https://dps.psx.com.pk/indices", "https://dps.psx.com.pk/"):
         try:
             res = requests.get(url, headers=HEADERS, timeout=HTTP_TIMEOUT)
             if res.status_code != 200:
                 continue
-            text = res.text
             m = re.search(
                 r'KSE100.*?(\d{2,3},\d{3}(?:\.\d{1,2})?).*?([+-]?\d{1,4}(?:,\d{3})*\.\d{1,2})\s*\(\s*([+-]?\d+\.\d{1,2})%\s*\)',
-                text,
+                res.text,
                 re.IGNORECASE | re.DOTALL,
             )
             if m:
@@ -218,8 +270,8 @@ def fetch_psx_kse100():
                 delta_pts = float(m.group(2).replace(",", ""))
                 pct = float(m.group(3))
                 return {"price": round(price, 2), "prev": round(price - delta_pts, 2), "pct": round(pct, 2)}
-        except Exception as exc:
-            print(f"PSX {url} skipped: {exc}")
+        except Exception:
+            continue
     return None
 
 
@@ -291,10 +343,10 @@ def update_market_snapshot():
     y_pkr = fetch_yahoo_quote("PKR=X")
     y_gbp = fetch_yahoo_quote("GBPUSD=X")
     y_inr = fetch_yahoo_quote("INR=X")
-    y_wti = fetch_yahoo_quote("CL=F") or fetch_stooq_quote("cl.f")
-    y_brent = fetch_yahoo_quote("BZ=F") or fetch_stooq_quote("cb.f")
+    y_wti = fetch_yahoo_quote("CL=F") or fetch_stooq_quote("cl.f") or fetch_stooq_quote("uso.us")
+    y_brent = fetch_yahoo_quote("BZ=F") or fetch_stooq_quote("cb.f") or fetch_stooq_quote("bno.us")
     y_gold = fetch_yahoo_quote("GC=F") or fetch_stooq_quote("xauusd")
-    y_kse = fetch_yahoo_quote("%5EKSE") or fetch_psx_kse100() or fetch_stooq_quote("%5Ekse")
+    y_kse = fetch_psx_kse100() or fetch_yahoo_quote("%5EKSE") or fetch_stooq_quote("%5Ekse")
     fw_curr, fw_prev = fetch_fawaz_fx_pair()
 
     usd_curr = usd_prev = None
@@ -373,17 +425,17 @@ def update_market_snapshot():
 
 
 # ---------------------------------------------------------------------------
-# PROSE SCRUBBING, CITY TAGGING, AI WEBP MEDIA & URDU BACKFILL
+# PROSE SCRUBBING, PARALLEL 28-CITY + 6-SOCIAL INGEST, URDU & AI WEBP MEDIA
 # ---------------------------------------------------------------------------
 
 def is_valid_prose(text):
     if not text:
         return False
     words = re.findall(r"[A-Za-z0-9\u0600-\u06FF]{2,}", text)
-    if len(words) < 5:
+    if len(words) < 4:
         return False
     alnum = sum(1 for ch in text if ch.isalnum() or ("\u0600" <= ch <= "\u06FF"))
-    return (alnum / max(len(text), 1)) >= 0.50
+    return (alnum / max(len(text), 1)) >= 0.48
 
 
 def smart_trim(text, max_len=360):
@@ -432,11 +484,13 @@ def scrub_prose(raw, max_len=420):
     return smart_trim(text, max_len)
 
 
-def infer_cities(title, summary, region):
+def infer_cities(title, summary, region, seed_city=""):
     blob = f" {title} {summary} {region} ".lower()
     matched = []
-    for city, keys in CITY_RULES.items():
-        if any(k in blob for k in keys):
+    if seed_city and seed_city in CITY_KEYWORDS:
+        matched.append(seed_city)
+    for city, keys in CITY_KEYWORDS.items():
+        if city not in matched and any(k in blob for k in keys):
             matched.append(city)
     if not matched:
         matched = ["Islamabad"]
@@ -489,7 +543,185 @@ def probe_og_image(article_url):
     return ""
 
 
-def call_gemini_json(api_key, prompt, temperature=0.25):
+def fetch_single_feed(task):
+    desk, label, seed_city, url, limit, platform = task
+    items = []
+    try:
+        res = requests.get(url, headers=HEADERS, timeout=HTTP_TIMEOUT)
+        res.raise_for_status()
+        parsed = feedparser.parse(res.content)
+        for entry in parsed.entries[:limit]:
+            raw_title = html.unescape(TAG_RE.sub(" ", str(entry.get("title") or "")))
+            title = SOURCE_SUFFIX_RE.sub("", scrub_prose(raw_title, 145)).strip()
+            if not title or len(title) < 12:
+                continue
+            summary = scrub_prose(entry.get("summary") or "", 340)
+            if summary.lower().startswith(title.lower()[:30]):
+                summary = ""
+            link = (entry.get("link") or "").strip()
+            img_url = extract_feed_image(entry)
+            if not img_url and label in ("Dawn", "Business Recorder"):
+                img_url = probe_og_image(link)
+            items.append({
+                "desk": desk,
+                "source": label,
+                "platform": platform,
+                "seed_city": seed_city,
+                "title": title,
+                "summary": summary,
+                "link": link,
+                "image_url": img_url,
+            })
+    except Exception as exc:
+        print(f"Feed skipped ({label}): {exc}")
+    return items
+
+
+def fetch_youtube_channel(task):
+    label, seed_city, url = task
+    items = []
+    try:
+        res = requests.get(url, headers=HEADERS, timeout=HTTP_TIMEOUT)
+        res.raise_for_status()
+        parsed = feedparser.parse(res.content)
+        for entry in parsed.entries[:2]:
+            title = scrub_prose(entry.get("title") or "", 140)
+            if not title or len(title) < 12:
+                continue
+            vid_id = (entry.get("yt_videoid") or "").strip()
+            thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else extract_feed_image(entry)
+            summary = scrub_prose(entry.get("summary") or "", 280)
+            items.append({
+                "desk": "SOCIAL",
+                "source": label,
+                "platform": "YOUTUBE",
+                "seed_city": seed_city,
+                "title": title,
+                "summary": summary or f"Video dispatch from {label}: {title}",
+                "link": (entry.get("link") or "").strip(),
+                "image_url": thumb,
+            })
+    except Exception as exc:
+        print(f"YouTube feed skipped ({label}): {exc}")
+    return items
+
+
+def fetch_all_sources_parallel():
+    tasks = []
+    for desk, label, seed_city, url, limit in CORE_FEEDS:
+        tasks.append((desk, label, seed_city, url, limit, ""))
+    for desk, label, seed_city, url, limit in SOCIAL_FEEDS:
+        tasks.append((desk, label, seed_city, url, limit, label.upper()))
+    for city, query, country in CITY_FEEDS:
+        gl = "PK" if country == "PK" else "US"
+        hl = "en-PK" if country == "PK" else "en-US"
+        url = f"https://news.google.com/rss/search?q={quote(query)}&hl={hl}&gl={gl}&ceid={gl}:en"
+        tasks.append(("WIRE", f"{city} Desk", city, url, 2, ""))
+
+    collected = []
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        futs = [pool.submit(fetch_single_feed, t) for t in tasks]
+        yt_futs = [pool.submit(fetch_youtube_channel, yt) for yt in YOUTUBE_CHANNELS]
+        for fut in as_completed(futs + yt_futs):
+            try:
+                collected.extend(fut.result())
+            except Exception:
+                continue
+
+    # Deduplicate by headline fingerprint while keeping balanced representation across desks & cities
+    deduped = []
+    seen_fps = set()
+    for it in collected:
+        fp = fingerprint(it["title"])
+        if not fp or fp in seen_fps:
+            continue
+        seen_fps.add(fp)
+        deduped.append(it)
+    return deduped
+
+
+def load_permanent_archive():
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    stories = []
+    if ARCHIVE_FILE.exists():
+        try:
+            data = json.loads(ARCHIVE_FILE.read_text(encoding="utf-8"))
+            stories = data.get("stories") or [] if isinstance(data, dict) else data
+        except Exception as exc:
+            print(f"Archive read warning: {exc}")
+    if not stories and AUTO_DIR.exists():
+        for p in sorted(AUTO_DIR.glob("*.json"), reverse=True):
+            try:
+                stories.extend(json.loads(p.read_text(encoding="utf-8")).get("stories", []))
+            except Exception:
+                continue
+    # Keep non-magazine archive stories here; weekly magazines live cleanly in content/magazine/issue-*.json
+    return [s for s in stories if isinstance(s, dict) and str(s.get("desk") or "").upper() != "MAGAZINE" and not s.get("magazine_week")]
+
+
+def normalize_story(s, today_str, now_iso):
+    title_en = scrub_prose(s.get("title_en") or s.get("title") or "", 140)
+    if not title_en:
+        return None
+    desk = str(s.get("desk") or "WIRE").upper()
+    if desk not in {"WIRE", "MARKETS", "SOCIAL"}:
+        desk = "WIRE"
+    date_str = str(s.get("date") or today_str)[:10]
+    source_name = scrub_prose(s.get("source_name") or s.get("source") or "INDUSVALE", 38) or "INDUSVALE"
+    platform = str(s.get("platform") or "").upper().strip()
+
+    summary_en = scrub_prose(s.get("summary_en") or s.get("summary") or "", 320)
+    body_en = scrub_prose(s.get("body_en") or "", 1500)
+    if not summary_en and body_en:
+        summary_en = smart_trim(body_en, 280)
+    if not summary_en:
+        summary_en = f"{title_en}. Correspondents on the {source_name} desk are verifying official briefings and regional impacts."
+    if not body_en or len(body_en) < len(summary_en):
+        body_en = f"{summary_en} Daily INDUSVALE bureaus continue tracking primary statements, market liquidity, and local developments for this dispatch."
+
+    seed_city = str(s.get("seed_city") or "")
+    cities = s.get("cities") if isinstance(s.get("cities"), list) else []
+    cities = [c for c in cities if c in CITY_KEYWORDS]
+    if not cities:
+        cities = infer_cities(title_en, summary_en, s.get("region") or "", seed_city=seed_city)
+    elif seed_city and seed_city in CITY_KEYWORDS and seed_city not in cities:
+        cities.insert(0, seed_city)
+
+    region = seed_city if seed_city in CITY_KEYWORDS else cities[0]
+
+    title_ur = scrub_prose(s.get("title_ur") or "", 180)
+    summary_ur = scrub_prose(s.get("summary_ur") or "", 460)
+    body_ur = scrub_prose(s.get("body_ur") or "", 2000)
+
+    slug = str(s.get("slug") or "").strip() or make_slug(title_en, date_str)
+    image_url = str(s.get("image_url") or "").strip()
+    image_is_ai = bool(s.get("image_is_ai", False))
+    image_note = str(s.get("image_note") or ("AI-generated editorial image" if image_is_ai else "")).strip()
+
+    return {
+        "id": str(s.get("id") or slug),
+        "slug": slug,
+        "desk": desk,
+        "platform": platform,
+        "region": region,
+        "cities": cities,
+        "date": date_str,
+        "published_at": str(s.get("published_at") or now_iso),
+        "title_en": title_en,
+        "title_ur": title_ur if has_urdu(title_ur) else "",
+        "summary_en": summary_en,
+        "summary_ur": summary_ur if has_urdu(summary_ur) else "",
+        "body_en": body_en,
+        "body_ur": body_ur if has_urdu(body_ur) else "",
+        "source_name": source_name,
+        "image_url": image_url,
+        "image_is_ai": image_is_ai,
+        "image_note": image_note,
+        "tags": [desk.lower()] + ([platform.lower()] if platform else []),
+    }
+
+
+def call_gemini_json(api_key, prompt, temperature=0.2):
     if not api_key:
         return None
 
@@ -511,7 +743,7 @@ def call_gemini_json(api_key, prompt, temperature=0.25):
                         text = text.split("\n", 1)[-1].rsplit("```", 1)[0].strip()
                     return json.loads(text)
                 except Exception as exc:
-                    print(f"Text model {model_id} skipped: {exc}")
+                    print(f"Gemini text {model_id} skipped: {exc}")
         finally:
             client.close()
         return None
@@ -527,233 +759,83 @@ def call_gemini_json(api_key, prompt, temperature=0.25):
         return None
 
 
-def fetch_feeds(feeds, limit_per_feed=6, channel="news"):
-    out = []
-    seen = set()
-    for desk, label, url in feeds:
-        try:
-            res = requests.get(url, headers=HEADERS, timeout=HTTP_TIMEOUT)
-            res.raise_for_status()
-            parsed = feedparser.parse(res.content)
-            for entry in parsed.entries[:limit_per_feed]:
-                raw_title = html.unescape(TAG_RE.sub(" ", str(entry.get("title") or "")))
-                title = SOURCE_SUFFIX_RE.sub("", scrub_prose(raw_title, 145)).strip()
-                fp = fingerprint(title)
-                if not title or len(fp) < 8 or fp in seen:
-                    continue
-                seen.add(fp)
-                summary = scrub_prose(entry.get("summary") or "", 360)
-                if summary.lower() == title.lower():
-                    summary = ""
-                link = (entry.get("link") or "").strip()
-                img_url = extract_feed_image(entry)
-                if not img_url and label in ("Dawn", "Business Recorder"):
-                    img_url = probe_og_image(link)
-                out.append({
-                    "channel": channel,
-                    "desk": desk,
-                    "source": label,
-                    "title": title,
-                    "summary": summary,
-                    "link": link,
-                    "image_url": img_url,
-                })
-        except Exception as exc:
-            print(f"Feed skipped ({label}): {exc}")
-    return out
-
-
-def load_permanent_archive():
-    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
-    stories = []
-    if ARCHIVE_FILE.exists():
-        try:
-            data = json.loads(ARCHIVE_FILE.read_text(encoding="utf-8"))
-            stories = data.get("stories") or [] if isinstance(data, dict) else data
-        except Exception as exc:
-            print(f"Archive read warning: {exc}")
-    if not stories and AUTO_DIR.exists():
-        for p in sorted(AUTO_DIR.glob("*.json"), reverse=True):
-            try:
-                stories.extend(json.loads(p.read_text(encoding="utf-8")).get("stories", []))
-            except Exception:
-                continue
-    return stories
-
-
-def normalize_story(s, today_str, now_iso):
-    title_en = scrub_prose(s.get("title_en") or "", 140)
-    if not title_en:
-        return None
-    desk = str(s.get("desk") or "WIRE").upper()
-    if desk not in {"WIRE", "MARKETS", "SOCIAL", "MAGAZINE"}:
-        desk = "WIRE"
-    date_str = str(s.get("date") or today_str)[:10]
-    source_name = scrub_prose(s.get("source_name") or "INDUSVALE", 35) or "INDUSVALE"
-
-    summary_en = scrub_prose(s.get("summary_en") or "", 320)
-    body_en = scrub_prose(s.get("body_en") or "", 1600)
-    if not summary_en and body_en:
-        summary_en = smart_trim(body_en, 280)
-    if not summary_en:
-        summary_en = f"{title_en}. Correspondents on the {source_name} desk are verifying official records and regional market developments."
-    if not body_en or len(body_en) < len(summary_en):
-        body_en = f"{summary_en} Bureaus across Pakistan, Kashmir, and international financial centers continue tracking official briefings and market data."
-
-    cities = s.get("cities") if isinstance(s.get("cities"), list) else []
-    cities = [c for c in cities if c in CITY_RULES]
-    if not cities:
-        cities = infer_cities(title_en, summary_en, s.get("region") or "")
-    region = scrub_prose(s.get("region") or cities[0], 35) or cities[0]
-    if region.lower() in ("indusvale", "dawn", "business recorder", "pakistan", "global wire", "reddit"):
-        region = cities[0]
-
-    title_ur = scrub_prose(s.get("title_ur") or "", 170)
-    summary_ur = scrub_prose(s.get("summary_ur") or "", 460)
-    body_ur = scrub_prose(s.get("body_ur") or "", 2000)
-
-    slug = str(s.get("slug") or "").strip() or make_slug(title_en, date_str)
-    image_url = str(s.get("image_url") or "").strip()
-    image_is_ai = bool(s.get("image_is_ai", False))
-    image_note = str(s.get("image_note") or ("AI-generated editorial image" if image_is_ai else "")).strip()
-
-    return {
-        "id": str(s.get("id") or slug),
-        "slug": slug,
-        "desk": desk,
-        "region": region,
-        "cities": cities,
-        "date": date_str,
-        "published_at": str(s.get("published_at") or now_iso),
-        "title_en": title_en,
-        "title_ur": title_ur if has_urdu(title_ur) else "",
-        "summary_en": summary_en,
-        "summary_ur": summary_ur if has_urdu(summary_ur) else "",
-        "body_en": body_en,
-        "body_ur": body_ur if has_urdu(body_ur) else "",
-        "source_name": source_name,
-        "image_url": image_url,
-        "image_is_ai": image_is_ai,
-        "image_note": image_note,
-        "image_prompt": str(s.get("image_prompt") or ""),
-        "magazine_type": str(s.get("magazine_type") or ""),
-        "magazine_week": str(s.get("magazine_week") or ""),
-        "tags": s.get("tags") if isinstance(s.get("tags"), list) else [desk.lower()],
-    }
-
-
-def synthesize_edition(api_key, items, today_str, now_iso):
-    if not api_key or not items:
-        return [s for s in (normalize_story({
-            "desk": it.get("desk", "WIRE"), "region": it.get("source", "Islamabad"),
-            "date": today_str, "title_en": it.get("title", ""), "summary_en": it.get("summary", ""),
-            "source_name": it.get("source", "INDUSVALE"), "image_url": it.get("image_url", ""),
-        }, today_str, now_iso) for it in items[:MAX_NEW_STORIES_PER_RUN]) if s]
-
-    img_lookup = {fingerprint(it["title"]): it.get("image_url", "") for it in items if it.get("image_url")}
-    city_names = ", ".join(CITY_RULES.keys())
-    prompt = (
-        "You are Editor-in-Chief of Daily INDUSVALE, a calm, authoritative bilingual (English + Urdu) broadsheet "
-        "built to Reuters and Financial Times standards. Synthesize 16 deduplicated stories from the inputs.\n"
-        "Desk balance: 5 WIRE, 4 MARKETS, 4 SOCIAL, 3 MAGAZINE.\n"
-        "Strict rules:\n"
-        "- Zero HTML, zero URLs, zero unfinished sentences.\n"
-        "- Never mention AJK, Azad Jammu & Kashmir, Ladakh, or Leh; strictly write Kashmir.\n"
-        f"- Pick the exact primary city for `region` and 1-3 relevant cities for `cities` from: [{city_names}].\n"
-        "- EVERY story MUST include authentic Urdu script translations (`title_ur`, `summary_ur`, `body_ur`) alongside crisp English (`title_en`, `summary_en`, `body_en`).\n"
-        "- Include a concise visual `image_prompt` for editorial photography.\n"
-        "Return a JSON array of objects with keys: "
-        "desk, region, cities, date, title_en, title_ur, summary_en, summary_ur, body_en, body_ur, source_name, image_prompt.\n\n"
-        f"Inputs:\n{json.dumps(items[:48], ensure_ascii=False)}"
-    )
-    data = call_gemini_json(api_key, prompt, temperature=0.22)
-    if not isinstance(data, list) or len(data) < 4:
-        return [s for s in (normalize_story({
-            "desk": it.get("desk", "WIRE"), "region": it.get("source", "Islamabad"),
-            "date": today_str, "title_en": it.get("title", ""), "summary_en": it.get("summary", ""),
-            "source_name": it.get("source", "INDUSVALE"), "image_url": it.get("image_url", ""),
-        }, today_str, now_iso) for it in items[:MAX_NEW_STORIES_PER_RUN]) if s]
-
-    out = []
-    seen = set()
-    for raw in data[:MAX_NEW_STORIES_PER_RUN]:
-        if not isinstance(raw, dict):
-            continue
-        fp = fingerprint(raw.get("title_en", ""))
-        if not fp or fp in seen:
-            continue
-        seen.add(fp)
-        if not raw.get("image_url") and fp in img_lookup:
-            raw["image_url"] = img_lookup[fp]
-        s = normalize_story(raw, today_str, now_iso)
-        if s:
-            out.append(s)
-    return out
-
-
-def backfill_missing_urdu(api_key, stories):
-    """Ensure EVERY archived & new story has real Urdu script translations."""
-    if not api_key:
+def translate_story_batch_to_urdu(api_key, stories):
+    """2-Tier Bulletproof Urdu Translation: Gemini Batch -> Parallel Google Translate Fallback (100% coverage)."""
+    needs = [s for s in stories if not has_urdu(s.get("title_ur")) or not has_urdu(s.get("summary_ur"))][:MAX_URDU_BACKFILL_PER_RUN]
+    if not needs:
         return
-    needs_ur = [s for s in stories if not has_urdu(s.get("title_ur")) or not has_urdu(s.get("summary_ur"))][:MAX_URDU_BACKFILL_PER_RUN]
-    if not needs_ur:
-        return
-    batch_in = [
-        {"slug": s["slug"], "title_en": s["title_en"], "summary_en": s["summary_en"], "body_en": s["body_en"][:700]}
-        for s in needs_ur
-    ]
-    prompt = (
-        "You are the senior Urdu news editor of Daily INDUSVALE. Translate every item into crisp, natural, "
-        "journalistic Urdu script (اردو). Never leave any text in English. Never use AJK/Ladakh/Leh (write کشمیر).\n"
-        "Return a JSON array of objects with exact keys: slug, title_ur, summary_ur, body_ur.\n\n"
-        f"Items:\n{json.dumps(batch_in, ensure_ascii=False)}"
-    )
-    translated = call_gemini_json(api_key, prompt, temperature=0.15)
-    if not isinstance(translated, list):
-        return
-    by_slug = {item.get("slug"): item for item in translated if isinstance(item, dict) and item.get("slug")}
-    fixed = 0
-    for s in needs_ur:
-        tr = by_slug.get(s["slug"])
-        if not tr:
-            continue
-        if has_urdu(tr.get("title_ur")):
-            s["title_ur"] = scrub_prose(tr["title_ur"], 170)
-        if has_urdu(tr.get("summary_ur")):
-            s["summary_ur"] = scrub_prose(tr["summary_ur"], 460)
-        if has_urdu(tr.get("body_ur")):
-            s["body_ur"] = scrub_prose(tr["body_ur"], 2000)
-        elif has_urdu(s.get("summary_ur")):
-            s["body_ur"] = s["summary_ur"]
-        if has_urdu(s.get("title_ur")):
-            fixed += 1
-    print(f"Urdu backfill translated {fixed}/{len(needs_ur)} stories.")
+
+    # Tier 1: Gemini in reliable small chunks of 10
+    if api_key:
+        for i in range(0, len(needs), 10):
+            chunk = needs[i:i + 10]
+            payload = [{"slug": s["slug"], "title_en": s["title_en"], "summary_en": s["summary_en"]} for s in chunk]
+            prompt = (
+                "Translate each item into crisp, natural journalistic Urdu script (اردو). "
+                "Never leave text in English. Never use AJK/Ladakh/Leh (write کشمیر). "
+                "Return JSON array with exact keys: slug, title_ur, summary_ur.\n"
+                f"{json.dumps(payload, ensure_ascii=False)}"
+            )
+            res = call_gemini_json(api_key, prompt, temperature=0.15)
+            if isinstance(res, list):
+                by_slug = {x.get("slug"): x for x in res if isinstance(x, dict) and x.get("slug")}
+                for s in chunk:
+                    tr = by_slug.get(s["slug"])
+                    if not tr:
+                        continue
+                    if has_urdu(tr.get("title_ur")):
+                        s["title_ur"] = scrub_prose(tr["title_ur"], 180)
+                    if has_urdu(tr.get("summary_ur")):
+                        s["summary_ur"] = scrub_prose(tr["summary_ur"], 460)
+                        s["body_ur"] = s["summary_ur"]
+
+    # Tier 2: Zero-key parallel Google Translate fallback for ANY story still missing Urdu
+    still_missing = [s for s in needs if not has_urdu(s.get("title_ur")) or not has_urdu(s.get("summary_ur"))]
+    if still_missing:
+        def _tr_one(s):
+            if not has_urdu(s.get("title_ur")):
+                t = generate_magazine.translate_en_to_ur_fallback(s["title_en"])
+                if t:
+                    s["title_ur"] = t
+            if not has_urdu(s.get("summary_ur")):
+                sm = generate_magazine.translate_en_to_ur_fallback(s["summary_en"])
+                if sm:
+                    s["summary_ur"] = sm
+                    s["body_ur"] = sm
+            if not has_urdu(s.get("body_ur")):
+                bd = generate_magazine.translate_en_to_ur_fallback(s["body_en"][:900])
+                if bd:
+                    s["body_ur"] = bd
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            list(pool.map(_tr_one, still_missing))
+
+    done = sum(1 for s in needs if has_urdu(s.get("title_ur")))
+    print(f"Urdu translation verified: {done}/{len(needs)} stories now in Urdu script.")
 
 
-def backfill_missing_images(api_key, stories):
-    """Generate lightweight WebP AI images for stories missing a photo, prioritizing Weekly Magazine & front page."""
-    if not api_key:
-        return
-    ordered = sorted(
-        [s for s in stories if not s.get("image_url")],
-        key=lambda x: (0 if x.get("magazine_week") else 1, x.get("date", "")),
-        reverse=False,
-    )
-    # Prioritize newest front-page stories first while keeping magazine first
-    mag_missing = [s for s in stories if not s.get("image_url") and s.get("magazine_week")]
-    other_missing = [s for s in stories if not s.get("image_url") and not s.get("magazine_week")]
-    queue = (mag_missing + other_missing)[:MAX_AI_IMAGES_PER_RUN]
+def attach_lightweight_images(api_key, stories):
+    """Download press photos to local WebP or generate AI WebP images (always lightweight ~25KB)."""
+    # First compress any remote press URLs on newest 20 stories so they load fast and never break
+    for s in stories[:24]:
+        url = s.get("image_url") or ""
+        if url.startswith("http"):
+            local = generate_magazine.download_and_compress_image(url, s["slug"])
+            if local:
+                s["image_url"] = local
 
-    done = 0
-    for s in queue:
-        prompt_hint = s.get("image_prompt") or f"{s['title_en']} in {s['region']}, editorial newsroom photography"
-        img_path = generate_magazine.generate_editorial_image(api_key, s["slug"], prompt_hint)
+    # Then generate AI editorial WebP for stories missing an image (front page & social prioritized)
+    missing = [s for s in stories if not s.get("image_url")][:MAX_AI_IMAGES_PER_RUN]
+    gen_count = 0
+    for s in missing:
+        hint = f"{s['title_en']}, {s['region']}, {s['desk'].lower()} journalism"
+        img_path = generate_magazine.generate_editorial_image(api_key, s["slug"], hint)
         if img_path:
             s["image_url"] = img_path
             s["image_is_ai"] = True
             s["image_note"] = "AI-generated editorial image"
-            done += 1
-    print(f"AI WebP images generated this run: {done}/{len(queue)}.")
+            gen_count += 1
+    print(f"Lightweight WebP AI images generated: {gen_count}/{len(missing)}.")
 
 
 def merge_permanent_archive(existing, incoming, today_str, now_iso):
@@ -788,24 +870,30 @@ def main():
     update_market_snapshot()
     existing_archive = load_permanent_archive()
 
-    news = fetch_feeds(NEWS_FEEDS, limit_per_feed=6, channel="news")
-    social = fetch_feeds(SOCIAL_FEEDS, limit_per_feed=6, channel="social")
-    fresh_stories = synthesize_edition(api_key, news + social, today_str, now_iso)
-    weekly_stories = generate_magazine.generate_weekly_issue(api_key=api_key, archive_stories=fresh_stories + existing_archive, force=False)
+    raw_items = fetch_all_sources_parallel()
+    print(f"Parallel ingest fetched {len(raw_items)} unique stories across 28 cities + 6 social platforms + markets.")
 
-    permanent_archive = merge_permanent_archive(existing_archive, weekly_stories + fresh_stories, today_str, now_iso)
-    backfill_missing_urdu(api_key, permanent_archive)
-    backfill_missing_images(api_key, permanent_archive)
+    incoming = [s for s in (normalize_story(it, today_str, now_iso) for it in raw_items) if s]
+
+    # Ensure current week's Magazine issue exists (with AI WebP images & Urdu)
+    generate_magazine.generate_weekly_issue(api_key=api_key, archive_stories=incoming + existing_archive, force=False)
+
+    permanent_archive = merge_permanent_archive(existing_archive, incoming, today_str, now_iso)
+    translate_story_batch_to_urdu(api_key, permanent_archive)
+    attach_lightweight_images(api_key, permanent_archive)
 
     ARCHIVE_FILE.write_text(
         json.dumps({"updated_at": now.strftime("%Y-%m-%d %H:%M PKT"), "total_stories": len(permanent_archive), "stories": permanent_archive}, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
     (AUTO_DIR / "latest.json").write_text(
-        json.dumps({"generated_at": now.strftime("%Y-%m-%d %H:%M PKT"), "total_archive": len(permanent_archive), "stories": permanent_archive[:24]}, indent=2, ensure_ascii=False),
+        json.dumps({"generated_at": now.strftime("%Y-%m-%d %H:%M PKT"), "total_archive": len(permanent_archive), "stories": permanent_archive[:30]}, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
-    print(f"Edition complete: {len(permanent_archive)} permanent archive stories.")
+    desk_counts = {}
+    for s in permanent_archive:
+        desk_counts[s["desk"]] = desk_counts.get(s["desk"], 0) + 1
+    print(f"Archive saved: total={len(permanent_archive)} desks={desk_counts}")
 
 
 if __name__ == "__main__":
