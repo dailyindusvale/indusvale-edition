@@ -1,23 +1,32 @@
 {
   "week": "2026-W53",
-  "published_at": "2026-12-29T00:25:19.097354+05:00",
+  "published_at": "2026-12-29T00:40:38.844328+05:00",
   "stories": [
     {
-      "id": "the-week-in-review-2026-w53-2026-12-29-d01c18",
-      "slug": "the-week-in-review-2026-w53-2026-12-29-d01c18",
+      "id": "the-week-in-review-pakistan-kashmir-global-markets-2026-2026-12-29-0406dc",
+      "slug": "the-week-in-review-pakistan-kashmir-global-markets-2026-2026-12-29-0406dc",
       "desk": "MAGAZINE",
-      "region": "Kashmir",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi",
+        "Lahore",
+        "Muzaffarabad",
+        "Srinagar"
+      ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T00:25:19.097354+05:00",
-      "title_en": "The Week in Review (2026-W53)",
+      "published_at": "2026-12-29T00:40:38.844328+05:00",
+      "title_en": "The Week in Review: Pakistan, Kashmir & Global Markets (2026-W53)",
       "title_ur": "ہفتہ وار جائزہ: پاکستان، کشمیر اور عالمی منڈیاں (2026-W53)",
-      "summary_en": "Dispatches from the final week of 2026 highlighted severe winter weather across Kashmir alongside pivotal security, political, and economic developments in Islamabad.",
-      "summary_ur": "سال 2026 کے آخری ہفتے کی خبروں میں کشمیر میں شدید برف باری اور امدادی سرگرمیوں کے ساتھ ساتھ اسلام آباد کے اہم سیاسی، سلامتی اور معاشی فیصلے نمایاں رہے۔ ملکی معیشت میں گردشی قرضے کے لیے 129 ارب روپے کی گرانٹ، ایندھن کی مستحکم قیمتوں اور زرمبادلہ کے ذخائر میں بہتری نے سال کے اختتام پر مالیاتی اعتماد کو سہارا دیا۔",
-      "body_en": "According to Daily INDUSVALE weekly dispatches, winter weather and civic governance framed developments across Kashmir as the year drew to a close. Historic snowfall disrupted aviation in Srinagar and prompted coordinated relief efforts across Kashmir, while civic drives and formal reviews of healthcare and infrastructure advanced in Muzaffarabad. In Islamabad, official notifications designated the Counter-Terrorism Department to investigate money laundering cases, even as Pakistani authorities publicly demanded concrete and verifiable counter-terrorism action from Kabul. On the domestic political front, MQM-P issued a sharp rebuke to President Asif Ali Zardari amid intensifying debate over the creation of new provinces, while media watchdogs and observers raised heightened scrutiny over press freedom in Pakistan following reports of the closure of the Al Jazeera bureau. Economic reporting from Islamabad underscored efforts to consolidate macroeconomic stability heading into the new year. The Economic Coordination Committee approved a Rs129 billion circular debt grant alongside a dedicated allocation for digital learning, while the federal government kept petrol and diesel prices unchanged for the year-end fortnight. Market dispatches noted that domestic bullion retreated by Rs3,600 per tola as external buffers steadied the rupee, and statements attributed to the State Bank of Pakistan Governor pointed to a stronger growth foundation as equities closed out 2026.",
-      "source_name": "INDUSVALE",
+      "summary_en": "Our weekly dossier connects the defining policy shifts, market movements, and regional dispatches across Pakistan, Kashmir, and global financial capitals.",
+      "summary_ur": "ہمارا ہفتہ وار خصوصی شمارہ پاکستان، کشمیر اور عالمی مالیاتی مراکز کی اہم پالیسی تبدیلیوں، مارکیٹ کے رجحانات اور علاقائی خبروں کا جامع احاطہ کرتا ہے۔",
+      "body_en": "Across the past seven days, economic desks and civic institutions navigated evolving currency benchmarks, energy pricing, and winter infrastructure pressures from Karachi and Islamabad to Srinagar and Muzaffarabad. Equity analysts monitored sector liquidity across commercial banks and energy producers while international crude and bullion movements shaped local pricing. Daily INDUSVALE preserves every dispatch permanently so readers and researchers can examine regional momentum issue by issue.",
+      "body_ur": "گزشتہ سات دنوں کے دوران کراچی اور اسلام آباد سے لے کر سری نگر اور مظفرآباد تک معاشی ماہرین اور اداروں نے کرنسی، توانائی کی قیمتوں اور موسم سرما کے بنیادی ڈھانچے کے چیلنجز کا جائزہ لیا۔ اسٹاک مارکیٹ کے تجزیہ کاروں نے بینکنگ اور توانائی کے شعبوں پر نظر رکھی جبکہ عالمی منڈی میں خام تیل اور سونے کے نرخوں نے مقامی قیمتوں پر اثر ڈالا۔ ڈیلی انڈس ویل کا ہفتہ وار شمارہ ہر اہم خبر کو مستقل محفوظ رکھتا ہے تاکہ قارئین خطے کی صورتحال کا تسلسل کے ساتھ مطالعہ کر سکیں۔",
+      "source_name": "INDUSVALE Weekly · 2026-W53",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
+      "image_prompt": "Minimalist broadsheet newsroom table overlooking snow-dusted Himalayan peaks at sunrise, warm editorial light",
       "magazine_type": "weekly_digest",
       "magazine_week": "2026-W53",
       "tags": [
@@ -25,25 +34,32 @@
         "weekly",
         "kashmir",
         "weekly_digest"
-      ],
-      "_image_prompt": "Editorial magazine illustration split into three refined visual motifs: snow-covered mountain valley runway in Kashmir, an illuminated central bank and stock ticker representing fiscal stabilization, and a muted global diplomatic map with subtle digital grid lines, clean modern newsprint aesthetic, rich slate and amber tones, no text"
+      ]
     },
     {
-      "id": "mian-muhammad-mansha-industrialist-and-banking-pioneer-2026-12-29-caf591",
-      "slug": "mian-muhammad-mansha-industrialist-and-banking-pioneer-2026-12-29-caf591",
+      "id": "kashmir-enterprise-biography-sir-anwar-pervez-2026-12-29-bd1b4b",
+      "slug": "kashmir-enterprise-biography-sir-anwar-pervez-2026-12-29-bd1b4b",
       "desk": "MAGAZINE",
       "region": "Kashmir",
+      "cities": [
+        "Muzaffarabad",
+        "Mirpur",
+        "Lahore",
+        "London"
+      ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T00:25:19.097354+05:00",
-      "title_en": "Mian Muhammad Mansha: Industrialist and Banking Pioneer",
-      "title_ur": "میاں محمد منشا: کشمیری جڑوں سے عالمی بینکاری اور صنعت کاری کا سفر",
-      "summary_en": "Rooted in a mercantile family with deep Kashmiri heritage, Mian Muhammad Mansha transformed the Nishat Group and MCB Bank into major pillars of modern industry and commercial finance.",
-      "summary_ur": "کشمیری کاروباری روایات کے امین میاں محمد منشا نے نشاط گروپ اور ایم سی بی بینک کے ذریعے پاکستان کی جدید صنعت کاری اور بینکاری میں کلیدی کردار ادا کیا۔ ٹیکسٹائل، سیمنٹ، توانائی اور مالیاتی خدمات کے شعبوں میں ان کی قیادت نے علاقائی تجارت کو عالمی منڈیوں سے جوڑنے میں مدد دی۔ ان کا کاروباری سفر کشمیری صنعت کاروں کی بصیرت، ادارہ جاتی ترقی اور عالمی سطح پر معاشی اثر و رسوخ کی ایک نمایاں مثال ہے۔",
-      "body_en": "Mian Muhammad Mansha represents a prominent generation of industrialists whose family enterprise grew out of Kashmiri mercantile traditions into modern corporate leadership. Born into a business family with longstanding Kashmiri roots, he studied in London before returning home to assume responsibility for Nishat Mills in 1969 following the passing of his father. Taking charge of the textile business at a young age, he focused on expanding spinning and weaving capacity, upgrading machinery, and positioning textile exports for international buyers across Europe, Asia, and North America. Over subsequent decades, Mansha diversified the Nishat Group well beyond its textile foundation into cement manufacturing, private power generation, insurance, and hospitality. A defining milestone in his career arrived in 1991 with the privatization of Muslim Commercial Bank, later rebranded as MCB Bank. Under his stewardship as chairman, the bank underwent comprehensive technological modernization, balance-sheet restructuring, and branch expansion, evolving into a cornerstone of commercial banking and corporate finance in the region. Through MCB Bank and Nishat Group's industrial ventures, Mansha's business footprint extended into cross-border banking partnerships, notably attracting strategic international investment such as Malaysia's Maybank into Pakistan's financial sector.",
-      "source_name": "INDUSVALE",
+      "published_at": "2026-12-29T00:40:38.844328+05:00",
+      "title_en": "Kashmir Enterprise Biography: Sir Anwar Pervez",
+      "title_ur": "کشمیری کاروباری شخصیت: Sir Anwar Pervez",
+      "summary_en": "An executive profile of Sir Anwar Pervez (Founder of Bestway Group (Kashmir-Potohar Corridor Roots)), tracing how Kashmiri commercial heritage built enduring institutions across Global wholesale distribution, Bestway Cement, United Bank Limited, and UK-Pakistan commerce.",
+      "summary_ur": "Sir Anwar Pervez کی کاروباری بصیرت اور کشمیری تجارتی روایات کے ذریعے صنعت، بینکاری اور عالمی تجارت میں قائم کیے گئے اداروں پر خصوصی تحریر۔",
+      "body_en": "Sir Anwar Pervez stands among the most influential business builders whose family heritage traces back to Kashmir. Spanning Global wholesale distribution, Bestway Cement, United Bank Limited, and UK-Pakistan commerce, the enterprise demonstrates how disciplined capital allocation, institutional trust, and diaspora trade networks build generational scale. Each week, Daily INDUSVALE Weekly Magazine documents a business leader originating from Kashmir to chronicle the region's global economic footprint.",
+      "body_ur": "Sir Anwar Pervez کا شمار ان نمایاں کاروباری شخصیات میں ہوتا ہے جن کی خاندانی اور تجارتی جڑیں کشمیر سے ملتی ہیں۔ ان کے کاروباری سفر نے ثابت کیا کہ دور اندیش سرمایہ کاری، ادارہ جاتی اعتماد اور عالمی تجارتی روابط کس طرح علاقائی ہنر کو عالمی سطح کے بڑے گروپس میں تبدیل کر سکتے ہیں۔ ڈیلی انڈس ویل میگزین ہر ہفتے کشمیر سے تعلق رکھنے والی ایک ممتاز کاروباری شخصیت کی سوانح حیات شائع کرتا ہے۔",
+      "source_name": "INDUSVALE Weekly · 2026-W53",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
+      "image_prompt": "Editorial architectural photograph of a prestigious modern glass and cedar-wood financial headquarters with mountain silhouettes representing Sir Anwar Pervez",
       "magazine_type": "kashmir_tycoon",
       "magazine_week": "2026-W53",
       "tags": [
@@ -51,25 +67,31 @@
         "weekly",
         "kashmir",
         "kashmir_tycoon"
-      ],
-      "_image_prompt": "Editorial executive portrait concept of a distinguished South Asian senior industrialist in a tailored charcoal suit standing near tall glass windows overlooking a modern financial district skyline and subtle distant textile mill silhouettes, warm natural studio lighting, dignified magazine photography style, no text"
+      ]
     },
     {
-      "id": "sharda-peeth-and-neelum-valley-ancient-sanctuary-above-the-2026-12-29-c63527",
-      "slug": "sharda-peeth-and-neelum-valley-ancient-sanctuary-above-the-2026-12-29-c63527",
+      "id": "kashmir-heritage-tourism-shalimar-bagh-2026-12-29-e9f095",
+      "slug": "kashmir-heritage-tourism-shalimar-bagh-2026-12-29-e9f095",
       "desk": "MAGAZINE",
-      "region": "Kashmir",
+      "region": "Srinagar",
+      "cities": [
+        "Srinagar",
+        "Muzaffarabad",
+        "Srinagar"
+      ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T00:25:19.097354+05:00",
-      "title_en": "Sharda Peeth and Neelum Valley: Ancient Sanctuary Above the Turquoise River",
-      "title_ur": "شاردہ پیٹھ اور وادی نیلم: نیلگوں دریا کے کنارے قدیم علمی و تہذیبی ورثہ",
-      "summary_en": "Set upstream from Muzaffarabad in Kashmir's Neelum Valley, the ancient ruins of Sharda Peeth overlook the turquoise waters of the Neelum River against a backdrop of cedar-clad peaks.",
-      "summary_ur": "مظفرآباد کے نواح میں واقع وادی نیلم کے دیودار کے پہاڑوں اور نیلگوں دریا کے سنگم پر قائم شاردہ پیٹھ قدیم کشمیر کے ایک عظیم علمی اور ثقافتی مرکز کی یادگار ہے۔ سرخ و سرمئی پتھروں سے تعمیر شدہ اس قدیم مندر اور جامعہ کے آثار صدیوں پرانی کشمیری طرزِ تعمیر اور علمی روایت کی عکاسی کرتے ہیں۔ آج یہ تاریخی مقام سیاحوں، محققین اور ثقافتی ورثے کے شائقین کے لیے خطے کی مشترکہ تاریخ کو سمجھنے کا ایک پُرسکون اور دلکش مرکز ہے۔",
-      "body_en": "Winding northeast from Muzaffarabad, the Neelum Valley unfolds through steep gorges, terraced fields, and dense deodar cedar forests framed by snow-dusted peaks in Kashmir. At the heart of this alpine corridor flows the glacial Neelum River, whose clear turquoise current passes the quiet mountain settlement of Sharda. Perched on an elevated plateau above the riverbanks stand the weathered stone walls of Sharda Peeth, a site where natural geography and centuries of human scholarship converge in striking stillness. Historically documented by medieval chroniclers and travelers as a prominent seat of learning, Sharda Peeth served as both a temple sanctuary and a monastic university dedicated to Sanskrit grammar, philosophy, and astronomy. Its surviving architecture illustrates classical Kashmiri masonry techniques, featuring massive carved blocks of grey and reddish sandstone fitted without heavy ornamentation to withstand harsh mountain winters. A broad stone staircase ascends toward an open rectangular courtyard housing a square sanctum, reflecting the austere geometric harmony characteristic of ancient Kashmir's monumental stone shrines. For contemporary visitors traveling along the valley road from Muzaffarabad, Sharda Peeth offers an evocative encounter with Kashmir's cultural continuity.",
-      "source_name": "INDUSVALE",
+      "published_at": "2026-12-29T00:40:38.844328+05:00",
+      "title_en": "Kashmir Heritage & Tourism: Shalimar Bagh",
+      "title_ur": "کشمیر کا تاریخی و سیاحتی ورثہ: Shalimar Bagh",
+      "summary_en": "Discovering Shalimar Bagh in Srinagar—17th-century terraced Mughal garden famed for grand chinar avenues, black marble pavilions, and cascading water channels, a timeless monument of Kashmir's architectural and natural heritage.",
+      "summary_ur": "Srinagar میں واقع Shalimar Bagh کی تاریخی اہمیت، قدیم فن تعمیر اور قدرتی حسن پر خصوصی سیاحتی و ثقافتی فیچر۔",
+      "body_en": "Set amid the dramatic landscape of Srinagar, Shalimar Bagh endures as one of Kashmir's premier heritage and tourism landmarks. Renowned for its 17th-century terraced Mughal garden famed for grand chinar avenues, black marble pavilions, and cascading water channels, the site links centuries of highland craftsmanship, scholarship, and mountain ecology. Thoughtful preservation and sustainable community-led tourism ensure future travelers can experience Shalimar Bagh in its full historical majesty.",
+      "body_ur": "Srinagar کے حسین مناظر میں واقع Shalimar Bagh کشمیر کے سب سے قیمتی تاریخی اور سیاحتی مقامات میں شمار ہوتا ہے۔ یہ مقام صدیوں پرانے فن تعمیر، علمی روایات اور پہاڑی قدرتی ماحول کی حسین یادگار ہے۔ پائیدار سیاحت اور تاریخی تحفظ کے ذریعے اس ورثے کو آنے والی نسلوں اور دنیا بھر کے سیاحوں کے لیے محفوظ بنایا جا رہا ہے۔",
+      "source_name": "INDUSVALE Weekly · 2026-W53",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
+      "image_prompt": "Breathtaking editorial travel photography of Shalimar Bagh in Srinagar, Kashmir, 17th-century terraced Mughal garden famed for grand chinar avenues, black marble pavilions, and cascading water channels, golden hour light, crisp architectural detail",
       "magazine_type": "kashmir_heritage",
       "magazine_week": "2026-W53",
       "tags": [
@@ -77,8 +99,7 @@
         "weekly",
         "kashmir",
         "kashmir_heritage"
-      ],
-      "_image_prompt": "Atmospheric travel magazine photograph of ancient weathered grey sandstone temple ruins on a green terraced plateau overlooking a vivid turquoise winding mountain river in Kashmir, tall deodar cedar forests and misty snow-dusted Himalayan peaks under soft golden morning light, crisp architectural detail, no text"
+      ]
     }
   ]
 }
