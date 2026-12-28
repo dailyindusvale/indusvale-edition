@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 import re
 import sys
-from urllib.parse import quote
+from urllib.parse import parse_qs, quote, urlparse
 import feedparser
 import requests
 
@@ -33,9 +33,10 @@ HEADERS = {
 
 SOCIAL_PLATFORMS = ["REDDIT", "X", "THREADS", "FACEBOOK", "INSTAGRAM", "TIKTOK", "YOUTUBE"]
 
+# Core Wire & Markets Feeds (no blind MARKETS/Karachi forcing on general news feeds)
 CORE_FEEDS = [
     ("WIRE", "Dawn", "", "https://www.dawn.com/feeds/home", 8, ""),
-    ("MARKETS", "Business Recorder", "Karachi", "https://www.brecorder.com/feeds/latest-news", 8, ""),
+    ("WIRE", "Business Recorder", "", "https://www.brecorder.com/feeds/latest-news", 8, ""),
     ("MARKETS", "PSX & Macro", "Karachi", "https://news.google.com/rss/search?q=(PSX+OR+KSE-100+OR+SBP+OR+IMF+OR+rupee+OR+gold+OR+crude)+Pakistan+when:3d&hl=en-PK&gl=PK&ceid=PK:en", 6, ""),
     ("MARKETS", "Global Markets", "New York", "https://www.bing.com/news/search?q=oil+gold+stock+market+economy+global&format=rss", 6, ""),
 ]
@@ -104,9 +105,9 @@ CITY_FEEDS = [
 ]
 
 CITY_KEYWORDS = {
-    "Karachi": ["karachi", "sindh", "psx", "kse", "sbp", "port qasim", "mqm", "hyderabad"],
+    "Karachi": ["karachi", "sindh", "psx", "kse-100", "kse100", "sbp", "state bank", "port qasim", "mqm", "hyderabad"],
     "Lahore": ["lahore", "punjab", "multan", "faisalabad", "sialkot", "motorway"],
-    "Islamabad": ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "cda", "federal"],
+    "Islamabad": ["islamabad", "rawalpindi", "parliament", "senate", "national assembly", "ecc", "cda", "federal", "foreign office", "taliban", "afghanistan", "kabul", "pakistan"],
     "Quetta": ["quetta", "balochistan", "gwadar", "kalat", "chaman"],
     "Peshawar": ["peshawar", "khyber", "kp ", "kpk", "swat", "bannu"],
     "Muzaffarabad": ["muzaffarabad", "neelum", "sharda", "poonch", "bagh", "rawalakot"],
@@ -125,14 +126,22 @@ CITY_KEYWORDS = {
     "London": ["london", "britain", "british", "ftse", "uk "],
     "Oslo": ["oslo", "norway", "norwegian"],
     "Barcelona": ["barcelona", "spain", "spanish", "catalonia"],
-    "New York": ["new york", "wall street", "nasdaq", "manhattan", "nyc"],
+    "New York": ["new york", "wall street", "nasdaq", "manhattan", "nyc", "trump", "white house", "washington", "cuba", "havana", "u.s.", "united states", "us strikes", "pentagon"],
     "Houston": ["houston", "texas"],
     "Las Vegas": ["las vegas", "nevada"],
     "Rio de Janeiro": ["rio de janeiro", "brazil", "brazilian"],
     "Cairo": ["cairo", "egypt", "egyptian", "suez"],
-    "Moscow": ["moscow", "russia", "russian", "kremlin"],
+    "Moscow": ["moscow", "russia", "russian", "kremlin", "ukraine", "kyiv"],
     "Tel Aviv": ["tel aviv", "israel", "israeli"],
 }
+
+MARKET_KEYWORDS_RE = re.compile(
+    r"\b(psx|kse-?100|sbp|imf|fbr|ecc|rupee|pkr|dollar|forex|bullion|gold|crude|brent|wti|oil\s+price|"
+    r"petrol|diesel|tariff|tariffs|inflation|gdp|budget|circular\s+debt|tax|exports|imports|trade\s+deficit|"
+    r"stocks|stock\s+market|equities|interest\s+rate|central\s+bank|remittances|privatisation|privatization|"
+    r"revenue|profit|earnings|investor|investors|bond\s+yield|cryptocurrency|bitcoin|economy|economic|lpg|refinery)\b",
+    re.IGNORECASE,
+)
 
 TAG_RE = re.compile(r"<[^>]+>")
 ENCODED_TAG_RE = re.compile(r"&lt;[^&]*&gt;", re.IGNORECASE)
@@ -140,10 +149,21 @@ FRAGMENT_TAG_RE = re.compile(r"</?\s*(?:a|p|div|span|br|font|href|target|img)[^>
 URL_RE = re.compile(r"https?://\S+|www\.\S+|href\s*=\s*['\"]?[^'\">\s]+|target\s*=\s*['\"]?[^'\">\s]+", re.IGNORECASE)
 IMG_SRC_RE = re.compile(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', re.IGNORECASE)
 OG_IMAGE_RE = re.compile(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https?://[^"\']+)["\']', re.IGNORECASE)
+P_TAG_RE = re.compile(r"<p(?:\s[^>]*)?>(.*?)</p>", re.IGNORECASE | re.DOTALL)
+SCRIPT_STYLE_RE = re.compile(r"<(?:script|style|noscript|header|footer|nav|aside)[^>]*>.*?</(?:script|style|noscript|header|footer|nav|aside)>", re.IGNORECASE | re.DOTALL)
 WS_RE = re.compile(r"\s+")
 SOURCE_SUFFIX_RE = re.compile(r"\s+[-|–—]\s+[A-Za-z0-9 .&/]+$")
 FORBIDDEN_TERMS_RE = re.compile(r"\b(ajk|azad jammu\s*&?\s*kashmir|ladakh|leh)\b", re.IGNORECASE)
 URDU_SCRIPT_RE = re.compile(r"[\u0600-\u06FF]{3,}")
+
+NOISE_PARA_RE = re.compile(
+    r"(cookie|subscribe|sign\s+up|sign\s+in|log\s+in|all\s+rights\s+reserved|copyright\s*©|"
+    r"privacy\s+policy|terms\s+of\s+(?:use|service)|advertisement|follow\s+us\s+on|whatsapp\s+channel|"
+    r"download\s+(?:our|the)\s+app|read\s+more:|also\s+read:|published\s+in\s+dawn|javascript\s+is\s+disabled|"
+    r"enable\s+javascript|comments\s+are\s+closed|share\s+this\s+article)",
+    re.IGNORECASE,
+)
+
 DANGLING_WORDS = {
     "the", "a", "an", "of", "in", "to", "for", "with", "on", "at", "by",
     "from", "and", "or", "as", "is", "are", "was", "were", "that", "which",
@@ -161,7 +181,7 @@ def has_urdu(text):
 
 
 # ---------------------------------------------------------------------------
-# MULTI-SOURCE LIVE MARKET ENGINE (FX + GOLD + WTI + BRENT + KSE-100)
+# LIVE MULTI-SOURCE MARKET ENGINE (FX + GOLD + WTI + BRENT + KSE-100)
 # ---------------------------------------------------------------------------
 
 def _pct_change(curr, prev):
@@ -245,7 +265,7 @@ def fetch_psx_kse100():
         r = requests.get("https://dps.psx.com.pk/timeseries/eod/KSE100", headers=HEADERS, timeout=HTTP_TIMEOUT)
         if r.status_code == 200:
             pts = (r.json() or {}).get("data") or []
-            vals = [float(p[1]) for p in pts[:6] if isinstance(p, list) and len(p) >= 2 and float(p[1]) > 1000]
+            vals = [float(p[1]) for p in pts[:6] if isinstance(p, list) and len(p) >= 2 and 50000 < float(p[1]) < 280000]
             if len(vals) >= 2:
                 price, prev = vals[0], vals[1]
                 for v in vals[1:]:
@@ -266,9 +286,10 @@ def fetch_psx_kse100():
             )
             if m:
                 price = float(m.group(1).replace(",", ""))
-                delta_pts = float(m.group(2).replace(",", ""))
-                pct = float(m.group(3))
-                return {"price": round(price, 2), "prev": round(price - delta_pts, 2), "pct": round(pct, 2)}
+                if 50000 < price < 280000:
+                    delta_pts = float(m.group(2).replace(",", ""))
+                    pct = float(m.group(3))
+                    return {"price": round(price, 2), "prev": round(price - delta_pts, 2), "pct": round(pct, 2)}
         except Exception:
             continue
     return None
@@ -398,7 +419,7 @@ def update_market_snapshot():
     if y_brent:
         _apply_quote(market, prev, changes, "brent_usd", y_brent["price"], y_brent["prev"], y_brent["pct"], 2)
         sources.append("Brent")
-    if y_kse:
+    if y_kse and 50000 < y_kse["price"] < 280000:
         _apply_quote(market, prev, changes, "kse100", y_kse["price"], y_kse["prev"], y_kse["pct"], 2)
         sources.append("KSE100")
 
@@ -421,7 +442,7 @@ def update_market_snapshot():
 
 
 # ---------------------------------------------------------------------------
-# PARALLEL 28-CITY + 7-SOCIAL-PLATFORM INGESTION
+# REAL ARTICLE EXTRACTION + ACCURATE DESK/CITY CLASSIFICATION
 # ---------------------------------------------------------------------------
 
 def is_valid_prose(text):
@@ -434,15 +455,14 @@ def is_valid_prose(text):
     return (alnum / max(len(text), 1)) >= 0.48
 
 
-def smart_trim(text, max_len=320, is_headline=False):
+def smart_trim(text, max_len=340):
     if not text:
         return ""
-    text = re.sub(r"\s*(?:\.{2,}|…)\s*$", "", text).strip()
     text = WS_RE.sub(" ", text).strip()
     if max_len and len(text) > max_len:
         window = text[:max_len]
         matches = list(re.finditer(r"[.!?۔](?:\s|$)", window))
-        if not is_headline and matches and matches[-1].end() >= int(max_len * 0.48):
+        if matches and matches[-1].end() >= int(max_len * 0.48):
             text = window[:matches[-1].end()].strip()
         else:
             cut = window.rsplit(" ", 1)[0].rstrip(",;:-–—•·&'\"")
@@ -450,20 +470,19 @@ def smart_trim(text, max_len=320, is_headline=False):
             while len(parts) > 5 and parts[-1].lower().strip(".,;:'\"()[]") in DANGLING_WORDS:
                 parts.pop()
             text = " ".join(parts).rstrip(",;:-–—")
+            if text and text[-1] not in ".!?۔":
+                text += "."
     else:
         parts = text.split()
         while len(parts) > 5 and parts[-1].lower().strip(".,;:'\"()[]") in DANGLING_WORDS:
             parts.pop()
         text = " ".join(parts).rstrip(",;:-–—")
-
-    if is_headline:
-        return text.rstrip(".…")
-    if text and text[-1] not in ".!?۔":
-        text += "."
+        if text and text[-1] not in ".!?۔":
+            text += "."
     return text
 
 
-def scrub_prose(raw, max_len=360, is_headline=False):
+def scrub_prose(raw, max_len=380):
     if not raw:
         return ""
     text = str(raw)
@@ -478,17 +497,87 @@ def scrub_prose(raw, max_len=360, is_headline=False):
     text = WS_RE.sub(" ", text).strip(" -–—:;\"'<>|&")
     if not is_valid_prose(text):
         return ""
-    return smart_trim(text, max_len, is_headline=is_headline)
+    return smart_trim(text, max_len)
+
+
+def unwrap_real_url(raw_url):
+    """Unwrap Bing News apiclick redirects into the direct publisher URL."""
+    url = (raw_url or "").strip()
+    if not url.startswith("http"):
+        return ""
+    try:
+        parsed = urlparse(url)
+        if "bing.com" in parsed.netloc.lower() and "apiclick" in parsed.path.lower():
+            qs = parse_qs(parsed.query)
+            if qs.get("url") and qs["url"][0].startswith("http"):
+                return qs["url"][0]
+    except Exception:
+        pass
+    return url
+
+
+def extract_article_paragraphs_and_image(article_url, max_paras=4):
+    """Fetch real publisher HTML and return (paragraphs_list, og_image_url) for authentic multi-paragraph copy."""
+    url = unwrap_real_url(article_url)
+    if not url or "news.google.com" in url or "youtube.com" in url or "youtu.be" in url:
+        return [], ""
+    try:
+        res = requests.get(url, headers=HEADERS, timeout=6, stream=True)
+        if res.status_code != 200:
+            return [], ""
+        ctype = (res.headers.get("content-type") or "").lower()
+        if "html" not in ctype and "text" not in ctype:
+            return [], ""
+        raw_html = res.raw.read(140000, decode_content=True).decode("utf-8", errors="ignore")
+    except Exception:
+        return [], ""
+
+    og_img = ""
+    m_og = OG_IMAGE_RE.search(raw_html)
+    if m_og:
+        cand = m_og.group(1).strip()
+        if cand.startswith("http") and not any(b in cand.lower() for b in ("logo", "default", "avatar", "icon")):
+            og_img = cand
+
+    cleaned_html = SCRIPT_STYLE_RE.sub(" ", raw_html)
+    paras = []
+    seen = set()
+    for match in P_TAG_RE.finditer(cleaned_html):
+        raw_p = match.group(1)
+        p = scrub_prose(raw_p, max_len=420)
+        if len(p) < 60 or NOISE_PARA_RE.search(p):
+            continue
+        norm = p.lower()[:60]
+        if norm in seen:
+            continue
+        seen.add(norm)
+        paras.append(p)
+        if len(paras) >= max_paras:
+            break
+    return paras, og_img
+
+
+def classify_desk(raw_desk, title, summary, platform=""):
+    if raw_desk == "SOCIAL" or platform:
+        return "SOCIAL"
+    blob = f"{title} {summary}"
+    if MARKET_KEYWORDS_RE.search(blob):
+        return "MARKETS"
+    return "WIRE"
 
 
 def infer_cities(title, summary, region, seed_city=""):
     blob = f" {title} {summary} {region} ".lower()
     matched = []
-    if seed_city and seed_city in CITY_KEYWORDS:
-        matched.append(seed_city)
     for city, keys in CITY_KEYWORDS.items():
-        if city not in matched and any(k in blob for k in keys):
+        if any(k in blob for k in keys):
             matched.append(city)
+    if seed_city and seed_city in CITY_KEYWORDS:
+        if seed_city not in matched:
+            if not matched:
+                matched.insert(0, seed_city)
+            else:
+                matched.append(seed_city)
     if not matched:
         matched = ["Islamabad"]
     return matched[:5]
@@ -525,22 +614,6 @@ def extract_feed_image(entry):
     return ""
 
 
-def probe_og_image(article_url):
-    if not article_url or not article_url.startswith("http") or "news.google.com" in article_url or "bing.com" in article_url:
-        return ""
-    try:
-        res = requests.get(article_url, headers=HEADERS, timeout=5, stream=True)
-        if res.status_code != 200:
-            return ""
-        chunk = res.raw.read(32768, decode_content=True).decode("utf-8", errors="ignore")
-        m = OG_IMAGE_RE.search(chunk)
-        if m and not any(b in m.group(1).lower() for b in ("logo", "default", "avatar")):
-            return m.group(1).strip()
-    except Exception:
-        return ""
-    return ""
-
-
 def fetch_single_feed(task):
     desk, label, seed_city, url, limit, platform = task
     items = []
@@ -550,16 +623,37 @@ def fetch_single_feed(task):
         parsed = feedparser.parse(res.content)
         for entry in parsed.entries[:limit]:
             raw_title = html.unescape(TAG_RE.sub(" ", str(entry.get("title") or "")))
-            title = SOURCE_SUFFIX_RE.sub("", scrub_prose(raw_title, 130, is_headline=True)).strip().rstrip(".")
+            title = SOURCE_SUFFIX_RE.sub("", scrub_prose(raw_title, 140)).strip()
             if not title or len(title) < 12:
                 continue
-            summary = scrub_prose(entry.get("summary") or "", 300, is_headline=False)
+            summary = scrub_prose(entry.get("summary") or "", 320)
             if summary.lower().startswith(title.lower()[:30]):
                 summary = ""
-            link = (entry.get("link") or "").strip()
+            raw_link = unwrap_real_url(entry.get("link") or "")
             img_url = extract_feed_image(entry)
-            if not img_url and label in ("Dawn", "Business Recorder"):
-                img_url = probe_og_image(link)
+
+            body_paras = []
+            # Try RSS content:encoded first
+            for content_block in (entry.get("content") or []):
+                val = content_block.get("value") or ""
+                for m in P_TAG_RE.finditer(val):
+                    p = scrub_prose(m.group(1), 400)
+                    if len(p) >= 60 and not NOISE_PARA_RE.search(p):
+                        body_paras.append(p)
+                    if len(body_paras) >= 4:
+                        break
+
+            # Extract real paragraphs from direct publisher articles (Dawn, Business Recorder, Bing-unwrapped URLs)
+            if len(body_paras) < 2 and raw_link and "news.google.com" not in raw_link:
+                ext_paras, og_img = extract_article_paragraphs_and_image(raw_link, max_paras=4)
+                if ext_paras:
+                    body_paras = ext_paras
+                if not img_url and og_img:
+                    img_url = og_img
+
+            if not summary and body_paras:
+                summary = smart_trim(body_paras[0], 260)
+
             items.append({
                 "desk": desk,
                 "source": label,
@@ -567,6 +661,8 @@ def fetch_single_feed(task):
                 "seed_city": seed_city,
                 "title": title,
                 "summary": summary,
+                "body_en": "\n\n".join(body_paras) if body_paras else summary,
+                "source_url": raw_link,
                 "image_url": img_url,
             })
     except Exception as exc:
@@ -582,19 +678,21 @@ def fetch_youtube_channel(task):
         res.raise_for_status()
         parsed = feedparser.parse(res.content)
         for entry in parsed.entries[:3]:
-            title = scrub_prose(entry.get("title") or "", 130, is_headline=True)
+            title = scrub_prose(entry.get("title") or "", 140)
             if not title or len(title) < 12:
                 continue
             vid_id = (entry.get("yt_videoid") or "").strip()
             thumb = f"https://i.ytimg.com/vi/{vid_id}/hqdefault.jpg" if vid_id else extract_feed_image(entry)
-            summary = scrub_prose(entry.get("summary") or "", 260, is_headline=False)
+            summary = scrub_prose(entry.get("summary") or "", 300)
             items.append({
                 "desk": "SOCIAL",
                 "source": label,
                 "platform": "YOUTUBE",
                 "seed_city": seed_city,
                 "title": title,
-                "summary": summary,
+                "summary": summary or title,
+                "body_en": summary or title,
+                "source_url": (entry.get("link") or "").strip(),
                 "image_url": thumb,
             })
     except Exception as exc:
@@ -604,6 +702,7 @@ def fetch_youtube_channel(task):
 
 def fetch_all_sources_parallel():
     tasks = list(CORE_FEEDS)
+
     for platform, seed_city, query in SOCIAL_PLATFORM_QUERIES:
         bing_url = f"https://www.bing.com/news/search?q={quote(query)}&format=rss"
         gnews_url = f"https://news.google.com/rss/search?q={quote(query + ' when:7d')}&hl=en-US&gl=US&ceid=US:en"
@@ -660,35 +759,36 @@ def load_permanent_archive():
 
 
 def normalize_story(s, today_str, now_iso):
-    title_en = scrub_prose(s.get("title_en") or s.get("title") or "", 132, is_headline=True)
+    title_en = scrub_prose(s.get("title_en") or s.get("title") or "", 140)
     if not title_en:
         return None
-    desk = str(s.get("desk") or "WIRE").upper()
-    if desk not in {"WIRE", "MARKETS", "SOCIAL"}:
-        desk = "WIRE"
+    raw_desk = str(s.get("desk") or "WIRE").upper()
     platform = str(s.get("platform") or "").upper().strip()
-    if desk == "SOCIAL" and platform not in SOCIAL_PLATFORMS:
+    if raw_desk == "SOCIAL" and platform not in SOCIAL_PLATFORMS:
         platform = "X"
-    date_str = str(s.get("date") or today_str)[:10]
-    source_name = scrub_prose(s.get("source_name") or s.get("source") or "INDUSVALE", 38, is_headline=True) or "INDUSVALE"
+    summary_en = scrub_prose(s.get("summary_en") or s.get("summary") or "", 300) or title_en
+    desk = classify_desk(raw_desk, title_en, summary_en, platform=platform)
 
-    summary_en = scrub_prose(s.get("summary_en") or s.get("summary") or "", 280, is_headline=False)
-    # Keep existing multi-paragraph body_en intact if already expanded; leave empty for fresh items so AI Editor writes full 3-4 paragraphs
-    existing_body = str(s.get("body_en") or "").strip()
-    body_en = existing_body if "\n\n" in existing_body else ""
+    date_str = str(s.get("date") or today_str)[:10]
+    source_name = scrub_prose(s.get("source_name") or s.get("source") or "INDUSVALE", 38) or "INDUSVALE"
+
+    # Preserve genuine multi-paragraph \n\n bodies (zero canned boilerplate!)
+    raw_body = str(s.get("body_en") or "").strip()
+    body_blocks = [scrub_prose(b, 480) for b in re.split(r"\n\s*\n+", raw_body) if scrub_prose(b, 480)]
+    body_en = "\n\n".join(body_blocks) if body_blocks else summary_en
 
     seed_city = str(s.get("seed_city") or "")
     cities = s.get("cities") if isinstance(s.get("cities"), list) else []
     cities = [c for c in cities if c in CITY_KEYWORDS]
     if not cities:
         cities = infer_cities(title_en, summary_en, s.get("region") or "", seed_city=seed_city)
-    elif seed_city and seed_city in CITY_KEYWORDS and seed_city not in cities:
-        cities.insert(0, seed_city)
-    region = seed_city if seed_city in CITY_KEYWORDS else cities[0]
+    region = cities[0]
 
-    title_ur = scrub_prose(s.get("title_ur") or "", 175, is_headline=True)
-    summary_ur = scrub_prose(s.get("summary_ur") or "", 460, is_headline=False)
-    body_ur = str(s.get("body_ur") or "").strip()
+    title_ur = scrub_prose(s.get("title_ur") or "", 180)
+    summary_ur = scrub_prose(s.get("summary_ur") or "", 460)
+    body_ur_raw = str(s.get("body_ur") or "").strip()
+    body_ur_blocks = [scrub_prose(b, 600) for b in re.split(r"\n\s*\n+", body_ur_raw) if scrub_prose(b, 600)]
+    body_ur = "\n\n".join(body_ur_blocks) if body_ur_blocks else ""
 
     slug = str(s.get("slug") or "").strip() or make_slug(title_en, date_str, platform=platform)
     image_url = str(s.get("image_url") or "").strip()
@@ -708,16 +808,15 @@ def normalize_story(s, today_str, now_iso):
         "title_ur": title_ur if has_urdu(title_ur) else "",
         "summary_en": summary_en,
         "summary_ur": summary_ur if has_urdu(summary_ur) else "",
-        "key_points": s.get("key_points") if isinstance(s.get("key_points"), list) else [],
-        "key_points_ur": s.get("key_points_ur") if isinstance(s.get("key_points_ur"), list) else [],
         "body_en": body_en,
         "body_ur": body_ur if has_urdu(body_ur) else "",
+        "highlights_en": s.get("highlights_en") if isinstance(s.get("highlights_en"), list) else [],
+        "editorial_expanded": bool(s.get("editorial_expanded", False)),
         "source_name": source_name,
+        "source_url": str(s.get("source_url") or "").strip(),
         "image_url": image_url,
         "image_is_ai": image_is_ai,
         "image_note": image_note,
-        "image_topic_v": int(s.get("image_topic_v") or 0),
-        "editorial_v": int(s.get("editorial_v") or 0),
         "tags": [desk.lower()] + ([platform.lower()] if platform else []),
     }
 
@@ -757,7 +856,8 @@ def main():
 
     raw_items = fetch_all_sources_parallel()
     incoming = [s for s in (normalize_story(it, today_str, now_iso) for it in raw_items) if s]
-    print(f"Fetched {len(incoming)} fresh stories across 28 cities & 7 social platforms.")
+    multi_p = sum(1 for s in incoming if "\n\n" in s["body_en"])
+    print(f"Fetched {len(incoming)} fresh stories ({multi_p} with extracted multi-paragraph publisher text).")
 
     generate_magazine.generate_weekly_issue(api_key=api_key, archive_stories=incoming + existing_archive, force=False)
     permanent_archive = merge_permanent_archive(existing_archive, incoming, today_str, now_iso)
@@ -770,7 +870,14 @@ def main():
         json.dumps({"generated_at": now.strftime("%Y-%m-%d %H:%M PKT"), "total_archive": len(permanent_archive), "stories": permanent_archive[:30]}, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
-    print(f"Raw archive saved: total={len(permanent_archive)}")
+
+    desk_counts = {}
+    plat_counts = {}
+    for s in permanent_archive:
+        desk_counts[s["desk"]] = desk_counts.get(s["desk"], 0) + 1
+        if s["platform"]:
+            plat_counts[s["platform"]] = plat_counts.get(s["platform"], 0) + 1
+    print(f"Archive saved: total={len(permanent_archive)} desks={desk_counts} social_platforms={plat_counts}")
 
 
 if __name__ == "__main__":
