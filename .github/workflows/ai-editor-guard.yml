@@ -1,0 +1,60 @@
+name: INDUSVALE AI Editor Watchdog
+
+on:
+  workflow_run:
+    workflows: ["INDUSVALE 3-Hourly Edition", "INDUSVALE Weekly Magazine"]
+    types: [completed]
+  schedule:
+    - cron: '30 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indusvale-edition-main
+  cancel-in-progress: false
+
+jobs:
+  ai-editor-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai requests feedparser pillow
+
+      - name: Run AI Editor Second-Layer Audit & Auto-Repair (3s Loop)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/ai_editor_audit.py
+
+      - name: Rebuild static site if repairs occurred
+        env:
+          SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: python3 scripts/build_site.py
+
+      - name: Commit and push AI Editor repairs
+        run: |
+          git config user.name "INDUSVALE AI Editor"
+          git config user.email "dailyindusvale@gmail.com"
+          git add content/ dist/
+          if git diff --staged --quiet; then
+            echo "AI Editor verified 0 issues; build is clean."
+            exit 0
+          fi
+          git commit -m "editor: auto-repaired images, Urdu, safety & copyright $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
