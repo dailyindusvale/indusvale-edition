@@ -211,17 +211,10 @@ def _split_sentences(text, urdu=False):
     if not text:
         return []
     pattern = r"(?<=[۔!?])\s+" if urdu else r"(?<=[.!?])\s+(?=[A-Z\"'‘“0-9])"
-    parts = [p.strip() for p in re.split(pattern, text) if len(p.strip()) > 12]
-    return parts
+    return [p.strip() for p in re.split(pattern, text) if len(p.strip()) > 12]
 
 
 def build_editorial_article(s, market):
-    """
-    Reuters / BBC / Al Jazeera editorial formatter:
-    - Guarantees ZERO duplication between top standfirst (dek) and article body below the image.
-    - Strips legacy boilerplate filler.
-    - Ensures 3 rich, distinct, non-repetitive paragraphs (EN + UR) and an 'At a Glance' brief.
-    """
     desk = s["desk"]
     region = s["region"]
     title_en = s["title_en"].rstrip(".")
@@ -234,7 +227,6 @@ def build_editorial_article(s, market):
     raw_body = BOILERPLATE_RE.sub("", s["body_en"]).strip()
     raw_sents = _split_sentences(raw_body, urdu=False)
 
-    # Deduplicate against both headline and standfirst (dek)
     unique_sents = []
     for sent in raw_sents:
         if _is_duplicate_sentence(sent, dek_en) or _is_duplicate_sentence(sent, title_en):
@@ -248,7 +240,6 @@ def build_editorial_article(s, market):
     paragraphs = []
     dateline = region.upper()
 
-    # Paragraph 1: Original unique reporting or crisp dateline lede
     if len(unique_sents) >= 2:
         paragraphs.append(f"{dateline} — {' '.join(unique_sents[:2])}")
         remaining = unique_sents[2:]
@@ -262,7 +253,6 @@ def build_editorial_article(s, market):
         for i in range(0, len(remaining), 2):
             paragraphs.append(" ".join(remaining[i:i + 2]))
 
-    # Enrich short wire briefs into a structured 3-paragraph broadsheet dispatch (zero fluff, zero repetition)
     usd_pkr = fmt_num(market.get("usd_pkr"), 2)
     gold_tola = fmt_num(market.get("gold_pkr_tola"), 0)
     wti = fmt_num(market.get("wti_usd"), 2)
@@ -289,7 +279,7 @@ def build_editorial_article(s, market):
             f"From generational commercial stewardship to historic heritage preservation, primary accounts underscore how local craftsmanship, institutional continuity, and diaspora capital continue shaping contemporary identity.",
             f"Readers can explore this edition alongside previous weekly dossiers inside the Daily INDUSVALE Magazine archive, preserved permanently for researchers, travelers, and business leaders.",
         ]
-    else:  # WIRE
+    else:
         fallback_paras = [
             f"{dateline} — Officials, municipal agencies, and local observers in {region} are responding to the unfolding developments surrounding {title_en.lower()}, with focus centered on operational continuity and timely public communication.",
             f"Because regional incidents, weather disruptions, and policy decisions frequently ripple across connected corridors including {cities_list}, provincial authorities and civic departments are coordinating follow-up assessments and logistical advisories.",
@@ -305,11 +295,9 @@ def build_editorial_article(s, market):
         if not _is_duplicate_sentence(cand, dek_en) and not any(_is_duplicate_sentence(cand, p) for p in paragraphs):
             paragraphs.append(cand)
 
-    # Ensure paragraph 1 carries the Reuters/BBC dateline
     if paragraphs and not re.match(r"^[A-Z\s]{3,24}\s*[—–-]\s+", paragraphs[0]):
         paragraphs[0] = f"{dateline} — {paragraphs[0]}"
 
-    # Deduplicate Urdu standfirst vs body cleanly
     dek_ur = s["summary_ur"].strip()
     ur_sents = _split_sentences(s["body_ur"], urdu=True)
     ur_unique = [u for u in ur_sents if not _is_duplicate_sentence(u, dek_ur)]
@@ -321,7 +309,6 @@ def build_editorial_article(s, market):
             f"معاشی و مقامی ماہرین کا کہنا ہے کہ {region} اور ملحقہ شہروں میں اس پیش رفت کے اثرات آنے والے دنوں میں مزید واضح ہوں گے، جبکہ ڈیلی انڈس ویل کی ٹیم ہر مصدقہ اطلاع اسی مستقل لنک پر محفوظ کر رہی ہے۔",
         ]
 
-    # Build 'At a Glance' key points (distinct from dek)
     if desk == "MARKETS":
         takeaways = [
             f"Market Desk Focus: {region} & global cross-asset impact ({s['date']})",
@@ -476,7 +463,6 @@ def load_separated_content():
 
 
 def generate_pwa_assets():
-    """Generate Android-installable PWA manifest, offline Service Worker & Brand Book PNG icons."""
     icons_dir = DIST_DIR / "icons"
     icons_dir.mkdir(parents=True, exist_ok=True)
     png_ready = False
@@ -486,19 +472,15 @@ def generate_pwa_assets():
             size = 512
             img = Image.new("RGBA", (size, size), (17, 19, 23, 255))
             draw = ImageDraw.Draw(img)
-            # Obsidian background + Gold Brand Book border
             draw.rounded_rectangle([12, 12, size - 12, size - 12], radius=84, fill="#111317", outline="#D4AF37", width=18)
-            # Himalayan peaks (#E6ECF2)
             sc = size / 64.0
             peaks = [(10 * sc, 44 * sc), (25 * sc, 22 * sc), (35 * sc, 35 * sc), (43 * sc, 26 * sc), (54 * sc, 44 * sc)]
             draw.polygon(peaks, fill="#E6ECF2")
-            # Indus River Broadcast Red wave (#C8102E)
             wave = [
                 (10 * sc, 48 * sc), (18 * sc, 45 * sc), (26 * sc, 51 * sc), (34 * sc, 47 * sc),
                 (42 * sc, 44 * sc), (48 * sc, 49 * sc), (54 * sc, 46 * sc), (54 * sc, 54 * sc), (10 * sc, 54 * sc),
             ]
             draw.polygon(wave, fill="#C8102E")
-            # Chinar leaf green emblem (#2E6F2B)
             leaf = [(47 * sc, 11 * sc), (52 * sc, 16 * sc), (48 * sc, 23 * sc), (43 * sc, 18 * sc)]
             draw.polygon(leaf, fill="#2E6F2B")
 
@@ -534,7 +516,7 @@ def generate_pwa_assets():
     }
     (DIST_DIR / "manifest.webmanifest").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-    sw_js = """const CACHE_NAME = 'indusvale-pwa-v1';
+    sw_js = """const CACHE_NAME = 'indusvale-pwa-v2';
 const CORE_ASSETS = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -671,7 +653,6 @@ def write_story_pages(all_stories, market):
             for r in related
         )
 
-        # Render dateline in bold on Paragraph 1 (Reuters / BBC broadsheet style)
         body_en_chunks = []
         for idx_p, p in enumerate(en_paras):
             if idx_p == 0 and " — " in p:
@@ -799,7 +780,12 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#0B0D11; --surface:#12161D; --surface2:#181E28; --rule:#262E3B; --ink:#F4F6FA; --ink2:#9CA8BA; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37; --prose-size:16.5px; }
+    :root {
+      --bg:#0B0D11; --surface:#12161D; --surface2:#181E28; --rule:#262E3B;
+      --ink:#F4F6FA; --ink2:#9CA8BA; --red:#C8102E; --green:#2E6F2B; --gold:#D4AF37;
+      --text-scale:1; --h1-base:34px;
+    }
+    @media (max-width:640px) { :root { --h1-base:25px; } }
     html[data-theme="light"] { --bg:#F6F4EE; --surface:#FFFFFF; --surface2:#EFECE4; --rule:#DBD5C8; --ink:#111317; --ink2:#505B6A; --gold:#9C7814; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter',sans-serif; line-height:1.75; }
@@ -812,17 +798,23 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     .wm { font-family:'Montserrat',sans-serif; font-size:19px; font-weight:900; }
     .wm span { color:var(--red); }
     .hdr-actions { display:flex; gap:7px; align-items:center; flex-wrap:wrap; }
-    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:7px 12px; font-size:12px; font-weight:700; text-decoration:none; cursor:pointer; }
-    .btn:hover { border-color:var(--gold); }
+    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:7px 12px; font-size:12px; font-weight:700; text-decoration:none; cursor:pointer; touch-action:manipulation; user-select:none; }
+    .btn:hover:not(:disabled) { border-color:var(--gold); }
+    .btn:disabled { opacity:.42; cursor:not-allowed; }
     .btn.red { background:var(--red); border-color:var(--red); color:#fff; }
     .btn.gold { border-color:var(--gold); color:var(--gold); }
+    .font-ctrl { display:inline-flex; align-items:center; background:var(--surface2); border:1px solid var(--rule); border-radius:8px; overflow:hidden; }
+    .font-ctrl button { background:transparent; color:var(--ink); border:none; padding:7px 10px; font-size:12px; font-weight:800; cursor:pointer; touch-action:manipulation; user-select:none; }
+    .font-ctrl button:hover:not(:disabled) { background:rgba(212,175,55,.16); color:var(--gold); }
+    .font-ctrl button:disabled { opacity:.38; cursor:not-allowed; }
+    .font-ctrl .scale-btn { border-left:1px solid var(--rule); border-right:1px solid var(--rule); font-size:11px; color:var(--gold); min-width:46px; }
     .hidden { display:none !important; }
     article.wrap { max-width:840px; margin:28px auto 72px; padding:0 20px; }
     .meta { display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-size:12px; color:var(--ink2); margin-bottom:12px; }
     .badge { padding:3px 9px; border-radius:4px; font-size:10px; font-weight:800; color:#fff; background:var(--red); letter-spacing:.06em; }
     .badge.desk-markets { background:var(--green); } .badge.desk-social { background:#1D4ED8; } .badge.desk-magazine { background:#9A5B13; }
-    h1 { margin:0 0 14px; font-family:'Montserrat',sans-serif; font-size:clamp(25px,4vw,38px); line-height:1.22; letter-spacing:-.02em; }
-    .dek { font-size:18px; color:var(--ink2); margin:0 0 18px; line-height:1.65; border-left:3px solid var(--gold); padding-left:15px; font-weight:500; }
+    article.wrap h1 { margin:0 0 14px; font-family:'Montserrat',sans-serif; font-size:calc(var(--h1-base) * var(--text-scale)); line-height:1.22; letter-spacing:-.02em; transition:font-size .12s ease; }
+    article.wrap .dek { font-size:calc(18px * var(--text-scale)); color:var(--ink2); margin:0 0 18px; line-height:1.65; border-left:3px solid var(--gold); padding-left:15px; font-weight:500; transition:font-size .12s ease; }
     .byline-bar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 0; margin-bottom:20px; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); font-size:12px; color:var(--ink2); }
     .byline-bar strong { color:var(--ink); }
     .ur { font-family:'Noto Nastaliq Urdu',serif; line-height:2.35; text-align:right; display:none; }
@@ -833,9 +825,9 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     .ai-note { padding:9px 14px; font-size:11.5px; color:var(--gold); background:var(--surface2); border-top:1px solid var(--rule); font-weight:600; }
     .glance { background:var(--surface); border:1px solid var(--rule); border-left:4px solid var(--red); border-radius:10px; padding:16px 20px; margin:0 0 26px; }
     .glance-title { font-size:10.5px; font-weight:800; letter-spacing:.14em; color:var(--gold); text-transform:uppercase; margin:0 0 8px; }
-    .glance ul { margin:0; padding-left:18px; display:grid; gap:6px; font-size:13.5px; color:var(--ink2); }
-    .prose p { font-size:var(--prose-size); margin:0 0 18px; color:var(--ink); line-height:1.82; }
-    .dateline { color:var(--gold); font-size:13.5px; letter-spacing:.05em; }
+    article.wrap .glance ul { margin:0; padding-left:18px; display:grid; gap:6px; font-size:calc(14px * var(--text-scale)); color:var(--ink2); transition:font-size .12s ease; }
+    article.wrap .prose p { font-size:calc(17px * var(--text-scale)); margin:0 0 18px; color:var(--ink); line-height:1.82; transition:font-size .12s ease; }
+    article.wrap .dateline { color:var(--gold); font-size:calc(14px * var(--text-scale)); letter-spacing:.05em; }
     .share-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:30px 0; padding:16px; background:var(--surface); border:1px solid var(--rule); border-radius:12px; }
     .share-bar span { font-size:11.5px; font-weight:800; letter-spacing:.08em; color:var(--gold); text-transform:uppercase; margin-right:6px; }
     .rel-head { font-size:12px; font-weight:800; letter-spacing:.12em; color:var(--gold); text-transform:uppercase; margin:34px 0 12px; }
@@ -852,14 +844,17 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
       <div class="hdr-actions">
         <a class="btn" href="/">← Front Page</a>
         <button class="btn gold hidden" id="story-install-btn" type="button">Install App</button>
-        <button class="btn" id="font-dec" type="button" title="Smaller text">A-</button>
-        <button class="btn" id="font-inc" type="button" title="Larger text">A+</button>
+        <div class="font-ctrl" role="group" aria-label="Text size controls">
+          <button id="font-dec" type="button" title="Decrease text size">A-</button>
+          <button class="scale-btn mono" id="font-reset" type="button" title="Reset text size">100%</button>
+          <button id="font-inc" type="button" title="Increase text size">A+</button>
+        </div>
         <button class="btn" id="theme-btn" type="button">Light</button>
         <button class="btn red" id="lang-btn" type="button">EN / اردو</button>
       </div>
     </div>
   </header>
-  <article class="wrap">
+  <article class="wrap" id="story-article">
     <div class="meta">
       <span class="badge desk-__DESK_LOWER__">__DESK__</span>
       <span>__REGION__</span>
@@ -902,9 +897,28 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     try { if (localStorage.getItem('indusvale_lang') === 'ur') setLang(true); } catch(_){}
     document.getElementById('lang-btn').addEventListener('click', () => setLang(!document.body.classList.contains('urdu')));
 
-    let fontSize = 16.5;
-    document.getElementById('font-inc').addEventListener('click', () => { fontSize = Math.min(22, fontSize + 1.5); document.documentElement.style.setProperty('--prose-size', fontSize + 'px'); });
-    document.getElementById('font-dec').addEventListener('click', () => { fontSize = Math.max(14, fontSize - 1.5); document.documentElement.style.setProperty('--prose-size', fontSize + 'px'); });
+    // Full-Article Live Font Scaler (Headline + Standfirst + At a Glance + EN/UR Body)
+    const MIN_SCALE = 0.80, MAX_SCALE = 1.60, STEP_SCALE = 0.15;
+    let textScale = 1.00;
+    const decBtn = document.getElementById('font-dec');
+    const incBtn = document.getElementById('font-inc');
+    const resetBtn = document.getElementById('font-reset');
+    function applyTextScale(val) {
+      textScale = Math.round(Math.min(MAX_SCALE, Math.max(MIN_SCALE, val)) * 100) / 100;
+      document.documentElement.style.setProperty('--text-scale', String(textScale));
+      resetBtn.textContent = Math.round(textScale * 100) + '%';
+      decBtn.disabled = textScale <= MIN_SCALE + 0.001;
+      incBtn.disabled = textScale >= MAX_SCALE - 0.001;
+      try { localStorage.setItem('indusvale_text_scale', String(textScale)); } catch (_) {}
+    }
+    try {
+      const savedScale = parseFloat(localStorage.getItem('indusvale_text_scale'));
+      if (!isNaN(savedScale) && savedScale >= MIN_SCALE && savedScale <= MAX_SCALE) applyTextScale(savedScale);
+      else applyTextScale(1.00);
+    } catch (_) { applyTextScale(1.00); }
+    incBtn.addEventListener('click', () => applyTextScale(textScale + STEP_SCALE));
+    decBtn.addEventListener('click', () => applyTextScale(textScale - STEP_SCALE));
+    resetBtn.addEventListener('click', () => applyTextScale(1.00));
 
     window.addEventListener('scroll', () => {
       const h = document.documentElement;
@@ -998,7 +1012,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .city-pill select { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:6px; padding:4px 8px; font-size:12px; font-weight:700; }
     .city-meta-item { color:var(--ink2); white-space:nowrap; }
     .city-temp { color:var(--gold); font-weight:700; white-space:nowrap; }
-    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:border-color .15s; }
+    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:border-color .15s; touch-action:manipulation; }
     .btn:hover { border-color:var(--gold); }
     .btn.accent { background:var(--red); border-color:var(--red); color:#fff; }
     .btn.install-btn { background:linear-gradient(135deg, #2E6F2B, #1F511D); border-color:var(--gold); color:#fff; }
@@ -1125,7 +1139,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .ftr-cta { display:flex; flex-direction:column; gap:10px; }
     .ftr-base { max-width:1560px; margin:26px auto 0; padding-top:16px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:11.5px; }
 
-    /* Android PWA Install Banner */
     .pwa-banner {
       position:fixed; bottom:16px; left:16px; right:16px; max-width:460px; margin:0 auto; z-index:85;
       background:#111317; color:#F4F6FA; border:1.5px solid var(--gold); border-radius:14px;
@@ -1339,7 +1352,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     </div>
   </footer>
 
-  <!-- Android Floating Install App Banner -->
   <div class="pwa-banner hidden" id="pwa-banner">
     <div class="pwa-left">
       __LOGO_SVG__
@@ -1354,7 +1366,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     </div>
   </div>
 
-  <!-- Android Manual Install Fallback Modal -->
   <div class="modal-bg" id="pwa-help-modal">
     <div class="modal-card">
       <div class="modal-head">
@@ -1445,7 +1456,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     let fullArchiveIndex = null;
     const loadedSlugs = new Set(Array.from(document.querySelectorAll('#frontpage-view article.story[data-slug]')).map(el => el.dataset.slug));
 
-    // PWA Service Worker + Android Native Install Prompt
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
     }
@@ -1504,7 +1514,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       try { localStorage.setItem('indusvale_pwa_dismissed', '1'); } catch (_) {}
     });
 
-    // Theme & Language Persistence
     const themeBtn = document.getElementById('theme-toggle');
     function setTheme(t) {
       document.documentElement.dataset.theme = t;
