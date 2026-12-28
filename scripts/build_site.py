@@ -90,6 +90,7 @@ ENCODED_TAG_RE = re.compile(r"&lt;[^&]*&gt;", re.IGNORECASE)
 FRAGMENT_TAG_RE = re.compile(r"</?\s*(?:a|p|div|span|br|font|href|target|img)[^>]*>", re.IGNORECASE)
 URL_RE = re.compile(r"https?://\S+|www\.\S+|href\s*=\s*['\"]?[^'\">\s]+|target\s*=\s*['\"]?[^'\">\s]+", re.IGNORECASE)
 WS_RE = re.compile(r"\s+")
+INLINE_WS_RE = re.compile(r"[ \t\r\f\v]+")
 FORBIDDEN_TERMS_RE = re.compile(r"\b(ajk|azad jammu\s*&?\s*kashmir|ladakh|leh)\b", re.IGNORECASE)
 URDU_RE = re.compile(r"[\u0600-\u06FF]{3,}")
 DANGLING_WORDS = {
@@ -97,32 +98,49 @@ DANGLING_WORDS = {
     "from", "and", "or", "as", "is", "are", "was", "were", "that", "which", "since",
 }
 
-BOILERPLATE_RE = re.compile(
-    r"(?:Correspondents continue tracking local updates, official advisories, and public response for this dispatch\.?|"
+CANNED_SLOP_RE = re.compile(
+    r"(?:"
+    r"Strategists point out that shifts in global energy costs[^.\n]*\.?(?:\s*Looking ahead, investors are watching[^.\n]*\.?)?|"
+    r"Institutional desks and retail investors are closely reassessing risk exposure[^.\n]*\.?|"
+    r"Across South Asian and global trading sessions, pricing benchmarks reflect[^.\n]*\.?|"
+    r"Strategists watching [^\n.]* note that sustained shifts in energy prices[^.\n]*\.?|"
+    r"Rapid engagement across [^\n.]* has propelled this topic[^.\n]*\.?|"
+    r"Digital verification editors reviewing public threads[^.\n]*\.?|"
+    r"The [^\n.]* radar continues tracking verified eyewitness[^.\n]*\.?|"
+    r"Officials, municipal agencies, and local observers in [^\n.]* are responding[^.\n]*\.?|"
+    r"Because regional incidents, weather disruptions, and policy decisions frequently ripple[^.\n]*\.?|"
+    r"Daily INDUSVALE'?s [^\n.]* desk will archive subsequent official statements[^.\n]*\.?|"
+    r"Correspondents continue tracking local updates, official advisories, and public response for this dispatch\.?|"
     r"Daily INDUSVALE bureaus continue tracking primary statements, market liquidity, and local developments for this dispatch\.?|"
     r"Our regional desks continue monitoring official updates and verified reports\.?|"
     r"Correspondents across Pakistan, Kashmir, and global bureaus continue tracking this story\.?|"
-    r"Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying[^.]*\.?|"
-    r"Reported across [^.]* with verified local desk monitoring\.?|"
-    r"Verified newsroom briefing from [^.]*\.?)",
+    r"Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying[^.\n]*\.?|"
+    r"Reported across [^\n.]* with verified local desk monitoring\.?|"
+    r"Verified newsroom briefing from [^\n.]*\.?"
+    r")",
     re.IGNORECASE,
 )
 
 
-def clean_text(raw, max_len=2400):
-    if not raw:
-        return ""
-    text = str(raw)
+def _strip_html_and_slop(raw):
+    text = str(raw or "")
     for _ in range(4):
         text = html.unescape(text)
         text = TAG_RE.sub(" ", text)
         text = ENCODED_TAG_RE.sub(" ", text)
         text = FRAGMENT_TAG_RE.sub(" ", text)
     text = URL_RE.sub(" ", text)
+    text = CANNED_SLOP_RE.sub(" ", text)
     text = FORBIDDEN_TERMS_RE.sub("Kashmir", text)
     text = re.sub(r"[•·▪▫◦■□]+", " ", text)
     text = re.sub(r"\s*\.\.\.+\s*", ". ", text)
-    text = WS_RE.sub(" ", text).strip(" -–—:;\"'<>|&")
+    return text
+
+
+def clean_text(raw, max_len=360):
+    if not raw:
+        return ""
+    text = WS_RE.sub(" ", _strip_html_and_slop(raw)).strip(" -–—:;\"'<>|&")
     if max_len and len(text) > max_len:
         window = text[:max_len]
         matches = list(re.finditer(r"[.!?۔](?:\s|$)", window))
@@ -135,6 +153,21 @@ def clean_text(raw, max_len=2400):
                 parts.pop()
             text = " ".join(parts).rstrip(",;:-–—") + "."
     return text
+
+
+def clean_multiline(raw, max_len=2800):
+    if not raw:
+        return ""
+    blocks = re.split(r"\n\s*\n+", str(raw))
+    cleaned = []
+    for b in blocks:
+        line = INLINE_WS_RE.sub(" ", _strip_html_and_slop(b)).replace("\n", " ").strip(" -–—:;\"'<>|&")
+        if len(line) >= 18:
+            cleaned.append(line)
+    out = "\n\n".join(cleaned)
+    if max_len and len(out) > max_len:
+        out = out[:max_len].rsplit(".", 1)[0].strip() + "."
+    return out
 
 
 def make_slug(title, date_str):
@@ -192,19 +225,17 @@ def _word_tokens(text):
     return set(re.findall(r"[a-z0-9\u0600-\u06FF]{3,}", (text or "").lower()))
 
 
-def _is_duplicate_sentence(cand, reference):
-    c_low = WS_RE.sub(" ", (cand or "").lower()).strip(" .!?,;:'\"")
-    r_low = WS_RE.sub(" ", (reference or "").lower()).strip(" .!?,;:'\"")
-    if not c_low or len(c_low) < 12:
+def _is_duplicate(a, b):
+    a_low = WS_RE.sub(" ", (a or "").lower()).strip(" .!?,;:'\"")
+    b_low = WS_RE.sub(" ", (b or "").lower()).strip(" .!?,;:'\"")
+    if not a_low or len(a_low) < 12:
         return True
-    if c_low in r_low or r_low in c_low:
+    if a_low in b_low or b_low in a_low:
         return True
-    c_tok = _word_tokens(c_low)
-    r_tok = _word_tokens(r_low)
-    if not c_tok or not r_tok:
+    at, bt = _word_tokens(a_low), _word_tokens(b_low)
+    if not at or not bt:
         return False
-    overlap = len(c_tok & r_tok) / max(1, min(len(c_tok), len(r_tok)))
-    return overlap >= 0.62
+    return (len(at & bt) / max(1, min(len(at), len(bt)))) >= 0.65
 
 
 def _split_sentences(text, urdu=False):
@@ -214,129 +245,66 @@ def _split_sentences(text, urdu=False):
     return [p.strip() for p in re.split(pattern, text) if len(p.strip()) > 12]
 
 
-def build_editorial_article(s, market):
-    desk = s["desk"]
+def build_editorial_article(s):
+    """
+    Pure, zero-boilerplate article formatter:
+    - Uses ONLY real story-specific paragraphs (NEVER injects generic templates).
+    - Strictly deduplicates top standfirst (dek) against body paragraphs.
+    - Only renders 'At a Glance' when real story-specific highlights exist.
+    """
     region = s["region"]
-    title_en = s["title_en"].rstrip(".")
-    dek_en = BOILERPLATE_RE.sub("", s["summary_en"]).strip()
-    if not dek_en or _is_duplicate_sentence(dek_en, title_en):
-        dek_en = f"Key developments out of {region} as {s['source_name']} and regional desks track the latest policy, civic, and market movements."
-    if dek_en[-1] not in ".!?":
-        dek_en += "."
-
-    raw_body = BOILERPLATE_RE.sub("", s["body_en"]).strip()
-    raw_sents = _split_sentences(raw_body, urdu=False)
-
-    unique_sents = []
-    for sent in raw_sents:
-        if _is_duplicate_sentence(sent, dek_en) or _is_duplicate_sentence(sent, title_en):
-            continue
-        if any(_is_duplicate_sentence(sent, prev_s) for prev_s in unique_sents):
-            continue
-        if sent[-1] not in ".!?":
-            sent += "."
-        unique_sents.append(sent)
-
-    paragraphs = []
     dateline = region.upper()
+    title_en = s["title_en"]
+    dek_en = s["summary_en"].strip()
 
-    if len(unique_sents) >= 2:
-        paragraphs.append(f"{dateline} — {' '.join(unique_sents[:2])}")
-        remaining = unique_sents[2:]
-    elif len(unique_sents) == 1:
-        paragraphs.append(f"{dateline} — {unique_sents[0]}")
-        remaining = []
-    else:
-        remaining = []
+    # Extract real body paragraphs (preserve \n\n written by Gemini / Magazine)
+    raw_blocks = [p.strip() for p in (s["body_en"] or "").split("\n\n") if len(p.strip()) >= 20]
+    if len(raw_blocks) == 1:
+        sents = _split_sentences(raw_blocks[0], urdu=False)
+        if len(sents) >= 4:
+            raw_blocks = [" ".join(sents[i:i + 2]) for i in range(0, len(sents), 2)]
 
-    if remaining:
-        for i in range(0, len(remaining), 2):
-            paragraphs.append(" ".join(remaining[i:i + 2]))
+    # Deduplicate body paragraphs against standfirst & each other
+    en_paras = []
+    for p in raw_blocks:
+        if _is_duplicate(p, dek_en) or _is_duplicate(p, title_en):
+            continue
+        if any(_is_duplicate(p, prev_p) for prev_p in en_paras):
+            continue
+        en_paras.append(p)
 
-    usd_pkr = fmt_num(market.get("usd_pkr"), 2)
-    gold_tola = fmt_num(market.get("gold_pkr_tola"), 0)
-    wti = fmt_num(market.get("wti_usd"), 2)
-    brent = fmt_num(market.get("brent_usd"), 2)
-    kse = fmt_num(market.get("kse100"), 2)
-    cities_list = ", ".join(s.get("cities")[:3]) if s.get("cities") else region
-    platform_lbl = s.get("platform") or "digital news feeds"
+    # If a legacy unexpanded story has no separate body beyond its dek,
+    # promote the dek into the body and suppress the top dek box so NOTHING repeats!
+    show_dek_en = dek_en
+    if not en_paras:
+        en_paras = [dek_en or title_en]
+        show_dek_en = ""
 
-    if desk == "MARKETS":
-        fallback_paras = [
-            f"{dateline} — Institutional desks and retail investors are closely reassessing risk exposure following the latest signals around {title_en.lower()}, weighing near-term volatility against broader macroeconomic fundamentals.",
-            f"Across South Asian and global trading sessions, pricing benchmarks reflect tight cross-asset sensitivity: USD/PKR is tracking near Rs {usd_pkr}, 24K bullion holds around Rs {gold_tola} per tola, WTI crude trades near ${wti} (Brent ${brent}), and Pakistan's benchmark KSE-100 stands at {kse}.",
-            f"Strategists watching {cities_list} note that sustained shifts in energy prices, central-bank liquidity, and currency flows remain the decisive indicators for portfolio positioning and corporate margins over the coming quarters.",
-        ]
-    elif desk == "SOCIAL":
-        fallback_paras = [
-            f"{dateline} — Rapid engagement across {platform_lbl} has propelled this topic to the forefront of regional discussion, drawing responses from residents, analysts, and diaspora communities connected to {cities_list}.",
-            f"Digital verification editors reviewing public threads and broadcast clips highlight that fast-moving social updates often outpace formal press releases, making cross-referencing with municipal advisories and primary footage essential.",
-            f"The {s['source_name']} radar continues tracking verified eyewitness updates, official clarifications, and emerging public sentiment as online momentum evolves through the current news cycle.",
-        ]
-    elif desk == "MAGAZINE":
-        fallback_paras = [
-            f"{dateline} — Documented as part of Daily INDUSVALE's permanent long-form archive, this feature examines the enduring economic, architectural, and human threads linking Kashmir with wider regional and global corridors.",
-            f"From generational commercial stewardship to historic heritage preservation, primary accounts underscore how local craftsmanship, institutional continuity, and diaspora capital continue shaping contemporary identity.",
-            f"Readers can explore this edition alongside previous weekly dossiers inside the Daily INDUSVALE Magazine archive, preserved permanently for researchers, travelers, and business leaders.",
-        ]
-    else:
-        fallback_paras = [
-            f"{dateline} — Officials, municipal agencies, and local observers in {region} are responding to the unfolding developments surrounding {title_en.lower()}, with focus centered on operational continuity and timely public communication.",
-            f"Because regional incidents, weather disruptions, and policy decisions frequently ripple across connected corridors including {cities_list}, provincial authorities and civic departments are coordinating follow-up assessments and logistical advisories.",
-            f"Daily INDUSVALE's {region} desk will archive subsequent official statements, verified data releases, and ground updates under this permanent dispatch link as new facts are confirmed.",
-        ]
+    if en_paras and not re.match(r"^[A-Z\s]{3,24}\s*[—–-]\s+", en_paras[0]):
+        en_paras[0] = f"{dateline} — {en_paras[0]}"
 
-    idx_fb = 0
-    while len(paragraphs) < 3 and idx_fb < len(fallback_paras):
-        cand = fallback_paras[idx_fb]
-        idx_fb += 1
-        if paragraphs and cand.startswith(f"{dateline} — "):
-            cand = cand[len(f"{dateline} — "):]
-        if not _is_duplicate_sentence(cand, dek_en) and not any(_is_duplicate_sentence(cand, p) for p in paragraphs):
-            paragraphs.append(cand)
-
-    if paragraphs and not re.match(r"^[A-Z\s]{3,24}\s*[—–-]\s+", paragraphs[0]):
-        paragraphs[0] = f"{dateline} — {paragraphs[0]}"
-
+    # Urdu deduplication (preserving real multi-paragraph Urdu when present)
     dek_ur = s["summary_ur"].strip()
-    ur_sents = _split_sentences(s["body_ur"], urdu=True)
-    ur_unique = [u for u in ur_sents if not _is_duplicate_sentence(u, dek_ur)]
-    if ur_unique:
-        ur_paras = [" ".join(ur_unique[i:i + 2]) for i in range(0, len(ur_unique), 2)]
-    else:
-        ur_paras = [
-            f"{region} ڈیسک کے مطابق اس معاملے پر تازہ ترین سرکاری مؤقف، علاقائی صورتحال اور عوامی ردعمل کا مسلسل جائزہ لیا جا رہا ہے۔",
-            f"معاشی و مقامی ماہرین کا کہنا ہے کہ {region} اور ملحقہ شہروں میں اس پیش رفت کے اثرات آنے والے دنوں میں مزید واضح ہوں گے، جبکہ ڈیلی انڈس ویل کی ٹیم ہر مصدقہ اطلاع اسی مستقل لنک پر محفوظ کر رہی ہے۔",
-        ]
+    ur_blocks = [p.strip() for p in (s["body_ur"] or "").split("\n\n") if len(p.strip()) >= 15]
+    ur_paras = []
+    for p in ur_blocks:
+        if _is_duplicate(p, dek_ur):
+            continue
+        if any(_is_duplicate(p, prev_p) for prev_p in ur_paras):
+            continue
+        ur_paras.append(p)
 
-    if desk == "MARKETS":
-        takeaways = [
-            f"Market Desk Focus: {region} & global cross-asset impact ({s['date']})",
-            f"Live Benchmarks: USD/PKR Rs {usd_pkr} · Gold Rs {gold_tola}/tola · WTI ${wti} · KSE-100 {kse}",
-            f"Source Attribution: {s['source_name']} · Permanently archived under Daily INDUSVALE Markets",
-        ]
-    elif desk == "SOCIAL":
-        takeaways = [
-            f"Platform Signal: Trending across {platform_lbl} with focus on {cities_list}",
-            f"Verification Standard: Screened by Daily INDUSVALE AI Editor for safety & factual context",
-            f"Bureau Coverage: {region} Digital Radar · {s['date']}",
-        ]
-    elif desk == "MAGAZINE":
-        takeaways = [
-            f"Weekly Edition: {s.get('magazine_week') or 'INDUSVALE Special Feature'} · {region}",
-            "Editorial Focus: Long-form regional journalism, Kashmir enterprise & heritage archive",
-            "Permanent Reference: Indexed in the Daily INDUSVALE Magazine Collection",
-        ]
-    else:
-        takeaways = [
-            f"Bureau Dateline: {region} Desk · Covering {cities_list}",
-            f"Edition Date: {s['date']} · Source reference: {s['source_name']}",
-            "Editorial Standard: Verified summary archived permanently with direct social permalink",
-        ]
+    show_dek_ur = dek_ur
+    if not ur_paras:
+        ur_paras = [dek_ur or s["title_ur"]]
+        show_dek_ur = ""
 
-    word_total = len(dek_en.split()) + sum(len(p.split()) for p in paragraphs)
-    read_min = max(2, round(word_total / 170))
-    return dek_en, paragraphs, dek_ur, ur_paras, takeaways, read_min
+    # Only include story-specific highlights (never generic boilerplate)
+    takeaways = [h for h in (s.get("highlights_en") or []) if len(h.strip()) >= 12][:3]
+
+    word_total = len(show_dek_en.split()) + sum(len(p.split()) for p in en_paras)
+    read_min = max(1, round(word_total / 175))
+    return show_dek_en, en_paras, show_dek_ur, ur_paras, takeaways, read_min
 
 
 def normalize_loaded_story(raw, force_desk=None):
@@ -351,18 +319,21 @@ def normalize_loaded_story(raw, force_desk=None):
     region = clean_text(raw.get("region") or "Islamabad", 38) or "Islamabad"
     src = clean_text(raw.get("source_name") or "INDUSVALE", 38) or "INDUSVALE"
     summary_en = clean_text(raw.get("summary_en") or "", 320)
-    body_en = clean_text(raw.get("body_en") or "", 2400)
+    body_en = clean_multiline(raw.get("body_en") or "", 2800)
     if not summary_en and body_en:
-        summary_en = clean_text(body_en, 280)
+        summary_en = clean_text(body_en.split("\n\n")[0], 260)
     if not summary_en:
-        summary_en = f"Latest regional reporting from {region} tracked by {src}."
+        summary_en = title_en
     if not body_en:
         body_en = summary_en
 
     t_ur = clean_text(raw.get("title_ur") or "", 180)
     s_ur = clean_text(raw.get("summary_ur") or "", 460)
-    b_ur = clean_text(raw.get("body_ur") or "", 2600)
+    b_ur = clean_multiline(raw.get("body_ur") or "", 3000)
     has_real_ur = bool(URDU_RE.search(t_ur))
+
+    highlights = raw.get("highlights_en") if isinstance(raw.get("highlights_en"), list) else []
+    highlights = [clean_text(h, 160) for h in highlights if clean_text(h, 160)]
 
     cities = raw.get("cities") if isinstance(raw.get("cities"), list) else []
     img = str(raw.get("image_url") or "").strip()
@@ -384,6 +355,7 @@ def normalize_loaded_story(raw, force_desk=None):
         "summary_ur": s_ur if URDU_RE.search(s_ur) else summary_en,
         "body_en": body_en,
         "body_ur": b_ur if URDU_RE.search(b_ur) else (s_ur if URDU_RE.search(s_ur) else body_en),
+        "highlights_en": highlights,
         "has_ur": has_real_ur,
         "source_name": src,
         "image_url": img,
@@ -516,7 +488,7 @@ def generate_pwa_assets():
     }
     (DIST_DIR / "manifest.webmanifest").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-    sw_js = """const CACHE_NAME = 'indusvale-pwa-v2';
+    sw_js = """const CACHE_NAME = 'indusvale-pwa-v3';
 const CORE_ASSETS = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -625,7 +597,7 @@ def render_card(s, is_lead=False):
     </article>"""
 
 
-def write_story_pages(all_stories, market):
+def write_story_pages(all_stories):
     story_root = DIST_DIR / "story"
     story_root.mkdir(parents=True, exist_ok=True)
     for s in all_stories:
@@ -634,7 +606,7 @@ def write_story_pages(all_stories, market):
         abs_url = f"{SITE_URL}{s['url']}"
         og_img = f"{SITE_URL}{s['image_url']}" if s["image_url"].startswith("/") else s["image_url"]
 
-        dek_en, en_paras, dek_ur, ur_paras, takeaways, read_min = build_editorial_article(s, market)
+        dek_en, en_paras, dek_ur, ur_paras, takeaways, read_min = build_editorial_article(s)
         s["read_min"] = read_min
 
         related = [r for r in all_stories if r["slug"] != s["slug"] and (r["desk"] == s["desk"] or r["region"] == s["region"])][:4]
@@ -662,7 +634,14 @@ def write_story_pages(all_stories, market):
                 body_en_chunks.append(f"<p>{html.escape(p)}</p>")
         body_en_html = "\n".join(body_en_chunks)
         body_ur_html = "\n".join(f"<p>{html.escape(p)}</p>" for p in ur_paras)
-        takeaways_html = "".join(f"<li>{html.escape(t)}</li>" for t in takeaways)
+
+        dek_en_block = f'<p class="dek en">{html.escape(dek_en)}</p>' if dek_en else ""
+        dek_ur_block = f'<p class="dek ur" dir="rtl">{html.escape(dek_ur)}</p>' if dek_ur else ""
+
+        glance_block = ""
+        if takeaways:
+            items_html = "".join(f"<li>{html.escape(t)}</li>" for t in takeaways)
+            glance_block = f'<aside class="glance en"><div class="glance-title mono">At a Glance</div><ul>{items_html}</ul></aside>'
 
         media_block = ""
         if s["image_url"]:
@@ -675,13 +654,15 @@ def write_story_pages(all_stories, market):
         og_img_meta = f'<meta property="og:image" content="{html.escape(og_img)}" />\n  <meta name="twitter:image" content="{html.escape(og_img)}" />' if og_img else ""
         desk_label = f"{s['desk']} · {s['platform']}" if s.get("platform") else s["desk"]
         byline = f"By INDUSVALE {s['desk'].title()} Desk · {s['region']} Bureau"
+        meta_desc = dek_en or s["summary_en"]
 
         page = STORY_PAGE_TEMPLATE
         for k, v in {
             "__TITLE__": html.escape(s["title_en"]),
             "__TITLE_UR__": html.escape(s["title_ur"]),
-            "__DESC__": html.escape(dek_en),
-            "__SUMMARY_UR__": html.escape(dek_ur),
+            "__DESC__": html.escape(meta_desc),
+            "__DEK_EN_BLOCK__": dek_en_block,
+            "__DEK_UR_BLOCK__": dek_ur_block,
             "__ABS_URL__": html.escape(abs_url),
             "__OG_IMAGE_META__": og_img_meta,
             "__FAVICON__": FAVICON_URI,
@@ -694,7 +675,7 @@ def write_story_pages(all_stories, market):
             "__BYLINE__": html.escape(byline),
             "__READ_MIN__": str(read_min),
             "__MEDIA_BLOCK__": media_block,
-            "__TAKEAWAYS_HTML__": takeaways_html,
+            "__GLANCE_BLOCK__": glance_block,
             "__BODY_EN_HTML__": body_en_html,
             "__BODY_UR_HTML__": body_ur_html,
             "__RELATED_HTML__": rel_html,
@@ -863,17 +844,14 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     </div>
     <h1 class="en">__TITLE__</h1>
     <h1 class="ur" dir="rtl">__TITLE_UR__</h1>
-    <p class="dek en">__DESC__</p>
-    <p class="dek ur" dir="rtl">__SUMMARY_UR__</p>
+    __DEK_EN_BLOCK__
+    __DEK_UR_BLOCK__
     <div class="byline-bar">
       <div><strong>__BYLINE__</strong> · Source: __SOURCE__</div>
       <div class="mono">Permanent Dispatch</div>
     </div>
     __MEDIA_BLOCK__
-    <aside class="glance en">
-      <div class="glance-title mono">At a Glance</div>
-      <ul>__TAKEAWAYS_HTML__</ul>
-    </aside>
+    __GLANCE_BLOCK__
     <div class="prose en">__BODY_EN_HTML__</div>
     <div class="prose ur" dir="rtl">__BODY_UR_HTML__</div>
     <div class="share-bar">
@@ -897,7 +875,6 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     try { if (localStorage.getItem('indusvale_lang') === 'ur') setLang(true); } catch(_){}
     document.getElementById('lang-btn').addEventListener('click', () => setLang(!document.body.classList.contains('urdu')));
 
-    // Full-Article Live Font Scaler (Headline + Standfirst + At a Glance + EN/UR Body)
     const MIN_SCALE = 0.80, MAX_SCALE = 1.60, STEP_SCALE = 0.15;
     let textScale = 1.00;
     const decBtn = document.getElementById('font-dec');
@@ -1853,13 +1830,13 @@ def main():
             "region": "Islamabad", "cities": ["Islamabad"], "date": "", "title_en": "Edition warming up",
             "title_ur": "ایڈیشن تیار ہو رہا ہے", "summary_en": "Live dispatches populate automatically.",
             "summary_ur": "لائیو خبریں خودکار طریقے سے شائع ہوتی ہیں۔", "body_en": "Live dispatches populate automatically.",
-            "body_ur": "لائیو خبریں خودکار طریقے سے شائع ہوتی ہیں۔", "has_ur": True, "source_name": "INDUSVALE",
+            "body_ur": "لائیو خبریں خودکار طریقے سے شائع ہوتی ہیں۔", "highlights_en": [], "has_ur": True, "source_name": "INDUSVALE",
             "image_url": "", "image_is_ai": False, "image_note": "", "magazine_type": "", "magazine_week": "",
             "manual": False, "read_min": 2,
         }]
 
     all_stories = news_stories + mag_stories
-    write_story_pages(all_stories, market)
+    write_story_pages(all_stories)
     manifest = write_archive_index_and_shards(news_stories)
 
     front_feed = news_stories[:FRONT_PAGE_LIMIT]
@@ -1977,7 +1954,7 @@ def main():
     (DIST_DIR / "index.html").write_text(page, encoding="utf-8")
     ur_ok = sum(1 for s in all_stories if s["has_ur"])
     img_ok = sum(1 for s in all_stories if s["image_url"])
-    print(f"Built dist/index.html + PWA (manifest/sw/icons) | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
+    print(f"Built dist/index.html + PWA (v3) | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
 
 
 if __name__ == "__main__":
