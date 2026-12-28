@@ -1,0 +1,63 @@
+name: INDUSVALE Weekly Magazine
+
+on:
+  schedule:
+    - cron: '0 1 * * 0'
+  workflow_dispatch:
+    inputs:
+      force_new_issue:
+        description: 'Force regenerate current week issue (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indusvale-edition-main
+  cancel-in-progress: false
+
+jobs:
+  publish-weekly-magazine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install google-genai requests feedparser pillow
+
+      - name: Generate Weekly Magazine Issue & AI Imagery
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FORCE_NEW_ISSUE: ${{ github.event.inputs.force_new_issue || 'false' }}
+        run: python3 scripts/generate_magazine.py
+
+      - name: Rebuild static site with new Weekly Magazine
+        env:
+          SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: python3 scripts/build_site.py
+
+      - name: Commit and push Weekly Magazine
+        run: |
+          git config user.name "INDUSVALE Magazine Desk"
+          git config user.email "dailyindusvale@gmail.com"
+          git add content/ dist/
+          if git diff --staged --quiet; then
+            echo "Weekly magazine already up to date."
+            exit 0
+          fi
+          git commit -m "magazine: weekly Kashmir issue $(date -u +'%Y-W%V')"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
