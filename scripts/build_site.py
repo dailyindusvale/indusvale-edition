@@ -47,37 +47,37 @@ FAVICON_URI = "data:image/svg+xml," + quote(LOGO_SVG)
 
 CITIES = [
     ("ALL", "33.6844", "73.0479", "All Cities", "Asia/Karachi", ["all"]),
-    ("Karachi", "24.8607", "67.0011", "Karachi", "Asia/Karachi", ["karachi", "sindh", "psx", "kse", "sbp", "state bank", "mqm", "hyderabad", "markets"]),
-    ("Lahore", "31.5204", "74.3587", "Lahore", "Asia/Karachi", ["lahore", "punjab", "multan", "faisalabad", "sialkot", "rawalpindi", "pakistan"]),
-    ("Islamabad", "33.6844", "73.0479", "Islamabad", "Asia/Karachi", ["islamabad", "parliament", "senate", "ecc", "federal", "imf", "petrol", "pakistan", "foreign office"]),
-    ("Quetta", "30.1798", "66.9750", "Quetta", "Asia/Karachi", ["quetta", "balochistan", "gwadar", "kalat", "pakistan"]),
-    ("Peshawar", "34.0151", "71.5249", "Peshawar", "Asia/Karachi", ["peshawar", "khyber", "kp", "kpk", "swat", "afghan", "taliban", "kabul"]),
-    ("Muzaffarabad", "34.3700", "73.4711", "Muzaffarabad", "Asia/Karachi", ["muzaffarabad", "kashmir", "neelum", "sharda", "poonch", "bagh", "rawalakot"]),
-    ("Mirpur", "33.1478", "73.7518", "Mirpur", "Asia/Karachi", ["mirpur", "kashmir", "mangla", "kotli", "bhimber"]),
-    ("Skardu", "35.2971", "75.6333", "Skardu", "Asia/Karachi", ["skardu", "kashmir", "baltistan", "kharpocho", "karakoram"]),
-    ("Gilgit", "35.9208", "74.3080", "Gilgit", "Asia/Karachi", ["gilgit", "kashmir", "hunza", "silk route"]),
-    ("Srinagar", "34.0837", "74.7973", "Srinagar", "Asia/Kolkata", ["srinagar", "kashmir", "shalimar", "dal lake", "jammu", "valley"]),
-    ("Singapore", "1.3521", "103.8198", "Singapore", "Asia/Singapore", ["singapore", "asia", "palm oil", "trade", "markets"]),
-    ("Dubai", "25.2048", "55.2708", "Dubai", "Asia/Dubai", ["dubai", "uae", "gulf", "emirates", "middle east", "oil"]),
-    ("Kuala Lumpur", "3.1390", "101.6869", "Kuala Lumpur", "Asia/Kuala_Lumpur", ["kuala lumpur", "malaysia", "malaysian", "palm oil", "asean"]),
-    ("Sydney", "-33.8688", "151.2093", "Sydney", "Australia/Sydney", ["sydney", "australia", "pacific", "global"]),
-    ("Auckland", "-36.8485", "174.7633", "Auckland", "Pacific/Auckland", ["auckland", "new zealand", "pacific", "global"]),
-    ("Tokyo", "35.6762", "139.6503", "Tokyo", "Asia/Tokyo", ["tokyo", "japan", "asia", "markets"]),
-    ("Berlin", "52.5200", "13.4050", "Berlin", "Europe/Berlin", ["berlin", "germany", "europe", "eu"]),
-    ("Paris", "48.8566", "2.3522", "Paris", "Europe/Paris", ["paris", "france", "europe", "eu"]),
-    ("London", "51.5072", "-0.1276", "London", "Europe/London", ["london", "uk", "britain", "sterling", "bestway", "europe"]),
-    ("Oslo", "59.9139", "10.7522", "Oslo", "Europe/Oslo", ["oslo", "norway", "nordic", "brent", "europe"]),
-    ("Barcelona", "41.3874", "2.1686", "Barcelona", "Europe/Madrid", ["barcelona", "spain", "europe"]),
-    ("New York", "40.7128", "-74.0060", "New York", "America/New_York", ["new york", "wall street", "trump", "washington", "us ", "dollar", "imf"]),
-    ("Houston", "29.7604", "-95.3698", "Houston", "America/Chicago", ["houston", "texas", "wti", "crude", "oil", "petrol", "energy"]),
-    ("Las Vegas", "36.1699", "-115.1398", "Las Vegas", "America/Los_Angeles", ["las vegas", "vegas", "us ", "tech"]),
-    ("Rio de Janeiro", "-22.9068", "-43.1729", "Rio de Janeiro", "America/Sao_Paulo", ["rio de janeiro", "brazil", "chile", "cuba", "havana", "copper"]),
-    ("Cairo", "30.0444", "31.2357", "Cairo", "Africa/Cairo", ["cairo", "egypt", "middle east", "gulf", "suez"]),
-    ("Moscow", "55.7558", "37.6173", "Moscow", "Europe/Moscow", ["moscow", "russia", "ukraine", "kyiv", "kremlin"]),
-    ("Tel Aviv", "32.0853", "34.7818", "Tel Aviv", "Asia/Jerusalem", ["tel aviv", "israel", "middle east", "gulf"]),
+    ("Karachi", "24.8607", "67.0011", "Karachi", "Asia/Karachi", ["karachi", "sindh", "psx", "kse", "sbp", "hyderabad", "mqm"]),
+    ("Lahore", "31.5204", "74.3587", "Lahore", "Asia/Karachi", ["lahore", "punjab", "multan", "faisalabad", "sialkot"]),
+    ("Islamabad", "33.6844", "73.0479", "Islamabad", "Asia/Karachi", ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "federal"]),
+    ("Quetta", "30.1798", "66.9750", "Quetta", "Asia/Karachi", ["quetta", "balochistan", "gwadar", "kalat"]),
+    ("Peshawar", "34.0151", "71.5249", "Peshawar", "Asia/Karachi", ["peshawar", "khyber", "kp", "kpk", "swat", "bannu"]),
+    ("Muzaffarabad", "34.3700", "73.4711", "Muzaffarabad", "Asia/Karachi", ["muzaffarabad", "neelum", "sharda", "poonch", "bagh", "rawalakot"]),
+    ("Mirpur", "33.1478", "73.7518", "Mirpur", "Asia/Karachi", ["mirpur", "mangla", "kotli", "bhimber"]),
+    ("Skardu", "35.2971", "75.6333", "Skardu", "Asia/Karachi", ["skardu", "baltistan", "karakoram", "kharpocho"]),
+    ("Gilgit", "35.9208", "74.3080", "Gilgit", "Asia/Karachi", ["gilgit", "hunza", "diamer"]),
+    ("Srinagar", "34.0837", "74.7973", "Srinagar", "Asia/Kolkata", ["srinagar", "dal lake", "sonamarg", "gurez", "jammu", "kashmir valley"]),
+    ("Singapore", "1.3521", "103.8198", "Singapore", "Asia/Singapore", ["singapore"]),
+    ("Dubai", "25.2048", "55.2708", "Dubai", "Asia/Dubai", ["dubai", "uae", "abu dhabi", "emirates"]),
+    ("Kuala Lumpur", "3.1390", "101.6869", "Kuala Lumpur", "Asia/Kuala_Lumpur", ["kuala lumpur", "malaysia", "malaysian"]),
+    ("Sydney", "-33.8688", "151.2093", "Sydney", "Australia/Sydney", ["sydney", "australia", "australian"]),
+    ("Auckland", "-36.8485", "174.7633", "Auckland", "Pacific/Auckland", ["auckland", "new zealand"]),
+    ("Tokyo", "35.6762", "139.6503", "Tokyo", "Asia/Tokyo", ["tokyo", "japan", "japanese", "nikkei"]),
+    ("Berlin", "52.5200", "13.4050", "Berlin", "Europe/Berlin", ["berlin", "germany", "german"]),
+    ("Paris", "48.8566", "2.3522", "Paris", "Europe/Paris", ["paris", "france", "french"]),
+    ("London", "51.5072", "-0.1276", "London", "Europe/London", ["london", "britain", "british", "ftse"]),
+    ("Oslo", "59.9139", "10.7522", "Oslo", "Europe/Oslo", ["oslo", "norway", "norwegian"]),
+    ("Barcelona", "41.3874", "2.1686", "Barcelona", "Europe/Madrid", ["barcelona", "spain", "spanish"]),
+    ("New York", "40.7128", "-74.0060", "New York", "America/New_York", ["new york", "wall street", "nasdaq"]),
+    ("Houston", "29.7604", "-95.3698", "Houston", "America/Chicago", ["houston", "texas"]),
+    ("Las Vegas", "36.1699", "-115.1398", "Las Vegas", "America/Los_Angeles", ["las vegas", "nevada"]),
+    ("Rio de Janeiro", "-22.9068", "-43.1729", "Rio de Janeiro", "America/Sao_Paulo", ["rio de janeiro", "brazil", "brazilian"]),
+    ("Cairo", "30.0444", "31.2357", "Cairo", "Africa/Cairo", ["cairo", "egypt", "egyptian", "suez"]),
+    ("Moscow", "55.7558", "37.6173", "Moscow", "Europe/Moscow", ["moscow", "russia", "russian", "kremlin"]),
+    ("Tel Aviv", "32.0853", "34.7818", "Tel Aviv", "Asia/Jerusalem", ["tel aviv", "israel", "israeli"]),
 ]
 
-PULSE_CITIES = ["Islamabad", "Karachi", "Lahore", "Muzaffarabad", "Srinagar", "Skardu", "Dubai", "London", "Singapore", "New York"]
+PULSE_CITIES = ["Islamabad", "Karachi", "Lahore", "Muzaffarabad", "Mirpur", "Skardu", "Srinagar", "Dubai", "London", "New York"]
 
 TAG_RE = re.compile(r"<[^>]+>")
 ENCODED_TAG_RE = re.compile(r"&lt;[^&]*&gt;", re.IGNORECASE)
@@ -136,8 +136,7 @@ def delta_badge(key, market):
     pct = changes.get(key)
     if pct is None:
         try:
-            c = float(market.get(key))
-            p = float((market.get("prev") or {}).get(key))
+            c, p = float(market.get(key)), float((market.get("prev") or {}).get(key))
             pct = ((c - p) / p) * 100.0 if p != 0 else 0.0
         except Exception:
             return '<span class="delta flat">0.00%</span>'
@@ -168,110 +167,140 @@ def delta_text(key, market):
         return ""
 
 
-def load_all_stories():
-    raw_items = []
+def normalize_loaded_story(raw, force_desk=None):
+    title_en = clean_text(raw.get("title_en") or "", 140)
+    if not title_en:
+        return None
+    date_str = str(raw.get("date") or "")[:10]
+    slug = str(raw.get("slug") or "").strip() or make_slug(title_en, date_str)
+    desk = force_desk or str(raw.get("desk") or "WIRE").upper()
+    if desk not in {"WIRE", "MARKETS", "SOCIAL", "MAGAZINE"}:
+        desk = "WIRE"
+    region = clean_text(raw.get("region") or "Islamabad", 38) or "Islamabad"
+    src = clean_text(raw.get("source_name") or "INDUSVALE", 38) or "INDUSVALE"
+    summary_en = clean_text(raw.get("summary_en") or "", 320)
+    body_en = clean_text(raw.get("body_en") or "", 2200)
+    if not summary_en and body_en:
+        summary_en = clean_text(body_en, 280)
+    if not summary_en:
+        summary_en = f"{title_en}. Verified newsroom briefing from {src}."
+    if not body_en:
+        body_en = f"{summary_en} Correspondents across Pakistan, Kashmir, and global bureaus continue tracking this story."
+
+    t_ur = clean_text(raw.get("title_ur") or "", 180)
+    s_ur = clean_text(raw.get("summary_ur") or "", 460)
+    b_ur = clean_text(raw.get("body_ur") or "", 2400)
+    has_real_ur = bool(URDU_RE.search(t_ur))
+
+    cities = raw.get("cities") if isinstance(raw.get("cities"), list) else []
+    img = str(raw.get("image_url") or "").strip()
+    is_ai = bool(raw.get("image_is_ai", False))
+    note = str(raw.get("image_note") or ("AI-generated editorial image" if is_ai else "")).strip()
+
+    return {
+        "slug": slug,
+        "url": f"/story/{slug}/",
+        "desk": desk,
+        "platform": str(raw.get("platform") or "").upper(),
+        "region": region,
+        "cities": [str(c) for c in cities],
+        "date": date_str,
+        "published_at": str(raw.get("published_at") or date_str),
+        "title_en": title_en,
+        "title_ur": t_ur if has_real_ur else title_en,
+        "summary_en": summary_en,
+        "summary_ur": s_ur if URDU_RE.search(s_ur) else summary_en,
+        "body_en": body_en,
+        "body_ur": b_ur if URDU_RE.search(b_ur) else (s_ur if URDU_RE.search(s_ur) else body_en),
+        "has_ur": has_real_ur,
+        "source_name": src,
+        "image_url": img,
+        "image_is_ai": is_ai,
+        "image_note": note,
+        "magazine_type": str(raw.get("magazine_type") or ""),
+        "magazine_week": str(raw.get("magazine_week") or ""),
+        "manual": bool(raw.get("manual", False)),
+        "read_min": max(1, round(max(len(body_en.split()), 60) / 180)),
+    }
+
+
+def load_separated_content():
+    # 1. Weekly Magazine issues (strictly deduplicated: max 1 per (week, magazine_type) => 3 clean cards/week!)
+    magazine_issues = {}
     if MAGAZINE_DIR.exists():
         for p in sorted(MAGAZINE_DIR.glob("issue-*.json"), reverse=True):
             try:
-                raw_items.extend(json.loads(p.read_text(encoding="utf-8")).get("stories", []))
-            except Exception:
-                pass
-    if ARCHIVE_FILE.exists():
-        try:
-            payload = json.loads(ARCHIVE_FILE.read_text(encoding="utf-8"))
-            raw_items.extend(payload.get("stories", []) if isinstance(payload, dict) else payload)
-        except Exception as exc:
-            print(f"Skip archive: {exc}")
-    elif AUTO_LATEST.exists():
-        try:
-            raw_items.extend(json.loads(AUTO_LATEST.read_text(encoding="utf-8")).get("stories", []))
-        except Exception:
-            pass
+                data = json.loads(p.read_text(encoding="utf-8"))
+                week = str(data.get("week") or p.stem.replace("issue-", ""))
+                bucket = magazine_issues.setdefault(week, {})
+                for raw in data.get("stories", []):
+                    s = normalize_loaded_story(raw, force_desk="MAGAZINE")
+                    if not s:
+                        continue
+                    s["magazine_week"] = week
+                    mtype = s["magazine_type"] or "feature"
+                    if mtype not in bucket:
+                        bucket[mtype] = s
+            except Exception as exc:
+                print(f"Skip magazine {p.name}: {exc}")
+
+    # Manual magazine features
+    manual_mag = []
     if MANUAL_DIR.exists():
         for p in sorted(MANUAL_DIR.glob("*.json"), reverse=True):
             try:
                 item = json.loads(p.read_text(encoding="utf-8"))
-                item.setdefault("desk", "MAGAZINE")
                 item["manual"] = True
-                raw_items.append(item)
+                s = normalize_loaded_story(item, force_desk="MAGAZINE")
+                if s:
+                    manual_mag.append(s)
             except Exception:
                 pass
 
-    stories = []
+    mag_stories = []
+    type_order = {"weekly_digest": 0, "kashmir_tycoon": 1, "kashmir_heritage": 2}
+    for week in sorted(magazine_issues.keys(), reverse=True):
+        ordered = sorted(magazine_issues[week].values(), key=lambda x: type_order.get(x["magazine_type"], 9))
+        mag_stories.extend(ordered)
+    mag_stories.extend(manual_mag)
+
+    # 2. Main News / Markets / Social Permanent Archive (ZERO Magazine bleed!)
+    raw_news = []
+    if ARCHIVE_FILE.exists():
+        try:
+            payload = json.loads(ARCHIVE_FILE.read_text(encoding="utf-8"))
+            raw_news.extend(payload.get("stories", []) if isinstance(payload, dict) else payload)
+        except Exception as exc:
+            print(f"Skip archive: {exc}")
+    elif AUTO_LATEST.exists():
+        try:
+            raw_news.extend(json.loads(AUTO_LATEST.read_text(encoding="utf-8")).get("stories", []))
+        except Exception:
+            pass
+
+    news_stories = []
     seen = set()
-    for raw in raw_items:
-        title_en = clean_text(raw.get("title_en") or "", 140)
-        if not title_en:
+    for raw in raw_news:
+        if str(raw.get("desk") or "").upper() == "MAGAZINE" or raw.get("magazine_week"):
             continue
-        date_str = str(raw.get("date") or "")[:10]
-        slug = str(raw.get("slug") or "").strip() or make_slug(title_en, date_str)
-        if slug in seen:
+        s = normalize_loaded_story(raw)
+        if not s or s["slug"] in seen:
             continue
-        seen.add(slug)
-        desk = str(raw.get("desk") or "WIRE").upper()
-        if desk not in {"WIRE", "MARKETS", "SOCIAL", "MAGAZINE"}:
-            desk = "WIRE"
-        region = clean_text(raw.get("region") or "Islamabad", 38) or "Islamabad"
-        src = clean_text(raw.get("source_name") or "INDUSVALE", 35) or "INDUSVALE"
-        summary_en = clean_text(raw.get("summary_en") or "", 320)
-        body_en = clean_text(raw.get("body_en") or "", 2200)
-        if not summary_en and body_en:
-            summary_en = clean_text(body_en, 300)
-        if not summary_en:
-            summary_en = f"{title_en}. Verified newsroom briefing from {src}."
-        if not body_en:
-            body_en = f"{summary_en} Correspondents across Islamabad, Karachi, Kashmir, and international bureaus continue tracking this story."
+        seen.add(s["slug"])
+        news_stories.append(s)
 
-        t_ur = clean_text(raw.get("title_ur") or "", 170)
-        s_ur = clean_text(raw.get("summary_ur") or "", 460)
-        b_ur = clean_text(raw.get("body_ur") or "", 2400)
-        has_real_ur = bool(URDU_RE.search(t_ur))
-
-        cities = raw.get("cities") if isinstance(raw.get("cities"), list) else []
-        img = str(raw.get("image_url") or "").strip()
-        is_ai = bool(raw.get("image_is_ai", False))
-        note = str(raw.get("image_note") or ("AI-generated editorial image" if is_ai else "")).strip()
-
-        stories.append({
-            "slug": slug,
-            "url": f"/story/{slug}/",
-            "desk": desk,
-            "region": region,
-            "cities": [str(c) for c in cities],
-            "date": date_str,
-            "published_at": str(raw.get("published_at") or date_str),
-            "title_en": title_en,
-            "title_ur": t_ur if has_real_ur else title_en,
-            "summary_en": summary_en,
-            "summary_ur": s_ur if URDU_RE.search(s_ur) else summary_en,
-            "body_en": body_en,
-            "body_ur": b_ur if URDU_RE.search(b_ur) else (s_ur if URDU_RE.search(s_ur) else body_en),
-            "has_ur": has_real_ur,
-            "source_name": src,
-            "image_url": img,
-            "image_is_ai": is_ai,
-            "image_note": note,
-            "magazine_type": str(raw.get("magazine_type") or ""),
-            "magazine_week": str(raw.get("magazine_week") or ""),
-            "manual": bool(raw.get("manual", False)),
-            "read_min": max(1, round(max(len(body_en.split()), 60) / 180)),
-        })
-
-    stories.sort(key=lambda x: (x.get("date", ""), x.get("published_at", "")), reverse=True)
-    return stories
+    news_stories.sort(key=lambda x: (x.get("date", ""), x.get("published_at", "")), reverse=True)
+    return news_stories, mag_stories
 
 
 def minimal_editorial_svg(desk, region):
-    """Ultra-light (<600 byte) minimalist Brand Book geometric header used only if an older card lacks an image."""
     accent = {"WIRE": "#C8102E", "MARKETS": "#2E6F2B", "SOCIAL": "#2563EB", "MAGAZINE": "#D4AF37"}.get(desk, "#C8102E")
     return (
         f'<div class="minimal-art desk-{html.escape(desk.lower())}">'
         f'<svg viewBox="0 0 640 200" preserveAspectRatio="none" aria-hidden="true">'
-        f'<defs><linearGradient id="g-{html.escape(desk)}" x1="0" y1="0" x2="1" y2="1">'
-        f'<stop offset="0%" stop-color="#111317"/><stop offset="100%" stop-color="#1C222D"/></linearGradient></defs>'
-        f'<rect width="640" height="200" fill="url(#g-{html.escape(desk)})"/>'
-        f'<path d="M0 165 L140 85 L250 135 L390 60 L530 130 L640 90 L640 200 L0 200 Z" fill="{accent}" fill-opacity="0.18"/>'
-        f'<path d="M0 180 Q160 148 320 175 T640 168 L640 200 L0 200 Z" fill="#D4AF37" fill-opacity="0.14"/>'
+        f'<rect width="640" height="200" fill="#141820"/>'
+        f'<path d="M0 165 L140 85 L250 135 L390 60 L530 130 L640 90 L640 200 L0 200 Z" fill="{accent}" fill-opacity="0.20"/>'
+        f'<path d="M0 180 Q160 148 320 175 T640 168 L640 200 L0 200 Z" fill="#D4AF37" fill-opacity="0.16"/>'
         f'<line x1="24" y1="26" x2="96" y2="26" stroke="{accent}" stroke-width="3"/>'
         f'</svg>'
         f'<span class="minimal-art-label mono">{html.escape(desk)} · {html.escape(region.upper())}</span>'
@@ -300,6 +329,8 @@ def render_card(s, is_lead=False):
     pin = ""
     if is_lead:
         pin = '<span class="pin">LEAD DISPATCH</span>'
+    elif s.get("platform"):
+        pin = f'<span class="pin platform-pin">{html.escape(s["platform"])}</span>'
     elif s.get("magazine_type") == "kashmir_tycoon":
         pin = '<span class="pin">TYCOON BIOGRAPHY</span>'
     elif s.get("magazine_type") == "kashmir_heritage":
@@ -310,19 +341,19 @@ def render_card(s, is_lead=False):
         pin = '<span class="pin">FEATURE</span>'
 
     cities_str = " ".join(s.get("cities") or [])
-    search_blob = f"{s['title_en']} {s['summary_en']} {s['region']} {cities_str} {s['desk']} {s['source_name']} {s['magazine_type']}".lower()
+    search_blob = f"{s['title_en']} {s['summary_en']} {s['region']} {cities_str} {s['desk']} {s['platform']} {s['source_name']}".lower()
     lead_cls = " lead" if is_lead else ""
     ur_dir = 'dir="rtl"' if s.get("has_ur") else 'dir="ltr"'
     ur_cls = "ur rtl-ur" if s.get("has_ur") else "ur"
     return f"""
-    <article class="story{lead_cls}" data-desk="{desk}" data-slug="{html.escape(s['slug'])}" data-search="{html.escape(search_blob)}">
+    <article class="story{lead_cls}" data-desk="{desk}" data-platform="{html.escape(s['platform'])}" data-cities="{html.escape(cities_str.lower())}" data-slug="{html.escape(s['slug'])}" data-search="{html.escape(search_blob)}">
       {render_media_block(s, large=is_lead)}
       <div class="meta">
         <span class="badge desk-{desk.lower()}">{desk}</span>
         {pin}
         <span>{html.escape(s['region'])}</span>
         <span class="mono">{html.escape(s['date'])}</span>
-        <span class="mono meta-read">{s['read_min']} min read</span>
+        <span class="mono meta-read">{s['read_min']} min</span>
       </div>
       <h2 class="en"><a class="story-link" href="{html.escape(s['url'])}">{html.escape(s['title_en'])}</a></h2>
       <h2 class="{ur_cls}" {ur_dir}><a class="story-link" href="{html.escape(s['url'])}">{html.escape(s['title_ur'])}</a></h2>
@@ -332,24 +363,24 @@ def render_card(s, is_lead=False):
         <span class="src-label">{html.escape(s['source_name'])}</span>
         <div class="foot-actions">
           <a class="read-btn" href="{html.escape(s['url'])}"><span class="en">Read</span><span class="ur">پڑھیں</span></a>
-          <button class="share-btn" type="button" data-share-slug="{html.escape(s['slug'])}" data-share-title="{html.escape(s['title_en'])}" data-share-url="{html.escape(s['url'])}"><span class="en">Share</span><span class="ur">شیئر</span></button>
+          <button class="share-btn" type="button" data-share-title="{html.escape(s['title_en'])}" data-share-url="{html.escape(s['url'])}"><span class="en">Share</span><span class="ur">شیئر</span></button>
         </div>
       </div>
     </article>"""
 
 
-def write_story_pages(stories):
+def write_story_pages(all_stories):
     story_root = DIST_DIR / "story"
     story_root.mkdir(parents=True, exist_ok=True)
-    for s in stories:
+    for s in all_stories:
         s_dir = story_root / s["slug"]
         s_dir.mkdir(parents=True, exist_ok=True)
         abs_url = f"{SITE_URL}{s['url']}"
         og_img = f"{SITE_URL}{s['image_url']}" if s["image_url"].startswith("/") else s["image_url"]
 
-        related = [r for r in stories if r["slug"] != s["slug"] and (r["desk"] == s["desk"] or r["region"] == s["region"])][:4]
+        related = [r for r in all_stories if r["slug"] != s["slug"] and (r["desk"] == s["desk"] or r["region"] == s["region"])][:4]
         if len(related) < 4:
-            for r in stories:
+            for r in all_stories:
                 if r["slug"] != s["slug"] and r not in related:
                     related.append(r)
                 if len(related) >= 4:
@@ -371,7 +402,6 @@ def write_story_pages(stories):
         ur_paras = [" ".join(ur_sents[i:i + 2]) for i in range(0, len(ur_sents), 2)] or [s["summary_ur"]]
         body_ur_html = "".join(f"<p>{html.escape(p)}</p>" for p in ur_paras)
 
-        media_block = ""
         if s["image_url"]:
             note_html = f'<figcaption class="ai-note">Note: {html.escape(s["image_note"] or "AI-generated editorial image")}</figcaption>' if s["image_is_ai"] else ""
             media_block = f'<figure class="hero-fig"><img src="{html.escape(s["image_url"])}" alt="{html.escape(s["title_en"])}" />{note_html}</figure>'
@@ -381,24 +411,15 @@ def write_story_pages(stories):
         og_img_meta = f'<meta property="og:image" content="{html.escape(og_img)}" />\n  <meta name="twitter:image" content="{html.escape(og_img)}" />' if og_img else ""
         page = STORY_PAGE_TEMPLATE
         for k, v in {
-            "__TITLE__": html.escape(s["title_en"]),
-            "__TITLE_UR__": html.escape(s["title_ur"]),
-            "__DESC__": html.escape(s["summary_en"]),
-            "__SUMMARY_UR__": html.escape(s["summary_ur"]),
-            "__ABS_URL__": html.escape(abs_url),
-            "__OG_IMAGE_META__": og_img_meta,
-            "__FAVICON__": FAVICON_URI,
-            "__LOGO_SVG__": LOGO_SVG,
-            "__DESK__": html.escape(s["desk"]),
-            "__DESK_LOWER__": html.escape(s["desk"].lower()),
-            "__REGION__": html.escape(s["region"]),
-            "__DATE__": html.escape(s["date"]),
-            "__SOURCE__": html.escape(s["source_name"]),
-            "__READ_MIN__": str(s["read_min"]),
-            "__MEDIA_BLOCK__": media_block,
-            "__BODY_EN_HTML__": body_en_html,
-            "__BODY_UR_HTML__": body_ur_html,
-            "__RELATED_HTML__": rel_html,
+            "__TITLE__": html.escape(s["title_en"]), "__TITLE_UR__": html.escape(s["title_ur"]),
+            "__DESC__": html.escape(s["summary_en"]), "__SUMMARY_UR__": html.escape(s["summary_ur"]),
+            "__ABS_URL__": html.escape(abs_url), "__OG_IMAGE_META__": og_img_meta,
+            "__FAVICON__": FAVICON_URI, "__LOGO_SVG__": LOGO_SVG,
+            "__DESK__": html.escape(s["desk"]), "__DESK_LOWER__": html.escape(s["desk"].lower()),
+            "__REGION__": html.escape(s["region"]), "__DATE__": html.escape(s["date"]),
+            "__SOURCE__": html.escape(s["source_name"]), "__READ_MIN__": str(s["read_min"]),
+            "__MEDIA_BLOCK__": media_block, "__BODY_EN_HTML__": body_en_html,
+            "__BODY_UR_HTML__": body_ur_html, "__RELATED_HTML__": rel_html,
             "__WA_HREF__": f"https://wa.me/?text={quote(s['title_en'] + ' — ' + abs_url)}",
             "__X_HREF__": f"https://twitter.com/intent/tweet?text={quote(s['title_en'])}&url={quote(abs_url)}",
             "__LI_HREF__": f"https://www.linkedin.com/sharing/share-offsite/?url={quote(abs_url)}",
@@ -408,29 +429,37 @@ def write_story_pages(stories):
         (s_dir / "index.html").write_text(page, encoding="utf-8")
 
 
-def write_archive_shards(stories):
+def write_archive_index_and_shards(news_stories):
     archive_out = DIST_DIR / "archive"
     archive_out.mkdir(parents=True, exist_ok=True)
     for old in archive_out.glob("page-*.json"):
         old.unlink(missing_ok=True)
-    pages = [stories[i:i + ARCHIVE_PAGE_SIZE] for i in range(0, len(stories), ARCHIVE_PAGE_SIZE)]
+
+    compact_all = [
+        {
+            "slug": s["slug"], "url": s["url"], "desk": s["desk"], "platform": s["platform"],
+            "region": s["region"], "cities": s["cities"], "date": s["date"],
+            "title_en": s["title_en"], "title_ur": s["title_ur"],
+            "summary_en": s["summary_en"], "summary_ur": s["summary_ur"],
+            "has_ur": s["has_ur"], "source_name": s["source_name"],
+            "image_url": s["image_url"], "image_is_ai": s["image_is_ai"],
+            "image_note": s["image_note"], "read_min": s["read_min"],
+        }
+        for s in news_stories
+    ]
+
+    # Compact index for instant on-demand city/desk/social/search lookup across 100% of permanent archive
+    (archive_out / "index.json").write_text(json.dumps(compact_all, ensure_ascii=False), encoding="utf-8")
+
+    pages = [compact_all[i:i + ARCHIVE_PAGE_SIZE] for i in range(0, len(compact_all), ARCHIVE_PAGE_SIZE)]
     for page_num, chunk in enumerate(pages, start=1):
-        compact = [
-            {
-                "slug": s["slug"], "url": s["url"], "desk": s["desk"], "region": s["region"],
-                "cities": s["cities"], "date": s["date"], "title_en": s["title_en"], "title_ur": s["title_ur"],
-                "summary_en": s["summary_en"], "summary_ur": s["summary_ur"], "has_ur": s["has_ur"],
-                "source_name": s["source_name"], "image_url": s["image_url"], "image_is_ai": s["image_is_ai"],
-                "image_note": s["image_note"], "magazine_type": s["magazine_type"], "read_min": s["read_min"],
-            }
-            for s in chunk
-        ]
-        (archive_out / f"page-{page_num}.json").write_text(json.dumps(compact, ensure_ascii=False), encoding="utf-8")
+        (archive_out / f"page-{page_num}.json").write_text(json.dumps(chunk, ensure_ascii=False), encoding="utf-8")
+
     manifest = {
-        "total_stories": len(stories),
+        "total_stories": len(compact_all),
         "page_size": ARCHIVE_PAGE_SIZE,
         "total_pages": len(pages),
-        "front_page_count": min(len(stories), FRONT_PAGE_LIMIT),
+        "front_page_count": min(len(compact_all), FRONT_PAGE_LIMIT),
     }
     (archive_out / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
     return manifest
@@ -632,17 +661,17 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .delta.down { color:#F87171; background:rgba(239,68,68,.14); }
     .delta.flat { color:var(--ink2); background:var(--surface2); }
 
-    .toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin:16px 0 18px; padding-bottom:12px; border-bottom:1px solid var(--rule); }
+    .toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin:16px 0 14px; padding-bottom:12px; border-bottom:1px solid var(--rule); }
     .desks { display:flex; gap:6px; flex-wrap:wrap; }
     .desk-tab { background:transparent; color:var(--ink2); border:1px solid var(--rule); border-radius:7px; padding:7px 14px; font-size:11.5px; font-weight:800; letter-spacing:.06em; cursor:pointer; }
     .desk-tab.active { background:var(--ink); color:var(--bg); border-color:var(--ink); }
     .search { background:var(--surface); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 14px; font-size:12.5px; width:250px; max-width:100%; }
 
-    .filter-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; background:var(--surface); border:1px solid var(--gold); border-left:4px solid var(--green); border-radius:10px; padding:10px 16px; margin-bottom:18px; font-size:13px; font-weight:600; }
+    .social-pills { display:flex; gap:7px; flex-wrap:wrap; margin-bottom:16px; }
+    .soc-pill { background:var(--surface); color:var(--ink2); border:1px solid var(--rule); border-radius:999px; padding:6px 13px; font-size:11.5px; font-weight:800; cursor:pointer; }
+    .soc-pill.active { background:#1D4ED8; color:#fff; border-color:#1D4ED8; }
 
-    /* Flex flow allows MAGAZINE showcase to jump to top cleanly when MAGAZINE tab is active */
-    .page-flow { display:flex; flex-direction:column; gap:28px; }
-    .page-flow.mag-mode #mag-band { order:-1; margin-top:0; }
+    .filter-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; background:var(--surface); border:1px solid var(--gold); border-left:4px solid var(--green); border-radius:10px; padding:10px 16px; margin-bottom:18px; font-size:13px; font-weight:600; }
 
     .broadsheet { display:grid; grid-template-columns:minmax(0, 2.3fr) minmax(330px, 1fr); gap:24px; align-items:start; }
     @media (max-width:1080px) { .broadsheet { grid-template-columns:1fr; } }
@@ -658,8 +687,8 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .story-media img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
     .ai-note { padding:5px 12px; font-size:10.5px; font-weight:700; color:var(--gold); background:rgba(11,13,17,.9); letter-spacing:.03em; }
 
-    .minimal-art { margin:-20px -20px 6px; height:92px; position:relative; border-bottom:1px solid var(--rule); overflow:hidden; }
-    .story.lead .minimal-art { margin:-24px -26px 10px; height:140px; }
+    .minimal-art { margin:-20px -20px 6px; height:96px; position:relative; border-bottom:1px solid var(--rule); overflow:hidden; }
+    .story.lead .minimal-art { margin:-24px -26px 10px; height:145px; }
     .minimal-art svg { width:100%; height:100%; display:block; }
     .minimal-art-label { position:absolute; left:16px; bottom:10px; font-size:10px; font-weight:800; letter-spacing:.14em; color:#D8E1EC; opacity:.85; }
 
@@ -667,16 +696,20 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .badge { padding:2px 8px; border-radius:4px; font-size:10px; font-weight:800; letter-spacing:.07em; color:#fff; background:var(--red); }
     .badge.desk-markets { background:var(--green); } .badge.desk-social { background:#1D4ED8; } .badge.desk-magazine { background:#9A5B13; }
     .pin { background:var(--gold); color:#111317; padding:2px 8px; border-radius:4px; font-size:10px; font-weight:800; letter-spacing:.05em; }
+    .platform-pin { background:#0F172A; color:#93C5FD; border:1px solid #1D4ED8; }
     .meta-read { margin-left:auto; opacity:.8; }
     h2 { margin:0; font-size:18px; line-height:1.34; letter-spacing:-.015em; }
     .story.lead h2 { font-size:25px; line-height:1.25; }
     .story-link { color:inherit; text-decoration:none; }
     .story-link:hover { color:var(--gold); }
     .story-copy { margin:0; color:var(--ink2); font-size:14px; line-height:1.65; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+
     .ur { display:none; }
     .rtl-ur { font-family:'Noto Nastaliq Urdu',serif; line-height:2.25; text-align:right; }
-    body.urdu .en { display:none; } body.urdu .ur { display:block; }
-    body.urdu .read-btn .ur, body.urdu .share-btn .ur { display:inline; font-family:'Noto Nastaliq Urdu',serif; }
+    body.urdu .en { display:none; }
+    body.urdu .ur { display:block; }
+    body.urdu .read-btn .ur, body.urdu .share-btn .ur, body.urdu .desk-tab .ur { display:inline; font-family:'Noto Nastaliq Urdu',serif; }
+
     .foot { margin-top:auto; padding-top:12px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; align-items:center; gap:10px; }
     .src-label { font-size:11px; font-weight:700; color:var(--ink2); letter-spacing:.03em; text-transform:uppercase; }
     .foot-actions { display:flex; gap:6px; }
@@ -703,6 +736,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .rail-dispatch p { margin:0; font-size:12.5px; line-height:1.55; color:#B9C4D4; }
     .rail-cta-row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
 
+    .band { margin-top:34px; }
     .band-head { display:flex; align-items:center; gap:16px; margin-bottom:18px; }
     .band-kicker { display:block; font-size:10px; font-weight:800; letter-spacing:.16em; color:var(--gold); }
     .band-title { margin:2px 0 0; font-family:'Montserrat',sans-serif; font-size:20px; font-weight:800; }
@@ -711,9 +745,13 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     @media (max-width:1100px) { .full-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
     @media (max-width:680px) { .full-grid { grid-template-columns:1fr; } }
 
-    .mag-band { background:linear-gradient(145deg, rgba(154,91,19,.12), rgba(212,175,55,.06)); border:1px solid var(--gold); border-radius:16px; padding:24px; }
+    /* Dedicated Magazine Section (Strictly shown ONLY under MAGAZINE tab!) */
+    .mag-view { display:flex; flex-direction:column; gap:28px; margin-top:4px; }
+    .mag-issue-box { background:linear-gradient(145deg, rgba(154,91,19,.12), rgba(212,175,55,.05)); border:1px solid var(--gold); border-radius:16px; padding:24px; }
+
+    .filtered-view { margin-top:4px; }
     .archive-loader { margin:28px 0 10px; display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap; }
-    .empty-global { background:var(--surface); border:1px dashed var(--rule); border-radius:12px; padding:28px; text-align:center; }
+    .empty-global { background:var(--surface); border:1px dashed var(--rule); border-radius:12px; padding:28px; text-align:center; margin-top:16px; }
 
     .pre-footer {
       margin:42px 0 38px;
@@ -791,11 +829,11 @@ HOME_TEMPLATE = """<!DOCTYPE html>
 
     <div class="toolbar">
       <div class="desks" id="desk-tabs">
-        <button class="desk-tab active" type="button" data-desk="ALL">ALL</button>
-        <button class="desk-tab" type="button" data-desk="WIRE">WIRE</button>
-        <button class="desk-tab" type="button" data-desk="MARKETS">MARKETS</button>
-        <button class="desk-tab" type="button" data-desk="SOCIAL">SOCIAL</button>
-        <button class="desk-tab" type="button" data-desk="MAGAZINE">MAGAZINE</button>
+        <button class="desk-tab active" type="button" data-desk="ALL"><span class="en">ALL</span><span class="ur">تمام خبریں</span></button>
+        <button class="desk-tab" type="button" data-desk="WIRE"><span class="en">WIRE</span><span class="ur">تازہ خبریں</span></button>
+        <button class="desk-tab" type="button" data-desk="MARKETS"><span class="en">MARKETS</span><span class="ur">مارکیٹس</span></button>
+        <button class="desk-tab" type="button" data-desk="SOCIAL"><span class="en">SOCIAL</span><span class="ur">سوشل ریڈار</span></button>
+        <button class="desk-tab" type="button" data-desk="MAGAZINE"><span class="en">MAGAZINE</span><span class="ur">میگزین</span></button>
       </div>
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
         <input class="search" type="search" id="search-input" placeholder="Search headlines, cities, archive..." />
@@ -803,13 +841,24 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       </div>
     </div>
 
+    <div class="social-pills hidden" id="social-pills">
+      <button class="soc-pill active" type="button" data-platform="ALL">All Social</button>
+      <button class="soc-pill" type="button" data-platform="REDDIT">Reddit</button>
+      <button class="soc-pill" type="button" data-platform="X">X</button>
+      <button class="soc-pill" type="button" data-platform="YOUTUBE">YouTube</button>
+      <button class="soc-pill" type="button" data-platform="FACEBOOK">Facebook</button>
+      <button class="soc-pill" type="button" data-platform="INSTAGRAM">Instagram</button>
+      <button class="soc-pill" type="button" data-platform="TIKTOK">TikTok</button>
+    </div>
+
     <div class="filter-bar hidden" id="filter-bar">
       <span id="filter-label">Filtered</span>
       <button class="btn" type="button" id="reset-filters">Show All</button>
     </div>
 
-    <div class="page-flow" id="page-flow">
-      <main class="broadsheet" id="broadsheet-wrap">
+    <!-- Default Front Page View (Wire + Markets + Social, ZERO Magazine bleed!) -->
+    <div id="frontpage-view">
+      <main class="broadsheet">
         <section class="top-grid" id="grid">
           __TOP_GRID__
         </section>
@@ -829,7 +878,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
             </div>
           </div>
           <div class="rail-card">
-            <div class="rail-head"><h3>City Desk Pulse</h3><span class="rail-tag mono">FILTER</span></div>
+            <div class="rail-head"><h3>City Desk Pulse</h3><span class="rail-tag mono">28 CITIES</span></div>
             <div class="pulse-grid">__PULSE_CHIPS__</div>
           </div>
           <div class="rail-dispatch">
@@ -846,22 +895,27 @@ HOME_TEMPLATE = """<!DOCTYPE html>
         </aside>
       </main>
 
-      __MAGAZINE_SHOWCASE__
       __LOWER_SECTION__
 
-      <div class="empty-global hidden" id="empty-state">
-        <p class="story-copy" style="-webkit-line-clamp:unset;margin-bottom:14px;">No dispatches matched this filter in the loaded pages.</p>
-        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-          <button class="btn" type="button" id="empty-load-more">Search Older Archive</button>
-          <button class="btn accent" type="button" id="empty-reset">Show All Stories</button>
-        </div>
+      <div class="archive-loader" id="archive-loader">
+        <button class="btn" type="button" id="load-more-btn">Load Older Archive Stories</button>
+        <span class="mono" id="archive-status" style="font-size:12px;color:var(--ink2);"></span>
       </div>
     </div>
 
-    <div class="archive-loader" id="archive-loader">
-      <button class="btn" type="button" id="load-more-btn">Load Older Archive Stories</button>
-      <span class="mono" id="archive-status" style="font-size:12px;color:var(--ink2);"></span>
-    </div>
+    <!-- Dynamic Filtered View (Instant Full-Archive Search across ALL 28 Cities, Desks & 6 Social Platforms) -->
+    <section class="filtered-view hidden" id="filtered-view">
+      <div class="full-grid" id="filtered-grid"></div>
+      <div class="empty-global hidden" id="empty-state">
+        <p class="story-copy" style="-webkit-line-clamp:unset;margin-bottom:14px;">No dispatches matched this filter yet.</p>
+        <button class="btn accent" type="button" id="empty-reset">Show All Stories</button>
+      </div>
+    </section>
+
+    <!-- Dedicated Weekly Magazine View (Shown ONLY when MAGAZINE tab is active) -->
+    <section class="mag-view hidden" id="mag-view">
+      __MAGAZINE_HTML__
+    </section>
 
     <section class="pre-footer">
       <div class="pf-left">
@@ -890,17 +944,18 @@ HOME_TEMPLATE = """<!DOCTYPE html>
         <ul>
           <li><button type="button" data-jump-desk="WIRE">Wire</button></li>
           <li><button type="button" data-jump-desk="MARKETS">Markets</button></li>
-          <li><button type="button" data-jump-desk="SOCIAL">Social</button></li>
+          <li><button type="button" data-jump-desk="SOCIAL">Social Radar</button></li>
           <li><button type="button" data-jump-desk="MAGAZINE">Weekly Magazine</button></li>
         </ul>
       </div>
       <div class="ftr-col">
-        <h4>Cities</h4>
+        <h4>Pakistan &amp; Kashmir</h4>
         <ul>
           <li><button type="button" data-jump-city="Islamabad">Islamabad</button></li>
           <li><button type="button" data-jump-city="Karachi">Karachi</button></li>
           <li><button type="button" data-jump-city="Lahore">Lahore</button></li>
           <li><button type="button" data-jump-city="Muzaffarabad">Muzaffarabad</button></li>
+          <li><button type="button" data-jump-city="Mirpur">Mirpur</button></li>
           <li><button type="button" data-jump-city="Srinagar">Srinagar</button></li>
         </ul>
       </div>
@@ -996,8 +1051,9 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     const CITIES = __CITY_META_JS__;
     const ARCHIVE_MANIFEST = __ARCHIVE_MANIFEST_JS__;
     const SIGNUP_ENDPOINT = __ENDPOINT_JS__;
-    let activeDesk = 'ALL', activeCity = 'ALL', loadedArchivePage = 1;
-    const loadedSlugs = new Set(Array.from(document.querySelectorAll('article.story[data-slug]')).map(el => el.dataset.slug));
+    let activeDesk = 'ALL', activeCity = 'ALL', activePlatform = 'ALL', loadedArchivePage = 1;
+    let fullArchiveIndex = null;
+    const loadedSlugs = new Set(Array.from(document.querySelectorAll('#frontpage-view article.story[data-slug]')).map(el => el.dataset.slug));
 
     // Theme & Language Persistence
     const themeBtn = document.getElementById('theme-toggle');
@@ -1058,7 +1114,39 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       toast(title, warn);
     }
 
-    // Archive Pagination
+    function esc(v) { return String(v || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+    function buildCardNode(s) {
+      const art = document.createElement('article');
+      art.className = 'story';
+      art.dataset.desk = s.desk;
+      art.dataset.slug = s.slug;
+      const media = s.image_url
+        ? `<figure class="story-media"><img src="${esc(s.image_url)}" alt="${esc(s.title_en)}" loading="lazy" onerror="this.closest('figure').style.display='none'" />${s.image_is_ai ? `<figcaption class="ai-note">Note: ${esc(s.image_note || 'AI-generated editorial image')}</figcaption>` : ''}</figure>`
+        : `<div class="minimal-art"><svg viewBox="0 0 640 200" preserveAspectRatio="none"><rect width="640" height="200" fill="#141820"/><path d="M0 165 L140 85 L250 135 L390 60 L530 130 L640 90 L640 200 L0 200 Z" fill="#C8102E" fill-opacity="0.20"/></svg><span class="minimal-art-label mono">${esc(s.desk)} · ${esc((s.region || '').toUpperCase())}</span></div>`;
+      const pin = s.platform ? `<span class="pin platform-pin">${esc(s.platform)}</span>` : '';
+      const urCls = s.has_ur ? 'ur rtl-ur' : 'ur';
+      const urDir = s.has_ur ? 'dir="rtl"' : 'dir="ltr"';
+      art.innerHTML = `${media}
+        <div class="meta"><span class="badge desk-${esc(s.desk.toLowerCase())}">${esc(s.desk)}</span>${pin}<span>${esc(s.region)}</span><span class="mono">${esc(s.date)}</span><span class="mono meta-read">${s.read_min || 1} min</span></div>
+        <h2 class="en"><a class="story-link" href="${esc(s.url)}">${esc(s.title_en)}</a></h2>
+        <h2 class="${urCls}" ${urDir}><a class="story-link" href="${esc(s.url)}">${esc(s.title_ur || s.title_en)}</a></h2>
+        <p class="en story-copy">${esc(s.summary_en)}</p>
+        <p class="${urCls} story-copy" ${urDir}>${esc(s.summary_ur || s.summary_en)}</p>
+        <div class="foot"><span class="src-label">${esc(s.source_name)}</span><div class="foot-actions"><a class="read-btn" href="${esc(s.url)}"><span class="en">Read</span><span class="ur">پڑھیں</span></a><button class="share-btn" type="button" data-share-title="${esc(s.title_en)}" data-share-url="${esc(s.url)}"><span class="en">Share</span><span class="ur">شیئر</span></button></div></div>`;
+      return art;
+    }
+
+    async function getArchiveIndex() {
+      if (fullArchiveIndex) return fullArchiveIndex;
+      try {
+        fullArchiveIndex = await (await fetch('/archive/index.json')).json();
+      } catch (_) {
+        fullArchiveIndex = [];
+      }
+      return fullArchiveIndex;
+    }
+
+    // Front Page Pagination
     const loadMoreBtn = document.getElementById('load-more-btn');
     const archiveStatus = document.getElementById('archive-status');
     function updateArchiveUI() {
@@ -1066,121 +1154,136 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       archiveStatus.textContent = `Showing ${loadedSlugs.size} of ${total} permanently archived stories`;
       if (loadedArchivePage >= (ARCHIVE_MANIFEST.total_pages || 1)) loadMoreBtn.classList.add('hidden');
     }
-    function esc(v) { return String(v || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
-    function buildCardNode(s) {
-      const art = document.createElement('article');
-      art.className = 'story';
-      art.dataset.desk = s.desk;
-      art.dataset.slug = s.slug;
-      art.dataset.search = `${s.title_en} ${s.summary_en} ${s.region} ${(s.cities || []).join(' ')} ${s.desk} ${s.source_name}`.toLowerCase();
-      const media = s.image_url
-        ? `<figure class="story-media"><img src="${esc(s.image_url)}" alt="${esc(s.title_en)}" loading="lazy" onerror="this.closest('figure').style.display='none'" />${s.image_is_ai ? `<figcaption class="ai-note">Note: ${esc(s.image_note || 'AI-generated editorial image')}</figcaption>` : ''}</figure>`
-        : '';
-      const urCls = s.has_ur ? 'ur rtl-ur' : 'ur';
-      const urDir = s.has_ur ? 'dir="rtl"' : 'dir="ltr"';
-      art.innerHTML = `${media}
-        <div class="meta"><span class="badge desk-${esc(s.desk.toLowerCase())}">${esc(s.desk)}</span><span>${esc(s.region)}</span><span class="mono">${esc(s.date)}</span><span class="mono meta-read">${s.read_min || 1} min read</span></div>
-        <h2 class="en"><a class="story-link" href="${esc(s.url)}">${esc(s.title_en)}</a></h2>
-        <h2 class="${urCls}" ${urDir}><a class="story-link" href="${esc(s.url)}">${esc(s.title_ur || s.title_en)}</a></h2>
-        <p class="en story-copy">${esc(s.summary_en)}</p>
-        <p class="${urCls} story-copy" ${urDir}>${esc(s.summary_ur || s.summary_en)}</p>
-        <div class="foot"><span class="src-label">${esc(s.source_name)}</span><div class="foot-actions"><a class="read-btn" href="${esc(s.url)}"><span class="en">Read</span><span class="ur">پڑھیں</span></a><button class="share-btn" type="button" data-share-slug="${esc(s.slug)}" data-share-title="${esc(s.title_en)}" data-share-url="${esc(s.url)}"><span class="en">Share</span><span class="ur">شیئر</span></button></div></div>`;
-      return art;
-    }
-    async function loadNextArchivePage() {
+    loadMoreBtn.addEventListener('click', async () => {
       if (loadedArchivePage >= (ARCHIVE_MANIFEST.total_pages || 1)) return;
       loadedArchivePage++;
-      loadMoreBtn.disabled = true;
-      loadMoreBtn.textContent = 'Loading archive...';
+      loadMoreBtn.disabled = true; loadMoreBtn.textContent = 'Loading archive...';
       try {
         const items = await (await fetch(`/archive/page-${loadedArchivePage}.json`)).json();
         const target = document.getElementById('lower-grid') || document.getElementById('grid');
-        items.forEach(s => {
-          if (loadedSlugs.has(s.slug)) return;
-          loadedSlugs.add(s.slug);
-          target.appendChild(buildCardNode(s));
-        });
-        filterStories();
-      } catch (_) { toast('Could not load next archive page.', true); }
+        items.forEach(s => { if (!loadedSlugs.has(s.slug)) { loadedSlugs.add(s.slug); target.appendChild(buildCardNode(s)); } });
+      } catch (_) { toast('Could not load archive page.', true); }
       finally { loadMoreBtn.disabled = false; loadMoreBtn.textContent = 'Load Older Archive Stories'; updateArchiveUI(); }
-    }
-    loadMoreBtn.addEventListener('click', loadNextArchivePage);
-    document.getElementById('empty-load-more').addEventListener('click', loadNextArchivePage);
+    });
     updateArchiveUI();
 
-    // Filtering (MAGAZINE moves right to top with zero blank top-grid gap!)
-    function filterStories() {
+    // Strict View Router:
+    // 1) MAGAZINE tab -> ONLY #mag-view (never leaks onto ALL or City views!)
+    // 2) ALL + All Cities + empty search -> #frontpage-view
+    // 3) Any City / Desk (WIRE/MARKETS/SOCIAL) / Search -> #filtered-view querying 100% of permanent archive!
+    async function renderActiveView() {
       const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const fpView = document.getElementById('frontpage-view');
+      const fltView = document.getElementById('filtered-view');
+      const magView = document.getElementById('mag-view');
+      const socPills = document.getElementById('social-pills');
+      const bar = document.getElementById('filter-bar');
+
+      socPills.classList.toggle('hidden', activeDesk !== 'SOCIAL');
+
+      if (activeDesk === 'MAGAZINE') {
+        fpView.classList.add('hidden');
+        fltView.classList.add('hidden');
+        magView.classList.remove('hidden');
+        bar.classList.add('hidden');
+        return;
+      }
+
+      magView.classList.add('hidden');
+
+      if (activeDesk === 'ALL' && activeCity === 'ALL' && !q) {
+        fpView.classList.remove('hidden');
+        fltView.classList.add('hidden');
+        bar.classList.add('hidden');
+        return;
+      }
+
+      // Query complete permanent archive index so EVERY city & social platform populates immediately!
+      fpView.classList.add('hidden');
+      fltView.classList.remove('hidden');
+      const all = await getArchiveIndex();
       const ci = CITIES[activeCity] || CITIES['ALL'];
       const kw = activeCity === 'ALL' ? [] : (ci.keywords || []);
-      let totalVis = 0, topVis = 0, lowerVis = 0, magVis = 0;
 
-      document.querySelectorAll('article.story[data-slug]').forEach(card => {
-        const blob = card.dataset.search || '';
-        const ok = (activeDesk === 'ALL' || card.dataset.desk === activeDesk)
-          && (!q || blob.includes(q))
-          && (!kw.length || kw.some(k => blob.includes(k)));
-        card.classList.toggle('hidden', !ok);
-        if (ok) {
-          totalVis++;
-          if (card.closest('#grid')) topVis++;
-          if (card.closest('#lower-grid')) lowerVis++;
-          if (card.closest('#mag-grid')) magVis++;
+      const matches = all.filter(s => {
+        if (activeDesk !== 'ALL' && s.desk !== activeDesk) return false;
+        if (activeDesk === 'SOCIAL' && activePlatform !== 'ALL' && s.platform !== activePlatform) return false;
+        const blob = `${s.title_en} ${s.summary_en} ${s.region} ${(s.cities || []).join(' ')} ${s.desk} ${s.platform || ''} ${s.source_name}`.toLowerCase();
+        if (q && !blob.includes(q)) return false;
+        if (kw.length) {
+          const cityExact = (s.cities || []).some(c => c.toLowerCase() === activeCity.toLowerCase()) || (s.region || '').toLowerCase() === activeCity.toLowerCase();
+          const kwMatch = kw.some(k => blob.includes(k));
+          if (!cityExact && !kwMatch) return false;
         }
+        return true;
       });
 
-      const flow = document.getElementById('page-flow');
-      flow.classList.toggle('mag-mode', activeDesk === 'MAGAZINE');
+      const grid = document.getElementById('filtered-grid');
+      grid.innerHTML = '';
+      matches.slice(0, 60).forEach(s => grid.appendChild(buildCardNode(s)));
+      document.getElementById('empty-state').classList.toggle('hidden', matches.length > 0);
 
-      const broadsheet = document.getElementById('broadsheet-wrap');
-      if (broadsheet) broadsheet.classList.toggle('hidden', topVis === 0 && (magVis > 0 || lowerVis > 0));
-
-      const lowerBand = document.getElementById('lower-band');
-      if (lowerBand) lowerBand.classList.toggle('hidden', lowerVis === 0);
-
-      const magBand = document.getElementById('mag-band');
-      if (magBand) magBand.classList.toggle('hidden', magVis === 0);
-
-      const bar = document.getElementById('filter-bar');
-      if (activeCity === 'ALL') bar.classList.add('hidden');
-      else { bar.classList.remove('hidden'); document.getElementById('filter-label').textContent = `${ci.label} · ${totalVis} stories`; }
-
-      document.getElementById('empty-state').classList.toggle('hidden', totalVis > 0);
-      document.getElementById('empty-load-more').classList.toggle('hidden', loadedArchivePage >= (ARCHIVE_MANIFEST.total_pages || 1));
+      const parts = [];
+      if (activeDesk !== 'ALL') parts.push(activeDesk);
+      if (activeDesk === 'SOCIAL' && activePlatform !== 'ALL') parts.push(activePlatform);
+      if (activeCity !== 'ALL') parts.push(ci.label);
+      if (q) parts.push(`"${q}"`);
+      bar.classList.remove('hidden');
+      document.getElementById('filter-label').textContent = `${parts.join(' · ')} — ${matches.length} ${matches.length === 1 ? 'story' : 'stories'}`;
     }
 
     function resetAll() {
-      activeCity = 'ALL'; activeDesk = 'ALL';
+      activeCity = 'ALL'; activeDesk = 'ALL'; activePlatform = 'ALL';
       document.getElementById('city-select').value = 'ALL';
       document.getElementById('search-input').value = '';
       document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL'));
+      document.querySelectorAll('.soc-pill').forEach(p => p.classList.toggle('active', p.dataset.platform === 'ALL'));
       loadWeather('ALL');
-      filterStories();
+      renderActiveView();
     }
 
-    document.getElementById('search-input').addEventListener('input', filterStories);
+    document.getElementById('search-input').addEventListener('input', renderActiveView);
     document.getElementById('reset-filters').addEventListener('click', resetAll);
     document.getElementById('empty-reset').addEventListener('click', resetAll);
-    document.getElementById('city-select').addEventListener('change', e => { activeCity = e.target.value; loadWeather(activeCity); filterStories(); });
+    document.getElementById('city-select').addEventListener('change', e => {
+      activeCity = e.target.value;
+      if (activeDesk === 'MAGAZINE') {
+        activeDesk = 'ALL';
+        document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL'));
+      }
+      loadWeather(activeCity);
+      renderActiveView();
+    });
     document.getElementById('desk-tabs').addEventListener('click', e => {
       const b = e.target.closest('.desk-tab');
       if (!b) return;
       document.querySelectorAll('.desk-tab').forEach(t => t.classList.remove('active'));
       b.classList.add('active');
       activeDesk = b.dataset.desk;
-      filterStories();
+      if (activeDesk === 'MAGAZINE') { activeCity = 'ALL'; document.getElementById('city-select').value = 'ALL'; loadWeather('ALL'); }
+      renderActiveView();
+    });
+    document.getElementById('social-pills').addEventListener('click', e => {
+      const p = e.target.closest('.soc-pill');
+      if (!p) return;
+      document.querySelectorAll('.soc-pill').forEach(x => x.classList.remove('active'));
+      p.classList.add('active');
+      activePlatform = p.dataset.platform;
+      renderActiveView();
     });
     document.querySelectorAll('[data-jump-desk]').forEach(b => b.addEventListener('click', () => {
       activeDesk = b.dataset.jumpDesk;
       document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === activeDesk));
-      filterStories();
+      if (activeDesk === 'MAGAZINE') { activeCity = 'ALL'; document.getElementById('city-select').value = 'ALL'; loadWeather('ALL'); }
+      renderActiveView();
       document.getElementById('desk-tabs').scrollIntoView({ behavior: 'smooth' });
     }));
     document.querySelectorAll('[data-jump-city]').forEach(b => b.addEventListener('click', () => {
       activeCity = b.dataset.jumpCity;
+      if (activeDesk === 'MAGAZINE') { activeDesk = 'ALL'; document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL')); }
       document.getElementById('city-select').value = activeCity;
       loadWeather(activeCity);
-      filterStories();
+      renderActiveView();
       document.getElementById('desk-tabs').scrollIntoView({ behavior: 'smooth' });
     }));
 
@@ -1188,9 +1291,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     const shareModal = document.getElementById('share-modal');
     async function shareStory(title, relUrl) {
       const absUrl = new URL(relUrl, window.location.origin).href;
-      if (navigator.share) {
-        try { await navigator.share({ title: 'Daily INDUSVALE — ' + title, text: title, url: absUrl }); return; } catch (_) {}
-      }
+      if (navigator.share) { try { await navigator.share({ title: 'Daily INDUSVALE — ' + title, text: title, url: absUrl }); return; } catch (_) {} }
       document.getElementById('share-title').textContent = title;
       document.getElementById('share-url-box').value = absUrl;
       document.getElementById('sh-wa').href = `https://wa.me/?text=${encodeURIComponent(title + ' — ' + absUrl)}`;
@@ -1299,10 +1400,10 @@ def main():
     market = json.loads(MARKET_FILE.read_text(encoding="utf-8")) if MARKET_FILE.exists() else {}
     sync_static_assets(market)
 
-    stories = load_all_stories()
-    if not stories:
-        stories = [{
-            "slug": "edition-warming-up", "url": "/story/edition-warming-up/", "desk": "WIRE",
+    news_stories, mag_stories = load_separated_content()
+    if not news_stories:
+        news_stories = [{
+            "slug": "edition-warming-up", "url": "/story/edition-warming-up/", "desk": "WIRE", "platform": "",
             "region": "Islamabad", "cities": ["Islamabad"], "date": "", "title_en": "Edition warming up",
             "title_ur": "ایڈیشن تیار ہو رہا ہے", "summary_en": "Live dispatches populate automatically.",
             "summary_ur": "لائیو خبریں خودکار طریقے سے شائع ہوتی ہیں۔", "body_en": "Live dispatches populate automatically.",
@@ -1311,41 +1412,45 @@ def main():
             "manual": False, "read_min": 1,
         }]
 
-    write_story_pages(stories)
-    manifest = write_archive_shards(stories)
+    all_stories = news_stories + mag_stories
+    write_story_pages(all_stories)
+    manifest = write_archive_index_and_shards(news_stories)
 
-    # Include ALL weekly magazine stories in the dedicated Magazine showcase (retained week by week!)
-    weekly_mag = [s for s in stories if s.get("magazine_type") in {"weekly_digest", "kashmir_tycoon", "kashmir_heritage"} or s.get("magazine_week")]
-    weekly_slugs = {s["slug"] for s in weekly_mag}
-    main_feed = [s for s in stories if s["slug"] not in weekly_slugs][:FRONT_PAGE_LIMIT]
-
-    top_stories = main_feed[:7]
-    lower_stories = main_feed[7:]
+    # Front page strictly shows Wire/Markets/Social (NEVER Magazine!)
+    front_feed = news_stories[:FRONT_PAGE_LIMIT]
+    top_stories = front_feed[:7]
+    lower_stories = front_feed[7:]
 
     top_grid_html = "\n".join(render_card(s, is_lead=(i == 0)) for i, s in enumerate(top_stories))
     lower_grid_html = "\n".join(render_card(s, is_lead=False) for s in lower_stories)
 
-    mag_showcase_html = ""
-    if weekly_mag:
-        week_lbl = html.escape(weekly_mag[0].get("magazine_week") or "WEEKLY ISSUE")
-        mag_cards = "\n".join(render_card(s, is_lead=False) for s in weekly_mag)
-        mag_showcase_html = f"""
-      <section class="mag-band" id="mag-band">
+    # Group Weekly Magazine cleanly by week (strictly 3 cards per weekly issue)
+    mag_by_week = {}
+    for s in mag_stories:
+        wk = s.get("magazine_week") or "SPECIAL FEATURES"
+        mag_by_week.setdefault(wk, []).append(s)
+
+    mag_blocks = []
+    for wk, wk_stories in mag_by_week.items():
+        cards = "\n".join(render_card(s, is_lead=False) for s in wk_stories)
+        mag_blocks.append(f"""
+      <div class="mag-issue-box">
         <div class="band-head">
           <div>
-            <span class="band-kicker mono">DAILY INDUSVALE WEEKLY MAGAZINE · {week_lbl}</span>
-            <h3 class="band-title">Weekly Digest · Kashmir Tycoon Biography · Kashmir Heritage &amp; Tourism</h3>
+            <span class="band-kicker mono">DAILY INDUSVALE WEEKLY MAGAZINE · {html.escape(wk)}</span>
+            <h3 class="band-title">Weekly Digest · Kashmir Business Tycoon Biography · Kashmir Heritage &amp; Tourism</h3>
           </div>
           <span class="band-rule"></span>
         </div>
-        <div class="full-grid" id="mag-grid">{mag_cards}</div>
-      </section>"""
+        <div class="full-grid">{cards}</div>
+      </div>""")
+    mag_html = "\n".join(mag_blocks) if mag_blocks else '<div class="empty-global"><p>Weekly Magazine issue is being prepared.</p></div>'
 
     lower_section_html = f"""
       <section class="band" id="lower-band">
         <div class="band-head">
           <div>
-            <span class="band-kicker mono">GLOBAL, MARKETS &amp; ARCHIVE EDITION</span>
+            <span class="band-kicker mono">GLOBAL, MARKETS &amp; SOCIAL EDITION</span>
             <h3 class="band-title">Across the Wire</h3>
           </div>
           <span class="band-rule"></span>
@@ -1353,15 +1458,15 @@ def main():
         <div class="full-grid" id="lower-grid">{lower_grid_html}</div>
       </section>"""
 
-    rail_source = [s for s in stories if s["desk"] == "SOCIAL"][:6]
+    rail_source = [s for s in news_stories if s["desk"] == "SOCIAL"][:6]
     if len(rail_source) < 6:
-        for s in stories:
+        for s in news_stories:
             if s not in rail_source:
                 rail_source.append(s)
             if len(rail_source) >= 6:
                 break
     rail_html = "".join(
-        f'<li class="rail-item"><a href="{html.escape(s["url"])}"><span class="rail-desk">{html.escape(s["desk"])}</span>'
+        f'<li class="rail-item"><a href="{html.escape(s["url"])}"><span class="rail-desk">{html.escape(s["platform"] or s["desk"])}</span>'
         f'<span class="en">{html.escape(s["title_en"])}</span>'
         f'<span class="{"ur rtl-ur" if s.get("has_ur") else "ur"}" {"dir=rtl" if s.get("has_ur") else ""}>{html.escape(s["title_ur"])}</span></a></li>'
         for s in rail_source
@@ -1398,16 +1503,18 @@ def main():
         "__PETROL__": fmt_num(market.get("petrol_pkr"), 2), "__PETROL_D__": delta_badge("petrol_pkr", market),
         "__INR__": fmt_num(market.get("inr_pkr"), 2), "__INR_D__": delta_badge("inr_pkr", market),
         "__UPDATED_AT__": html.escape(str(market.get("updated_at", ""))),
-        "__TOTAL_STORIES__": str(len(stories)),
+        "__TOTAL_STORIES__": str(len(all_stories)),
         "__TOP_GRID__": top_grid_html, "__RAIL_HTML__": rail_html, "__PULSE_CHIPS__": pulse_chips_html,
-        "__MAGAZINE_SHOWCASE__": mag_showcase_html, "__LOWER_SECTION__": lower_section_html,
+        "__MAGAZINE_HTML__": mag_html, "__LOWER_SECTION__": lower_section_html,
         "__CITY_META_JS__": city_meta_js, "__ARCHIVE_MANIFEST_JS__": json.dumps(manifest),
         "__ENDPOINT_JS__": json.dumps(SIGNUP_ENDPOINT),
     }.items():
         page = page.replace(k, v)
 
     (DIST_DIR / "index.html").write_text(page, encoding="utf-8")
-    print(f"Built dist/index.html + {len(stories)} story pages + {manifest['total_pages']} archive shards; urdu_ready={sum(1 for s in stories if s['has_ur'])}/{len(stories)}; images={sum(1 for s in stories if s['image_url'])}/{len(stories)}")
+    ur_ok = sum(1 for s in all_stories if s["has_ur"])
+    img_ok = sum(1 for s in all_stories if s["image_url"])
+    print(f"Built dist/index.html | news={len(news_stories)} | magazine={len(mag_stories)} | urdu={ur_ok}/{len(all_stories)} | images={img_ok}/{len(all_stories)} | endpoint={bool(SIGNUP_ENDPOINT)}")
 
 
 if __name__ == "__main__":
