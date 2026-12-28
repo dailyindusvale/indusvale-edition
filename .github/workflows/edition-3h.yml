@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update-edition:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,13 +31,18 @@ jobs:
       - name: Install dependencies
         run: pip install google-genai requests feedparser pillow
 
-      - name: Generate 3-hourly markets, 28 cities, 6 social platforms, Urdu & WebP media
+      - name: Generate 3-hourly markets, 28 cities & 7 social platforms
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COMMODITIES_JSON_URL: ${{ secrets.COMMODITIES_JSON_URL }}
         run: |
           python3 scripts/generate_edition.py
           python3 -c 'import json; m=json.load(open("data/market.json")); print("MARKETS:", {k: (m.get(k), m.get("changes",{}).get(k)) for k in ("usd_pkr","gbp_pkr","aed_pkr","sar_pkr","gold_pkr_tola","wti_usd","brent_usd","kse100")})'
+
+      - name: Second-Layer AI Editor Audit (3s Verification Loop — Images, Urdu, Copyright, 18+ Safety)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/ai_editor_audit.py
 
       - name: Build static site, permalinks & archive index
         env:
@@ -47,7 +52,7 @@ jobs:
           python3 scripts/build_site.py
           grep -n "const SIGNUP_ENDPOINT" dist/index.html | head -n 1
 
-      - name: Commit and push updated edition
+      - name: Commit and push verified edition
         run: |
           git config user.name "INDUSVALE Wire"
           git config user.email "dailyindusvale@gmail.com"
@@ -56,7 +61,7 @@ jobs:
             echo "No edition changes to commit."
             exit 0
           fi
-          git commit -m "edition: markets, 28 cities, 6 social platforms, Urdu & AI WebP $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "edition: AI-audited markets, 28 cities, 7 social platforms & WebP media $(date -u +'%Y-%m-%d %H:%M UTC')"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
