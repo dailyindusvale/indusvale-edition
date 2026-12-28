@@ -11,5 +11,14 @@
   "body_en": "Regional decision-makers rarely suffer from a lack of headlines; they suffer from fragmented timelines. A currency move hits in Karachi, a hydro or tourism policy shifts in Muzaffarabad, and remittance sentiment surfaces hours earlier across diaspora feeds in the Gulf and Britain. INDUSVALE is structured as a single bilingual desk to compress that gap: automated ingestion every three hours, live client-side FX ticks every sixty seconds, explicit delta tracking against prior snapshots, and a dedicated SOCIAL desk that surfaces community signals without laundering unverified rumors into fact.",
   "source_name": "INDUSVALE Editorial Board",
   "source_url": "https://indusvale.gt.tc",
-  "tags": ["editorial", "ajk", "markets", "diaspora"]
+  "tags": [
+    "editorial",
+    "ajk",
+    "markets",
+    "diaspora"
+  ],
+  "slug": "why-indusvale-connecting-the-mountain-to-sea-corridor-in-2026-12-24-90ef3b",
+  "image_url": "/media/why-indusvale-connecting-the-mountain-to-sea-corridor-in-2026-12-24-90ef3b.webp",
+  "image_is_ai": false,
+  "image_note": "Editorial archive photograph (Wikimedia Commons)"
 }
