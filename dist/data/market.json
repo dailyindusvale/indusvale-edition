@@ -8,7 +8,7 @@
   "wti_usd": 80.21,
   "brent_usd": 88.15,
   "kse100": 400700.0,
-  "petrol_pkr": 303.0,
+  "petrol_pkr": 305.0,
   "prev": {
     "usd_pkr": 267.57,
     "gbp_pkr": 341.16,
@@ -19,7 +19,7 @@
     "wti_usd": 80.93,
     "brent_usd": 90.8,
     "kse100": 401187.37,
-    "petrol_pkr": 303.0
+    "petrol_pkr": 305.0
   },
   "updated_at": "2026-12-29 02:16 PKT",
   "notes": {
@@ -35,7 +35,8 @@
     "gold_pkr_tola": 1.96,
     "wti_usd": -0.89,
     "brent_usd": -2.92,
-    "kse100": -0.29
+    "kse100": -0.29,
+    "petrol_pkr": 0.0
   },
   "sources": [
     "YahooFX",

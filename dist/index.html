@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily INDUSVALE — Global Broadsheet &amp; Markets Terminal</title>
-  <meta name="description" content="Bilingual digital broadsheet, weekly Kashmir magazine, permanent archive, 7-platform social radar, and live markets terminal." />
+  <title>Daily INDUSVALE — Pakistan &amp; Kashmir News, Petrol Price in Pakistan Today &amp; Live Markets</title>
+  <meta name="description" content="Petrol price in Pakistan today (Rs 305.00/L), High-Speed Diesel rates, live USD/PKR, Gold, KSE-100, bilingual Pakistan &amp; Kashmir news, 7-platform social radar, and weekly Kashmir magazine." />
+  <meta name="keywords" content="Petrol price in Pakistan, today petrol price in Pakistan, diesel price in Pakistan, OGRA petrol price today, Pakistan fuel rates, USD to PKR, gold rate in Pakistan, KSE-100, Kashmir news, Islamabad news, Daily INDUSVALE" />
+  <link rel="canonical" href="https://update.dailyindusvale.workers.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Daily INDUSVALE" />
+  <meta property="og:title" content="Daily INDUSVALE — Petrol Price in Pakistan Today, News &amp; Live Markets" />
+  <meta property="og:description" content="Live Petrol price in Pakistan today (Rs 305.00/L), USD/PKR, Gold, KSE-100, bilingual Pakistan &amp; Kashmir dispatches, and weekly magazine." />
+  <meta property="og:url" content="https://update.dailyindusvale.workers.dev/" />
   <meta name="theme-color" content="#111317" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -59,9 +66,11 @@
     .city-pill select { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:6px; padding:4px 8px; font-size:12px; font-weight:700; }
     .city-meta-item { color:var(--ink2); white-space:nowrap; }
     .city-temp { color:var(--gold); font-weight:700; white-space:nowrap; }
-    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:border-color .15s; touch-action:manipulation; }
+    .btn { background:var(--surface2); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 13px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; transition:border-color .15s; touch-action:manipulation; text-decoration:none; }
     .btn:hover { border-color:var(--gold); }
     .btn.accent { background:var(--red); border-color:var(--red); color:#fff; }
+    .btn.gold { border-color:var(--gold); color:var(--gold); }
+    .btn.fuel-btn { background:linear-gradient(135deg, #1E2430, #12161D); border-color:var(--gold); color:var(--gold); }
     .btn.install-btn { background:linear-gradient(135deg, #2E6F2B, #1F511D); border-color:var(--gold); color:#fff; }
 
     .container { max-width:1560px; margin:0 auto; padding:0 24px; }
@@ -79,6 +88,8 @@
     .desks { display:flex; gap:6px; flex-wrap:wrap; }
     .desk-tab { background:transparent; color:var(--ink2); border:1px solid var(--rule); border-radius:7px; padding:7px 14px; font-size:11.5px; font-weight:800; letter-spacing:.06em; cursor:pointer; }
     .desk-tab.active { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+    .desk-tab.daily-tab { border-color:var(--gold); color:var(--gold); }
+    .desk-tab.daily-tab.active { background:var(--gold); color:#111317; border-color:var(--gold); }
     .search { background:var(--surface); color:var(--ink); border:1px solid var(--rule); border-radius:8px; padding:8px 14px; font-size:12.5px; width:250px; max-width:100%; }
 
     .social-pills { display:flex; gap:7px; flex-wrap:wrap; margin-bottom:16px; }
@@ -154,8 +165,33 @@
     @media (max-width:1100px) { .full-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
     @media (max-width:680px) { .full-grid { grid-template-columns:1fr; } }
 
-    .mag-view { display:flex; flex-direction:column; gap:28px; margin-top:4px; }
+    .mag-view, .daily-view { display:flex; flex-direction:column; gap:24px; margin-top:4px; }
     .mag-issue-box { background:linear-gradient(145deg, rgba(154,91,19,.12), rgba(212,175,55,.05)); border:1px solid var(--gold); border-radius:16px; padding:24px; }
+    
+    .fuel-shell { display:flex; flex-direction:column; gap:20px; }
+    .fuel-head { display:flex; justify-content:space-between; align-items:flex-end; gap:14px; flex-wrap:wrap; }
+    .fuel-h2 { margin:4px 0 0; font-family:'Montserrat',sans-serif; font-size:clamp(20px,3vw,26px); line-height:1.25; }
+    .fuel-pill-price { background:var(--surface2); border:1px solid var(--gold); color:var(--gold); border-radius:9px; padding:8px 14px; font-size:12.5px; font-weight:800; }
+    .fuel-status { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; background:var(--surface); border:1px solid var(--rule); border-left:4px solid var(--green); border-radius:10px; padding:12px 16px; font-size:12.5px; color:var(--ink2); }
+    .fuel-status.hold { border-left-color:var(--gold); }
+    .fuel-status strong { color:var(--ink); }
+    .fuel-table-wrap { width:100%; overflow-x:auto; background:var(--surface); border:1px solid var(--rule); border-radius:12px; box-shadow:var(--shadow); }
+    .fuel-table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    .fuel-table th { text-align:left; padding:13px 16px; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); background:var(--surface2); border-bottom:1px solid var(--rule); white-space:nowrap; }
+    .fuel-table td { padding:14px 16px; border-bottom:1px solid var(--rule); vertical-align:middle; }
+    .fuel-table tr:last-child td { border-bottom:none; }
+    .fuel-table.compact th, .fuel-table.compact td { padding:9px 12px; font-size:12px; }
+    .fuel-unit { display:block; font-size:11px; color:var(--ink2); margin-top:2px; }
+    .fuel-today { font-size:15.5px; color:var(--ink); }
+    .fuel-sub-grid { display:grid; grid-template-columns:1fr 1.25fr; gap:18px; }
+    @media (max-width:900px) { .fuel-sub-grid { grid-template-columns:1fr; } }
+    .fuel-panel { background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:18px; }
+    .calc-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(105px, 1fr)); gap:10px; margin-bottom:14px; }
+    .calc-card { background:var(--surface2); border:1px solid var(--rule); border-radius:9px; padding:11px 12px; display:flex; flex-direction:column; gap:4px; }
+    .calc-card span { font-size:11px; color:var(--ink2); }
+    .calc-card strong { font-size:15px; color:var(--gold); }
+    .fuel-note { margin:0; font-size:12.5px; line-height:1.6; color:var(--ink2); }
+
 
     .filtered-view { margin-top:4px; }
     .archive-loader { margin:28px 0 10px; display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap; }
@@ -181,8 +217,8 @@
     @media (max-width:580px) { .ftr-grid { grid-template-columns:1fr; } }
     .ftr-col h4 { margin:0 0 11px; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); }
     .ftr-col ul { list-style:none; margin:0; padding:0; display:grid; gap:7px; }
-    .ftr-col button { background:none; border:none; padding:0; color:var(--ink); font-size:12.5px; cursor:pointer; text-align:left; }
-    .ftr-col button:hover { color:var(--gold); }
+    .ftr-col button, .ftr-col a { background:none; border:none; padding:0; color:var(--ink); font-size:12.5px; cursor:pointer; text-align:left; text-decoration:none; }
+    .ftr-col button:hover, .ftr-col a:hover { color:var(--gold); }
     .ftr-cta { display:flex; flex-direction:column; gap:10px; }
     .ftr-base { max-width:1560px; margin:26px auto 0; padding-top:16px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:11.5px; }
 
@@ -216,7 +252,7 @@
 <body>
   <div class="tape">
     <div class="tape-tag mono"><span class="tape-dot"></span>LIVE</div>
-    <div class="tape-mask"><div class="tape-track mono">USD/PKR 275.79 (▲ +3.07%)  •  GBP/PKR 352.32 (▲ +3.27%)  •  AED/PKR 75.10 (▲ +3.07%)  •  SAR/PKR 73.54 (▲ +3.07%)  •  GOLD/TOLA PKR 373,082 (▲ +1.96%)  •  WTI $80.21 (▼ -0.89%)  •  BRENT $88.15 (▼ -2.92%)  •  KSE-100 400,700.00 (▼ -0.29%)  •  PETROL PKR 303.00 (0.00%) &nbsp;&nbsp; • &nbsp;&nbsp; USD/PKR 275.79 (▲ +3.07%)  •  GBP/PKR 352.32 (▲ +3.27%)  •  AED/PKR 75.10 (▲ +3.07%)  •  SAR/PKR 73.54 (▲ +3.07%)  •  GOLD/TOLA PKR 373,082 (▲ +1.96%)  •  WTI $80.21 (▼ -0.89%)  •  BRENT $88.15 (▼ -2.92%)  •  KSE-100 400,700.00 (▼ -0.29%)  •  PETROL PKR 303.00 (0.00%)</div></div>
+    <div class="tape-mask"><div class="tape-track mono">PETROL PAKISTAN Rs 305.00 (0.00%)  •  USD/PKR 275.79 (▲ +3.07%)  •  GBP/PKR 352.32 (▲ +3.27%)  •  AED/PKR 75.10 (▲ +3.07%)  •  SAR/PKR 73.54 (▲ +3.07%)  •  GOLD/TOLA PKR 373,082 (▲ +1.96%)  •  WTI $80.21 (▼ -0.89%)  •  BRENT $88.15 (▼ -2.92%)  •  KSE-100 400,700.00 (▼ -0.29%) &nbsp;&nbsp; • &nbsp;&nbsp; PETROL PAKISTAN Rs 305.00 (0.00%)  •  USD/PKR 275.79 (▲ +3.07%)  •  GBP/PKR 352.32 (▲ +3.27%)  •  AED/PKR 75.10 (▲ +3.07%)  •  SAR/PKR 73.54 (▲ +3.07%)  •  GOLD/TOLA PKR 373,082 (▲ +1.96%)  •  WTI $80.21 (▼ -0.89%)  •  BRENT $88.15 (▼ -2.92%)  •  KSE-100 400,700.00 (▼ -0.29%)</div></div>
   </div>
 
   <header>
@@ -262,6 +298,7 @@
           <span class="city-meta-item" id="city-time">--:--</span>
           <span class="city-temp" id="weather-readout">--°C</span>
         </div>
+        <button class="btn fuel-btn mono" id="fuel-price-btn" type="button" title="Petrol price in Pakistan today">Fuel Price: Rs 305.00</button>
         <button class="btn install-btn hidden" id="install-app-btn" type="button">Install App</button>
         <button class="btn" id="theme-toggle" type="button">Light</button>
         <button class="btn accent" id="lang-toggle" type="button">EN / اردو</button>
@@ -287,6 +324,7 @@
         <button class="desk-tab" type="button" data-desk="MARKETS"><span class="en">MARKETS</span><span class="ur">مارکیٹس</span></button>
         <button class="desk-tab" type="button" data-desk="SOCIAL"><span class="en">SOCIAL</span><span class="ur">سوشل ریڈار</span></button>
         <button class="desk-tab" type="button" data-desk="MAGAZINE"><span class="en">MAGAZINE</span><span class="ur">میگزین</span></button>
+        <button class="desk-tab daily-tab" type="button" data-desk="DAILY" title="Petrol price in Pakistan today"><span class="en">DAILY</span><span class="ur">روزانہ نرخ</span></button>
       </div>
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
         <input class="search" type="search" id="search-input" placeholder="Search headlines, cities, archive..." />
@@ -478,7 +516,7 @@
             <div class="rail-head"><h3>Market Benchmarks</h3><span class="rail-tag mono">24H</span></div>
             <div class="watch-list mono">
               <div class="watch-row"><span>Brent Crude</span><span class="watch-right"><strong>$88.15</strong><span class="delta down">▼ -2.92%</span></span></div>
-              <div class="watch-row"><span>Petrol / Litre</span><span class="watch-right"><strong>Rs 303.00</strong><span class="delta flat">0.00%</span></span></div>
+              <div class="watch-row"><span><a href="/petrol-price-in-pakistan/" style="color:var(--gold);text-decoration:none;font-weight:700;">Petrol / Litre ↗</a></span><span class="watch-right"><strong>Rs 305.00</strong><span class="delta flat">0.00%</span></span></div>
               <div class="watch-row" id="k-inr"><span>INR / PKR</span><span class="watch-right"><strong class="v">Rs 2.95</strong><span class="delta up">▲ +2.38%</span></span></div>
               <div class="watch-row"><span>Permanent Archive</span><strong>344 stories</strong></div>
             </div>
@@ -1016,6 +1054,64 @@
       </div>
     </section>
 
+    <!-- Dedicated DAILY Fuel Price Section (Yesterday vs Today Table) -->
+    <section class="daily-view hidden" id="daily-view">
+      
+    <div class="fuel-shell">
+      <div class="fuel-head">
+        <div>
+          <span class="band-kicker mono">DAILY PAKISTAN ENERGY DESK · CHECKED 11:00 PM PKT (MON–FRI)</span>
+          <h2 class="en fuel-h2">Petrol Price in Pakistan Today — Yesterday vs Today Rates</h2>
+          <h2 class="ur rtl-ur fuel-h2" dir="rtl">پاکستان میں آج پیٹرول اور ڈیزل کی قیمت — کل اور آج کے نرخ</h2>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <a class="btn gold" href="/petrol-price-in-pakistan/">Direct SEO Link ↗</a>
+          <span class="mono fuel-pill-price">Petrol: Rs 305.00/L · Diesel: Rs 314.00/L</span>
+        </div>
+      </div>
+
+      <div class="fuel-status">
+        <div><strong>Status:</strong> Verified at 02:55 AM PKT — Rates Unchanged</div>
+        <div class="mono">Last Checked: 2026-12-29 02:55 PKT · Weekends &amp; Pakistan Holidays: No Revision</div>
+      </div>
+
+      <div class="fuel-table-wrap">
+        <table class="fuel-table">
+          <thead>
+            <tr>
+              <th><span class="en">Fuel Product</span><span class="ur">پیٹرولیم مصنوعات</span></th>
+              <th><span class="en">Yesterday Price</span><span class="ur">کل کی قیمت</span></th>
+              <th><span class="en">Today Price</span><span class="ur">آج کی قیمت</span></th>
+              <th><span class="en">Change</span><span class="ur">تبدیلی</span></th>
+              <th><span class="en">Effective Since</span><span class="ur">اطلاق کی تاریخ</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong class="en">Petrol (Super / MS)</strong><strong class="ur rtl-ur" dir="rtl">پیٹرول (سپر)</strong><span class="fuel-unit mono">Per Litre</span></td><td class="mono">Rs 305.00</td><td class="mono"><strong class="fuel-today">Rs 305.00</strong></td><td class="mono"><span class="delta flat">No Change (0.00%)</span></td><td class="mono">2026-12-25</td></tr><tr><td><strong class="en">High-Speed Diesel (HSD)</strong><strong class="ur rtl-ur" dir="rtl">ہائی اسپیڈ ڈیزل</strong><span class="fuel-unit mono">Per Litre</span></td><td class="mono">Rs 314.00</td><td class="mono"><strong class="fuel-today">Rs 314.00</strong></td><td class="mono"><span class="delta flat">No Change (0.00%)</span></td><td class="mono">2026-12-24</td></tr><tr><td><strong class="en">Kerosene Oil (SKO)</strong><strong class="ur rtl-ur" dir="rtl">مٹی کا تیل (کیروسین)</strong><span class="fuel-unit mono">Per Litre</span></td><td class="mono">Rs 229.34</td><td class="mono"><strong class="fuel-today">Rs 229.16</strong></td><td class="mono"><span class="delta up">▼ -Rs 0.18 (-0.08%)</span></td><td class="mono">2026-12-26</td></tr><tr><td><strong class="en">Light Diesel Oil (LDO)</strong><strong class="ur rtl-ur" dir="rtl">لائٹ ڈیزل آئل</strong><span class="fuel-unit mono">Per Litre</span></td><td class="mono">Rs 182.39</td><td class="mono"><strong class="fuel-today">Rs 183.55</strong></td><td class="mono"><span class="delta down">▲ +Rs 1.16 (+0.64%)</span></td><td class="mono">2026-12-24</td></tr><tr><td><strong class="en">Hi-Octane (HOBC)</strong><strong class="ur rtl-ur" dir="rtl">ہائی آکٹین</strong><span class="fuel-unit mono">Per Litre</span></td><td class="mono">Rs 385.00</td><td class="mono"><strong class="fuel-today">Rs 385.00</strong></td><td class="mono"><span class="delta flat">No Change (0.00%)</span></td><td class="mono">2026-12-08</td></tr><tr><td><strong class="en">LPG (Domestic)</strong><strong class="ur rtl-ur" dir="rtl">ایل پی جی (فی کلو)</strong><span class="fuel-unit mono">Per Kg</span></td><td class="mono">Rs 478.51</td><td class="mono"><strong class="fuel-today">Rs 478.51</strong></td><td class="mono"><span class="delta flat">No Change (0.00%)</span></td><td class="mono">2026-12-09</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="fuel-sub-grid">
+        <div class="fuel-panel">
+          <div class="band-kicker mono" style="margin-bottom:10px;">QUICK PETROL LITRE GUIDE (AT Rs 305.00/L)</div>
+          <div class="calc-grid"><div class="calc-card mono"><span>Rs 500</span><strong>1.64 L</strong></div><div class="calc-card mono"><span>Rs 1,000</span><strong>3.28 L</strong></div><div class="calc-card mono"><span>Rs 2,000</span><strong>6.56 L</strong></div><div class="calc-card mono"><span>Rs 3,000</span><strong>9.84 L</strong></div><div class="calc-card mono"><span>Rs 5,000</span><strong>16.39 L</strong></div></div>
+          <p class="fuel-note">Applies nationwide across Islamabad, Rawalpindi, Lahore, Karachi, Peshawar, Quetta, Muzaffarabad, and Mirpur under uniform OGRA notification (Hi-Octane varies slightly by depot). Rates are verified at 11:00 PM PKT on working days from Finance / Profit · Kerosene / LDO · OGDCL / Facebook · OGRA · OGRA / News · OGRA Official · PSO · Pakistan News Wires · Shareide Tracker · StartupPakistan OGRA and remain unchanged on Saturdays, Sundays, and Pakistan public holidays.</p>
+        </div>
+
+        <div class="fuel-panel">
+          <div class="band-kicker mono" style="margin-bottom:10px;">RECENT DAILY CHECKS &amp; REVISION HISTORY</div>
+          <div class="fuel-table-wrap">
+            <table class="fuel-table compact">
+              <thead><tr><th>Date</th><th>Petrol</th><th>Diesel</th><th>Kerosene</th><th>Note</th></tr></thead>
+              <tbody><tr><td class="mono">2026-12-29</td><td class="mono">Rs 305.00</td><td class="mono">Rs 314.00</td><td class="mono">Rs 229.16</td><td>Verified at 02:55 AM PKT — Rates Unchanged</td></tr><tr><td class="mono">2026-12-28</td><td class="mono">Rs 305.00</td><td class="mono">Rs 314.00</td><td class="mono">Rs 229.16</td><td>Rates retained by OGRA</td></tr><tr><td class="mono">2026-12-25</td><td class="mono">Rs 305.00</td><td class="mono">Rs 314.00</td><td class="mono">Rs 229.34</td><td>Petrol revised +Rs 2.00/L</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
     <section class="pre-footer">
       <div class="pf-left">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="40" height="40" fill="none" aria-hidden="true" style="flex-shrink:0;display:block;">
@@ -1027,7 +1123,7 @@
         <div class="pf-copy">
           <span class="brand-kicker">DAILY INDUSVALE · EDITORIAL NETWORK</span>
           <h3>Independent reporting from mountain to sea.</h3>
-          <p>Every dispatch permanently archived and AI-editor verified. Weekly Kashmir biographies, heritage tourism, 7-platform social radar, and live markets.</p>
+          <p>Every dispatch permanently archived and AI-editor verified. Daily petrol price in Pakistan, weekly Kashmir biographies, heritage tourism, 7-platform social radar, and live markets.</p>
         </div>
       </div>
       <div class="pf-actions">
@@ -1046,7 +1142,7 @@
   <path d="M10 49C18 44 26 53 34 48C42 43 48 51 54 47V54H10V49Z" fill="#C8102E"/>
   <path d="M47 11C51 14 52 19 48 23C44 20 43 15 47 11Z" fill="#2E6F2B"/>
 </svg><div class="brand-stack"><span class="brand-kicker">DAILY</span><span class="brand-name" style="font-size:18px;color:var(--ink);">INDUS<span>VALE</span></span></div></div>
-        <p style="margin:0;line-height:1.6;">Bilingual global broadsheet, weekly Kashmir magazine, and live markets terminal.</p>
+        <p style="margin:0;line-height:1.6;">Bilingual global broadsheet, daily petrol price in Pakistan tracker, weekly Kashmir magazine, and live markets terminal.</p>
       </div>
       <div class="ftr-col">
         <h4>Desks</h4>
@@ -1055,6 +1151,7 @@
           <li><button type="button" data-jump-desk="MARKETS">Markets</button></li>
           <li><button type="button" data-jump-desk="SOCIAL">Social Radar</button></li>
           <li><button type="button" data-jump-desk="MAGAZINE">Weekly Magazine</button></li>
+          <li><a href="/petrol-price-in-pakistan/">Petrol Price in Pakistan (Daily)</a></li>
         </ul>
       </div>
       <div class="ftr-col">
@@ -1392,10 +1489,21 @@
       const fpView = document.getElementById('frontpage-view');
       const fltView = document.getElementById('filtered-view');
       const magView = document.getElementById('mag-view');
+      const dailyView = document.getElementById('daily-view');
       const socPills = document.getElementById('social-pills');
       const bar = document.getElementById('filter-bar');
 
       socPills.classList.toggle('hidden', activeDesk !== 'SOCIAL');
+
+      if (activeDesk === 'DAILY') {
+        fpView.classList.add('hidden');
+        fltView.classList.add('hidden');
+        magView.classList.add('hidden');
+        dailyView.classList.remove('hidden');
+        bar.classList.add('hidden');
+        return;
+      }
+      dailyView.classList.add('hidden');
 
       if (activeDesk === 'MAGAZINE') {
         fpView.classList.add('hidden');
@@ -1404,7 +1512,6 @@
         bar.classList.add('hidden');
         return;
       }
-
       magView.classList.add('hidden');
 
       if (activeDesk === 'ALL' && activeCity === 'ALL' && !q) {
@@ -1448,6 +1555,17 @@
       document.getElementById('filter-label').textContent = `${parts.join(' · ')} — ${matches.length} ${matches.length === 1 ? 'story' : 'stories'}`;
     }
 
+    function openDailyFuel() {
+      activeDesk = 'DAILY';
+      activeCity = 'ALL';
+      document.getElementById('city-select').value = 'ALL';
+      document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'DAILY'));
+      loadWeather('ALL');
+      renderActiveView();
+      document.getElementById('desk-tabs').scrollIntoView({ behavior: 'smooth' });
+    }
+    document.getElementById('fuel-price-btn').addEventListener('click', openDailyFuel);
+
     function resetAll() {
       activeCity = 'ALL'; activeDesk = 'ALL'; activePlatform = 'ALL';
       document.getElementById('city-select').value = 'ALL';
@@ -1458,12 +1576,18 @@
       renderActiveView();
     }
 
-    document.getElementById('search-input').addEventListener('input', renderActiveView);
+    document.getElementById('search-input').addEventListener('input', () => {
+      if (activeDesk === 'DAILY' || activeDesk === 'MAGAZINE') {
+        activeDesk = 'ALL';
+        document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL'));
+      }
+      renderActiveView();
+    });
     document.getElementById('reset-filters').addEventListener('click', resetAll);
     document.getElementById('empty-reset').addEventListener('click', resetAll);
     document.getElementById('city-select').addEventListener('change', e => {
       activeCity = e.target.value;
-      if (activeDesk === 'MAGAZINE') {
+      if (activeDesk === 'MAGAZINE' || activeDesk === 'DAILY') {
         activeDesk = 'ALL';
         document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL'));
       }
@@ -1476,7 +1600,7 @@
       document.querySelectorAll('.desk-tab').forEach(t => t.classList.remove('active'));
       b.classList.add('active');
       activeDesk = b.dataset.desk;
-      if (activeDesk === 'MAGAZINE') { activeCity = 'ALL'; document.getElementById('city-select').value = 'ALL'; loadWeather('ALL'); }
+      if (activeDesk === 'MAGAZINE' || activeDesk === 'DAILY') { activeCity = 'ALL'; document.getElementById('city-select').value = 'ALL'; loadWeather('ALL'); }
       renderActiveView();
     });
     document.getElementById('social-pills').addEventListener('click', e => {
@@ -1490,13 +1614,13 @@
     document.querySelectorAll('[data-jump-desk]').forEach(b => b.addEventListener('click', () => {
       activeDesk = b.dataset.jumpDesk;
       document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === activeDesk));
-      if (activeDesk === 'MAGAZINE') { activeCity = 'ALL'; document.getElementById('city-select').value = 'ALL'; loadWeather('ALL'); }
+      if (activeDesk === 'MAGAZINE' || activeDesk === 'DAILY') { activeCity = 'ALL'; document.getElementById('city-select').value = 'ALL'; loadWeather('ALL'); }
       renderActiveView();
       document.getElementById('desk-tabs').scrollIntoView({ behavior: 'smooth' });
     }));
     document.querySelectorAll('[data-jump-city]').forEach(b => b.addEventListener('click', () => {
       activeCity = b.dataset.jumpCity;
-      if (activeDesk === 'MAGAZINE') { activeDesk = 'ALL'; document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL')); }
+      if (activeDesk === 'MAGAZINE' || activeDesk === 'DAILY') { activeDesk = 'ALL'; document.querySelectorAll('.desk-tab').forEach(t => t.classList.toggle('active', t.dataset.desk === 'ALL')); }
       document.getElementById('city-select').value = activeCity;
       loadWeather(activeCity);
       renderActiveView();

@@ -1,5 +1,5 @@
-const CACHE_NAME = 'indusvale-pwa-v4';
-const CORE_ASSETS = ['/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
+const CACHE_NAME = 'indusvale-pwa-v5';
+const CORE_ASSETS = ['/', '/petrol-price-in-pakistan/', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

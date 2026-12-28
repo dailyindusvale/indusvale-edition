@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://update.dailyindusvale.workers.dev/sitemap.xml

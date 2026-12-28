@@ -1,0 +1,107 @@
+{
+  "updated_at": "2026-12-29 02:55 PKT",
+  "price_date": "2026-12-29",
+  "status": "Verified at 02:55 AM PKT — Rates Unchanged",
+  "is_holiday_or_weekend": false,
+  "holiday_name": "",
+  "sources_checked": [
+    "Finance / Profit",
+    "Kerosene / LDO",
+    "OGDCL / Facebook",
+    "OGRA",
+    "OGRA / News",
+    "OGRA Official",
+    "PSO",
+    "Pakistan News Wires",
+    "Shareide Tracker",
+    "StartupPakistan OGRA"
+  ],
+  "products": {
+    "petrol": {
+      "name_en": "Petrol (Super / MS)",
+      "name_ur": "پیٹرول (سپر)",
+      "unit": "Litre",
+      "yesterday": 305.0,
+      "today": 305.0,
+      "effective_date": "2026-12-25",
+      "min_bound": 150.0,
+      "max_bound": 600.0
+    },
+    "hsd": {
+      "name_en": "High-Speed Diesel (HSD)",
+      "name_ur": "ہائی اسپیڈ ڈیزل",
+      "unit": "Litre",
+      "yesterday": 314.0,
+      "today": 314.0,
+      "effective_date": "2026-12-24",
+      "min_bound": 150.0,
+      "max_bound": 600.0
+    },
+    "kerosene": {
+      "name_en": "Kerosene Oil (SKO)",
+      "name_ur": "مٹی کا تیل (کیروسین)",
+      "unit": "Litre",
+      "yesterday": 229.34,
+      "today": 229.16,
+      "effective_date": "2026-12-26",
+      "min_bound": 100.0,
+      "max_bound": 500.0
+    },
+    "ldo": {
+      "name_en": "Light Diesel Oil (LDO)",
+      "name_ur": "لائٹ ڈیزل آئل",
+      "unit": "Litre",
+      "yesterday": 182.39,
+      "today": 183.55,
+      "effective_date": "2026-12-24",
+      "min_bound": 100.0,
+      "max_bound": 450.0
+    },
+    "hobc": {
+      "name_en": "Hi-Octane (HOBC)",
+      "name_ur": "ہائی آکٹین",
+      "unit": "Litre",
+      "yesterday": 385.0,
+      "today": 385.0,
+      "effective_date": "2026-12-08",
+      "min_bound": 200.0,
+      "max_bound": 700.0
+    },
+    "lpg": {
+      "name_en": "LPG (Domestic)",
+      "name_ur": "ایل پی جی (فی کلو)",
+      "unit": "Kg",
+      "yesterday": 478.51,
+      "today": 478.51,
+      "effective_date": "2026-12-09",
+      "min_bound": 150.0,
+      "max_bound": 850.0
+    }
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "petrol": 305.0,
+      "hsd": 314.0,
+      "kerosene": 229.16,
+      "ldo": 183.55,
+      "note": "Verified at 02:55 AM PKT — Rates Unchanged"
+    },
+    {
+      "date": "2026-12-28",
+      "petrol": 305.0,
+      "hsd": 314.0,
+      "kerosene": 229.16,
+      "ldo": 183.55,
+      "note": "Rates retained by OGRA"
+    },
+    {
+      "date": "2026-12-25",
+      "petrol": 305.0,
+      "hsd": 314.0,
+      "kerosene": 229.34,
+      "ldo": 183.55,
+      "note": "Petrol revised +Rs 2.00/L"
+    }
+  ]
+}

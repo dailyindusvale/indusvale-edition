@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Daily INDUSVALE",
   "short_name": "INDUSVALE",
-  "description": "Bilingual global broadsheet, Kashmir weekly magazine, 7-platform social radar, and live markets terminal.",
+  "description": "Petrol price in Pakistan today, bilingual broadsheet, Kashmir weekly magazine, 7-platform social radar, and live markets terminal.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
