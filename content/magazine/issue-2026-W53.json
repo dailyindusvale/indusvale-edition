@@ -1,6 +1,6 @@
 {
   "week": "2026-W53",
-  "published_at": "2026-12-29T00:57:55.064499+05:00",
+  "published_at": "2026-12-29T01:34:07.228817+05:00",
   "stories": [
     {
       "id": "weekly-2026-w53-weekly-digest-the-week-in-review-2026-12-29-061748",
@@ -9,7 +9,7 @@
       "region": "Weekly Edition",
       "cities": [],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T00:57:55.064499+05:00",
+      "published_at": "2026-12-29T01:34:07.228817+05:00",
       "title_en": "The Week in Review: Pakistan, Kashmir & Global Markets (2026-W53)",
       "title_ur": "ہفتہ وار جائزہ: پاکستان، کشمیر اور عالمی منڈیاں (2026-W53)",
       "summary_en": "Our weekly dossier connects the defining policy shifts, market movements, and regional dispatches across Pakistan, Kashmir, and global financial capitals.",
@@ -21,6 +21,7 @@
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "image_prompt": "Minimalist executive broadsheet newsroom overlooking snow-capped Himalayan mountains at sunrise, golden hour",
+      "wiki_query": "Islamabad Faisal Mosque Margalla Hills sunrise",
       "magazine_type": "weekly_digest",
       "magazine_week": "2026-W53",
       "tags": [
@@ -36,7 +37,7 @@
       "region": "Kashmir",
       "cities": [],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T00:57:55.064499+05:00",
+      "published_at": "2026-12-29T01:34:07.228817+05:00",
       "title_en": "Kashmir Business Tycoon Biography: Sir Anwar Pervez",
       "title_ur": "کشمیری کاروباری شخصیت: سر انور پرویز",
       "summary_en": "An executive profile of Sir Anwar Pervez (Founder of Bestway Group (Kashmir-Potohar Corridor Roots)), tracing how Kashmiri commercial heritage built enduring institutions across Global wholesale distribution, Bestway Cement, United Bank Limited, and UK-Pakistan commerce.",
@@ -48,6 +49,7 @@
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "image_prompt": "Prestigious modern glass and Kashmiri cedar architectural headquarters against misty mountain peaks, luxury editorial photography representing Sir Anwar Pervez",
+      "wiki_query": "London Canary Wharf financial headquarters architecture",
       "magazine_type": "kashmir_tycoon",
       "magazine_week": "2026-W53",
       "tags": [
@@ -63,7 +65,7 @@
       "region": "Srinagar",
       "cities": [],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T00:57:55.064499+05:00",
+      "published_at": "2026-12-29T01:34:07.228817+05:00",
       "title_en": "Kashmir Heritage & Tourism: Shalimar Bagh",
       "title_ur": "کشمیر کا تاریخی و سیاحتی ورثہ: شالیمار باغ",
       "summary_en": "Discovering Shalimar Bagh in Srinagar — 17th-century terraced Mughal garden famed for grand chinar avenues, black marble pavilions, and cascading water channels, a timeless monument of Kashmir's architectural and natural heritage.",
@@ -74,7 +76,8 @@
       "image_url": "/media/weekly-2026-w53-kashmir-heritage-kashmir-heritage-tourism-shalimar-2026-12-29-79e1c2.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
-      "image_prompt": "Breathtaking editorial travel photography of Shalimar Bagh in Srinagar, Kashmir, 17th-century terraced Mughal garden famed for grand chinar avenues, black marble pavilions, and cascading water channels, golden hour sunlight, ultra detailed",
+      "image_prompt": "Breathtaking editorial travel photography of Shalimar Bagh in Srinagar, Kashmir, 17th-century terraced Mughal garden famed for grand chinar avenues, black marble pavilions, and cascading water channels, golden hour sunlight",
+      "wiki_query": "Shalimar Bagh Srinagar Kashmir",
       "magazine_type": "kashmir_heritage",
       "magazine_week": "2026-W53",
       "tags": [
