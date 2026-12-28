@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28 07:39 PKT",
+  "generated_at": "2026-12-28 10:47 PKT",
   "counts": {
-    "news": 29,
-    "social": 0,
+    "news": 27,
+    "social": 5,
     "published": 16
   },
   "stories": [
@@ -26,6 +26,21 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-28",
+      "title_en": "Ousted Bangladesh PM Sheikh Hasina nears border for risky return as deadly violence erupts",
+      "title_ur": "Ousted Bangladesh PM Sheikh Hasina nears border for risky return as deadly violence erupts",
+      "summary_en": "Bangladesh’s ousted Prime Minister Sheikh Hasina landed in the Indian city of Kolkata on Monday and set off for the border in a bid to return home after more than two years in exile, as violence flared in Bangladesh, leaving at least one person dead and 20 injured. The.",
+      "summary_ur": "Bangladesh’s ousted Prime Minister Sheikh Hasina landed in the Indian city of Kolkata on Monday and set off for the border in a bid to return home after more than two years in exile, as violence flared in Bangladesh, leaving at least one person dead and 20 injured. The.",
+      "body_en": "Bangladesh’s ousted Prime Minister Sheikh Hasina landed in the Indian city of Kolkata on Monday and set off for the border in a bid to return home after more than two years in exile, as violence flared in Bangladesh, leaving at least one person dead and 20 injured. The. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Dawn",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "wire-2026-12-28-2",
+      "desk": "WIRE",
+      "region": "Dawn",
+      "date": "2026-12-28",
       "title_en": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
       "title_ur": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
       "summary_en": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera. The two neighbours have been locked in a cycle of.",
@@ -37,30 +52,15 @@
       ]
     },
     {
-      "id": "wire-2026-12-28-2",
-      "desk": "WIRE",
-      "region": "Dawn",
-      "date": "2026-12-28",
-      "title_en": "Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
-      "title_ur": "Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
-      "summary_en": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for.",
-      "summary_ur": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for.",
-      "body_en": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "wire-2026-12-28-3",
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-28",
-      "title_en": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
-      "title_ur": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
-      "summary_en": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’ statement came shortly after President.",
-      "summary_ur": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’ statement came shortly after President.",
-      "body_en": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’ statement came shortly after President. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "3 killed, over 290 rescued amid Kashmir snowfall",
+      "title_ur": "3 killed, over 290 rescued amid Kashmir snowfall",
+      "summary_en": "PEOPLE stand near the wreckage of the collapsed steel bridge over the Neelum River.—Reuters • One missing after Neelum bridge collapses • Heavy snowfall damages houses, roads • More snowfall likely today MUZAFFARABAD: At least three people were killed and six others injured in.",
+      "summary_ur": "PEOPLE stand near the wreckage of the collapsed steel bridge over the Neelum River.—Reuters • One missing after Neelum bridge collapses • Heavy snowfall damages houses, roads • More snowfall likely today MUZAFFARABAD: At least three people were killed and six others injured in.",
+      "body_en": "PEOPLE stand near the wreckage of the collapsed steel bridge over the Neelum River.—Reuters • One missing after Neelum bridge collapses • Heavy snowfall damages houses, roads • More snowfall likely today MUZAFFARABAD: At least three people were killed and six others injured in. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -71,11 +71,11 @@
       "desk": "WIRE",
       "region": "Dawn",
       "date": "2026-12-28",
-      "title_en": "Chenab in low flood at Punjab headworks after rains, release of water from India",
-      "title_ur": "Chenab in low flood at Punjab headworks after rains, release of water from India",
-      "summary_en": "LAHORE: The Chenab river at Marala, Khanki and Qadirabad headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. According to the Flood Forecasting.",
-      "summary_ur": "LAHORE: The Chenab river at Marala, Khanki and Qadirabad headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. According to the Flood Forecasting.",
-      "body_en": "LAHORE: The Chenab river at Marala, Khanki and Qadirabad headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. According to the Flood Forecasting. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Traders urge govt to refine, renegotiate several free-trade agreements",
+      "title_ur": "Traders urge govt to refine, renegotiate several free-trade agreements",
+      "summary_en": "LAHORE: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to review and renegotiate various free-trade agreements (FTAs), saying several of them were not negotiated properly and needed to be improved in the national interest. Speaking.",
+      "summary_ur": "LAHORE: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to review and renegotiate various free-trade agreements (FTAs), saying several of them were not negotiated properly and needed to be improved in the national interest. Speaking.",
+      "body_en": "LAHORE: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to review and renegotiate various free-trade agreements (FTAs), saying several of them were not negotiated properly and needed to be improved in the national interest. Speaking. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Dawn",
       "tags": [
         "wire"
@@ -86,11 +86,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "Trump won't sign China AI chip bill but will let it become law",
-      "title_ur": "Trump won't sign China AI chip bill but will let it become law",
-      "summary_en": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a.",
-      "summary_ur": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a.",
-      "body_en": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan Refinery restarts operations after fire shutdown",
+      "title_ur": "Pakistan Refinery restarts operations after fire shutdown",
+      "summary_en": "Pakistan Refinery Limited (PRL) said on Monday it had restarted refinery operations on December 27, nine days after a fire in the furnace area of its crude distillation unit forced a shutdown of the plant. “Further to the announcement made on December 21, 2026, we are pleased to.",
+      "summary_ur": "Pakistan Refinery Limited (PRL) said on Monday it had restarted refinery operations on December 27, nine days after a fire in the furnace area of its crude distillation unit forced a shutdown of the plant. “Further to the announcement made on December 21, 2026, we are pleased to.",
+      "body_en": "Pakistan Refinery Limited (PRL) said on Monday it had restarted refinery operations on December 27, nine days after a fire in the furnace area of its crude distillation unit forced a shutdown of the plant. “Further to the announcement made on December 21, 2026, we are pleased to. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -101,11 +101,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "PPP pledges to continue Benazir’s struggle for democracy",
-      "title_ur": "PPP pledges to continue Benazir’s struggle for democracy",
-      "summary_en": "RAWALPINDI: Pakistan Peoples Party (PPP) Rawalpindi City organised a large public gathering at Liaquat Bagh to mark the 19th death anniversary of former prime minister Benazir Bhutto, with party leaders and workers from Rawalpindi city and all districts and tehsils of the.",
-      "summary_ur": "RAWALPINDI: Pakistan Peoples Party (PPP) Rawalpindi City organised a large public gathering at Liaquat Bagh to mark the 19th death anniversary of former prime minister Benazir Bhutto, with party leaders and workers from Rawalpindi city and all districts and tehsils of the.",
-      "body_en": "RAWALPINDI: Pakistan Peoples Party (PPP) Rawalpindi City organised a large public gathering at Liaquat Bagh to mark the 19th death anniversary of former prime minister Benazir Bhutto, with party leaders and workers from Rawalpindi city and all districts and tehsils of the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+      "title_ur": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+      "summary_en": "NEW DELHI: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, more than two years after fleeing to New Delhi following a student-led uprising that toppled her 15-year government. Here is what is known about.",
+      "summary_ur": "NEW DELHI: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, more than two years after fleeing to New Delhi following a student-led uprising that toppled her 15-year government. Here is what is known about.",
+      "body_en": "NEW DELHI: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, more than two years after fleeing to New Delhi following a student-led uprising that toppled her 15-year government. Here is what is known about. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -116,11 +116,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "Kashmir observes Benazir’s 19th martyrdom anniversary with reverence",
-      "title_ur": "Kashmir observes Benazir’s 19th martyrdom anniversary with reverence",
-      "summary_en": "MIRPUR: Pakistan Peoples Party (PPP) activists and supporters across Azad Jammu and Kashmir on Sunday observed the 19th martyrdom anniversary of former Prime Minister and party chairperson Benazir Bhutto with solemnity and reverence, paying tribute to her political struggle and.",
-      "summary_ur": "MIRPUR: Pakistan Peoples Party (PPP) activists and supporters across Azad Jammu and Kashmir on Sunday observed the 19th martyrdom anniversary of former Prime Minister and party chairperson Benazir Bhutto with solemnity and reverence, paying tribute to her political struggle and.",
-      "body_en": "MIRPUR: Pakistan Peoples Party (PPP) activists and supporters across Azad Jammu and Kashmir on Sunday observed the 19th martyrdom anniversary of former Prime Minister and party chairperson Benazir Bhutto with solemnity and reverence, paying tribute to her political struggle and. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "PSX: equities observe buying in early trade",
+      "title_ur": "PSX: equities observe buying in early trade",
+      "summary_en": "A volatile session was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Monday. At 10am, the benchmark index hovered at 167,481.59, up 254.94 points or 0.15%. Buying was observed in.",
+      "summary_ur": "A volatile session was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Monday. At 10am, the benchmark index hovered at 167,481.59, up 254.94 points or 0.15%. Buying was observed in.",
+      "body_en": "A volatile session was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Monday. At 10am, the benchmark index hovered at 167,481.59, up 254.94 points or 0.15%. Buying was observed in. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -131,11 +131,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "KP launches decisive campaign against pollution",
-      "title_ur": "KP launches decisive campaign against pollution",
-      "summary_en": "PESHAWAR: Prioritising the protection of human life and the preservation of clean and healthy environment bestowed by nature, the government of Khyber Pakhtunkhwa, through its Climate Change, Forestry, Environment & Wildlife Department and the Environmental Protection Agency.",
-      "summary_ur": "PESHAWAR: Prioritising the protection of human life and the preservation of clean and healthy environment bestowed by nature, the government of Khyber Pakhtunkhwa, through its Climate Change, Forestry, Environment & Wildlife Department and the Environmental Protection Agency.",
-      "body_en": "PESHAWAR: Prioritising the protection of human life and the preservation of clean and healthy environment bestowed by nature, the government of Khyber Pakhtunkhwa, through its Climate Change, Forestry, Environment & Wildlife Department and the Environmental Protection Agency. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+      "title_ur": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+      "summary_en": "Malayan Banking said it has restricted web banking access for its clients in Singapore after a cybersecurity incident ​led to unauthorised money transfers amounting to S$227,000 ($174,803.63). Maybank said ‌in a Sunday statement that access to its ‘Maybank2u SG’ web banking.",
+      "summary_ur": "Malayan Banking said it has restricted web banking access for its clients in Singapore after a cybersecurity incident ​led to unauthorised money transfers amounting to S$227,000 ($174,803.63). Maybank said ‌in a Sunday statement that access to its ‘Maybank2u SG’ web banking.",
+      "body_en": "Malayan Banking said it has restricted web banking access for its clients in Singapore after a cybersecurity incident ​led to unauthorised money transfers amounting to S$227,000 ($174,803.63). Maybank said ‌in a Sunday statement that access to its ‘Maybank2u SG’ web banking. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -146,11 +146,11 @@
       "desk": "MARKETS",
       "region": "Business Recorder",
       "date": "2026-12-28",
-      "title_en": "KP introduces surveillance system to protect forests",
-      "title_ur": "KP introduces surveillance system to protect forests",
-      "summary_en": "PESHAWAR: The Khyber Pakhtunkhwa government has decided to introduce a modern surveillance and command system to protect forests from wildfires through advanced technology. Advisor to the Governor Khyber Pakhtunkhwa Tariq Mahmood Pasha said that a comprehensive system has been.",
-      "summary_ur": "PESHAWAR: The Khyber Pakhtunkhwa government has decided to introduce a modern surveillance and command system to protect forests from wildfires through advanced technology. Advisor to the Governor Khyber Pakhtunkhwa Tariq Mahmood Pasha said that a comprehensive system has been.",
-      "body_en": "PESHAWAR: The Khyber Pakhtunkhwa government has decided to introduce a modern surveillance and command system to protect forests from wildfires through advanced technology. Advisor to the Governor Khyber Pakhtunkhwa Tariq Mahmood Pasha said that a comprehensive system has been. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+      "title_ur": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+      "summary_en": "TOKYO: Bank of Japan policymakers debated the inflationary impact of a weak yen at the December meeting, ‌with one board member saying the currency’s moves were among the most important factors affecting domestic prices, a summary of opinions showed on Monday. Others also warned.",
+      "summary_ur": "TOKYO: Bank of Japan policymakers debated the inflationary impact of a weak yen at the December meeting, ‌with one board member saying the currency’s moves were among the most important factors affecting domestic prices, a summary of opinions showed on Monday. Others also warned.",
+      "body_en": "TOKYO: Bank of Japan policymakers debated the inflationary impact of a weak yen at the December meeting, ‌with one board member saying the currency’s moves were among the most important factors affecting domestic prices, a summary of opinions showed on Monday. Others also warned. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Business Recorder",
       "tags": [
         "markets"
@@ -161,11 +161,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-28",
-      "title_en": "‘Sindh’s jugular vein’: Pakistan president opposes creation of Karachi province",
-      "title_ur": "‘Sindh’s jugular vein’: Pakistan president opposes creation of Karachi province",
-      "summary_en": "‘Sindh’s jugular vein’: Pakistan president opposes creation of Karachi province Arab News PK",
-      "summary_ur": "‘Sindh’s jugular vein’: Pakistan president opposes creation of Karachi province Arab News PK",
-      "body_en": "‘Sindh’s jugular vein’: Pakistan president opposes creation of Karachi province Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "From Peshawar to Dubai, Pakistani teacher preserves generations of Pashtun memories through a winter cookie",
+      "title_ur": "From Peshawar to Dubai, Pakistani teacher preserves generations of Pashtun memories through a winter cookie",
+      "summary_en": "From Peshawar to Dubai, Pakistani teacher preserves generations of Pashtun memories through a winter cookie Arab News PK",
+      "summary_ur": "From Peshawar to Dubai, Pakistani teacher preserves generations of Pashtun memories through a winter cookie Arab News PK",
+      "body_en": "From Peshawar to Dubai, Pakistani teacher preserves generations of Pashtun memories through a winter cookie Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -176,11 +176,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-28",
-      "title_en": "President's Cup One-Day tournament to commence in Karachi from Monday - Pakistan Cricket Board (PCB)",
-      "title_ur": "President's Cup One-Day tournament to commence in Karachi from Monday - Pakistan Cricket Board (PCB)",
-      "summary_en": "President's Cup One-Day tournament to commence in Karachi from Monday Pakistan Cricket Board (PCB)",
-      "summary_ur": "President's Cup One-Day tournament to commence in Karachi from Monday Pakistan Cricket Board (PCB)",
-      "body_en": "President's Cup One-Day tournament to commence in Karachi from Monday Pakistan Cricket Board (PCB) Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "“Karachi is jugular vein of Sindh”: Pakistan President Zardari rejects division; Bilawal Bhutto admits economic crisis",
+      "title_ur": "“Karachi is jugular vein of Sindh”: Pakistan President Zardari rejects division; Bilawal Bhutto admits economic crisis",
+      "summary_en": "“Karachi is jugular vein of Sindh”: Pakistan President Zardari rejects division; Bilawal Bhutto admits economic crisis Organiser",
+      "summary_ur": "“Karachi is jugular vein of Sindh”: Pakistan President Zardari rejects division; Bilawal Bhutto admits economic crisis Organiser",
+      "body_en": "“Karachi is jugular vein of Sindh”: Pakistan President Zardari rejects division; Bilawal Bhutto admits economic crisis Organiser Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -206,11 +206,11 @@
       "desk": "WIRE",
       "region": "Pakistan",
       "date": "2026-12-28",
-      "title_en": "Economy survives shock, not slump",
-      "title_ur": "Economy survives shock, not slump",
-      "summary_en": "Economy survives shock, not slump The Express Tribune",
-      "summary_ur": "Economy survives shock, not slump The Express Tribune",
-      "body_en": "Economy survives shock, not slump The Express Tribune Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "President's Cup One-Day tournament to commence in Karachi from Monday - Pakistan Cricket Board (PCB)",
+      "title_ur": "President's Cup One-Day tournament to commence in Karachi from Monday - Pakistan Cricket Board (PCB)",
+      "summary_en": "President's Cup One-Day tournament to commence in Karachi from Monday Pakistan Cricket Board (PCB)",
+      "summary_ur": "President's Cup One-Day tournament to commence in Karachi from Monday Pakistan Cricket Board (PCB)",
+      "body_en": "President's Cup One-Day tournament to commence in Karachi from Monday Pakistan Cricket Board (PCB) Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Pakistan",
       "tags": [
         "wire"
@@ -219,14 +219,14 @@
     {
       "id": "wire-2026-12-28-14",
       "desk": "WIRE",
-      "region": "Pakistan",
+      "region": "Kashmir",
       "date": "2026-12-28",
-      "title_en": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "title_ur": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "summary_en": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues WHEC.com",
-      "summary_ur": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues WHEC.com",
-      "body_en": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues WHEC.com Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
+      "title_en": "Kashmir: Srinagar sees heaviest snowfall in decades",
+      "title_ur": "Kashmir: Srinagar sees heaviest snowfall in decades",
+      "summary_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
+      "summary_ur": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
+      "body_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "Kashmir",
       "tags": [
         "wire"
       ]
@@ -236,11 +236,11 @@
       "desk": "WIRE",
       "region": "Kashmir",
       "date": "2026-12-28",
-      "title_en": "Kashmir: Srinagar sees heaviest snowfall in decades",
-      "title_ur": "Kashmir: Srinagar sees heaviest snowfall in decades",
-      "summary_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
-      "summary_ur": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
-      "body_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "title_en": "Pakistan army rescues 14 travelers stranded in Azad Kashmir’s snow-hit Leepa Valley",
+      "title_ur": "Pakistan army rescues 14 travelers stranded in Azad Kashmir’s snow-hit Leepa Valley",
+      "summary_en": "Pakistan army rescues 14 travelers stranded in Azad Kashmir’s snow-hit Leepa Valley Arab News PK",
+      "summary_ur": "Pakistan army rescues 14 travelers stranded in Azad Kashmir’s snow-hit Leepa Valley Arab News PK",
+      "body_en": "Pakistan army rescues 14 travelers stranded in Azad Kashmir’s snow-hit Leepa Valley Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
       "source_name": "Kashmir",
       "tags": [
         "wire"
