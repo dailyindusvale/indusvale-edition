@@ -48,16 +48,16 @@ FAVICON_URI = "data:image/svg+xml," + quote(LOGO_SVG)
 CITIES = [
     ("ALL", "33.6844", "73.0479", "All Cities", "Asia/Karachi", ["all"]),
     ("Karachi", "24.8607", "67.0011", "Karachi", "Asia/Karachi", ["karachi", "sindh", "psx", "kse", "sbp", "hyderabad", "mqm"]),
-    ("Lahore", "31.5204", "74.3587", "Lahore", "Asia/Karachi", ["lahore", "punjab", "multan", "faisalabad", "sialkot"]),
-    ("Islamabad", "33.6844", "73.0479", "Islamabad", "Asia/Karachi", ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "federal"]),
+    ("Lahore", "31.5204", "74.3587", "Lahore", "Asia/Karachi", ["lahore", "punjab", "multan", "faisalabad", "sialkot", "motorway"]),
+    ("Islamabad", "33.6844", "73.0479", "Islamabad", "Asia/Karachi", ["islamabad", "rawalpindi", "parliament", "senate", "ecc", "cda", "federal"]),
     ("Quetta", "30.1798", "66.9750", "Quetta", "Asia/Karachi", ["quetta", "balochistan", "gwadar", "kalat"]),
     ("Peshawar", "34.0151", "71.5249", "Peshawar", "Asia/Karachi", ["peshawar", "khyber", "kp", "kpk", "swat", "bannu"]),
     ("Muzaffarabad", "34.3700", "73.4711", "Muzaffarabad", "Asia/Karachi", ["muzaffarabad", "neelum", "sharda", "poonch", "bagh", "rawalakot"]),
     ("Mirpur", "33.1478", "73.7518", "Mirpur", "Asia/Karachi", ["mirpur", "mangla", "kotli", "bhimber"]),
     ("Skardu", "35.2971", "75.6333", "Skardu", "Asia/Karachi", ["skardu", "baltistan", "karakoram", "kharpocho"]),
     ("Gilgit", "35.9208", "74.3080", "Gilgit", "Asia/Karachi", ["gilgit", "hunza", "diamer"]),
-    ("Srinagar", "34.0837", "74.7973", "Srinagar", "Asia/Kolkata", ["srinagar", "dal lake", "sonamarg", "gurez", "jammu", "kashmir valley"]),
-    ("Singapore", "1.3521", "103.8198", "Singapore", "Asia/Singapore", ["singapore"]),
+    ("Srinagar", "34.0837", "74.7973", "Srinagar", "Asia/Kolkata", ["srinagar", "dal lake", "sonamarg", "gurez", "jammu", "kashmir"]),
+    ("Singapore", "1.3521", "103.8198", "Singapore", "Asia/Singapore", ["singapore", "changi", "mrt"]),
     ("Dubai", "25.2048", "55.2708", "Dubai", "Asia/Dubai", ["dubai", "uae", "abu dhabi", "emirates"]),
     ("Kuala Lumpur", "3.1390", "101.6869", "Kuala Lumpur", "Asia/Kuala_Lumpur", ["kuala lumpur", "malaysia", "malaysian"]),
     ("Sydney", "-33.8688", "151.2093", "Sydney", "Australia/Sydney", ["sydney", "australia", "australian"]),
@@ -68,7 +68,7 @@ CITIES = [
     ("London", "51.5072", "-0.1276", "London", "Europe/London", ["london", "britain", "british", "ftse"]),
     ("Oslo", "59.9139", "10.7522", "Oslo", "Europe/Oslo", ["oslo", "norway", "norwegian"]),
     ("Barcelona", "41.3874", "2.1686", "Barcelona", "Europe/Madrid", ["barcelona", "spain", "spanish"]),
-    ("New York", "40.7128", "-74.0060", "New York", "America/New_York", ["new york", "wall street", "nasdaq"]),
+    ("New York", "40.7128", "-74.0060", "New York", "America/New_York", ["new york", "wall street", "nasdaq", "nyc"]),
     ("Houston", "29.7604", "-95.3698", "Houston", "America/Chicago", ["houston", "texas"]),
     ("Las Vegas", "36.1699", "-115.1398", "Las Vegas", "America/Los_Angeles", ["las vegas", "nevada"]),
     ("Rio de Janeiro", "-22.9068", "-43.1729", "Rio de Janeiro", "America/Sao_Paulo", ["rio de janeiro", "brazil", "brazilian"]),
@@ -225,7 +225,7 @@ def normalize_loaded_story(raw, force_desk=None):
 
 
 def load_separated_content():
-    # 1. Weekly Magazine issues (strictly deduplicated: max 1 per (week, magazine_type) => 3 clean cards/week!)
+    # 1. ALL Old & New Weekly Magazine Issues (permanently retained, strictly 3 cards/week)
     magazine_issues = {}
     if MAGAZINE_DIR.exists():
         for p in sorted(MAGAZINE_DIR.glob("issue-*.json"), reverse=True):
@@ -244,7 +244,6 @@ def load_separated_content():
             except Exception as exc:
                 print(f"Skip magazine {p.name}: {exc}")
 
-    # Manual magazine features
     manual_mag = []
     if MANUAL_DIR.exists():
         for p in sorted(MANUAL_DIR.glob("*.json"), reverse=True):
@@ -264,7 +263,7 @@ def load_separated_content():
         mag_stories.extend(ordered)
     mag_stories.extend(manual_mag)
 
-    # 2. Main News / Markets / Social Permanent Archive (ZERO Magazine bleed!)
+    # 2. Permanent News / Markets / Social Archive (ZERO Magazine bleed)
     raw_news = []
     if ARCHIVE_FILE.exists():
         try:
@@ -293,35 +292,20 @@ def load_separated_content():
     return news_stories, mag_stories
 
 
-def minimal_editorial_svg(desk, region):
-    accent = {"WIRE": "#C8102E", "MARKETS": "#2E6F2B", "SOCIAL": "#2563EB", "MAGAZINE": "#D4AF37"}.get(desk, "#C8102E")
-    return (
-        f'<div class="minimal-art desk-{html.escape(desk.lower())}">'
-        f'<svg viewBox="0 0 640 200" preserveAspectRatio="none" aria-hidden="true">'
-        f'<rect width="640" height="200" fill="#141820"/>'
-        f'<path d="M0 165 L140 85 L250 135 L390 60 L530 130 L640 90 L640 200 L0 200 Z" fill="{accent}" fill-opacity="0.20"/>'
-        f'<path d="M0 180 Q160 148 320 175 T640 168 L640 200 L0 200 Z" fill="#D4AF37" fill-opacity="0.16"/>'
-        f'<line x1="24" y1="26" x2="96" y2="26" stroke="{accent}" stroke-width="3"/>'
-        f'</svg>'
-        f'<span class="minimal-art-label mono">{html.escape(desk)} · {html.escape(region.upper())}</span>'
-        f'</div>'
-    )
-
-
 def render_media_block(s, large=False):
     img = s.get("image_url") or ""
-    if img:
-        ai_note = ""
-        if s.get("image_is_ai"):
-            note_text = html.escape(s.get("image_note") or "AI-generated editorial image")
-            ai_note = f'<figcaption class="ai-note">Note: {note_text}</figcaption>'
-        cls = "story-media large" if large else "story-media"
-        return (
-            f'<figure class="{cls}">'
-            f'<img src="{html.escape(img)}" alt="{html.escape(s["title_en"])}" loading="lazy" onerror="this.closest(\'figure\').style.display=\'none\'" />'
-            f'{ai_note}</figure>'
-        )
-    return minimal_editorial_svg(s["desk"], s["region"])
+    if not img:
+        return ""
+    note_html = ""
+    if s.get("image_is_ai"):
+        note_text = html.escape(s.get("image_note") or "AI-generated editorial image")
+        note_html = f'<figcaption class="ai-note">Note: {note_text}</figcaption>'
+    cls = "story-media large" if large else "story-media"
+    return (
+        f'<figure class="{cls}">'
+        f'<img src="{html.escape(img)}" alt="{html.escape(s["title_en"])}" loading="lazy" />'
+        f'{note_html}</figure>'
+    )
 
 
 def render_card(s, is_lead=False):
@@ -338,7 +322,7 @@ def render_card(s, is_lead=False):
     elif s.get("magazine_type") == "weekly_digest":
         pin = '<span class="pin">WEEKLY DIGEST</span>'
     elif s.get("manual"):
-        pin = '<span class="pin">FEATURE</span>'
+        pin = '<span class="pin">EDITORIAL SPECIAL</span>'
 
     cities_str = " ".join(s.get("cities") or [])
     search_blob = f"{s['title_en']} {s['summary_en']} {s['region']} {cities_str} {s['desk']} {s['platform']} {s['source_name']}".lower()
@@ -402,11 +386,10 @@ def write_story_pages(all_stories):
         ur_paras = [" ".join(ur_sents[i:i + 2]) for i in range(0, len(ur_sents), 2)] or [s["summary_ur"]]
         body_ur_html = "".join(f"<p>{html.escape(p)}</p>" for p in ur_paras)
 
+        media_block = ""
         if s["image_url"]:
             note_html = f'<figcaption class="ai-note">Note: {html.escape(s["image_note"] or "AI-generated editorial image")}</figcaption>' if s["image_is_ai"] else ""
             media_block = f'<figure class="hero-fig"><img src="{html.escape(s["image_url"])}" alt="{html.escape(s["title_en"])}" />{note_html}</figure>'
-        else:
-            media_block = minimal_editorial_svg(s["desk"], s["region"])
 
         og_img_meta = f'<meta property="og:image" content="{html.escape(og_img)}" />\n  <meta name="twitter:image" content="{html.escape(og_img)}" />' if og_img else ""
         page = STORY_PAGE_TEMPLATE
@@ -448,7 +431,6 @@ def write_archive_index_and_shards(news_stories):
         for s in news_stories
     ]
 
-    # Compact index for instant on-demand city/desk/social/search lookup across 100% of permanent archive
     (archive_out / "index.json").write_text(json.dumps(compact_all, ensure_ascii=False), encoding="utf-8")
 
     pages = [compact_all[i:i + ARCHIVE_PAGE_SIZE] for i in range(0, len(compact_all), ARCHIVE_PAGE_SIZE)]
@@ -522,9 +504,6 @@ STORY_PAGE_TEMPLATE = """<!DOCTYPE html>
     body.urdu .dek.ur { border-left:none; border-right:3px solid var(--gold); padding-left:0; padding-right:14px; }
     .hero-fig { margin:0 0 24px; background:var(--surface); border:1px solid var(--rule); border-radius:12px; overflow:hidden; }
     .hero-fig img { width:100%; height:auto; display:block; aspect-ratio:16/9; object-fit:cover; }
-    .minimal-art { position:relative; margin:0 0 24px; border-radius:12px; overflow:hidden; border:1px solid var(--rule); height:180px; }
-    .minimal-art svg { width:100%; height:100%; display:block; }
-    .minimal-art-label { position:absolute; left:18px; bottom:14px; font-size:11px; font-weight:700; color:#E6ECF2; letter-spacing:.12em; }
     .ai-note { padding:8px 14px; font-size:11.5px; color:var(--gold); background:var(--surface2); border-top:1px solid var(--rule); font-weight:600; }
     .prose p { font-size:16px; margin:0 0 16px; color:var(--ink); }
     .share-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:28px 0; padding:16px; background:var(--surface); border:1px solid var(--rule); border-radius:12px; }
@@ -597,7 +576,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daily INDUSVALE — Global Broadsheet &amp; Markets Terminal</title>
-  <meta name="description" content="Bilingual digital broadsheet, weekly Kashmir magazine, permanent archive, and live markets terminal." />
+  <meta name="description" content="Bilingual digital broadsheet, weekly Kashmir magazine, permanent archive, 7-platform social radar, and live markets terminal." />
   <link rel="icon" type="image/svg+xml" href="__FAVICON__" />
   <link rel="apple-touch-icon" href="__FAVICON__" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -687,11 +666,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     .story-media img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; }
     .ai-note { padding:5px 12px; font-size:10.5px; font-weight:700; color:var(--gold); background:rgba(11,13,17,.9); letter-spacing:.03em; }
 
-    .minimal-art { margin:-20px -20px 6px; height:96px; position:relative; border-bottom:1px solid var(--rule); overflow:hidden; }
-    .story.lead .minimal-art { margin:-24px -26px 10px; height:145px; }
-    .minimal-art svg { width:100%; height:100%; display:block; }
-    .minimal-art-label { position:absolute; left:16px; bottom:10px; font-size:10px; font-weight:800; letter-spacing:.14em; color:#D8E1EC; opacity:.85; }
-
     .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:11px; color:var(--ink2); }
     .badge { padding:2px 8px; border-radius:4px; font-size:10px; font-weight:800; letter-spacing:.07em; color:#fff; background:var(--red); }
     .badge.desk-markets { background:var(--green); } .badge.desk-social { background:#1D4ED8; } .badge.desk-magazine { background:#9A5B13; }
@@ -745,7 +719,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     @media (max-width:1100px) { .full-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
     @media (max-width:680px) { .full-grid { grid-template-columns:1fr; } }
 
-    /* Dedicated Magazine Section (Strictly shown ONLY under MAGAZINE tab!) */
     .mag-view { display:flex; flex-direction:column; gap:28px; margin-top:4px; }
     .mag-issue-box { background:linear-gradient(145deg, rgba(154,91,19,.12), rgba(212,175,55,.05)); border:1px solid var(--gold); border-radius:16px; padding:24px; }
 
@@ -845,6 +818,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       <button class="soc-pill active" type="button" data-platform="ALL">All Social</button>
       <button class="soc-pill" type="button" data-platform="REDDIT">Reddit</button>
       <button class="soc-pill" type="button" data-platform="X">X</button>
+      <button class="soc-pill" type="button" data-platform="THREADS">Threads</button>
       <button class="soc-pill" type="button" data-platform="YOUTUBE">YouTube</button>
       <button class="soc-pill" type="button" data-platform="FACEBOOK">Facebook</button>
       <button class="soc-pill" type="button" data-platform="INSTAGRAM">Instagram</button>
@@ -856,7 +830,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       <button class="btn" type="button" id="reset-filters">Show All</button>
     </div>
 
-    <!-- Default Front Page View (Wire + Markets + Social, ZERO Magazine bleed!) -->
+    <!-- Front Page View (Wire + Markets + Social, ZERO Magazine bleed) -->
     <div id="frontpage-view">
       <main class="broadsheet">
         <section class="top-grid" id="grid">
@@ -865,7 +839,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
 
         <aside class="sidebar">
           <div class="rail-card">
-            <div class="rail-head"><h3>Breaking Radar</h3><span class="rail-tag mono">LIVE</span></div>
+            <div class="rail-head"><h3>Breaking &amp; Social Radar</h3><span class="rail-tag mono">LIVE</span></div>
             <ul class="rail-list">__RAIL_HTML__</ul>
           </div>
           <div class="rail-card">
@@ -903,7 +877,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       </div>
     </div>
 
-    <!-- Dynamic Filtered View (Instant Full-Archive Search across ALL 28 Cities, Desks & 6 Social Platforms) -->
+    <!-- Instant Full-Archive Filtered View (28 Cities + 7 Social Platforms + Desks) -->
     <section class="filtered-view hidden" id="filtered-view">
       <div class="full-grid" id="filtered-grid"></div>
       <div class="empty-global hidden" id="empty-state">
@@ -912,7 +886,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       </div>
     </section>
 
-    <!-- Dedicated Weekly Magazine View (Shown ONLY when MAGAZINE tab is active) -->
+    <!-- Dedicated Weekly Magazine Archive View (All Past & Current Issues) -->
     <section class="mag-view hidden" id="mag-view">
       __MAGAZINE_HTML__
     </section>
@@ -923,7 +897,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
         <div class="pf-copy">
           <span class="brand-kicker">DAILY INDUSVALE · EDITORIAL NETWORK</span>
           <h3>Independent reporting from mountain to sea.</h3>
-          <p>Every dispatch permanently archived. Weekly Kashmir biographies, heritage tourism, and live global markets—built for clarity.</p>
+          <p>Every dispatch permanently archived and AI-editor verified. Weekly Kashmir biographies, heritage tourism, 7-platform social radar, and live markets.</p>
         </div>
       </div>
       <div class="pf-actions">
@@ -976,7 +950,7 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     </div>
     <div class="ftr-base">
       <span>Daily INDUSVALE · Brand Book v3.0 · Permanent Archive (__TOTAL_STORIES__ dispatches)</span>
-      <span>Privacy-first submissions · Direct editorial sync</span>
+      <span>AI Editor Verified · Privacy-first submissions</span>
     </div>
   </footer>
 
@@ -1055,7 +1029,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     let fullArchiveIndex = null;
     const loadedSlugs = new Set(Array.from(document.querySelectorAll('#frontpage-view article.story[data-slug]')).map(el => el.dataset.slug));
 
-    // Theme & Language Persistence
     const themeBtn = document.getElementById('theme-toggle');
     function setTheme(t) {
       document.documentElement.dataset.theme = t;
@@ -1072,7 +1045,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     try { if (localStorage.getItem('indusvale_lang') === 'ur') setLang(true); } catch (_) {}
     document.getElementById('lang-toggle').addEventListener('click', () => setLang(!document.body.classList.contains('urdu')));
 
-    // Live City Date, Time & Temperature
     function updateCityClock() {
       const info = CITIES[activeCity] || CITIES['ALL'];
       const tz = info.tz || 'Asia/Karachi';
@@ -1093,7 +1065,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     loadWeather('ALL');
     setInterval(updateCityClock, 30000);
 
-    // Notifications
     function toast(msg, warn = false) {
       const el = document.getElementById('toast');
       document.getElementById('toast-text').textContent = msg;
@@ -1121,8 +1092,8 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       art.dataset.desk = s.desk;
       art.dataset.slug = s.slug;
       const media = s.image_url
-        ? `<figure class="story-media"><img src="${esc(s.image_url)}" alt="${esc(s.title_en)}" loading="lazy" onerror="this.closest('figure').style.display='none'" />${s.image_is_ai ? `<figcaption class="ai-note">Note: ${esc(s.image_note || 'AI-generated editorial image')}</figcaption>` : ''}</figure>`
-        : `<div class="minimal-art"><svg viewBox="0 0 640 200" preserveAspectRatio="none"><rect width="640" height="200" fill="#141820"/><path d="M0 165 L140 85 L250 135 L390 60 L530 130 L640 90 L640 200 L0 200 Z" fill="#C8102E" fill-opacity="0.20"/></svg><span class="minimal-art-label mono">${esc(s.desk)} · ${esc((s.region || '').toUpperCase())}</span></div>`;
+        ? `<figure class="story-media"><img src="${esc(s.image_url)}" alt="${esc(s.title_en)}" loading="lazy" />${s.image_is_ai ? `<figcaption class="ai-note">Note: ${esc(s.image_note || 'AI-generated editorial image')}</figcaption>` : ''}</figure>`
+        : '';
       const pin = s.platform ? `<span class="pin platform-pin">${esc(s.platform)}</span>` : '';
       const urCls = s.has_ur ? 'ur rtl-ur' : 'ur';
       const urDir = s.has_ur ? 'dir="rtl"' : 'dir="ltr"';
@@ -1138,15 +1109,11 @@ HOME_TEMPLATE = """<!DOCTYPE html>
 
     async function getArchiveIndex() {
       if (fullArchiveIndex) return fullArchiveIndex;
-      try {
-        fullArchiveIndex = await (await fetch('/archive/index.json')).json();
-      } catch (_) {
-        fullArchiveIndex = [];
-      }
+      try { fullArchiveIndex = await (await fetch('/archive/index.json')).json(); }
+      catch (_) { fullArchiveIndex = []; }
       return fullArchiveIndex;
     }
 
-    // Front Page Pagination
     const loadMoreBtn = document.getElementById('load-more-btn');
     const archiveStatus = document.getElementById('archive-status');
     function updateArchiveUI() {
@@ -1167,10 +1134,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
     });
     updateArchiveUI();
 
-    // Strict View Router:
-    // 1) MAGAZINE tab -> ONLY #mag-view (never leaks onto ALL or City views!)
-    // 2) ALL + All Cities + empty search -> #frontpage-view
-    // 3) Any City / Desk (WIRE/MARKETS/SOCIAL) / Search -> #filtered-view querying 100% of permanent archive!
     async function renderActiveView() {
       const q = document.getElementById('search-input').value.trim().toLowerCase();
       const fpView = document.getElementById('frontpage-view');
@@ -1198,7 +1161,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
         return;
       }
 
-      // Query complete permanent archive index so EVERY city & social platform populates immediately!
       fpView.classList.add('hidden');
       fltView.classList.remove('hidden');
       const all = await getArchiveIndex();
@@ -1218,9 +1180,10 @@ HOME_TEMPLATE = """<!DOCTYPE html>
         return true;
       });
 
+      const limit = (activeDesk === 'SOCIAL' && activeCity !== 'ALL' && activePlatform !== 'ALL') ? 12 : 60;
       const grid = document.getElementById('filtered-grid');
       grid.innerHTML = '';
-      matches.slice(0, 60).forEach(s => grid.appendChild(buildCardNode(s)));
+      matches.slice(0, limit).forEach(s => grid.appendChild(buildCardNode(s)));
       document.getElementById('empty-state').classList.toggle('hidden', matches.length > 0);
 
       const parts = [];
@@ -1287,7 +1250,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       document.getElementById('desk-tabs').scrollIntoView({ behavior: 'smooth' });
     }));
 
-    // Dedicated Per-Story Social Sharing
     const shareModal = document.getElementById('share-modal');
     async function shareStory(title, relUrl) {
       const absUrl = new URL(relUrl, window.location.origin).href;
@@ -1309,7 +1271,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       if (sh) shareStory(sh.dataset.shareTitle, sh.dataset.shareUrl);
     });
 
-    // Modals & Signups
     const nlModal = document.getElementById('nl-modal'), volModal = document.getElementById('vol-modal'), confirmModal = document.getElementById('confirm-modal');
     document.querySelectorAll('[data-open-modal]').forEach(btn => btn.addEventListener('click', () => document.getElementById(btn.dataset.openModal).classList.add('open')));
     document.querySelectorAll('[data-close]').forEach(btn => btn.addEventListener('click', () => document.getElementById(btn.dataset.close).classList.remove('open')));
@@ -1342,7 +1303,6 @@ HOME_TEMPLATE = """<!DOCTYPE html>
       postSignup({ type: 'daily_indusvale_volunteers', name, email: document.getElementById('vol-email').value.trim(), phone: document.getElementById('vol-phone').value.trim(), location, beat, portfolio: document.getElementById('vol-portfolio').value.trim(), ts: new Date().toISOString() }, volModal, e.target, document.getElementById('vol-submit-btn'), 'Become Correspondent', 'Application Received', `Thank you, ${name}. Your correspondent application for ${location} (${beat}) has been received.`);
     });
 
-    // Live Client-Side FX + Gold Delta Refresh
     function renderDeltaEl(el, pct) {
       if (!el || typeof pct !== 'number' || !isFinite(pct)) return;
       el.classList.remove('up', 'down', 'flat');
@@ -1416,7 +1376,6 @@ def main():
     write_story_pages(all_stories)
     manifest = write_archive_index_and_shards(news_stories)
 
-    # Front page strictly shows Wire/Markets/Social (NEVER Magazine!)
     front_feed = news_stories[:FRONT_PAGE_LIMIT]
     top_stories = front_feed[:7]
     lower_stories = front_feed[7:]
@@ -1424,15 +1383,19 @@ def main():
     top_grid_html = "\n".join(render_card(s, is_lead=(i == 0)) for i, s in enumerate(top_stories))
     lower_grid_html = "\n".join(render_card(s, is_lead=False) for s in lower_stories)
 
-    # Group Weekly Magazine cleanly by week (strictly 3 cards per weekly issue)
-    mag_by_week = {}
+    # Group ALL old & new Weekly Magazine issues separately from standalone Editorial Specials
+    weekly_groups = {}
+    special_features = []
     for s in mag_stories:
-        wk = s.get("magazine_week") or "SPECIAL FEATURES"
-        mag_by_week.setdefault(wk, []).append(s)
+        wk = s.get("magazine_week")
+        if wk:
+            weekly_groups.setdefault(wk, []).append(s)
+        else:
+            special_features.append(s)
 
     mag_blocks = []
-    for wk, wk_stories in mag_by_week.items():
-        cards = "\n".join(render_card(s, is_lead=False) for s in wk_stories)
+    for wk in sorted(weekly_groups.keys(), reverse=True):
+        cards = "\n".join(render_card(s, is_lead=False) for s in weekly_groups[wk])
         mag_blocks.append(f"""
       <div class="mag-issue-box">
         <div class="band-head">
@@ -1444,6 +1407,21 @@ def main():
         </div>
         <div class="full-grid">{cards}</div>
       </div>""")
+
+    if special_features:
+        cards = "\n".join(render_card(s, is_lead=False) for s in special_features)
+        mag_blocks.append(f"""
+      <div class="mag-issue-box">
+        <div class="band-head">
+          <div>
+            <span class="band-kicker mono">DAILY INDUSVALE · ARCHIVE</span>
+            <h3 class="band-title">Editorial Specials &amp; Long-Form Dispatches</h3>
+          </div>
+          <span class="band-rule"></span>
+        </div>
+        <div class="full-grid">{cards}</div>
+      </div>""")
+
     mag_html = "\n".join(mag_blocks) if mag_blocks else '<div class="empty-global"><p>Weekly Magazine issue is being prepared.</p></div>'
 
     lower_section_html = f"""
