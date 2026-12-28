@@ -36,13 +36,13 @@ jobs:
       - name: Install dependencies
         run: pip install google-genai requests feedparser pillow
 
-      - name: Generate Weekly Magazine Issue & AI Imagery
+      - name: Generate Weekly Magazine Issue & AI WebP Imagery
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE_NEW_ISSUE: ${{ github.event.inputs.force_new_issue || 'false' }}
         run: python3 scripts/generate_magazine.py
 
-      - name: Rebuild static site with new Weekly Magazine
+      - name: Rebuild static site with Weekly Magazine
         env:
           SIGNUP_ENDPOINT: ${{ secrets.SIGNUP_ENDPOINT }}
           SITE_URL: ${{ secrets.SITE_URL }}
