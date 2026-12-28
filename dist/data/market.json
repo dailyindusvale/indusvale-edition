@@ -1,0 +1,47 @@
+{
+  "usd_pkr": 275.79,
+  "gbp_pkr": 352.27,
+  "aed_pkr": 75.1,
+  "sar_pkr": 73.54,
+  "inr_pkr": 2.95,
+  "gold_pkr_tola": 372668,
+  "wti_usd": 79.87,
+  "brent_usd": 87.88,
+  "kse100": 166739.28,
+  "petrol_pkr": 303.0,
+  "prev": {
+    "usd_pkr": 267.57,
+    "gbp_pkr": 341.16,
+    "aed_pkr": 72.86,
+    "sar_pkr": 71.35,
+    "inr_pkr": 2.88,
+    "gold_pkr_tola": 365907,
+    "wti_usd": 80.93,
+    "brent_usd": 90.8,
+    "kse100": 167226.65,
+    "petrol_pkr": 303.0
+  },
+  "updated_at": "2026-12-29 00:25 PKT",
+  "notes": {
+    "fx_source": "open.er-api.com (60s browser sync + 3h snapshot)",
+    "commodities_mode": "snapshot + optional COMMODITIES_JSON_URL override"
+  },
+  "changes": {
+    "usd_pkr": 3.07,
+    "gbp_pkr": 3.26,
+    "aed_pkr": 3.07,
+    "sar_pkr": 3.07,
+    "inr_pkr": 2.38,
+    "gold_pkr_tola": 1.85,
+    "wti_usd": -1.31,
+    "brent_usd": -3.22,
+    "kse100": -0.29
+  },
+  "sources": [
+    "YahooFX",
+    "YahooGold",
+    "WTI",
+    "Brent",
+    "KSE100"
+  ]
+}

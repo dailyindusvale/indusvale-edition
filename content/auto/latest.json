@@ -1,247 +1,540 @@
 {
-  "generated_at": "2026-12-28 22:33 PKT",
-  "counts": {
-    "news": 29,
-    "social": 5,
-    "published": 16
-  },
+  "generated_at": "2026-12-29 00:25 PKT",
+  "total_archive": 97,
   "stories": [
     {
-      "id": "wire-2026-12-28-0",
+      "id": "the-week-in-review-2026-w53-2026-12-29-d01c18",
+      "slug": "the-week-in-review-2026-w53-2026-12-29-d01c18",
+      "desk": "MAGAZINE",
+      "region": "Kashmir",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "The Week in Review (2026-W53)",
+      "title_ur": "ہفتہ وار جائزہ: پاکستان، کشمیر اور عالمی منڈیاں (2026-W53)",
+      "summary_en": "Dispatches from the final week of 2026 highlighted severe winter weather across Kashmir alongside pivotal security, political, and economic developments in Islamabad.",
+      "summary_ur": "سال 2026 کے آخری ہفتے کی خبروں میں کشمیر میں شدید برف باری اور امدادی سرگرمیوں کے ساتھ ساتھ اسلام آباد کے اہم سیاسی، سلامتی اور معاشی فیصلے نمایاں رہے۔ ملکی معیشت میں گردشی قرضے کے لیے 129 ارب روپے کی گرانٹ، ایندھن کی مستحکم قیمتوں اور زرمبادلہ کے ذخائر میں بہتری نے سال کے اختتام پر مالیاتی اعتماد کو سہارا دیا۔",
+      "body_en": "According to Daily INDUSVALE weekly dispatches, winter weather and civic governance framed developments across Kashmir as the year drew to a close. Historic snowfall disrupted aviation in Srinagar and prompted coordinated relief efforts across Kashmir, while civic drives and formal reviews of healthcare and infrastructure advanced in Muzaffarabad. In Islamabad, official notifications designated the Counter-Terrorism Department to investigate money laundering cases, even as Pakistani authorities publicly demanded concrete and verifiable counter-terrorism action from Kabul. On the domestic political front, MQM-P issued a sharp rebuke to President Asif Ali Zardari amid intensifying debate over the creation of new provinces, while media watchdogs and observers raised heightened scrutiny over press freedom in Pakistan following reports of the closure of the Al Jazeera bureau. Economic reporting from Islamabad underscored efforts to consolidate macroeconomic stability heading into the new year. The Economic Coordination Committee approved a Rs129 billion circular debt grant alongside a dedicated allocation for digital learning, while the federal government kept petrol and diesel prices unchanged for the year-end fortnight. Market dispatches noted that domestic bullion retreated by Rs3,600 per tola as external buffers steadied the rupee, and statements attributed to the State Bank of Pakistan Governor pointed to a stronger growth foundation as equities closed out 2026.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "weekly_digest",
+      "magazine_week": "2026-W53",
+      "tags": [
+        "magazine",
+        "weekly",
+        "kashmir",
+        "weekly_digest"
+      ]
+    },
+    {
+      "id": "mian-muhammad-mansha-industrialist-and-banking-pioneer-2026-12-29-caf591",
+      "slug": "mian-muhammad-mansha-industrialist-and-banking-pioneer-2026-12-29-caf591",
+      "desk": "MAGAZINE",
+      "region": "Kashmir",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Mian Muhammad Mansha: Industrialist and Banking Pioneer",
+      "title_ur": "میاں محمد منشا: کشمیری جڑوں سے عالمی بینکاری اور صنعت کاری کا سفر",
+      "summary_en": "Rooted in a mercantile family with deep Kashmiri heritage, Mian Muhammad Mansha transformed the Nishat Group and MCB Bank into major pillars of modern industry and commercial finance.",
+      "summary_ur": "کشمیری کاروباری روایات کے امین میاں محمد منشا نے نشاط گروپ اور ایم سی بی بینک کے ذریعے پاکستان کی جدید صنعت کاری اور بینکاری میں کلیدی کردار ادا کیا۔ ٹیکسٹائل، سیمنٹ، توانائی اور مالیاتی خدمات کے شعبوں میں ان کی قیادت نے علاقائی تجارت کو عالمی منڈیوں سے جوڑنے میں مدد دی۔ ان کا کاروباری سفر کشمیری صنعت کاروں کی بصیرت، ادارہ جاتی ترقی اور عالمی سطح پر معاشی اثر و رسوخ کی ایک نمایاں مثال ہے۔",
+      "body_en": "Mian Muhammad Mansha represents a prominent generation of industrialists whose family enterprise grew out of Kashmiri mercantile traditions into modern corporate leadership. Born into a business family with longstanding Kashmiri roots, he studied in London before returning home to assume responsibility for Nishat Mills in 1969 following the passing of his father. Taking charge of the textile business at a young age, he focused on expanding spinning and weaving capacity, upgrading machinery, and positioning textile exports for international buyers across Europe, Asia, and North America. Over subsequent decades, Mansha diversified the Nishat Group well beyond its textile foundation into cement manufacturing, private power generation, insurance, and hospitality. A defining milestone in his career arrived in 1991 with the privatization of Muslim Commercial Bank, later rebranded as MCB Bank. Under his stewardship as chairman, the bank underwent comprehensive technological modernization, balance-sheet restructuring, and branch expansion, evolving into a cornerstone of commercial banking and corporate finance in the region. Through MCB Bank and Nishat Group's industrial ventures, Mansha's business footprint extended into cross-border banking partnerships, notably attracting strategic international investment such as Malaysia's Maybank into Pakistan's financial sector.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "kashmir_tycoon",
+      "magazine_week": "2026-W53",
+      "tags": [
+        "magazine",
+        "weekly",
+        "kashmir",
+        "kashmir_tycoon"
+      ]
+    },
+    {
+      "id": "sharda-peeth-and-neelum-valley-ancient-sanctuary-above-the-2026-12-29-c63527",
+      "slug": "sharda-peeth-and-neelum-valley-ancient-sanctuary-above-the-2026-12-29-c63527",
+      "desk": "MAGAZINE",
+      "region": "Kashmir",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Sharda Peeth and Neelum Valley: Ancient Sanctuary Above the Turquoise River",
+      "title_ur": "شاردہ پیٹھ اور وادی نیلم: نیلگوں دریا کے کنارے قدیم علمی و تہذیبی ورثہ",
+      "summary_en": "Set upstream from Muzaffarabad in Kashmir's Neelum Valley, the ancient ruins of Sharda Peeth overlook the turquoise waters of the Neelum River against a backdrop of cedar-clad peaks.",
+      "summary_ur": "مظفرآباد کے نواح میں واقع وادی نیلم کے دیودار کے پہاڑوں اور نیلگوں دریا کے سنگم پر قائم شاردہ پیٹھ قدیم کشمیر کے ایک عظیم علمی اور ثقافتی مرکز کی یادگار ہے۔ سرخ و سرمئی پتھروں سے تعمیر شدہ اس قدیم مندر اور جامعہ کے آثار صدیوں پرانی کشمیری طرزِ تعمیر اور علمی روایت کی عکاسی کرتے ہیں۔ آج یہ تاریخی مقام سیاحوں، محققین اور ثقافتی ورثے کے شائقین کے لیے خطے کی مشترکہ تاریخ کو سمجھنے کا ایک پُرسکون اور دلکش مرکز ہے۔",
+      "body_en": "Winding northeast from Muzaffarabad, the Neelum Valley unfolds through steep gorges, terraced fields, and dense deodar cedar forests framed by snow-dusted peaks in Kashmir. At the heart of this alpine corridor flows the glacial Neelum River, whose clear turquoise current passes the quiet mountain settlement of Sharda. Perched on an elevated plateau above the riverbanks stand the weathered stone walls of Sharda Peeth, a site where natural geography and centuries of human scholarship converge in striking stillness. Historically documented by medieval chroniclers and travelers as a prominent seat of learning, Sharda Peeth served as both a temple sanctuary and a monastic university dedicated to Sanskrit grammar, philosophy, and astronomy. Its surviving architecture illustrates classical Kashmiri masonry techniques, featuring massive carved blocks of grey and reddish sandstone fitted without heavy ornamentation to withstand harsh mountain winters. A broad stone staircase ascends toward an open rectangular courtyard housing a square sanctum, reflecting the austere geometric harmony characteristic of ancient Kashmir's monumental stone shrines. For contemporary visitors traveling along the valley road from Muzaffarabad, Sharda Peeth offers an evocative encounter with Kashmir's cultural continuity.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "kashmir_heritage",
+      "magazine_week": "2026-W53",
+      "tags": [
+        "magazine",
+        "weekly",
+        "kashmir",
+        "kashmir_heritage"
+      ]
+    },
+    {
+      "id": "historic-snowfall-paralyses-srinagar-aviation-and-triggers-relief-efforts-2026-12-28-6f7b54",
+      "slug": "historic-snowfall-paralyses-srinagar-aviation-and-triggers-relief-efforts-2026-12-28-6f7b54",
       "desk": "WIRE",
-      "region": "Dawn",
+      "region": "Kashmir",
       "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Historic Snowfall Paralyses Srinagar Aviation and Triggers Relief Efforts Across Kashmir",
+      "title_ur": "کشمیر میں شدید برفباری سے سرینگر کا فضائی نظام مفلوج، ہلاکتوں کے بعد امدادی اقدامات کی پیشکش",
+      "summary_en": "Srinagar airport resumed limited operations with its first arrival in three days after the heaviest snowfall in decades brought daily life across Kashmir to a standstill.",
+      "summary_ur": "کشمیر میں دہائیوں کی شدید ترین برفباری کے باعث معمولات زندگی مفلوج ہونے کے بعد سرینگر ایئرپورٹ پر تین روز بعد پہلی پرواز اتر گئی۔ ادھر کشمیر کے مختلف علاقوں میں شدید موسمی حالات کے نتیجے میں تین افراد جاں بحق اور آٹھ زخمی ہوئے ہیں جس پر اسلام آباد کی جانب سے امدادی تعاون کی پیشکش کی گئی ہے۔",
+      "body_en": "Heavy winter storms blanketed much of Kashmir over the past several days, severing road links and grounding commercial aviation in Srinagar for three consecutive days before runway clearance allowed an initial flight to land. Local authorities deployed snow-clearing crews across major arteries as power transmission lines and municipal services struggled under the weight of accumulated snow. In other parts of Kashmir, officials reported three fatalities and eight injuries linked to severe weather incidents, underscoring the vulnerability of mountainous settlements during prolonged winter freezes. Federal authorities in Islamabad extended formal offers of emergency assistance and relief supplies to support local disaster response teams managing blocked highways and stranded communities.",
+      "source_name": "DW and The Indian Express",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "civic-drives-launched-in-muzaffarabad-as-healthcare-and-infrastructure-2026-12-28-425887",
+      "slug": "civic-drives-launched-in-muzaffarabad-as-healthcare-and-infrastructure-2026-12-28-425887",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Civic Drives Launched in Muzaffarabad as Healthcare and Infrastructure Reviews Advance in Kashmir",
+      "title_ur": "مظفرآباد میں شہری صفائی مہم کا آغاز، کشمیر بھر میں صحت اور بنیادی ڈھانچے کے مسائل کا جائزہ",
+      "summary_en": "Authorities in Muzaffarabad launched the Nikhara Muzaffarabad and Suthra Kashmir urban renewal initiatives under a 100-day governance plan, even as structural cracks in a local flyover and connectivity disruptions in Rawalakot drew public scrutiny.",
+      "summary_ur": "مظفرآباد میں سو روزہ منصوبے کے تحت نکھرا مظفرآباد اور ستھرا کشمیر مہمات کا آغاز کر دیا گیا ہے جبکہ مقامی فلائی اوور میں دراڑوں اور راولاکوٹ میں انٹرنیٹ بندش پر عوامی تشویش برقرار ہے۔ دوسری جانب گورنمنٹ میڈیکل کالج سرینگر میں کشمیر ڈویژن کے شعبہ صحت کی کارکردگی کا اعلیٰ سطحی جائزہ لیا گیا۔",
+      "body_en": "Administration leaders in Muzaffarabad unveiled twin municipal campaigns aimed at upgrading sanitation and urban aesthetics within a 100-day administrative cycle. The announcements coincided with mounting civic debate over visible structural cracks on a Muzaffarabad flyover, alongside regional concern regarding internet restrictions and a high-profile arrest in Rawalakot. Across the region in Srinagar, Sakeena Itoo chaired a comprehensive review meeting at Government Medical College Srinagar to evaluate hospital readiness and clinical staffing across the Kashmir division. Officials emphasized uninterrupted winter healthcare delivery and supply-chain coordination for remote district facilities facing heavy snow.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "islamabad-counter-terrorism-department-designated-to-investigate-money-laundering-2026-12-28-5ee6d5",
+      "slug": "islamabad-counter-terrorism-department-designated-to-investigate-money-laundering-2026-12-28-5ee6d5",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Islamabad Counter-Terrorism Department Designated to Investigate Money Laundering Cases",
+      "title_ur": "اسلام آباد سی ٹی ڈی کو منی لانڈرنگ مقدمات کی تفتیش اور استغاثہ کا اختیار تفویض",
+      "summary_en": "The National Executive Committee on Anti-Money Laundering and Countering the Financing of Terrorism has approved the designation of the Islamabad Counter-Terrorism Department as an investigating and prosecuting agency.",
+      "summary_ur": "انسداد منی لانڈرنگ اور دہشت گردی کی مالی معاونت کی روک تھام سے متعلق قومی ایگزیکٹو کمیٹی نے اسلام آباد کاؤنٹر ٹیررازم ڈیپارٹمنٹ کو تفتیشی اور استغاثہ ادارہ قرار دینے کی منظوری دے دی ہے۔ اس فیصلے کے تحت خصوصی یونٹ کو اینٹی منی لانڈرنگ ایکٹ 2010 کے تحت مالی جرائم کے مقدمات چلانے کا اختیار مل گیا ہے۔",
+      "body_en": "At a high-level session in the federal capital on Monday, the National Executive Committee formally expanded the statutory mandate of the Islamabad Counter-Terrorism Department. By bringing the unit under the framework of the Anti-Money Laundering Act 2010, policymakers aim to tighten coordination between counter-terrorism policing and illicit finance enforcement. Legal and security analysts view the designation as part of Islamabad's broader institutional effort to sustain international compliance standards on anti-money laundering and countering terrorism financing. The expanded authority enables investigators in the capital to trace financial networks directly linked to militant facilitation without relying solely on external federal agencies.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "islamabad-demands-concrete-and-verifiable-counter-terrorism-action-from-2026-12-28-6100ef",
+      "slug": "islamabad-demands-concrete-and-verifiable-counter-terrorism-action-from-2026-12-28-6100ef",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Islamabad Demands Concrete and Verifiable Counter-Terrorism Action From Kabul",
+      "title_ur": "پاکستان کا کابل سے دہشت گرد تنظیموں کے خلاف ٹھوس اور قابل تصدیق کارروائی کا مطالبہ",
+      "summary_en": "Pakistan's Foreign Office stated on Monday that diplomatic assurances from the Afghan Taliban must translate into concrete and verifiable measures against militant groups. Persistent cross-border attacks since late last year have severely disrupted bilateral trade and civilian travel between the two neighbors.",
+      "summary_ur": "پاکستان کے دفتر خارجہ نے پیر کے روز واضح کیا ہے کہ افغان طالبان کی جانب سے انسداد دہشت گردی کی یقین دہانیوں کو ٹھوس اور قابل تصدیق اقدامات میں ڈھالنا ضروری ہے۔ گزشتہ برس کے اواخر سے جاری سرحد پار حملوں کے باعث دونوں ہمسایہ ممالک کے درمیان تجارت اور آمدورفت شدید متاثر ہوئی ہے۔",
+      "body_en": "Responding to recent comments by the Afghan Taliban's acting foreign minister, the Foreign Office reiterated Islamabad's commitment to dialogue while insisting on reciprocal security steps. Officials stressed that meaningful progress in bilateral engagement depends directly on Kabul dismantling safe havens used by terrorist groups operating from Afghan soil. The diplomatic exchange comes after months of heightened border friction that has repeatedly halted commercial transit corridors and cross-border movement. Trade bodies and regional observers warn that without verifiable security guarantees, overland commerce between Pakistan and Afghanistan will remain vulnerable to prolonged closures.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "mqm-p-rebukes-president-zardari-as-debate-over-new-2026-12-28-d00659",
+      "slug": "mqm-p-rebukes-president-zardari-as-debate-over-new-2026-12-28-d00659",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "MQM-P Rebukes President Zardari as Debate Over New Provinces Intensifies",
+      "title_ur": "نئے صوبوں کے قیام پر تنازع شدت اختیار کر گیا، ایم کیو ایم پاکستان کا صدر زرداری کے بیان پر سخت ردعمل",
+      "summary_en": "Muttahida Qaumi Movement-Pakistan Chairman Dr Khalid Maqbool Siddiqui sharply criticized President Asif Ali Zardari on Monday over his remarks opposing the creation of new provinces.",
+      "summary_ur": "متحدہ قومی موومنٹ پاکستان کے چیئرمین ڈاکٹر خالد مقبول صدیقی نے نئے صوبوں کے قیام کی مخالفت کرنے پر صدر آصف علی زرداری کے بیان پر شدید تنقید کی ہے۔ اس تلخ بیان بازی سے حکمران اتحادی جماعتوں کے درمیان انتظامی اختیارات کی نچلی سطح پر منتقلی اور شہری نمائندگی پر بڑھتے ہوئے اختلافات نمایاں ہو گئے ہیں۔",
+      "body_en": "Addressing the escalating dispute over constitutional boundaries, Dr Khalid Maqbool Siddiqui rejected President Asif Ali Zardari's warnings against carving out additional administrative units. Declaring that his party would not accept political subordination, the MQM-P leader framed new provinces as essential for equitable governance in urban Sindh. The public rebuke highlights fragile coalition dynamics in Islamabad and Karachi as major parties stake out competing positions ahead of future legislative negotiations. Political observers note that the provinces debate has historically tested alliances between rural-based parties and urban constituencies demanding fiscal and administrative autonomy.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "ecc-approves-rs129-billion-circular-debt-grant-alongside-digital-2026-12-28-90f235",
+      "slug": "ecc-approves-rs129-billion-circular-debt-grant-alongside-digital-2026-12-28-90f235",
+      "desk": "MARKETS",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "ECC Approves Rs129 Billion Circular Debt Grant Alongside Digital Learning Allocation",
+      "title_ur": "ای سی سی نے توانائی کے گردشی قرضے کی ادائیگی کے لیے 129 ارب روپے اور ڈیجیٹل تعلیم کے لیے ڈیڑھ ارب روپے منظور کر لیے",
+      "summary_en": "The Economic Coordination Committee of the Cabinet approved Rs129 billion on Monday to clear outstanding power sector circular debt liabilities. In the same session, policymakers sanctioned Rs1.5 billion to expand digital learning initiatives for students nationwide.",
+      "summary_ur": "کابینہ کی اقتصادی رابطہ کمیٹی نے پیر کے روز توانائی کے شعبے کے گردشی قرضے کی مد میں 129 ارب روپے کی گرانٹ کی منظوری دے دی۔ اسی اجلاس میں ملک بھر کے طلبہ میں ڈیجیٹل تعلیم کے فروغ کے لیے ڈیڑھ ارب روپے مختص کرنے کا فیصلہ بھی کیا گیا۔",
+      "body_en": "Chaired in Islamabad on Monday, the Economic Coordination Committee cleared the Rs129 billion disbursement to ease liquidity bottlenecks across state-owned power utilities and independent producers. Addressing circular debt arrears remains a core priority for fiscal planners seeking to stabilize energy supply chains and satisfy multilateral reform benchmarks. Alongside the energy sector relief package, the committee allocated Rs1.5 billion toward nationwide digital learning programmes aimed at modernizing classroom infrastructure. Market participants welcomed the fiscal clarity on utility settlements, though analysts continue to watch structural tariff reforms needed to prevent fresh debt accumulation.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "government-maintains-petrol-and-diesel-prices-unchanged-for-year-2026-12-28-86097c",
+      "slug": "government-maintains-petrol-and-diesel-prices-unchanged-for-year-2026-12-28-86097c",
+      "desk": "MARKETS",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Government Maintains Petrol and Diesel Prices Unchanged for Year-End Fortnight",
+      "title_ur": "وفاقی حکومت نے سال کے اختتام پر پیٹرول اور ڈیزل کی قیمتیں برقرار رکھنے کا اعلان کر دیا",
+      "summary_en": "Federal authorities kept domestic petrol and high-speed diesel tariffs unchanged at Rs305 per litre and Rs314 per litre respectively for Tuesday, December 29, 2026. The Oil and Gas Regulatory Authority confirmed the decision under the government's approved petroleum pricing mechanism.",
+      "summary_ur": "وفاقی حکومت نے 29 دسمبر 2026 سے پیٹرول کی قیمت 305 روپے اور ڈیزل کی قیمت 314 روپے فی لیٹر پر برقرار رکھنے کا فیصلہ کیا ہے۔ آئل اینڈ گیس ریگولیٹری اتھارٹی نے وفاقی حکومت کے منظور شدہ فارمولے کے تحت قیمتوں کے برقرار رہنے کا باضابطہ اعلامیہ جاری کر دیا ہے۔",
+      "body_en": "In a statement released on Monday, the Oil and Gas Regulatory Authority announced that retail motor spirit will stay at Rs305 per litre while diesel remains priced at Rs314 per litre. Officials indicated that the determination followed routine calculations under the federal petroleum products pricing mechanism. Holding fuel prices steady provides short-term predictability for freight operators, agricultural transporters, and consumer inflation expectations heading into the new year. Commodities traders noted that steady domestic pump tariffs reflect relatively contained global crude swings alongside stable exchange rate conditions.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "domestic-bullion-retreats-rs3-600-per-tola-as-external-2026-12-28-b85493",
+      "slug": "domestic-bullion-retreats-rs3-600-per-tola-as-external-2026-12-28-b85493",
+      "desk": "MARKETS",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Domestic Bullion Retreats Rs3,600 Per Tola as External Buffers Steady the Rupee",
+      "title_ur": "ملکی صرافہ مارکیٹ میں سونا 3600 روپے فی تولہ سستا، بیرونی معاشی استحکام سے روپے کو سہارا",
+      "summary_en": "Gold prices in Pakistan dropped by Rs3,600 per tola on December 28, settling at Rs382,536 amid shifting bullion dynamics. Financial commentators also highlighted how gold holdings and dollar liquidity have contributed to Pakistan's broader external resilience.",
+      "summary_ur": "پاکستان میں 28 دسمبر کو سونے کی فی تولہ قیمت میں 3600 روپے کی کمی ریکارڈ کی گئی جس کے بعد نرخ 3 لاکھ 82 ہزار 536 روپے پر آ گئے۔ معاشی تجزیہ کاروں نے سونے کے ذخائر اور ڈالر کی دستیابی کو پاکستان کے بیرونی کھاتوں کی مضبوطی کے لیے اہم قرار دیا ہے۔",
+      "body_en": "Bullion dealers across Karachi and Lahore reported a sharp single-session correction on Monday as gold shed Rs3,600 per tola to close at Rs382,536. The pullback tracked softer international bullion sentiment and tempered year-end domestic jewelry demand. At the same time, market analysts examining Pakistan's external accounts pointed to the interplay between dollar reserves, bullion valuation, and currency stability. Steadying foreign exchange buffers have helped anchor the Pakistani rupee against speculative shocks, encouraging investors on the Pakistan Stock Exchange to reassess risk premiums entering 2027.",
+      "source_name": "The Nation and Business Recorder",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "sbp-governor-signals-stronger-growth-foundation-as-equities-close-2026-12-28-049fa5",
+      "slug": "sbp-governor-signals-stronger-growth-foundation-as-equities-close-2026-12-28-049fa5",
+      "desk": "MARKETS",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "SBP Governor Signals Stronger Growth Foundation as Equities Close Out 2026",
+      "title_ur": "گورنر اسٹیٹ بینک کا پائیدار معاشی ترقی کے مضبوط امکانات کا اظہار، اسٹاک مارکیٹ میں سال کے اختتامی رجحانات",
+      "summary_en": "The Governor of the State Bank of Pakistan stated that the national economy is better positioned for sustainable growth following a challenging stabilization cycle. Equity investors on the Pakistan Stock Exchange monitored year-end portfolio rebalancing alongside macro assessments of how the economy weathered 2026.",
+      "summary_ur": "گورنر اسٹیٹ بینک آف پاکستان نے کہا ہے کہ معاشی استحکام کے کٹھن مرحلے کے بعد ملکی معیشت پائیدار ترقی کے لیے بہتر پوزیشن میں آ چکی ہے۔ ادھر پاکستان اسٹاک ایکسچینج میں سرمایہ کاروں نے سال کے اختتام پر پورٹ فولیو ایڈجسٹمنٹ اور 2026 کی معاشی کارکردگی پر نظر مرکوز رکھی۔",
+      "body_en": "Speaking on the country's macroeconomic trajectory, the State Bank of Pakistan Governor emphasized that improved external balances and disciplined monetary management have laid firmer groundwork for sustainable expansion. Central bank leadership underscored the importance of maintaining policy consistency to preserve price stability and investor confidence. On the Pakistan Stock Exchange, market updates reflected cautious optimism as institutional funds weighed corporate earnings resilience against global geopolitical uncertainty. Analysts reviewing the full year noted that disciplined fiscal coordination and steady remittance inflows were pivotal in helping Pakistan's markets navigate 2026.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "us-strikes-on-havana-sever-diplomatic-ties-rattle-equities-2026-12-28-27fc45",
+      "slug": "us-strikes-on-havana-sever-diplomatic-ties-rattle-equities-2026-12-28-27fc45",
+      "desk": "SOCIAL",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "US Strikes on Havana Sever Diplomatic Ties, Rattle Equities and Split Latin America",
+      "title_ur": "ہوانا پر امریکی حملوں کے بعد سفارتی تعلقات منقطع، عالمی منڈیوں میں ہلچل اور لاطینی امریکہ تقسیم",
+      "summary_en": "Cuba severed diplomatic ties with Washington and requested an emergency UN Security Council session after US President Donald Trump ordered overnight military strikes on a naval shipyard and military facility in Havana.",
+      "summary_ur": "امریکی صدر ڈونلڈ ٹرمپ کے حکم پر ہوانا میں بحری شپ یارڈ اور فوجی تنصیب پر حملوں کے بعد کیوبا نے واشنگٹن سے سفارتی تعلقات منقطع کر کے سلامتی کونسل کا ہنگامی اجلاس طلب کر لیا ہے۔ اس کشیدگی اور اے آئی چپس پر پابندیوں سے ایس اینڈ پی 500 انڈیکس گر گیا جبکہ لاطینی امریکی دارالحکومتوں میں شدید اختلافات ابھر آئے ہیں۔",
+      "body_en": "Geopolitical tensions surged across the Western Hemisphere on Monday after President Donald Trump described Cuba as a direct threat and alleged Havana was developing an advanced covert weapons programme. Cuban officials flatly denied the accusations, cut off diplomatic relations with Washington, and appealed for urgent intervention from the United Nations Security Council to prevent wider conflict. Across global financial hubs and social platforms, the overnight strikes combined with fresh restrictions on artificial intelligence chip exports to drag the S&P 500 lower. Regional governments in Latin America reacted with divided statements, sparking intense online debate over sovereignty, US military unilateralism, and the future of hemispheric diplomacy.",
+      "source_name": "The New York Times and Dawn",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "new-york-imposes-1-million-per-megawatt-levy-on-2026-12-28-1f05db",
+      "slug": "new-york-imposes-1-million-per-megawatt-levy-on-2026-12-28-1f05db",
+      "desk": "SOCIAL",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "New York Imposes $1 Million Per Megawatt Levy on Hyperscale Data Centers",
+      "title_ur": "نیویارک میں ہائپر اسکیل ڈیٹا سینٹرز پر فی میگاواٹ دس لاکھ ڈالر فیس عائد، توانائی کے استعمال پر نئی بحث",
+      "summary_en": "New York state policymakers enacted a requirement forcing hyperscale data center operators to pay $1 million per megawatt of power capacity. The policy has ignited widespread discussion among technology executives, climate advocates, and online energy forums over who should fund grid upgrades for artificial.",
+      "summary_ur": "نیویارک میں ہائپر اسکیل ڈیٹا سینٹرز چلانے والی کمپنیوں کے لیے فی میگاواٹ دس لاکھ ڈالر ادائیگی کی پابندی عائد کر دی گئی ہے۔ اس فیصلے نے ٹیکنالوجی ماہرین، ماحولیاتی کارکنوں اور سوشل میڈیا فورمز پر مصنوعی ذہانت کے لیے بجلی کے گرڈ کی لاگت پر نئی بحث چھیڑ دی ہے۔",
+      "body_en": "State regulators in New York introduced the $1 million per megawatt charge to offset the massive electricity demand generated by hyperscale cloud and artificial intelligence campuses. Officials argued that large technology developers must directly finance grid resilience rather than passing infrastructure expansion costs onto residential utility customers. The measure quickly became a focal point across technology policy circles on X and Reddit, with energy analysts debating whether similar tariffs could spread to other North American and European data hubs. Critics warned the levy may slow local digital investment, while supporters hailed it as a model for fair energy pricing.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "rising-cyberattacks-prompt-governments-to-urge-household-cash-and-2026-12-28-911ad4",
+      "slug": "rising-cyberattacks-prompt-governments-to-urge-household-cash-and-2026-12-28-911ad4",
+      "desk": "SOCIAL",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Rising Cyberattacks Prompt Governments to Urge Household Cash and Food Reserves",
+      "title_ur": "بڑھتے ہوئے سائبر حملوں کے پیش نظر کئی ممالک کا شہریوں کو نقدی اور خوراک ذخیرہ کرنے کا مشورہ",
+      "summary_en": "Several governments have begun advising citizens to stockpile emergency food supplies and physical cash in response to escalating cyberattacks on critical infrastructure. Disruptions to payment networks and food distribution chains have pushed digital security to the forefront of public preparedness debates.",
+      "summary_ur": "اہم انفراسٹرکچر پر بڑھتے ہوئے سائبر حملوں کے بعد متعدد غیر ملکی حکومتوں نے شہریوں کو ہنگامی خوراک اور نقد رقم محفوظ رکھنے کی ہدایت کی ہے۔ ادائیگیوں کے نظام اور غذائی سپلائی چین میں تعطل نے عوامی سطح پر ڈیجیٹل سکیورٹی اور ہنگامی تیاریوں کی بحث کو تیز کر دیا ہے۔",
+      "body_en": "Civil defense planners in multiple capitals increasingly classify sophisticated cyber intrusions as national emergencies capable of paralyzing everyday commerce. Following recent incidents that temporarily crippled retail payment gateways and logistics networks, authorities issued public guidance encouraging households to keep sufficient cash and non-perishable provisions on hand. The advisories triggered lively discussion across global social platforms as citizens weighed the fragility of cashless societies against digital convenience. Security researchers noted that state-linked and criminal ransomware operations targeting supply chains are forcing governments to rethink civilian resilience protocols.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "knicks-trade-talks-and-nfl-mock-draft-buzz-dominate-2026-12-28-251140",
+      "slug": "knicks-trade-talks-and-nfl-mock-draft-buzz-dominate-2026-12-28-251140",
+      "desk": "SOCIAL",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Knicks Trade Talks and NFL Mock Draft Buzz Dominate North American Sports Feeds",
+      "title_ur": "نیویارک نکس کے ممکنہ معاہدے اور این ایف ایل ڈرافٹ قیاس آرائیوں نے امریکی کھیلوں کے شائقین کی توجہ سمیٹ لی",
+      "summary_en": "Reports that the New York Knicks are engaged in serious trade discussions for a New Orleans Pelicans center sparked intense debate among basketball fans online. Simultaneously, New York Jets quarterback mock draft projections and a proposed Mets-Athletics trade involving Shea Langeliers fueled year-end sports chatter.",
+      "summary_ur": "نیویارک نکس اور نیو اورلینز پیلیکنز کے درمیان سینٹر کھلاڑی کے ممکنہ تبادلے کی خبروں نے باسکٹ بال شائقین میں گرما گرم بحث چھیڑ دی ہے۔ اسی دوران نیویارک جیٹس کے ڈرافٹ منصوبوں اور میٹس کی ممکنہ تجارتی ڈیل پر بھی سوشل میڈیا پر تبصرے جاری رہے۔",
+      "body_en": "North American sports forums buzzed on Monday after basketball insiders reported that the New York Knicks are exploring a potential trade package for a Pelicans frontcourt anchor. Fans dissected salary-cap mechanics and draft compensation scenarios across X and Reddit as front offices weigh mid-season roster upgrades. New York's broader sports conversation also featured a three-round 2027 NFL mock draft projecting the Jets making a blockbuster move for a franchise quarterback, alongside baseball trade speculation pairing the Mets and Athletics around catcher Shea Langeliers. The flurry of offseason and mid-season rumors kept New York fanbases actively debating championship timelines.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "closure-of-al-jazeera-bureau-deepens-scrutiny-of-press-2026-12-28-89c1a2",
+      "slug": "closure-of-al-jazeera-bureau-deepens-scrutiny-of-press-2026-12-28-89c1a2",
+      "desk": "MAGAZINE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Closure of Al Jazeera Bureau Deepens Scrutiny of Press Freedom in Pakistan",
+      "title_ur": "الجزیرہ کے اسلام آباد بیورو کی بندش، پاکستان میں صحافتی آزادیوں اور ریگولیشن پر نئی بحث",
+      "summary_en": "Pakistan's decision to shut down Al Jazeera's Islamabad bureau following coverage of an attack in Balochistan has drawn sharp criticism from international media watchdogs.",
+      "summary_ur": "بلوچستان میں ایک حملے کی کوریج پر الجزیرہ کا اسلام آباد بیورو بند کرنے کے فیصلے پر عالمی صحافتی تنظیموں نے شدید تشویش کا اظہار کیا ہے۔ کمیٹی ٹو پروٹیکٹ جرنلسٹس اور دیگر اداروں نے حکام سے اس اقدام کو فوری واپس لینے کا مطالبہ کیا ہے۔",
+      "body_en": "The abrupt closure of Al Jazeera's Islamabad bureau has become a flashpoint in an ongoing debate over regulatory boundaries and independent journalism in Pakistan. Authorities linked the move to the network's reporting on recent security incidents in Balochistan, prompting immediate pushback from the Committee to Protect Journalists and regional press freedom advocates demanding an immediate reversal. Media analysts note that the standoff reflects long-standing friction between state security sensitivities and international newsrooms covering restive border provinces. As digital platforms fragment traditional news audiences, press observers warn that restrictive licensing and bureau closures risk eroding institutional credibility and narrowing public access to verified reporting.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "magazine"
+      ]
+    },
+    {
+      "id": "how-pakistan-s-economy-navigated-2026-through-reserve-discipline-2026-12-28-754e13",
+      "slug": "how-pakistan-s-economy-navigated-2026-through-reserve-discipline-2026-12-28-754e13",
+      "desk": "MAGAZINE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "How Pakistan's Economy Navigated 2026 Through Reserve Discipline and Diplomacy",
+      "title_ur": "زرمبادلہ کے نظم و ضبط اور سفارتی روابط سے پاکستانی معیشت نے 2026 کے کٹھن معاشی چیلنجز کیسے عبور کیے",
+      "summary_en": "Economic reviews at year-end trace how Pakistan weathered acute external and fiscal pressures throughout 2026 by reinforcing dollar liquidity and stabilizing domestic markets.",
+      "summary_ur": "سال کے اختتام پر معاشی جائزوں میں اس امر کا احاطہ کیا گیا ہے کہ پاکستان نے 2026 کے دوران ڈالر لیکویڈیٹی اور مالی نظم و ضبط کے ذریعے شدید دباؤ کا مقابلہ کیسے کیا۔ داخلی اصلاحات کے ساتھ ساتھ یورپ میں سفارتی سرگرمیوں نے دوطرفہ تعاون اور علاقائی سلامتی کے باہمی ربط کو اجاگر کیا۔",
+      "body_en": "Looking back across 2026, financial historians and market strategists point to a delicate balancing act that prevented external default risks from derailing Pakistan's fragile recovery. By pairing tight monetary policy with targeted fiscal adjustments, economic managers rebuilt foreign exchange buffers while tempering volatility across bullion and currency desks. Equally consequential was Islamabad's effort to align economic survival with broader international engagement, exemplified by recent diplomatic interviews in Tirana emphasizing bilateral trade alongside regional security cooperation. Entering 2027, enterprise leaders argue that sustaining growth will require converting short-term stabilization into export competitiveness, energy reform, and predictable regulatory governance.",
+      "source_name": "Mettis Global and Ministry of.",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "magazine"
+      ]
+    },
+    {
+      "id": "ghulam-and-shafique-anchor-president-s-cup-openers-as-2026-12-28-67c678",
+      "slug": "ghulam-and-shafique-anchor-president-s-cup-openers-as-2026-12-28-67c678",
+      "desk": "MAGAZINE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
+      "title_en": "Ghulam and Shafique Anchor President's Cup Openers as Domestic Cricket Depth Shines",
+      "title_ur": "پریذیڈنٹس کپ کے افتتاحی راؤنڈ میں کامران غلام اور عبداللہ شفیق کی سنچریاں، ملکی کرکٹ کے معیار کا مظاہرہ",
+      "summary_en": "Kamran Ghulam and Abdullah Shafique struck match-winning centuries in the opening round of the Pakistan Cricket Board's President's Cup. Their composed innings highlighted the depth of domestic batting talent pushing for consistent international selection.",
+      "summary_ur": "پاکستان کرکٹ بورڈ کے پریذیڈنٹس کپ کے افتتاحی راؤنڈ میں کامران غلام اور عبداللہ شفیق نے میچ وننگ سنچریاں اسکور کیں۔ دونوں بلے بازوں کی پراعتماد اننگز نے ڈومیسٹک کرکٹ میں موجود معیاری بیٹنگ ٹیلنٹ کو ایک بار پھر نمایاں کر دیا ہے۔",
+      "body_en": "Domestic cricket took center stage as the President's Cup opened with commanding hundreds from Kamran Ghulam and Abdullah Shafique, both steering their respective sides to decisive victories. Operating with patience against disciplined new-ball spells before accelerating through the middle overs, the pair showcased technical maturity suited for high-pressure limited-overs competition. Cricket analysts view strong departmental and regional tournaments such as the President's Cup as vital proving grounds for Pakistan's white-ball and multi-format bench strength. With packed international calendars ahead in 2027, selectors are closely tracking established top-order performers whose domestic consistency can anchor future national squads.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
+      "tags": [
+        "magazine"
+      ]
+    },
+    {
+      "id": "wire-2026-12-28-0",
+      "slug": "trump-warns-cuba-of-crippling-attack-if-it-responds-2026-12-28-b1fa3c",
+      "desk": "WIRE",
+      "region": "Kashmir",
+      "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
       "title_en": "Trump warns Cuba of ‘crippling’ attack if it responds to US strikes on Havana",
       "title_ur": "Trump warns Cuba of ‘crippling’ attack if it responds to US strikes on Havana",
-      "summary_en": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities in the.",
-      "summary_ur": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities in the.",
+      "summary_en": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities.",
+      "summary_ur": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities.",
       "body_en": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities in the. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
       "tags": [
         "wire"
       ]
     },
     {
       "id": "wire-2026-12-28-1",
+      "slug": "govt-keeps-petrol-diesel-rates-unchanged-2026-12-28-2d11ac",
       "desk": "WIRE",
-      "region": "Dawn",
+      "region": "Kashmir",
       "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
       "title_en": "Govt keeps petrol, diesel rates unchanged",
       "title_ur": "Govt keeps petrol, diesel rates unchanged",
-      "summary_en": "& · ● ●",
-      "summary_ur": "& · ● ●",
-      "body_en": "& · ● ● Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "summary_en": "● ● Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "summary_ur": "● ● Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "body_en": "● ● Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
       "tags": [
         "wire"
       ]
     },
     {
       "id": "wire-2026-12-28-2",
+      "slug": "counter-terrorism-assurances-must-translate-into-concrete-steps-fo-2026-12-28-73cb78",
       "desk": "WIRE",
-      "region": "Dawn",
+      "region": "Kashmir",
       "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
       "title_en": "Counter-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks",
       "title_ur": "Counter-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks",
       "summary_en": "Responding to remarks by the Afghan Taliban’s acting foreign minister, the Foreign Office (FO) stressed on Monday that Kabul’s assurances of counter-terrorism efforts must translate into concrete action. The two countries have been locked in a cycle of cross-border attacks since.",
       "summary_ur": "Responding to remarks by the Afghan Taliban’s acting foreign minister, the Foreign Office (FO) stressed on Monday that Kabul’s assurances of counter-terrorism efforts must translate into concrete action. The two countries have been locked in a cycle of cross-border attacks since.",
       "body_en": "Responding to remarks by the Afghan Taliban’s acting foreign minister, the Foreign Office (FO) stressed on Monday that Kabul’s assurances of counter-terrorism efforts must translate into concrete action. The two countries have been locked in a cycle of cross-border attacks since. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
       "tags": [
         "wire"
       ]
     },
     {
       "id": "wire-2026-12-28-3",
+      "slug": "we-are-not-your-slaves-mqm-p-rebukes-president-2026-12-28-d287db",
       "desk": "WIRE",
-      "region": "Dawn",
+      "region": "Kashmir",
       "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
       "title_en": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
       "title_ur": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
       "summary_en": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country. On Sunday, in his first public remarks on the ongoing debate on new administrative units.",
       "summary_ur": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country. On Sunday, in his first public remarks on the ongoing debate on new administrative units.",
       "body_en": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country. On Sunday, in his first public remarks on the ongoing debate on new administrative units. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
       "tags": [
         "wire"
       ]
     },
     {
       "id": "wire-2026-12-28-4",
+      "slug": "ecc-approves-rs129bn-grant-to-clear-power-sector-circular-2026-12-28-9fedb5",
       "desk": "WIRE",
-      "region": "Dawn",
+      "region": "Kashmir",
       "date": "2026-12-28",
+      "published_at": "2026-12-29T00:25:19.097354+05:00",
       "title_en": "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning",
       "title_ur": "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning",
       "summary_en": "ISLAMABAD: The Economic Coordination Committee (ECC) of the Cabinet on Monday approved Rs129 billion for the clearance of circular debt in the power sector and Rs1.5bn for promoting digital learning among students across the country. The meeting, presided over by Finance.",
       "summary_ur": "ISLAMABAD: The Economic Coordination Committee (ECC) of the Cabinet on Monday approved Rs129 billion for the clearance of circular debt in the power sector and Rs1.5bn for promoting digital learning among students across the country. The meeting, presided over by Finance.",
       "body_en": "ISLAMABAD: The Economic Coordination Committee (ECC) of the Cabinet on Monday approved Rs129 billion for the clearance of circular debt in the power sector and Rs1.5bn for promoting digital learning among students across the country. The meeting, presided over by Finance. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Dawn",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-5",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-28",
-      "title_en": "Petrol, diesel prices remain unchanged",
-      "title_ur": "Petrol, diesel prices remain unchanged",
-      "summary_en": "Pakistan government kept the petrol and diesel prices unchanged at Rs305 per litre and Rs314 per litre, respectively, for Tuesday, December 29, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Monday, saying they were.",
-      "summary_ur": "Pakistan government kept the petrol and diesel prices unchanged at Rs305 per litre and Rs314 per litre, respectively, for Tuesday, December 29, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Monday, saying they were.",
-      "body_en": "Pakistan government kept the petrol and diesel prices unchanged at Rs305 per litre and Rs314 per litre, respectively, for Tuesday, December 29, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Monday, saying they were. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-6",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-28",
-      "title_en": "Pakistan demands concrete, verifiable action from Afghan Taliban against terrorist groups",
-      "title_ur": "Pakistan demands concrete, verifiable action from Afghan Taliban against terrorist groups",
-      "summary_en": "Pakistan on Monday reaffirmed its commitment to dialogue and diplomacy with Afghanistan, stressing that meaningful progress in negotiations requires reciprocal commitment and concrete, verifiable action by the Afghan Taliban regime against terrorist groups operating from its.",
-      "summary_ur": "Pakistan on Monday reaffirmed its commitment to dialogue and diplomacy with Afghanistan, stressing that meaningful progress in negotiations requires reciprocal commitment and concrete, verifiable action by the Afghan Taliban regime against terrorist groups operating from its.",
-      "body_en": "Pakistan on Monday reaffirmed its commitment to dialogue and diplomacy with Afghanistan, stressing that meaningful progress in negotiations requires reciprocal commitment and concrete, verifiable action by the Afghan Taliban regime against terrorist groups operating from its. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-7",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-28",
-      "title_en": "Cuba breaks off diplomatic ties with US: foreign minister",
-      "title_ur": "Cuba breaks off diplomatic ties with US: foreign minister",
-      "summary_en": "HAVANA: Cuba announced Monday that it was breaking off diplomatic ties with Washington after US airstrikes on a naval shipyard in Havana that drew widespread condemnation. The nighttime attack follows a months-long US pressure campaign aimed at toppling Cuba’s communist.",
-      "summary_ur": "HAVANA: Cuba announced Monday that it was breaking off diplomatic ties with Washington after US airstrikes on a naval shipyard in Havana that drew widespread condemnation. The nighttime attack follows a months-long US pressure campaign aimed at toppling Cuba’s communist.",
-      "body_en": "HAVANA: Cuba announced Monday that it was breaking off diplomatic ties with Washington after US airstrikes on a naval shipyard in Havana that drew widespread condemnation. The nighttime attack follows a months-long US pressure campaign aimed at toppling Cuba’s communist. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-8",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-28",
-      "title_en": "Trump says Cuba had 'unbelievably sophisticated' weapons",
-      "title_ur": "Trump says Cuba had 'unbelievably sophisticated' weapons",
-      "summary_en": "PALM BEACH: US President Donald Trump charged Monday that Cuba has been secretly developing a weapons program, vowing hours after Washington’s military strike on the island to investigate where it got ahold of key systems. “Cuba has been covertly building, developing, and.",
-      "summary_ur": "PALM BEACH: US President Donald Trump charged Monday that Cuba has been secretly developing a weapons program, vowing hours after Washington’s military strike on the island to investigate where it got ahold of key systems. “Cuba has been covertly building, developing, and.",
-      "body_en": "PALM BEACH: US President Donald Trump charged Monday that Cuba has been secretly developing a weapons program, vowing hours after Washington’s military strike on the island to investigate where it got ahold of key systems. “Cuba has been covertly building, developing, and. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-9",
-      "desk": "MARKETS",
-      "region": "Business Recorder",
-      "date": "2026-12-28",
-      "title_en": "Russian strike in Ukraine kills 4 trapped in cars set ablaze",
-      "title_ur": "Russian strike in Ukraine kills 4 trapped in cars set ablaze",
-      "summary_en": "KYIV: A Russian strike on a town in Ukraine’s eastern Kharkiv region killed four people on Monday after the explosion set their cars on fire, the local prosecutor’s office said. Russia has resumed its strikes across the war-torn country after a 48-hour Christmas truce ended on.",
-      "summary_ur": "KYIV: A Russian strike on a town in Ukraine’s eastern Kharkiv region killed four people on Monday after the explosion set their cars on fire, the local prosecutor’s office said. Russia has resumed its strikes across the war-torn country after a 48-hour Christmas truce ended on.",
-      "body_en": "KYIV: A Russian strike on a town in Ukraine’s eastern Kharkiv region killed four people on Monday after the explosion set their cars on fire, the local prosecutor’s office said. Russia has resumed its strikes across the war-torn country after a 48-hour Christmas truce ended on. Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Business Recorder",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-10",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-28",
-      "title_en": "Pakistan shuts Al Jazeera’s Islamabad bureau over Balochistan attack coverage",
-      "title_ur": "Pakistan shuts Al Jazeera’s Islamabad bureau over Balochistan attack coverage",
-      "summary_en": "Pakistan shuts Al Jazeera’s Islamabad bureau over Balochistan attack coverage Committee to Protect Journalists",
-      "summary_ur": "Pakistan shuts Al Jazeera’s Islamabad bureau over Balochistan attack coverage Committee to Protect Journalists",
-      "body_en": "Pakistan shuts Al Jazeera’s Islamabad bureau over Balochistan attack coverage Committee to Protect Journalists Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-11",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-28",
-      "title_en": "Pakistan, Saudi Arabia discuss Gulf trade deal, jobs for skilled workers",
-      "title_ur": "Pakistan, Saudi Arabia discuss Gulf trade deal, jobs for skilled workers",
-      "summary_en": "Pakistan, Saudi Arabia discuss Gulf trade deal, jobs for skilled workers Arab News PK",
-      "summary_ur": "Pakistan, Saudi Arabia discuss Gulf trade deal, jobs for skilled workers Arab News PK",
-      "body_en": "Pakistan, Saudi Arabia discuss Gulf trade deal, jobs for skilled workers Arab News PK Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-12",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-28",
-      "title_en": "The slow death of media freedom in Pakistan",
-      "title_ur": "The slow death of media freedom in Pakistan",
-      "summary_en": "The slow death of media freedom in Pakistan Al Jazeera",
-      "summary_ur": "The slow death of media freedom in Pakistan Al Jazeera",
-      "body_en": "The slow death of media freedom in Pakistan Al Jazeera Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-13",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-28",
-      "title_en": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English",
-      "title_ur": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English",
-      "summary_en": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English Dawn",
-      "summary_ur": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English Dawn",
-      "body_en": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English Dawn Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-14",
-      "desk": "WIRE",
-      "region": "Pakistan",
-      "date": "2026-12-28",
-      "title_en": "How did Pakistan's economy survive 2026?",
-      "title_ur": "How did Pakistan's economy survive 2026?",
-      "summary_en": "How did Pakistan's economy survive 2026? Mettis Global",
-      "summary_ur": "How did Pakistan's economy survive 2026? Mettis Global",
-      "body_en": "How did Pakistan's economy survive 2026? Mettis Global Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Pakistan",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "wire-2026-12-28-15",
-      "desk": "WIRE",
-      "region": "Kashmir",
-      "date": "2026-12-28",
-      "title_en": "Kashmir: Srinagar sees heaviest snowfall in decades",
-      "title_ur": "Kashmir: Srinagar sees heaviest snowfall in decades",
-      "summary_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
-      "summary_ur": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com",
-      "body_en": "Kashmir: Srinagar sees heaviest snowfall in decades DW.com Editorial teams across Islamabad, Karachi, Kashmir, and international bureaus continue verifying primary records, institutional statements, and cross-border trade impacts for this edition.",
-      "source_name": "Kashmir",
+      "source_name": "INDUSVALE",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "magazine_type": "",
+      "magazine_week": "",
       "tags": [
         "wire"
       ]
