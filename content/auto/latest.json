@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29 13:41 PKT",
-  "total_archive": 459,
+  "generated_at": "2026-12-29 16:35 PKT",
+  "total_archive": 491,
   "stories": [
     {
-      "id": "pakistan-bangladesh-eye-closer-cooperation-on-development-planning-2026-12-29-4b3e1a",
-      "slug": "pakistan-bangladesh-eye-closer-cooperation-on-development-planning-2026-12-29-4b3e1a",
+      "id": "india-says-sailor-killed-in-drone-attack-on-2026-12-29-afddcf",
+      "slug": "india-says-sailor-killed-in-drone-attack-on-2026-12-29-afddcf",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -12,18 +12,18 @@
         "Islamabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Pakistan, Bangladesh eye closer cooperation on development planning.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "India says sailor killed in drone attack on ship in Hormuz.",
       "title_ur": "",
-      "summary_en": "Pakistan and Bangladesh should expand institutional cooperation in development planning to address shared challenges and improve living standards, Pakistan’s Planning Minister Ahsan Iqbal said on Tuesday during talks with Bangladeshi officials in Dhaka.",
+      "summary_en": "NEW DELHI: A drone attack on an Antigua and Barbuda-flagged merchant vessel in the Strait of Hormuz killed an Indian sailor, New Delhi said Tuesday, the latest casualty since the Middle East war erupted.",
       "summary_ur": "",
-      "body_en": "Pakistan and Bangladesh should expand institutional cooperation in development planning to address shared challenges and improve living standards, Pakistan’s Planning Minister Ahsan Iqbal said on Tuesday during talks with Bangladeshi officials in Dhaka.\n\nThe minister expressed these views while addressing a high-level meeting at the Bangladesh Planning Commission in Dhaka today, read a statement.\n\nIqbal said that the two countries can effectively address their shared challenges through cooperation and collaboration.\n\nDuring his visit to Bangladesh, Ahsan Iqbal met Rashed Al Mahmud Titumir, Adviser to the Prime Minister of Bangladesh on Finance and Planning. The two sides held detailed discussions on various aspects of finance, economic development and development planning and explored opportunities for further enhancing bilateral cooperation in these areas, read a statement.",
+      "body_en": "NEW DELHI: A drone attack on an Antigua and Barbuda-flagged merchant vessel in the Strait of Hormuz killed an Indian sailor, New Delhi said Tuesday, the latest casualty since the Middle East war erupted.\n\nShipping Minister Sarbananda Sonowal said the bulk carrier, carrying 17 Indian crew members, was attacked on Monday and subsequently diverted to Khor Fakkan in the United Arab Emirates.\n\n“I am deeply saddened to report that Indian seafarer Tudar Bellarmine Fernando sustained serious injuries in the attack and tragically passed away,” Sonowal said in a statement.\n\n⚠️ INCIDENT UPDATE ⚠️ On Dec 28, Antigua & Barbuda-flagged vessel MV OCEAN FREEDOM, carrying 17 Indian seafarers, was targeted in a drone attack and subsequently diverted to Khor Fakkan, UAE. I am deeply saddened to report that Indian seafarer Tudar Bellarmine Fernando….",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455815/pakistan-bangladesh-eye-closer-cooperation-on-development-planning",
-      "image_url": "https://i.brecorder.com/large/2026/12/291340245635ea2.webp",
+      "source_url": "https://www.brecorder.com/news/40455840/india-says-sailor-killed-in-drone-attack-on-ship-in-hormuz",
+      "image_url": "https://i.brecorder.com/large/2026/06/2320381304a4585.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -31,8 +31,36 @@
       ]
     },
     {
-      "id": "yuan-firms-to-two-week-high-on-strong-2026-12-29-f3387b",
-      "slug": "yuan-firms-to-two-week-high-on-strong-2026-12-29-f3387b",
+      "id": "china-tells-firms-to-boost-cybersecurity-after-ai-2026-12-29-755c3c",
+      "slug": "china-tells-firms-to-boost-cybersecurity-after-ai-2026-12-29-755c3c",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "China tells firms to boost cybersecurity after AI hacking.",
+      "title_ur": "",
+      "summary_en": "BEIJING: China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by artificial intelligence that has resulted in significant financial losses.",
+      "summary_ur": "",
+      "body_en": "BEIJING: China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by artificial intelligence that has resulted in significant financial losses.\n\n“Recently, internet hackers have been leveraging AI to attack global financial systems,” the Ministry of Public Security’s criminal investigations department said in an online statement.\n\nIt also listed seven measures to “mitigate system risks”, including patches to vulnerabilities in online systems, payment limits and dual-verification requirements for online banking.\n\nThe plea adds to growing concern globally about the security of financial institutions in the face of new AI threats.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455839/china-tells-firms-to-boost-cybersecurity-after-ai-hacking",
+      "image_url": "https://i.brecorder.com/large/2026/12/271044097c9b520.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "sri-lankan-shares-fall-as-communication-services-and-2026-12-29-715f02",
+      "slug": "sri-lankan-shares-fall-as-communication-services-and-2026-12-29-715f02",
       "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
@@ -40,18 +68,18 @@
         "Islamabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Yuan firms to two-week high on strong fix.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Sri Lankan shares fall as communication services and industrials weigh.",
       "title_ur": "",
-      "summary_en": "SHANGHAI: China’s yuan firmed to a two-week high against the US dollar on Tuesday , underpinned by a robust official guidance rate, even as the greenback held near a 21-month peak on safe-haven demand stoked by rising geopolitical tensions.",
+      "summary_en": "Sri Lankan shares fell for a third straight session on Tuesday, dragged by communication services and industrials stocks. The CSE All-Share index settled 0.17% lower at 20,642.84 points.",
       "summary_ur": "",
-      "body_en": "SHANGHAI: China’s yuan firmed to a two-week high against the US dollar on Tuesday , underpinned by a robust official guidance rate, even as the greenback held near a 21-month peak on safe-haven demand stoked by rising geopolitical tensions.\n\nThe spot yuan opened at 6.68 per dollar and strengthened to 6.67, its firmest level since December 10. It was last at 6.6731 as of 0248 GMT, up 89 pips from the previous session’s late close.\n\nBefore the market opened, the People’s Bank of China set the midpoint rate at 6.7002 per dollar, its strongest since July 11, 2022, but 181 pips weaker than a Reuters estimate. The spot yuan is allowed to trade 2% on either side of the daily midpoint.\n\nThe PBOC has gradually strengthened its daily yuan guidance this year while keeping fixings weaker than market expectations, suggesting it seeks to temper the currency’s appreciation, market watchers said. However, the gap between the fixings and market expectations has narrowed sharply this month.",
+      "body_en": "Sri Lankan shares fell for a third straight session on Tuesday, dragged by communication services and industrials stocks.\n\nThe CSE All-Share index settled 0.17% lower at 20,642.84 points.\n\nJohn Keells Holdings PLC and Dialog Axiata PLC were among the biggest drags on the index, down 1.1% and 1.5%, respectively, on the day.\n\nTrading volume on the exchange rose to 83.9 million shares from 53.7 million shares in the previous session.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455814/yuan-firms-to-two-week-high-on-strong-fix",
-      "image_url": "https://i.brecorder.com/large/2026/10/121115024b1bc5d.webp",
+      "source_url": "https://www.brecorder.com/news/40455838/sri-lankan-shares-fall-as-communication-services-and-industrials-weigh",
+      "image_url": "https://i.brecorder.com/large/2026/10/0218483542d04e9.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -59,56 +87,83 @@
       ]
     },
     {
-      "id": "palm-extends-gains-for-third-session-on-firmer-2026-12-29-3bb940",
-      "slug": "palm-extends-gains-for-third-session-on-firmer-2026-12-29-3bb940",
-      "desk": "MARKETS",
+      "id": "russian-strikes-kill-three-in-battered-southern-ukrainian-2026-12-29-18a43c",
+      "slug": "russian-strikes-kill-three-in-battered-southern-ukrainian-2026-12-29-18a43c",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Moscow",
+      "cities": [
+        "Moscow"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Russian strikes kill three in battered southern Ukrainian city.",
+      "title_ur": "",
+      "summary_en": "KYIV: Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine’s police said.",
+      "summary_ur": "",
+      "body_en": "KYIV: Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine’s police said.\n\nResidents of the city – with a pre-war population of around 700,000 – have experienced near-continuous bombardment in recent weeks as Russia has intensified its aerial attacks.\n\nRussia’s pummelling has killed dozens of people and targeted bridges between Zaporizhzhia’s east and west, according to Ukrainian officials.\n\nOn Tuesday, Moscow attacked the city “with drones and multiple rocket launchers”, the Ukrainian police said on Telegram .",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455837/russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "image_url": "https://i.brecorder.com/large/2026/11/22141606aff9b0d.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "south-africa-s-markram-fined-by-icc-for-2026-12-29-209d1e",
+      "slug": "south-africa-s-markram-fined-by-icc-for-2026-12-29-209d1e",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "South Africa's Markram fined by ICC for throwing bat.",
+      "title_ur": "",
+      "summary_en": "PRETORIA: South Africa opener Aiden Markram was fined 20% of his match fee after throwing a bat that hit a spectator during the second test against England at Centurion, the International Cricket Council said on Tuesday.",
+      "summary_ur": "",
+      "body_en": "PRETORIA: South Africa opener Aiden Markram was fined 20% of his match fee after throwing a bat that hit a spectator during the second test against England at Centurion, the International Cricket Council said on Tuesday.\n\nMarkram hurled his bat in anger when he reached the dressing room after his dismissal in South Africa’s second innings on Sunday. The bat bounced over the fence separating the staircase from the stand and struck visiting England fan Tony Phillips on the arm.\n\nThe 32-year-old Markram, who apologised for the incident, was also handed one demerit point after breaching Article 2.2 of the ICC’s code of conduct, which relates to abuse of cricket equipment.\n\nMarkram, who has been out of form with a single test fifty in his last 20 innings, admitted the offence and accepted the sanction put forward by match referee Jeff Crowe.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455836/south-africas-markram-fined-by-icc-for-throwing-bat",
+      "image_url": "https://i.brecorder.com/large/2023/10/231752505e81f12.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "palm-hits-9-week-high-on-firmer-dalian-2026-12-29-6573b0",
+      "slug": "palm-hits-9-week-high-on-firmer-dalian-2026-12-29-6573b0",
+      "desk": "WIRE",
       "platform": "",
       "region": "Kuala Lumpur",
       "cities": [
         "Kuala Lumpur"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Palm extends gains for third session on firmer rival oils, crude.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Palm hits 9-week high on firmer Dalian olein, soyoil.",
       "title_ur": "",
-      "summary_en": "KUALA LUMPUR: Malaysian palm oil futures rose on Tuesday , extending gains for a third straight session, supported by firmer rival edible oils and crude oil prices.",
+      "summary_en": "KUALA LUMPUR: Malaysian palm oil futures rose to a nine-week high on Tuesday, as stronger Dalian palm olein and soyoil prices lifted the market.",
       "summary_ur": "",
-      "body_en": "KUALA LUMPUR: Malaysian palm oil futures rose on Tuesday , extending gains for a third straight session, supported by firmer rival edible oils and crude oil prices.\n\nThe benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained 32 ringgit, or 0.67%, to 4,786 ringgit ($1,149.10) a metric ton in early trade.",
+      "body_en": "KUALA LUMPUR: Malaysian palm oil futures rose to a nine-week high on Tuesday, as stronger Dalian palm olein and soyoil prices lifted the market.\n\nThe benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained 21 ringgit, or 0.44%, to 4,775ringgit ($1,148.66) a metric ton, the highest close since October 26.\n\nThe market trackedhigher Dalian palm olein and soybean oil prices during Asian hours, said David Ng, a proprietary trader at trading firm Iceberg X Sdn Bhd.\n\n“We see prices supported above 4,700 ringgit and resistance at 4,850 ringgit,” he said.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455813/palm-extends-gains-for-third-session-on-firmer-rival-oils-crude",
-      "image_url": "https://i.brecorder.com/large/2024/10/66fde46e876a8.jpg",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "sharjeel-backs-zardari-bilawal-s-remarks-says-ppp-2026-12-29-fa240b",
-      "slug": "sharjeel-backs-zardari-bilawal-s-remarks-says-ppp-2026-12-29-fa240b",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Sharjeel backs Zardari, Bilawal’s remarks, says PPP needs no lessons from MQM.",
-      "title_ur": "",
-      "summary_en": "Sindh Senior Minister Sharjeel Inam Memon on Monday defended the remarks made by President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari at the 19th death anniversary of former prime minister Benazir Bhutto, saying his party would not take lessons on public speaking from federal.",
-      "summary_ur": "",
-      "body_en": "Sindh Senior Minister Sharjeel Inam Memon on Monday defended the remarks made by President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari at the 19th death anniversary of former prime minister Benazir Bhutto, saying his party would not take lessons on public speaking from federal ministers or the Muttahida Qaumi Movement-Pakistan (MQM-P).\n\nAddressing a press conference in Karachi, Memon said the PPP leadership had called for national unity and a stronger federation during the December 27 gathering at Garhi Khuda Bakhsh, but some federal ministers and sections of the media had taken selected remarks out of context instead of considering the complete speeches.\n\nHe strongly criticised MQM-P Chairman Khalid Maqbool Siddiqui over his response to the PPP leadership’s position on the creation of new provinces, alleging that his speech was driven by ethnic hatred and used language associated with the party’s founder.\n\n“The PPP will not learn how to make speeches from the MQM, which has a borrowed mandate, or the federal information minister,” Memon said.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455812/sharjeel-backs-zardari-bilawals-remarks-says-ppp-needs-no-lessons-from-mqm",
-      "image_url": "https://i.brecorder.com/large/2026/12/29133054bc767de.webp",
+      "source_url": "https://www.brecorder.com/news/40455835/palm-hits-9-week-high-on-firmer-dalian-olein-soyoil",
+      "image_url": "https://i.brecorder.com/large/2026/09/221615240c18c90.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -116,182 +171,8 @@
       ]
     },
     {
-      "id": "thai-baht-dollar-unchanged-on-tuesday-2026-12-29-59f269",
-      "slug": "thai-baht-dollar-unchanged-on-tuesday-2026-12-29-59f269",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Thai baht/dollar unchanged on Tuesday.",
-      "title_ur": "",
-      "summary_en": "BANGKOK: The Thai baht was unchanged against the US dollar on Tuesday . By 0158 GMT, the baht stood at 34.02 versus the dollar, after trading in a range of 34.020 to 34.040. It ended the previous session at 34.02 per dollar, as per LSEG data.",
-      "summary_ur": "",
-      "body_en": "BANGKOK: The Thai baht was unchanged against the US dollar on Tuesday .\n\nBy 0158 GMT, the baht stood at 34.02 versus the dollar, after trading in a range of 34.020 to 34.040.\n\nIt ended the previous session at 34.02 per dollar, as per LSEG data.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455811/thai-bahtdollar-unchanged-on-tuesday",
-      "image_url": "https://i.brecorder.com/large/2026/10/06110522285e208.gif",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "australia-shares-hit-two-week-high-in-thin-2026-12-29-7425ba",
-      "slug": "australia-shares-hit-two-week-high-in-thin-2026-12-29-7425ba",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Sydney",
-      "cities": [
-        "Sydney",
-        "New York"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Australia shares hit two-week high in thin year-end trade; banks lead.",
-      "title_ur": "",
-      "summary_en": "Australian shares extended a rally on Tuesday after resuming trade following a long weekend , while traders found relief that US strikes on Cuba drew no retaliation.",
-      "summary_ur": "",
-      "body_en": "Australian shares extended a rally on Tuesday after resuming trade following a long weekend , while traders found relief that US strikes on Cuba drew no retaliation.\n\nThe S&P/ASX 200 index rose 0.6% to a more than two-week high of 9,078 points, gaining about 4% in seven consecutive sessions in thin year-end trade.\n\nTrading volumes for the day came in at roughly half the 30-day average, per LSEG data.\n\nThe US military launched an attack against the communist-run island on Monday, adding to geopolitical tensions already heightened by the Russia-Ukraine war and the Middle East conflict.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455810/australia-shares-hit-two-week-high-in-thin-year-end-trade-banks-lead",
-      "image_url": "https://i.brecorder.com/large/2026/04/08103429d64d92f.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "aussie-kiwi-edge-higher-as-markets-look-past-2026-12-29-e89252",
-      "slug": "aussie-kiwi-edge-higher-as-markets-look-past-2026-12-29-e89252",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Sydney",
-      "cities": [
-        "Sydney",
-        "Auckland",
-        "New York"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Aussie, kiwi edge higher as markets look past US strikes on Cuba.",
-      "title_ur": "",
-      "summary_en": "SYDNEY: The Australian and New Zealand dollars edged higher on Tuesday as risk sentiment steadied on relief that US military strikes on Cuba had not drawn any retaliation, easing fears of a wider conflict. The Aussie rose 0.1% to $0.6516.",
-      "summary_ur": "",
-      "body_en": "SYDNEY: The Australian and New Zealand dollars edged higher on Tuesday as risk sentiment steadied on relief that US military strikes on Cuba had not drawn any retaliation, easing fears of a wider conflict.\n\nOn Monday, the currency slid to $0.6476 on news of the strikes before regaining its footing to log a loss of 0.1% and snap a seven-day winning streak from a 17-month trough of $0.6375.\n\nThe kiwi dollar was also up 0.1% at $0.5383 on the day, after losing 0.5% overnight to as low as $0.5362. Support lies at a near-18-year trough of $0.5306, with resistance at $0.5448.\n\nBoth Antipodean currencies are headed for losses for the year, with the Aussie shedding more than 2% and the kiwi.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455809/aussie-kiwi-edge-higher-as-markets-look-past-us-strikes-on-cuba",
-      "image_url": "https://i.brecorder.com/large/2026/07/231115114796996.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "japan-s-nikkei-rises-as-tech-shares-follow-2026-12-29-25ec6e",
-      "slug": "japan-s-nikkei-rises-as-tech-shares-follow-2026-12-29-25ec6e",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Tokyo",
-      "cities": [
-        "Tokyo",
-        "New York"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Japan's Nikkei rises as tech shares follow US chip stocks higher.",
-      "title_ur": "",
-      "summary_en": "TOKYO: Japan’s Nikkei share average rose on Tuesday , led by a rally in AI-linked stocks following gains for US peers overnight, with investors largely looking past US military strikes on Cuba. The Nikkei climbed 0.7% to 60,373.76 by 0123 GMT. The broader Topix added 0.5% to 3,934.58.",
-      "summary_ur": "",
-      "body_en": "TOKYO: Japan’s Nikkei share average rose on Tuesday , led by a rally in AI-linked stocks following gains for US peers overnight, with investors largely looking past US military strikes on Cuba.\n\nThe Nikkei climbed 0.7% to 60,373.76 by 0123 GMT. The broader Topix added 0.5% to 3,934.58.\n\nAll of the Nikkei’s top five performers were tech shares, and tech was by far the best performing sector with a 0.9% advance.\n\nData centre equipment makers Minebea Mitsumi and Furukawa Electric were the index’s biggest percentage risers, up 4.6% and 4.3%, respectively.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455808/japans-nikkei-rises-as-tech-shares-follow-us-chip-stocks-higher",
-      "image_url": "https://i.brecorder.com/large/2026/01/291028346b59d5a.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "this-is-not-political-maturity-ppp-slams-hateful-2026-12-29-f6fb32",
-      "slug": "this-is-not-political-maturity-ppp-slams-hateful-2026-12-29-f6fb32",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces.",
-      "title_ur": "",
-      "summary_en": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”.",
-      "summary_ur": "",
-      "body_en": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”.\n\nHis condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province.\n\n“To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take note of that,” Maqbool had said.\n\nIn relatively milder reactions, Defence Minister Khawaja Asif and Information Minister Attaullah Tarar had also taken exception to PPP leaders’ “emotional” speeches.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
-      "image_url": "https://i.dawn.com/large/2026/12/29124846c7cdc67.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "pakistan-monitors-developments-in-cuba-as-havana-remains-2026-12-29-b384e3",
-      "slug": "pakistan-monitors-developments-in-cuba-as-havana-remains-2026-12-29-b384e3",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "New York"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Pakistan monitors developments in Cuba as Havana remains defiant despite threats of further US attacks.",
-      "title_ur": "",
-      "summary_en": "Pakistan was closely following the developments in Cuba after the United States bombed military facilities in Havana, Foreign Office (FO) spokesperson Sajjad Haider Khan said on Tuesday. “We are closely following the developments,” said Khan in a brief response to a query by Dawn .",
-      "summary_ur": "",
-      "body_en": "Pakistan was closely following the developments in Cuba after the United States bombed military facilities in Havana, Foreign Office (FO) spokesperson Sajjad Haider Khan said on Tuesday.\n\n“We are closely following the developments,” said Khan in a brief response to a query by Dawn .\n\nMeanwhile, Cuban President Miguel Díaz-Canel vowed no surrender despite the prospect of more US attacks after President Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government.\n\nThe UN Security Council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks",
-      "image_url": "https://i.dawn.com/large/2026/12/2911041779b1871.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "staged-event-bangladesh-raises-concern-over-possible-india-2026-12-29-54b012",
-      "slug": "staged-event-bangladesh-raises-concern-over-possible-india-2026-12-29-54b012",
+      "id": "aurangzeb-calls-for-faster-implementation-of-rightsizing-decisions-2026-12-29-c77a07",
+      "slug": "aurangzeb-calls-for-faster-implementation-of-rightsizing-decisions-2026-12-29-c77a07",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -299,18 +180,18 @@
         "Islamabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Staged event': Bangladesh raises concern over possible India role in Sheikh Hasina's return bid.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Aurangzeb calls for faster implementation of rightsizing decisions.",
       "title_ur": "",
-      "summary_en": "Bangladesh accused India on Tuesday of possibly facilitating a “carefully staged” border appearance by ousted prime minister Sheikh Hasina, warning that the incident had strained already fraught bilateral ties .",
+      "summary_en": "The Cabinet Committee on Rightsizing on Tuesday reviewed progress on privatising, merging and winding up entities under the Ministry of Industries and Production, with Finance Minister Muhammad Aurangzeb calling for faster implementation of cabinet decisions under clear timelines.",
       "summary_ur": "",
-      "body_en": "Bangladesh accused India on Tuesday of possibly facilitating a “carefully staged” border appearance by ousted prime minister Sheikh Hasina, warning that the incident had strained already fraught bilateral ties .\n\nThe Bangladesh foreign ministry said the circumstances around Hasina’s appearance on the Indian side of the Benapole-Petrapole border on Monday raised “grave concern”, particularly the extent of alleged assistance from Indian authorities.\n\n“The circumstances surrounding this carefully staged event, including the extent of facilitation by the authorities on the Indian side, are a matter of grave concern to Bangladesh,” it said in a statement.\n\nHasina, who fled to India after her government was toppled following a student-led uprising in 2024, has been convicted of crimes against humanity by a Bangladeshi tribunal and faces a death sentence .",
+      "body_en": "The Cabinet Committee on Rightsizing on Tuesday reviewed progress on privatising, merging and winding up entities under the Ministry of Industries and Production, with Finance Minister Muhammad Aurangzeb calling for faster implementation of cabinet decisions under clear timelines.\n\nThe development came during a meeting of the Cabinet Committee on Rightsizing of the Federal Government held today at the Finance Division under the chairmanship of Aurangzeb.\n\nThe meeting reviewed the implementation status of earlier cabinet decisions concerning the Ministry of Industries and Production and its attached entities, with particular emphasis on accelerating the implementation process and setting clearly defined timelines.\n\nThe Secretary, Ministry of Industries and Production, made a detailed presentation on the progress achieved in respect of entities identified for privatisation, merger, liquidation, winding up and institutional restructuring.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054539/staged-event-bangladesh-raises-concern-over-possible-india-role-in-sheikh-hasinas-return-bid",
-      "image_url": "https://i.dawn.com/large/2026/12/281306100036395.webp",
+      "source_url": "https://www.brecorder.com/news/40455834/aurangzeb-calls-for-faster-implementation-of-rightsizing-decisions",
+      "image_url": "https://i.brecorder.com/large/2026/12/291558511103232.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -318,28 +199,27 @@
       ]
     },
     {
-      "id": "pakistan-made-mg-vehicles-head-to-bangladesh-2026-12-29-355d90",
-      "slug": "pakistan-made-mg-vehicles-head-to-bangladesh-2026-12-29-355d90",
+      "id": "india-rupee-hits-over-one-month-low-recovers-2026-12-29-97497c",
+      "slug": "india-rupee-hits-over-one-month-low-recovers-2026-12-29-97497c",
       "desk": "MARKETS",
       "platform": "",
-      "region": "Karachi",
+      "region": "Islamabad",
       "cities": [
-        "Karachi",
         "Islamabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Pakistan-made MG vehicles head to Bangladesh.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "India rupee hits over one-month low, recovers to end little changed.",
       "title_ur": "",
-      "summary_en": "KARACHI: MG JW Au­­tomobile Pakistan (Pvt) Ltd has dispatched its first consignment to Bangla­d­esh, formally beginning exports of Pakistan-manufactured vehicles to the neighbouring market.",
+      "summary_en": "MUMBAI: The Indian rupee dipped to its weakest level in over a month on Tuesday, weighed by a spurt in corporate flows and an uptick in oil prices, while intermittent dollar sales by state-run lenders kept a lid on losses.",
       "summary_ur": "",
-      "body_en": "KARACHI: MG JW Au­­tomobile Pakistan (Pvt) Ltd has dispatched its first consignment to Bangla­d­esh, formally beginning exports of Pakistan-manufactured vehicles to the neighbouring market.\n\nThe initial consignment was sent to facilitate vehicle homologation in Bangladesh, an important regulatory step before commercial exports, a press release said.\n\nThe development marks a significant milestone following the memorandum of understanding signed in July this year between MG JW Automobile Pakistan and Bangladesh’s RANCON Auto Industries Ltd.\n\nWitnessed by Haroon Akhtar Khan, Special Assistant to the Prime Minister on Industries and Production, the agreement outlined a planned export volume of 5,000 vehicles to Bangladesh by 2029, beginning with the All-New MG HS and followed by the All-New MG ZS, subject to business and market conditions.",
+      "body_en": "MUMBAI: The Indian rupee dipped to its weakest level in over a month on Tuesday, weighed by a spurt in corporate flows and an uptick in oil prices, while intermittent dollar sales by state-run lenders kept a lid on losses.\n\nThe Indian rupee closed at 93.5725 per dollar, barely changed from its close at 93.4950 in the previous session.\n\nDollar demand from large corporates and state-run oil refiners has been a sore spot for the rupee over the last week as firms make month-end payments and remit dividends and royalties to overseas parent units, traders said.\n\nOn Tuesday, an uptick in oil prices added to pressure on the currency as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054462/pakistan-made-mg-vehicles-head-to-bangladesh",
-      "image_url": "https://i.dawn.com/large/2026/09/240730572a9417d.webp",
+      "source_url": "https://www.brecorder.com/news/40455833/india-rupee-hits-over-one-month-low-recovers-to-end-little-changed",
+      "image_url": "https://i.brecorder.com/large/2026/11/260753201ca9304.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -347,32 +227,32 @@
       ]
     },
     {
-      "id": "reddit-people-are-begging-for-one-of-2026-s-2026-12-29-992548",
-      "slug": "reddit-people-are-begging-for-one-of-2026-s-2026-12-29-992548",
+      "id": "x-cm-maryam-nawaz-s-look-at-daughter-mahnoor-2026-12-29-bdde27",
+      "slug": "x-cm-maryam-nawaz-s-look-at-daughter-mahnoor-2026-12-29-bdde27",
       "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "Srinagar",
+      "platform": "X",
+      "region": "Islamabad",
       "cities": [
-        "Srinagar"
+        "Islamabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "CM Maryam Nawaz’s Look at Daughter Mahnoor’s Grand Mehndi Takes Over the Internet.",
       "title_ur": "",
-      "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "summary_en": "CM Maryam Nawaz’s Look at Daughter Mahnoor’s Grand Mehndi Takes Over the Internet.",
       "summary_ur": "",
-      "body_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "body_en": "CM Maryam Nawaz’s Look at Daughter Mahnoor’s Grand Mehndi Takes Over the Internet.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk9TYjVzSlpSLU14UTloYkdVZjI3dUhRMkxFWkVBZm5IajdxeDRFWFI5c2NTNTM1cXUxQU1TRm9ncmVGdUZiQVh0eDVOS3hPM1dta2hhLUowVURjYzB3MXdFX1NrT0JseDBuZERXOE95TzJ3VlhPVWdSZG55aW5rVkhVSFhwUjdXNEp2Nkh4T1NSbGd5TG9EUWRIVVE2cHM?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oU004SlUxcGE5X2oyYVp6RHA3VmJxZ0tsTl8zNEg1N2NfTndPTUtyem5XdlB0cUJqWXFQQ1NibDNkM3FxeGoyUE9SaHBDMnhUcmJGazlSQThjaE5KN2RtbUF4cV9CeV9hb0ZjekY4aC0xODFEVGc?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
         "social",
-        "reddit"
+        "x"
       ]
     },
     {
@@ -385,7 +265,7 @@
         "New York"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
       "title_ur": "",
       "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
@@ -414,7 +294,7 @@
         "New York"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
       "title_ur": "",
       "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
@@ -434,204 +314,32 @@
       ]
     },
     {
-      "id": "x-cm-maryam-nawaz-s-look-at-daughter-mahnoor-2026-12-29-bdde27",
-      "slug": "x-cm-maryam-nawaz-s-look-at-daughter-mahnoor-2026-12-29-bdde27",
+      "id": "reddit-people-are-begging-for-one-of-2026-s-2026-12-29-992548",
+      "slug": "reddit-people-are-begging-for-one-of-2026-s-2026-12-29-992548",
       "desk": "SOCIAL",
-      "platform": "X",
-      "region": "Islamabad",
+      "platform": "REDDIT",
+      "region": "Srinagar",
       "cities": [
-        "Islamabad"
+        "Srinagar"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "CM Maryam Nawaz’s Look at Daughter Mahnoor’s Grand Mehndi Takes Over the Internet.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
       "title_ur": "",
-      "summary_en": "CM Maryam Nawaz’s Look at Daughter Mahnoor’s Grand Mehndi Takes Over the Internet.",
+      "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
       "summary_ur": "",
-      "body_en": "CM Maryam Nawaz’s Look at Daughter Mahnoor’s Grand Mehndi Takes Over the Internet.",
+      "body_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oU004SlUxcGE5X2oyYVp6RHA3VmJxZ0tsTl8zNEg1N2NfTndPTUtyem5XdlB0cUJqWXFQQ1NibDNkM3FxeGoyUE9SaHBDMnhUcmJGazlSQThjaE5KN2RtbUF4cV9CeV9hb0ZjekY4aC0xODFEVGc?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk9TYjVzSlpSLU14UTloYkdVZjI3dUhRMkxFWkVBZm5IajdxeDRFWFI5c2NTNTM1cXUxQU1TRm9ncmVGdUZiQVh0eDVOS3hPM1dta2hhLUowVURjYzB3MXdFX1NrT0JseDBuZERXOE95TzJ3VlhPVWdSZG55aW5rVkhVSFhwUjdXNEp2Nkh4T1NSbGd5TG9EUWRIVVE2cHM?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
         "social",
-        "x"
-      ]
-    },
-    {
-      "id": "kamran-ghulam-and-abdullah-shafique-hit-match-winning-2026-12-29-da6838",
-      "slug": "kamran-ghulam-and-abdullah-shafique-hit-match-winning-2026-12-29-da6838",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round - Pakistan Cricket Board (PCB).",
-      "title_ur": "",
-      "summary_en": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round - Pakistan Cricket Board (PCB).",
-      "summary_ur": "",
-      "body_en": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round - Pakistan Cricket Board (PCB).",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVF1RUF5S09YT1U1LXR3TkQtTnZkYmlLR0c0WkloQl9qMmg5UGNUMERvTFlxZHhuRVg5YlFqUjJxLUh2Q3YwZFpBTzFOQVVFeGhtby1kaHIzelNGeFdGTzRHUDRiOEw2azBCdVRmeVRnbnYwcHdQYkZLaUE4ODBMcTNhbC0xVW43S3Vxb3ZmdngtWXFyWnZVMHRQR24zd1FIMDZ4dnpVenBDNHFXZlRzWFJDdkVtUThsSFFhbk9CbU5mRk1faE5YdHhsaGVhQ3ZMc2c?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "psx-rebounds-despite-rising-oil-prices-regional-tensions-2026-12-29-9d0d4c",
-      "slug": "psx-rebounds-despite-rising-oil-prices-regional-tensions-2026-12-29-9d0d4c",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "PSX rebounds despite rising oil prices, regional tensions.",
-      "title_ur": "",
-      "summary_en": "PSX rebounds despite rising oil prices, regional tensions.",
-      "summary_ur": "",
-      "body_en": "PSX rebounds despite rising oil prices, regional tensions.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQUJBS2g2d3hkRXJCM3RiNjJYVGVERWFIdVhGV18tdG5LVEVXaUIwb1k5Rkk4N0o0bjFZb0l0TmtjU2hkaTlfQXd5V2RDMk9qVGU5NUJ6b28xSWlzc002TjRCSnUtY2tyNUhSYzg5a2xrZkJtaDl1TEpXbl9kamdqUC1SLXFXTW9FUXp4WXZIY1NmazlISVBySnRNaEwtY3RW?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "gold-prices-in-pakistan-today-29-december-2026-2026-12-29-f77467",
-      "slug": "gold-prices-in-pakistan-today-29-december-2026-2026-12-29-f77467",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Gold prices in Pakistan today – 29 December, 2026.",
-      "title_ur": "",
-      "summary_en": "Gold prices in Pakistan today – 29 December, 2026.",
-      "summary_ur": "",
-      "body_en": "Gold prices in Pakistan today – 29 December, 2026.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXNFWGtSclFmTF9nYWM1eWFDeGNjTGN4R2ZncURBRF9JZWtrTEo2TFZrZlhNTU9LNWxCd2VVc05YM1pxN1hJdVlHZE5ob24zWW9sMWU1OVRPNThjVkFFaDFXcS1zSHd0Q1lVbjU4azljdkZMWlZkOGtFVXBSS1BSSW1xb0E2Q0xnRlE?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "political-uncertainty-weighs-as-psx-volume-dips-2026-12-29-ec4341",
-      "slug": "political-uncertainty-weighs-as-psx-volume-dips-2026-12-29-ec4341",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Political uncertainty weighs as PSX volume dips.",
-      "title_ur": "",
-      "summary_en": "Political uncertainty weighs as PSX volume dips.",
-      "summary_ur": "",
-      "body_en": "Political uncertainty weighs as PSX volume dips.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SQk1kSWtvRnZGS0RrYnNpMjRUbkY3aGIxSldDTHlDQXJlZ1QtakVMSHlOMVg5QW5TSEhidjZhOVJ5aEI0dzdaYg?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "archroma-pakistan-limited-market-cap-psx-arpl-2026-12-29-b1bca4",
-      "slug": "archroma-pakistan-limited-market-cap-psx-arpl-2026-12-29-b1bca4",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Archroma Pakistan Limited Market Cap – PSX:ARPL.",
-      "title_ur": "",
-      "summary_en": "Archroma Pakistan Limited Market Cap – PSX:ARPL.",
-      "summary_ur": "",
-      "body_en": "Archroma Pakistan Limited Market Cap – PSX:ARPL.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pYk9wTXM0S1VfSDhwQW1JeE1ST1AwYTJnTmZLczN3OV9PQXViV3lVSE05NlFsaFNMYXFHTmZ5NEJjdDlJb0l0eE9NcDNucS05MDJWakFkNkIycUpzTUlJekJfN2NZRkJzcG9vU191ZGdzUmFELVE?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "pakistan-s-mineral-wealth-a-trillion-dollar-opportunity-2026-12-29-66a84b",
-      "slug": "pakistan-s-mineral-wealth-a-trillion-dollar-opportunity-2026-12-29-66a84b",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Pakistan’s Mineral Wealth: A Trillion-Dollar Opportunity.",
-      "title_ur": "",
-      "summary_en": "Pakistan’s Mineral Wealth: A Trillion-Dollar Opportunity.",
-      "summary_ur": "",
-      "body_en": "Pakistan’s Mineral Wealth: A Trillion-Dollar Opportunity.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDViVEtiNUFLX2JlR0dEQ3NzOEdtWkx2eDdRdzA4R2hfNE9GNmVQX01CNlR1Mm56dmFSTEFwMGVtOUF3Y2pQb1hGb0d4RWMtem9YUzROWENpclFhXzcyOXZObVJHeDk2S1ZibWJwNHJwdFpoZ3lOakJscGpNMk1uZFlDRUkyMDA2ZHVyaHdWYjBRNVpPeDRvYVFNV2g?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
+        "reddit"
       ]
     },
     {
@@ -644,7 +352,7 @@
         "Srinagar"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "Heavy snow hailstorms lash northern India in weather warning.",
       "title_ur": "",
       "summary_en": "Heavy snow hailstorms lash northern India in weather warning.",
@@ -673,7 +381,7 @@
         "Srinagar"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -693,8 +401,8 @@
       ]
     },
     {
-      "id": "x-flying-to-srinagar-or-heading-to-vaishno-devi-2026-12-29-5cc982",
-      "slug": "x-flying-to-srinagar-or-heading-to-vaishno-devi-2026-12-29-5cc982",
+      "id": "x-season-s-first-major-snowfall-brings-kashmir-to-2026-12-29-aa1762",
+      "slug": "x-season-s-first-major-snowfall-brings-kashmir-to-2026-12-29-aa1762",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
@@ -702,23 +410,371 @@
         "Srinagar"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Flying to Srinagar or heading to Vaishno Devi? Yatra suspended, all flights cancelled; IMD issues alert.",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
       "title_ur": "",
-      "summary_en": "Flying to Srinagar or heading to Vaishno Devi? Yatra suspended, all flights cancelled; IMD issues alert.",
+      "summary_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
       "summary_ur": "",
-      "body_en": "Flying to Srinagar or heading to Vaishno Devi? Yatra suspended, all flights cancelled; IMD issues alert.",
+      "body_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaHVsdXFUUkZKVDBrUkQtd2JadTdDYlo1cTd4WldVbUVMbDNqOEVqTFFLVmJMczAxVGV1NHhNbjRfazBRVk9PTmc2S1NuazNHa2hqRWNvWDFCVm9DdktFZHd4RnVQclBISno1TnNyV1E5OEtvTU5YYTBuSWl6Y0NlWEZVNWZkWE52VTVFbmItZ2ZnN1F0U0RSakNQMzlHNGxUaGl1YWZ1cnVWRVFRMjFHRW9YdFVLdm9TczFidVYxYnFZVlNMeDcyRjVJdmYzeUJYRmNzT2xqWlg0OWpnYVVCZXpiLUZlb2Y1QVFYNGZBa2PSAfYBQVVfeXFMUC1qcnMwdEI3LWZraVBxTWEzSUFkNXFFb01qUndTNFV4RTNJczdFUnRoMGRqU29DMTdnZFpsZndUdjR3QTdpeU9XR1NRQ1Q3RWd0YjY2SUwyblI4bTFzcXBSZGtNSGhHYmh6TW43b001Vlh4RFNNUGhXdlVWWHpxd1dZUVY0bjVVdnB2T2h2UThqVGt6bGk3MnVTVUY1VnNVN0kwVWlWQi00Nm5Ud3dGS1p5TW5vVU9jMFdmNUpITEp1UFUtLVZTSVNhM2I3cHBrTV9uemdhTzRnMHN1a3g1YlQtRkw3ZS1VSWp0YmxSTkx4bkNaME53?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUjVyc3hhdnJLdWIzbklGZnFZMEZlOUxNbUNXc3F5WlpObEwtbV9iUmsxa1lIalMyMU1CQjdLVWV5V2N6blZjWjJxcXdTMGhTVUF2RGh6MWN4QVUxYllZVWNoemZHMzhUX1B2RmZaN3hoV0xYUHhRQVBvNFUzSDRSTndTZ1FnTXRTbUtRNnlBaDV2WWhHbm5qU0N3NlhtOURxNHBOeUxZeXduaE5WdjVRSGlSS2pDemJWZmhkRERYb3p6Zm5CRU9wRWQzTmxRWW5KOHA0b0FUb3lKbU14QlJnTDJHa252dUNGREEybXFtUzcxOWlEbHVMbGNQeEg?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
         "social",
         "x"
+      ]
+    },
+    {
+      "id": "bilawal-says-he-will-never-take-part-in-2026-12-29-cd45d7",
+      "slug": "bilawal-says-he-will-never-take-part-in-2026-12-29-cd45d7",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz.",
+      "title_ur": "",
+      "summary_en": "PPP Chairman Bilawal Bhutto-Zardari on Tuesday vowed he would never participate in “any conspiracy” against Prime Minister Shehbaz Sharif. He made the comments while addressing the convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana.",
+      "summary_ur": "",
+      "body_en": "PPP Chairman Bilawal Bhutto-Zardari on Tuesday vowed he would never participate in “any conspiracy” against Prime Minister Shehbaz Sharif.\n\nHe made the comments while addressing the convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana.\n\nAddressing the graduating class, Bilawal spoke of the economic difficulties arising from the conflict in the Middle East and stressed that the prime minister “must be given space” to work towards easing the economic burden on the public.\n\n“I have told PM Shehbaz, one on one too, that I believe in the Charter of Democracy. I want that he should complete his term in office and I will not be part of any conspiracy against him,” he said, adding that the situation was so severe that “even if I don’t agree with all his policies, he should still be given the space to resolve issues”.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
+      "image_url": "https://i.dawn.com/large/2026/12/29143504dd937e8.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "this-is-not-political-maturity-ppp-slams-hateful-2026-12-29-f6fb32",
+      "slug": "this-is-not-political-maturity-ppp-slams-hateful-2026-12-29-f6fb32",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces.",
+      "title_ur": "",
+      "summary_en": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”.",
+      "summary_ur": "",
+      "body_en": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”.\n\nHis condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province.\n\n“To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take note of that,” Maqbool had said.\n\nIn relatively milder reactions, Defence Minister Khawaja Asif and Information Minister Attaullah Tarar had also taken exception to PPP leaders’ “emotional” speeches.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
+      "image_url": "https://i.dawn.com/large/2026/12/29124846c7cdc67.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "pakistan-records-deadliest-year-since-2015-6th-consecutive-2026-12-29-215e4b",
+      "slug": "pakistan-records-deadliest-year-since-2015-6th-consecutive-2026-12-29-215e4b",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report.",
+      "title_ur": "",
+      "summary_en": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS).",
+      "summary_ur": "",
+      "body_en": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS).\n\nData collected by the CRSS until Dec 28, as part of its annual security report 2026, revealed a surge in overall violence of over 11 per cent compared to 2025, recording 3,801 violence-linked fatalities and 1,697 injuries to civilians, security personnel and terrorists from 1,142 recorded incidents involving both terrorist attacks and counter-terrorism operations.\n\nThis marked the deadliest year for the country since 2015, when 4,366 fatalities were recorded.\n\n“The country has suffered a sustained escalation in violence for the sixth consecutive year since 2021, coinciding with the Taliban’s return to power in Afghanistan; with almost 38pc in 2021, over 15pc in 2022, 56pc in 2023, nearly 67pc in 2024, and 34pc in 2025,” the report said.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
+      "image_url": "https://i.dawn.com/large/2026/06/28095602d55b506.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "shaukat-khanum-hospital-inaugurated-in-karachi-2026-12-29-5a29e5",
+      "slug": "shaukat-khanum-hospital-inaugurated-in-karachi-2026-12-29-5a29e5",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Lahore",
+        "Peshawar"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Shaukat Khanum hospital inaugurated in Karachi.",
+      "title_ur": "",
+      "summary_en": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore.",
+      "summary_ur": "",
+      "body_en": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday.\n\nThe hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore.\n\nThe hospital was inaugurated by a young cancer survivor at a ceremony held in Karachi’s DHA City, where the facility is located. An empty chair, presumably for Imran, who is currently in jail, was present on the stage.\n\nThe inauguration was attended by Imran’s sisters Uzma Khan and Noreen Niazi.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+      "image_url": "https://i.dawn.com/large/2026/12/2914540278c7e5e.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-29-51009e",
+      "slug": "attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-29-51009e",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "title_ur": "",
+      "summary_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "summary_ur": "",
+      "body_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Q2lGcWdpQXM1UjBhOFdjVTk0U0wxenMtLVhyVHZibHBkeWVaSWFqODFlTFk1SHhMc1BDaTJVSlZINUVWM3lLZk1GVnlvb1Z0MlJxUVBEaDBqaVA5UjJRV0tFZHhrNUs5dnoydTFjclM5T2tBdTBmVlN5UjE?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-rises-rs1-900-per-tola-in-pakistan-2026-12-29-559da9",
+      "slug": "gold-rises-rs1-900-per-tola-in-pakistan-2026-12-29-559da9",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Gold rises Rs1,900 per tola in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Gold rises Rs1,900 per tola in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Gold rises Rs1,900 per tola in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONGNRVlp3M1QtVHFPVHMwaS1QLU5sNVdPd01KNWJ2Zk1QTk9fQkZEa0NXZDlWU3phamVHYlVZbXRsb0RmRk1KcndjMkM2ako2MVlkTS1KUDkxbjlBODd6SW81SlN2MXU2ZHN2UGN0RS05eU1wUXQ0YmxqQmRPaFZLRWhUZ2Zsdlc5SDJn0gFWQVVfeXFMTnFHd1J5blhkMGxockhRYlFGR3ZzUldVRDlMbGRkTTI5RXFHSHZDOG1LY0hfZFhXLVlPVENnbWJndEJqSlczMHc1anZITUVkRkwyOFFUdHc?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "kamran-ghulam-and-abdullah-shafique-hit-match-winning-2026-12-29-da6838",
+      "slug": "kamran-ghulam-and-abdullah-shafique-hit-match-winning-2026-12-29-da6838",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round - Pakistan Cricket Board (PCB).",
+      "title_ur": "",
+      "summary_en": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round - Pakistan Cricket Board (PCB).",
+      "summary_ur": "",
+      "body_en": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round - Pakistan Cricket Board (PCB).",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOVF1RUF5S09YT1U1LXR3TkQtTnZkYmlLR0c0WkloQl9qMmg5UGNUMERvTFlxZHhuRVg5YlFqUjJxLUh2Q3YwZFpBTzFOQVVFeGhtby1kaHIzelNGeFdGTzRHUDRiOEw2azBCdVRmeVRnbnYwcHdQYkZLaUE4ODBMcTNhbC0xVW43S3Vxb3ZmdngtWXFyWnZVMHRQR24zd1FIMDZ4dnpVenBDNHFXZlRzWFJDdkVtUThsSFFhbk9CbU5mRk1faE5YdHhsaGVhQ3ZMc2c?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "gold-prices-in-pakistan-today-29-december-2026-2026-12-29-f77467",
+      "slug": "gold-prices-in-pakistan-today-29-december-2026-2026-12-29-f77467",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Gold prices in Pakistan today – 29 December, 2026.",
+      "title_ur": "",
+      "summary_en": "Gold prices in Pakistan today – 29 December, 2026.",
+      "summary_ur": "",
+      "body_en": "Gold prices in Pakistan today – 29 December, 2026.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXNFWGtSclFmTF9nYWM1eWFDeGNjTGN4R2ZncURBRF9JZWtrTEo2TFZrZlhNTU9LNWxCd2VVc05YM1pxN1hJdVlHZE5ob24zWW9sMWU1OVRPNThjVkFFaDFXcS1zSHd0Q1lVbjU4azljdkZMWlZkOGtFVXBSS1BSSW1xb0E2Q0xnRlE?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "political-uncertainty-weighs-as-psx-volume-dips-2026-12-29-ec4341",
+      "slug": "political-uncertainty-weighs-as-psx-volume-dips-2026-12-29-ec4341",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Political uncertainty weighs as PSX volume dips.",
+      "title_ur": "",
+      "summary_en": "Political uncertainty weighs as PSX volume dips.",
+      "summary_ur": "",
+      "body_en": "Political uncertainty weighs as PSX volume dips.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SQk1kSWtvRnZGS0RrYnNpMjRUbkY3aGIxSldDTHlDQXJlZ1QtakVMSHlOMVg5QW5TSEhidjZhOVJ5aEI0dzdaYg?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2026-12-29-79d0db",
+      "slug": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2026-12-29-79d0db",
+      "desk": "SOCIAL",
+      "platform": "THREADS",
+      "region": "New York",
+      "cities": [
+        "New York",
+        "Dubai"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
+      "title_ur": "",
+      "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
+      "summary_ur": "",
+      "body_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnB4TnA5RDRjVDZNbjlHUlkxN1FpcFdsbjBtWVFwTHVFYUZKV3BDMEl2OE5zdVhZUlVTa3FMbUxZVWNsWW5ONVBnU0dzdGpnQzBpYVh3WWNuQnE0R1lBdC15M2d4b0ZILTZqZ3ZoV21kVXJJWjl4UG9SWmlrQzc3VmxwemZrUjVhVy1mcENPbHdTeTJWLVVzZHpZS2lMUXYwRWxGdnM0dW9fUG9KV1g5ZW40RXNFSWNJTV9Z?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "threads"
+      ]
+    },
+    {
+      "id": "threads-roxane-gay-defends-her-literary-magazine-against-accusations-2026-12-29-eed0ed",
+      "slug": "threads-roxane-gay-defends-her-literary-magazine-against-accusations-2026-12-29-eed0ed",
+      "desk": "SOCIAL",
+      "platform": "THREADS",
+      "region": "Dubai",
+      "cities": [
+        "Dubai"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use.",
+      "title_ur": "",
+      "summary_en": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use.",
+      "summary_ur": "",
+      "body_en": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kc210LWVVSXNlOEJfankxcnBKVDkzWXEzNDA0bWVRWFNyUUlFMWdWTmNEUTEzT0VNRW1qM1FHekp6TTNncjdTZlJzS2Nic2hibEl2NVdpTXdUZHNiT2JOb0pHQVNDMi1rTVdkMDlaRU9PeTI1TFBmRF9R?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "threads"
+      ]
+    },
+    {
+      "id": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2026-12-29-3e5882",
+      "slug": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2026-12-29-3e5882",
+      "desk": "SOCIAL",
+      "platform": "THREADS",
+      "region": "New York",
+      "cities": [
+        "New York",
+        "Dubai"
+      ],
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
+      "title_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
+      "title_ur": "",
+      "summary_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
+      "summary_ur": "",
+      "body_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94VFZKU2hfN3BDakRWQVZPSDhQWS1iMEhOb1dhdEJrN3pnSkdRLWdvd0ROcnpoZ21SeVh1UnhMSWRvSDFvb3VuWVN0UURJVFQ0YU5WdVJPcTdSalpxc2NoSjZpekVLTHBX?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "threads"
       ]
     },
     {
@@ -732,7 +788,7 @@
         "Muzaffarabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
       "title_ur": "",
       "summary_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
@@ -762,7 +818,7 @@
         "Muzaffarabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "School Holiday Today, December 28: Delhi, UP, Haryana & Rajasthan students take note; Jammu & Kashmir rema.",
       "title_ur": "",
       "summary_en": "School Holiday Today, December 28: Delhi, UP, Haryana & Rajasthan students take note; Jammu & Kashmir rema.",
@@ -792,7 +848,7 @@
         "Muzaffarabad"
       ],
       "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
+      "published_at": "2026-12-29T16:35:03.146108+05:00",
       "title_en": "Heavy snowfall disrupts Kashmir travel: 40 flights cancelled in Srinagar, 16 trains suspended and 22 people evacuated.",
       "title_ur": "",
       "summary_en": "Heavy snowfall disrupts Kashmir travel: 40 flights cancelled in Srinagar, 16 trains suspended and 22 people evacuated.",
@@ -809,65 +865,6 @@
       "tags": [
         "social",
         "facebook"
-      ]
-    },
-    {
-      "id": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2026-12-29-79d0db",
-      "slug": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2026-12-29-79d0db",
-      "desk": "SOCIAL",
-      "platform": "THREADS",
-      "region": "New York",
-      "cities": [
-        "New York",
-        "Dubai"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
-      "title_ur": "",
-      "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
-      "summary_ur": "",
-      "body_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnB4TnA5RDRjVDZNbjlHUlkxN1FpcFdsbjBtWVFwTHVFYUZKV3BDMEl2OE5zdVhZUlVTa3FMbUxZVWNsWW5ONVBnU0dzdGpnQzBpYVh3WWNuQnE0R1lBdC15M2d4b0ZILTZqZ3ZoV21kVXJJWjl4UG9SWmlrQzc3VmxwemZrUjVhVy1mcENPbHdTeTJWLVVzZHpZS2lMUXYwRWxGdnM0dW9fUG9KV1g5ZW40RXNFSWNJTV9Z?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "threads"
-      ]
-    },
-    {
-      "id": "threads-roxane-gay-defends-her-literary-magazine-against-accusations-2026-12-29-eed0ed",
-      "slug": "threads-roxane-gay-defends-her-literary-magazine-against-accusations-2026-12-29-eed0ed",
-      "desk": "SOCIAL",
-      "platform": "THREADS",
-      "region": "Dubai",
-      "cities": [
-        "Dubai"
-      ],
-      "date": "2026-12-29",
-      "published_at": "2026-12-29T13:41:29.604390+05:00",
-      "title_en": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use.",
-      "title_ur": "",
-      "summary_en": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use.",
-      "summary_ur": "",
-      "body_en": "Roxane Gay Defends Her Literary Magazine Against Accusations of A.I. Use.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kc210LWVVSXNlOEJfankxcnBKVDkzWXEzNDA0bWVRWFNyUUlFMWdWTmNEUTEzT0VNRW1qM1FHekp6TTNncjdTZlJzS2Nic2hibEl2NVdpTXdUZHNiT2JOb0pHQVNDMi1rTVdkMDlaRU9PeTI1TFBmRF9R?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "threads"
       ]
     }
   ]
