@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 04:29:20 PKT",
+  "updated_at": "2026-12-29 07:24:15 PKT",
   "total_stories": 369,
   "stories": [
     {
@@ -2470,7 +2470,8 @@
       "tags": [
         "social",
         "threads"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "threads-meta-s-threads-app-is-going-all-in-2026-12-29-bbba3f",
@@ -2499,7 +2500,8 @@
       "tags": [
         "social",
         "threads"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "threads-threads-will-let-you-suggest-and-vote-for-2026-12-29-7d4672",
@@ -2557,7 +2559,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "us-strikes-cuba-how-could-trump-s-precision-2026-12-29-512c52",
@@ -2585,7 +2588,8 @@
       "image_note": "",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "gold-oil-stocks-and-the-dollar-what-2027-2026-12-29-9ba8e2",
@@ -2613,7 +2617,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "stock-market-today-gift-nifty-gold-rates-to-2026-12-29-66c268",
@@ -2641,7 +2646,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "path-trading-partners-co-founder-bob-iaccino-on-2026-12-29-f5f11d",
@@ -2670,7 +2676,8 @@
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "qatar-market-watch-gold-oil-and-exchange-rates-2026-12-29-61787c",
@@ -2698,7 +2705,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "kashmir-srinagar-sees-heaviest-snowfall-in-decades-2026-12-29-20ea13",
@@ -2726,7 +2734,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "snowfall-brings-life-to-a-halt-in-indian-2026-12-29-12aab0",
@@ -2743,18 +2752,19 @@
       "title_ur": "ہندوستان کے زیر انتظام کشمیر میں برف باری سے نظام زندگی درہم برہم ہے۔",
       "summary_en": "Snowfall brings life to a halt in Indian-controlled Kashmir.",
       "summary_ur": "ہندوستان کے زیر انتظام کشمیر میں برف باری سے نظام زندگی درہم برہم ہے۔",
-      "body_en": "Snowfall brings life to a halt in Indian-controlled Kashmir.",
+      "body_en": "The heaviest snowfall in a decade has disrupted normal life across Indian-controlled Kashmir, cutting off villages, disrupting electricity and communication networks, and triggering avalanches and landslides that have killed at least nine people, officials said today (28 December).\n\nHeavy snowfall and rainfall since Friday have triggered avalanches, house collapses and flash floods in several areas. At least three people were killed, and another went missing after around six houses collapsed under accumulated snow in the northwestern Kupwara area on Saturday.\n\nIn southern Banihal, a massive boulder struck a minivan taxi on a highway, killing at least four tourists from India's Odisha state and injuring four others, police said.\n\nTwo more people died overnight in the Drass region after an avalanche swept away a public transport terminal. Authorities rescued at least 60 people.",
       "body_ur": "ہندوستان کے زیر انتظام کشمیر میں برف باری سے نظام زندگی درہم برہم ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5",
+      "source_url": "https://www.tbsnews.net/worldbiz/asia/heavy-snowfall-paralyses-indian-controlled-kashmir-kills-least-9-1645091",
       "image_url": "/media/snowfall-brings-life-to-a-halt-in-indian-2026-12-29-12aab0.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-charges-megaspeed-over-alleged-illegal-transfers-of-2026-12-29-dc5c1f",
@@ -2782,7 +2792,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-bus-driver-shot-dead-by-police-after-2026-12-29-72859a",
@@ -2810,7 +2821,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips-2026-12-29-2e127c",
@@ -2838,7 +2850,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pair-jailed-for-stealing-cars-worth-2-6m-2026-12-29-15a51c",
@@ -2866,7 +2879,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "latest-advice-on-travel-to-uae-as-us-2026-12-29-d296c8",
@@ -2894,7 +2908,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "uae-strongly-condemns-bombing-in-damascus-2026-12-29-410ac8",
@@ -2911,18 +2926,19 @@
       "title_ur": "متحدہ عرب امارات نے دمشق میں بم دھماکے کی شدید مذمت کی ہے۔",
       "summary_en": "UAE strongly condemns bombing in Damascus.",
       "summary_ur": "متحدہ عرب امارات نے دمشق میں بم دھماکے کی شدید مذمت کی ہے۔",
-      "body_en": "UAE strongly condemns bombing in Damascus.",
+      "body_en": "The UAE has strongly condemned a bombing in the Syrian capital Damascus, which left three dead and seven injured on Thursday.\n\nIn a statement, the Ministry of Foreign Affairs (MoFA) affirmed the UAE’s firm rejection of all forms of violence and terrorism aimed at threatening security and stability.\n\nIt also expressed its sincere condolences to the victims' families and wished a speedy recovery for all those injured.\n\nMeanwhile, investigations are still being carried out by local authorities to determine the nature and circumstances of the explosion, which occurred in a taxi, according to Syrian state media.",
       "body_ur": "متحدہ عرب امارات نے دمشق میں بم دھماکے کی شدید مذمت کی ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcGladVlOQ1hVdWt2Rzd4RElsYmF5Ui1GSkswSGFIMXV6R1dIcGZyNFdqeC1nbXNBdTFPMkRyUzA0M3NqalR5ZktFZ0JlYUVjY09nN0VXRnZqUEk2WHhVMm5JMTJKbFdTcVprbTBHci1oWnc4OG42LXNpc0VPWnp0dGV0c0NpLVFJN3c?oc=5",
+      "source_url": "https://www.dubaieye1038.com/news/local/uae-strongly-condemns-bombing-in-damascus/",
       "image_url": "/media/uae-strongly-condemns-bombing-in-damascus-2026-12-29-410ac8.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "australia-s-east-coast-battered-by-rare-christmas-2026-12-29-4a650b",
@@ -2950,7 +2966,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "australia-s-sydney-shivers-through-coldest-christmas-in-2026-12-29-102d0b",
@@ -2967,18 +2984,19 @@
       "title_ur": "آسٹریلیا کا سڈنی برسوں میں سرد ترین کرسمس کے دوران کانپ رہا ہے۔",
       "summary_en": "Australia's Sydney shivers through coldest Christmas in years.",
       "summary_ur": "آسٹریلیا کا سڈنی برسوں میں سرد ترین کرسمس کے دوران کانپ رہا ہے۔",
-      "body_en": "Australia's Sydney shivers through coldest Christmas in years.",
+      "body_en": "SYDNEY, Dec 25 — Residents of Australia’s largest city Sydney shivered today through their coldest Christmas in years, with warnings in place for dangerous winds and heavy rain.\n\nSydneysiders typically ring in the Yuletide cheer with barbecues and seafood on the beach or in the garden as Santa’s visit lands slap-dab at the height of the Antipodean summer.\n\nBut after a night of heavy rain on Christmas Eve, they awoke instead to chilly conditions that made 17 degrees feel like 13, according to the Bureau of Meteorology.\n\nThe Bureau said the temperatures were the lowest on Christmas day since 2012 and blamed a “coastal low pressure system”.",
       "body_ur": "آسٹریلیا کا سڈنی برسوں میں سرد ترین کرسمس کے دوران کانپ رہا ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjF5UjAwY2JYbldYZWZNY051MFZlOXZiUGNRdVdmNFgxZ3JtelEzSDZDdUlYTjlYbDV1S1RyZFBGeUhfMnh6Wkdlem1SeUdyd3ZQVTVvdzlKc1FXYmFLbk5kWWVuNXMxQWFoNU1VV2hpem1YN2pVczZmZXFQVFdETQ?oc=5",
+      "source_url": "https://www.malaymail.com/news/world/2026/12/25/sydney-shivers-as-coldest-christmas-in-over-a-decade-brings-wind-rain-and-outages/248409",
       "image_url": "/media/australia-s-sydney-shivers-through-coldest-christmas-in-2026-12-29-102d0b.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "sydney-records-coldest-christmas-in-14-years-2026-12-29-8a7382",
@@ -2995,18 +3013,19 @@
       "title_ur": "سڈنی میں 14 سال کی سرد ترین کرسمس ریکارڈ کی گئی۔",
       "summary_en": "Sydney records coldest Christmas in 14 years.",
       "summary_ur": "سڈنی میں 14 سال کی سرد ترین کرسمس ریکارڈ کی گئی۔",
-      "body_en": "Sydney records coldest Christmas in 14 years.",
+      "body_en": "Sydney will have one of its coldest Christmas Days on record this year, with chilly conditions, rain and thunderstorms predicted for December 25.\n\nTemperatures across the city are expected to reach a minimum of 15 degrees and a maximum of 21 on Friday, but will feel far colder due to strong winds, with a “feels like” maximum of just 15 degrees.\n\n“It’s going to be pretty unpleasant, frankly,” Bureau of Meteorology senior meteorologist David Crock said. In Sydney, temperatures will be 5 to 10 degrees lower than average for this time of year, he said.\n\nSydney’s coldest Christmas Day on record was in 1962, when temperatures reached a maximum of 17.6 degrees.",
       "body_ur": "سڈنی میں 14 سال کی سرد ترین کرسمس ریکارڈ کی گئی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGphVWZhZ0VueGFqR21ZRENPcWI1YXJhYWxYczNZSEJyN3RwRFRtUnU4YmF6UnJ0bm5ia1dwRmNkdEJaNGxfS0R4TVhHQ0N0Zl95ZTdfTDhLcU9PXzZpSVZuUno2UFZMQ2dqWGoxZEI2N2E3d3JRdThtTlBFbmhPN1Z5NNIBgwFBVV95cUxQS256SGJDRmg3S3Y2d0J3MFUyVzBPVC1xUTc3V09nOTV1UGh3XzR4SV95dEFtWHo3czBXWVdNcXhTVlVIYURfQ2REc1VpOGp1bWVVZk5Kc1drYzRZX0NTRU5HOV8wMktTQVZUdXF5M1hBVjRBVmNkcGtFVjhJekgwa2JzRQ?oc=5",
+      "source_url": "https://www.smh.com.au/national/nsw/sydney-to-shiver-through-coldest-christmas-day-in-years-20261223-p61oi7.html",
       "image_url": "/media/sydney-records-coldest-christmas-in-14-years-2026-12-29-8a7382.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "malaysia-s-economy-grew-5-5-per-cent-2026-12-29-eaaeea",
@@ -3023,18 +3042,19 @@
       "title_ur": "ملائیشیا کی معیشت میں 5.5 فیصد اضافہ ہوا - خاندان ہفتہ وار بجٹ کیوں بنا رہے ہیں؟",
       "summary_en": "Malaysia’s economy grew 5.5 per cent – why are families budgeting week by week?",
       "summary_ur": "ملائیشیا کی معیشت میں 5.5 فیصد اضافہ ہوا - خاندان ہفتہ وار بجٹ کیوں بنا رہے ہیں؟",
-      "body_en": "Malaysia’s economy grew 5.5 per cent – why are families budgeting week by week?",
+      "body_en": "Its central bank forecasts growth above 5% in 2026 and 4.2% to 5.2% in 2027, led by domestic demand.\n\n[KUALA LUMPUR] Malaysia’s economy grew 5.5 per cent in the third quarter, driven by technology exports and sustained domestic spending, putting full-year growth on track to exceed 5 per cent despite geopolitical risks.\n\nThe final figure was higher than earlier official estimates and a Reuters poll of 5.3 per cent for the July-to-September period, though it slowed from 6 per cent in the preceding quarter.\n\nOn a seasonally adjusted basis, the economy expanded 1.5 per cent from the previous quarter, down from the 2.5 per cent growth recorded in the prior period.",
       "body_ur": "ملائیشیا کی معیشت میں 5.5 فیصد اضافہ ہوا - خاندان ہفتہ وار بجٹ کیوں بنا رہے ہیں؟",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR256M2lIUUNnM3hna1l4bnBCMWoyQk5TVGc5Z2RDcHRKdEtaX0dtQmFrbGc3MjhwUnFJZWx2V0UwOGRPc1lUZExCMkZYbVRBbktqUS1FRUVVY3RCNmw5T29hc0NHSnh2TU16ZVFwSHd3eE1rdXo5VElRd0lLLUJNN05wS0ppYm91M1JnNUhKOTZTZGVtNFFWbnVBR2Z4WGVneURXQV9PbnUyckgzTzlnc0RSN1ZmSUlIWHJyOWpjNmI1QdIBwgFBVV95cUxNRl9fTEo0N0lqRFBwLXZzREtyS0RsNEVoOHlFN29uay1scWR1TzdTLUtfWUdCODd4d2NyQ0xrU1JjUzlIYWptblVlUm9uT0xKWXpzTkZhdkFqc0VpNF9Ba0xpTWdOc0VBREc2MndUTnFLYTFfMlllLXFvT3FOWWNlV3FxZG92WjBWSU9ZWGpQWC16dEdCbUdrZ3RnWHJJbGN6Und6S1JULWNNandzVU96NUE0NWpPdVAtbkE0LTBIcHBmUQ?oc=5",
+      "source_url": "https://www.businesstimes.com.sg/international/asean/malaysias-gdp-expands-5-5-tech-boom-even-wage-gains-lag",
       "image_url": "/media/malaysia-s-economy-grew-5-5-per-cent-2026-12-29-eaaeea.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "malaysians-return-to-cash-amid-digital-payment-disruptions-2026-12-29-67091e",
@@ -3051,18 +3071,19 @@
       "title_ur": "ڈیجیٹل ادائیگی میں رکاوٹوں کے درمیان ملائیشین نقد رقم کی طرف لوٹ رہے ہیں۔",
       "summary_en": "Malaysians return to cash amid digital payment disruptions.",
       "summary_ur": "ڈیجیٹل ادائیگی میں رکاوٹوں کے درمیان ملائیشین نقد رقم کی طرف لوٹ رہے ہیں۔",
-      "body_en": "Malaysians return to cash amid digital payment disruptions.",
+      "body_en": "The shift follows a wave of stalled online transfers and failed app withdrawals that left many in Malaysia frustrated over the year-end period and scrambling for cash.\n\nPETALING JAYA – Recent online banking disruptions in Malaysia have prompted consumers like administrative worker Jackie Ha to keep cash on hand and maintain more than one bank account.\n\nHa, 46, said carrying cash used to be seen as old-fashioned in the country, inconvenient and even unsafe.\n\n“Banks and e-wallet companies promoted digital payments as faster, cleaner and more modern, so I followed that trend.",
       "body_ur": "ڈیجیٹل ادائیگی میں رکاوٹوں کے درمیان ملائیشین نقد رقم کی طرف لوٹ رہے ہیں۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEg4V19yRndFZGtJbVd1aHdveWFuam5OMm8xY2lXbmtRMzRJRmFaUWZfSUxUbHY2bno3eVVHOTFzZzFaTG05cEsxaDFHc3RIYzllT08tdDZ4UVRjTnR0a0xLSUw1R3h0SWFZbGtmNXRxdHBiMWhycFpxaHlZVVQ3YVJiZ3dDRWtQN2pQNkJxZDI1c0VGV21KZXo3Y0ZUbHY3eHVCNFB3YjZCR2N4aWc?oc=5",
+      "source_url": "https://www.straitstimes.com/asia/se-asia/cash-is-still-king-some-malaysians-go-back-to-carrying-cash-amid-digital-payment-disruptions",
       "image_url": "/media/malaysians-return-to-cash-amid-digital-payment-disruptions-2026-12-29-67091e.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "jalan-raja-to-close-dec-25-ahead-of-2026-12-29-fe5338",
@@ -3090,7 +3111,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "magnitude-4-3-earthquake-hits-central-tokyo-2026-12-29-0de6b1",
@@ -3107,18 +3129,19 @@
       "title_ur": "وسطی ٹوکیو میں 4.3 شدت کا زلزلہ۔",
       "summary_en": "Magnitude 4.3 Earthquake Hits Central Tokyo.",
       "summary_ur": "وسطی ٹوکیو میں 4.3 شدت کا زلزلہ۔",
-      "body_en": "Magnitude 4.3 Earthquake Hits Central Tokyo.",
+      "body_en": "The epicentre was in eastern Kanagawa prefecture, at a depth of approximately 100km.\n\nTOKYO – An earthquake measuring three on the Japanese seismic intensity scale of seven was recorded in central Tokyo around 8am local time on Dec 25.\n\nAccording to the Japan Meteorological Agency, the epicentre was in eastern Kanagawa prefecture, at a depth of approximately 100km, with a magnitude of 4.3. THE JAPAN NEWS/ASIA NEWS NETWORK.",
       "body_ur": "وسطی ٹوکیو میں 4.3 شدت کا زلزلہ۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrSE0xZTVkRExnM0lzUDllTlUyemh1aVJZRzdKRS1YSTZBeEJHTkRXYl94Zk9oRnlER0s2bmxjV2NFeFJfNnNWLU41dUlJSm1CQ1Fqd0djRE9fWmZ5Mk5lMFVaaHpmY0hnVlQyVEJLbVFQTkVoUk5DZA?oc=5",
+      "source_url": "https://www.straitstimes.com/asia/east-asia/4-3-magnitude-earthquake-hits-central-tokyo-on-christmas-morning",
       "image_url": "/media/magnitude-4-3-earthquake-hits-central-tokyo-2026-12-29-0de6b1.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tokyo-sees-season-s-1st-snowfall-2026-12-29-e57ba8",
@@ -3135,18 +3158,19 @@
       "title_ur": "ٹوکیو میں سیزن کی پہلی برف باری ہو رہی ہے۔",
       "summary_en": "Tokyo sees season's 1st snowfall.",
       "summary_ur": "ٹوکیو میں سیزن کی پہلی برف باری ہو رہی ہے۔",
-      "body_en": "Tokyo sees season's 1st snowfall.",
+      "body_en": "Snow blankets C-130J Super Hercules aircraft at Yokota Air Base, Japan, on Dec. 21, 2026. (U.S. Air Force).\n\nYOKOTA AIR BASE, Japan — Snow came early to Tokyo, where city residents woke Monday to a blanket of white left overnight, one day ahead of the winter solstice.\n\nSnow coated the wings of C-130J Super Hercules aircraft at Yokota, an airlift hub in western Tokyo, where children sculpted snowmen and rode sleds in the base parks Monday morning.\n\nThe snowfall, which also blanketed the hills west of the Japanese capital, was the city’s first of the season, according to the Japan Metrological Agency. Much of the city’s accumulated snow had melted away by sundown.",
       "body_ur": "ٹوکیو میں سیزن کی پہلی برف باری ہو رہی ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02TmtMN0lFZVZqVHQ5VjAzQmlSUGNFTV9GUVg3X0JUMXJYZDlPQXNuZXktc1FNYkozdmNRWjlvNGs4LXJwc3Y3bldZN2NQOEdRRWh2UjlnMnNHZw?oc=5",
+      "source_url": "https://www.stripes.com/theaters/asia_pacific/2026-12-21/first-snowfall-tokyo-december-yokota-23821103.html",
       "image_url": "/media/tokyo-sees-season-s-1st-snowfall-2026-12-29-e57ba8.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "japan-s-record-budget-rides-tax-windfall-but-2026-12-29-f9ed93",
@@ -3163,18 +3187,19 @@
       "title_ur": "جاپان کے ریکارڈ بجٹ نے ٹیکسوں کو نقصان پہنچایا، لیکن طویل مدتی مالیاتی خطرات کم ہیں۔",
       "summary_en": "Japan's record budget rides tax windfall, but long-term fiscal risks loom.",
       "summary_ur": "جاپان کے ریکارڈ بجٹ نے ٹیکسوں کو نقصان پہنچایا، لیکن طویل مدتی مالیاتی خطرات کم ہیں۔",
-      "body_en": "Japan's record budget rides tax windfall, but long-term fiscal risks loom.",
+      "body_en": "Japanese Prime Minister Sanae Takaichi's cabinet on Friday approved a record $937 billion budget for the next fiscal year, putting her aggressive spending agenda into action while raising fresh doubts about its long-term fiscal sustainability.\n\nThe 151.7 trillion yen budget, nearly 30 trillion yen above this year's initial plan, underscores Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.\n\nI'm very pleased that we've been able to demonstrate that fiscal health can only improve sustainably when the economy grows steadily amid moderate inflation,\" Finance Minister Satsuki Katayama said at a news conference.\n\nI'm absolutely convinced these budget figures would not have been possible under an austerity-minded approach,\" she added.",
       "body_ur": "جاپان کے ریکارڈ بجٹ نے ٹیکسوں کو نقصان پہنچایا، لیکن طویل مدتی مالیاتی خطرات کم ہیں۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
+      "source_url": "https://tribune.com.pk/story/2647450/japans-record-budget-rides-tax-windfall",
       "image_url": "/media/japan-s-record-budget-rides-tax-windfall-but-2026-12-29-f9ed93.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "emirates-team-new-zealand-s-weather-team-auckland-2026-12-29-991d25",
@@ -3192,18 +3217,19 @@
       "title_ur": "ایمریٹس ٹیم نیوزی لینڈ کی موسمی ٹیم: اب آکلینڈ، اگلا نیپلز۔",
       "summary_en": "Emirates Team New Zealand's weather team: Auckland now, Naples next.",
       "summary_ur": "ایمریٹس ٹیم نیوزی لینڈ کی موسمی ٹیم: اب آکلینڈ، اگلا نیپلز۔",
-      "body_en": "Emirates Team New Zealand's weather team: Auckland now, Naples next.",
+      "body_en": "Most New Zealanders are checking the forecast this week with the beach in mind. Emirates Team New Zealand checks it every day of the year, because the weather decides when the AC75 sails, what gets tested, and where the design effort goes.\n\nThe team's meteorologist Liz McGeorge says the historical data points the designers at the wind speed ranges that matter most. \"Weather forecasting and providing the analysis of historical weather data is important because it lets us know where we should be focusing our designs and what wind speed ranges we need to be putting most of our efforts into.\n\nSail designer Magnus Doole puts it in terms of time, which no America's Cup team can buy. \"The weather, and making good weather calls on a day on the water, can help with time. Having more time testing means we make more developments. We've had a south-westerly, westerly breeze, which is typical for this time of year, so we have been really lucky with our days testing in Auckland,\" said Doole.\n\nTaihoro was re-launched on 9 March 2026, which started a run of upgrades, testing and refinement on the Hauraki Gulf. The team has logged more than 40 days of sailing and development on the water this year. It also raced two Preliminary Regattas, first in Cagliari, Sardinia, then in Naples, fielding two AC40s with a mix of familiar faces and new talent.",
       "body_ur": "ایمریٹس ٹیم نیوزی لینڈ کی موسمی ٹیم: اب آکلینڈ، اگلا نیپلز۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVM0X2hVYXNTdzlFSG4yMnQyQmt1M3lvdXhiRUppcXFwNE4tcUROVG1iWk42bEF2LTQ2Sk9yQVV0V1YzcTRMWmpWYnVQdnNqZmZ5Y0cycWVxeXZQOHBfUWhQYnluVncyN085WWhEV2tsdzkzSHA3NnBXbk94OWRJODdtS1BaXzMzYXBvYUpaUnlBbVAwMzlJ?oc=5",
+      "source_url": "https://www.livesaildie.com/emirates-team-new-zealands-weather-team-auckland-now-naples-next",
       "image_url": "/media/emirates-team-new-zealand-s-weather-team-auckland-2026-12-29-991d25.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "ftc-pennsylvania-and-utah-sue-roblox-alleging-child-2026-12-29-732e62",
@@ -3220,18 +3246,19 @@
       "title_ur": "FTC، پنسلوانیا اور یوٹاہ نے بچوں کی حفاظت اور رازداری کی خلاف ورزیوں کا الزام لگاتے ہوئے روبلوکس پر مقدمہ کیا۔",
       "summary_en": "FTC, Pennsylvania and Utah sue Roblox, alleging child safety and privacy violations.",
       "summary_ur": "FTC، پنسلوانیا اور یوٹاہ نے بچوں کی حفاظت اور رازداری کی خلاف ورزیوں کا الزام لگاتے ہوئے روبلوکس پر مقدمہ کیا۔",
-      "body_en": "FTC, Pennsylvania and Utah sue Roblox, alleging child safety and privacy violations.",
+      "body_en": "The Federal Trade Commission, the Utah Division of Consumer Protection and the Pennsylvania Office of Attorney General sued Roblox Corporation and its co-founder and CEO, David Baszucki, on December 21 in U.S. District Court for the District of Utah, according to the federal court docket.\n\nThe complaint alleges that Roblox spent years presenting its platform as a safe environment for children and teenagers while failing to put….",
       "body_ur": "FTC، پنسلوانیا اور یوٹاہ نے بچوں کی حفاظت اور رازداری کی خلاف ورزیوں کا الزام لگاتے ہوئے روبلوکس پر مقدمہ کیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUQ5cE5pNDQyUHE1TVgzbEJLSmtIUXdmNVFDdmpuaFVZSUk3OURxYzJXdHBwbk9iaXBGT1ZTU2xDSl9rOXdST2xLUEFENnZBU29teGZHVzlJQ2VHbmJoUmFCYnJMWkFId1pVMGJRQVNMdDNEejB3UWZOc3RNS3cxVVFNYTRJdzNDVm5MUnJZNFk3aGQ2Sjh0TGJWVTdqWVl2SmlxNGlfdjZrdUJnVThLc0tzc20xbnFCQWE4UEF0X1ZhV1U5R24tSkNVUnBTNUU?oc=5",
+      "source_url": "https://bushwickdaily.com/news/ftc-pennsylvania-and-utah-sue-roblox-and-its-ceo-over-child-safety-and-privacy/",
       "image_url": "/media/ftc-pennsylvania-and-utah-sue-roblox-alleging-child-2026-12-29-732e62.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "the-20-most-popular-travel-destinations-for-americans-2026-12-29-c5f294",
@@ -3259,7 +3286,8 @@
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "oslo-during-nobel-week-experience-the-nobel-peace-2026-12-29-61f7c5",
@@ -3287,7 +3315,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "norway-s-supreme-court-rules-against-government-in-2026-12-29-f88ae4",
@@ -3315,7 +3344,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "norway-arctic-fjords-coastal-2026-12-29-104a9d",
@@ -3343,7 +3373,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "one-dead-after-crash-on-route-9-in-2026-12-29-a3e4db",
@@ -3360,18 +3391,19 @@
       "title_ur": "برلن میں روٹ 9 پر حادثے کے بعد ایک شخص ہلاک۔",
       "summary_en": "One dead after crash on Route 9 in Berlin.",
       "summary_ur": "برلن میں روٹ 9 پر حادثے کے بعد ایک شخص ہلاک۔",
-      "body_en": "One dead after crash on Route 9 in Berlin.",
+      "body_en": "A 64-year-old East Hartford man has died after his box truck slammed into the back of a tanker truck on Route 9 south in Berlin Monday evening, according to Connecticut State Police. Jesus Maria Pabon-Santana suffered serious injuries in the crash and later died at Hartford Hospital, troopers said.\n\nThe crash happened at approximately 5:59 p.m. Monday near Exit 31, according to Patch . Pabon-Santana was driving a 2006 Mitsubishi Fuso box truck when it struck the rear of a 2016 Mack tractor-trailer tanker that was traveling ahead of him in the right lane near the exit, state police said. As the Hartford Courant reported, the crash occurred just before 6 p.m. Monday evening.\n\nAccording to the same Patch account, the tanker driver had slowed for traffic backed up from an earlier, unrelated crash when Pabon-Santana's truck hit her from behind. State police identified the tanker driver as a 51-year-old woman from West Haven. She reported minor injuries and was taken to the Hospital of Central Connecticut for evaluation, per the same account.\n\nPabon-Santana was taken to Hartford Hospital, where he was pronounced dead, state police said, according to WFSB . The station reported that Pabon-Santana suffered serious injuries in the collision before he succumbed to them at the hospital.",
       "body_ur": "برلن میں روٹ 9 پر حادثے کے بعد ایک شخص ہلاک۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTS1JYm9tcGd2TkNqZnNsRGV3M3o1RHVvTGtUOGF6SGo2RE4zU2hYRGx5NnZITHJTMGt6UXh3NGhzMW01c2h1RFdmVmVoNHFGdWJubmdhTVpPcE5YS21RSmtsQ0Z2NHdlNFVvaFJNRVJpRWVDbktqSVlrbnJ4R0pBcmpGRV9GQ1ByQjkzampscXhRZkYzM3pV0gGfAUFVX3lxTE1FR1V0ekR4OXBxV0t5U1Fxdm91aEtieFpoRVN1LS1vcmo4UW5iQVVFZ2NaTmZHWlNiV2xnNXdaWXFqSEpwY3F3cDNsVEprN2xqdU5IUUVlV2R2SkJkb2dtcWlVVUdvZ0hkdk9Wb2w3WFIwQU9ERzhybF94RkMxSjJndFE3Q2xldUtmY1dOd0RjU19DaGdxTnlHVzNvZWczNA?oc=5",
+      "source_url": "https://hoodline.com/2026/12/east-hartford-man-64-dies-after-box-truck-slams-into-tanker-on-route-9-in-berlin/",
       "image_url": "/media/one-dead-after-crash-on-route-9-in-2026-12-29-a3e4db.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pony-ai-verne-and-uber-plan-berlin-robotaxis-2026-12-29-daf5e8",
@@ -3399,7 +3431,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "15-hr-tech-companies-in-berlin-to-know-2026-12-29-e08ce1",
@@ -3416,18 +3449,19 @@
       "title_ur": "برلن میں 15 HR ٹیک کمپنیاں جاننے کے لیے۔",
       "summary_en": "15 HR Tech Companies in Berlin to Know.",
       "summary_ur": "برلن میں 15 HR ٹیک کمپنیاں جاننے کے لیے۔",
-      "body_en": "15 HR Tech Companies in Berlin to Know.",
+      "body_en": "HR technology covers the software companies use to manage hiring, payroll, benefits and workforce planning. As organizations grow more distributed, this software has become central to how employers track performance, forecast staffing needs and stay compliant across different labor markets.\n\nBerlin has long served as a hub for enterprise software in Germany, and HR tech fits naturally into that ecosystem. The city’s mix of established corporations and growing mid-sized businesses creates demand for platforms that can handle both local labor regulations and multinational payroll requirements.\n\nBelow are some of the top HR tech companies — and they all have offices in Berlin.\n\nLano provides a global payroll and employment platform that lets companies hire, pay and manage employees and contractors without setting up local legal entities. Founded in 2018, the company built its business around payroll consolidation, pulling data from multiple local payroll providers into a single dashboard with consolidated reporting.",
       "body_ur": "برلن میں 15 HR ٹیک کمپنیاں جاننے کے لیے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TVUxCLTFLRWhRanRHNGs5d3g4Vks1WXRNU2VFRTNER1NCNlY4SnZReC1JdmVYMWU1Ny1pbHdveUxmR1ZjaFBpbXNmalVTZlVCN2pLMUw2TGtrZ3htaXpKdWlkMm5iaEJpMmxVVEJ3?oc=5",
+      "source_url": "https://builtin.com/articles/hr-tech-companies-berlin-germany",
       "image_url": "/media/15-hr-tech-companies-in-berlin-to-know-2026-12-29-e08ce1.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "historic-paris-bhv-department-store-closes-after-170-2026-12-29-b34519",
@@ -3444,18 +3478,19 @@
       "title_ur": "پیرس کا تاریخی BHV ڈپارٹمنٹ اسٹور 170 سال بعد بند ہوگیا۔",
       "summary_en": "Historic Paris BHV department store closes after 170 years.",
       "summary_ur": "پیرس کا تاریخی BHV ڈپارٹمنٹ اسٹور 170 سال بعد بند ہوگیا۔",
-      "body_en": "Historic Paris BHV department store closes after 170 years.",
+      "body_en": "BHV Marais, the Paris department store that gave Shein its first permanent shop, has closed for good after more than a century and a half. Its last day ended about two hours early, with police at the doors and black panels hiding the emptied floors.\n\nSeveral hundred people work at the store and its smaller suburban branch, which has shut too. They have not been formally laid off, because a court still has to rule on liquidation. Shoppers lose the place where Parisians went for a hinge, a lamp or a notebook.\n\nShein is the part of the story the world knows. The Chinese fast-fashion company’s arrival set off protests, and about 20 brands left. Dior, Guerlain and Sandro were among those that pulled out, some over Shein and some over unpaid bills. When a group of BHV’s own managers bought the business, they called the partnership a “strategic mistake” and promised a return to homeware and DIY.\n\nThe deal also cost BHV a chance to control its own building. A French public investor, the Banque des Territoires, had been considering a share in the purchase of the property. It withdrew once the Shein partnership was announced, and the Canadian fund Brookfield became the landlord instead.",
       "body_ur": "پیرس کا تاریخی BHV ڈپارٹمنٹ اسٹور 170 سال بعد بند ہوگیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNG8xY2lHWDJSMDlwNVJ5T3E1akJMQlpTOW14cnZTQjMzaEdIZm0yZmJiMmo3QkRteXhfdVpoVjhJMDhPb2QtTERrdWJoWlpJMlN0UDEwOEE2Rkk?oc=5",
+      "source_url": "https://www.martincid.com/business/bhv-paris-department-store-closes-shein-170-years/",
       "image_url": "/media/historic-paris-bhv-department-store-closes-after-170-2026-12-29-b34519.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "it-s-au-revoir-to-emily-in-paris-2026-12-29-cb07f4",
