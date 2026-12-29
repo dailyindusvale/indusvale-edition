@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 04:23:28 PKT",
+  "updated_at": "2026-12-30 04:24:39 PKT",
   "total_stories": 616,
   "stories": [
     {
@@ -572,9 +572,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iRlBXUG9NRU8wdWpZX05MSVRYU19UMURNWERYbEkxbWo4VF9CRFN2NnhScjdsbHB5WTJ2SDIwc0lwYlhMS0xOaEtLaHQxbmFGT3RGeTBn0gFWQVVfeXFMTWJGUFdQb01FTzB1allfTkxJVFhTX1QxRE1YRFhsSTFtajhUX0JEU3Y2eFJyN2xscHlZMnZIMjBzSXBiWExLTE5oS0todDFuYUZPdEZ5MGc?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
+      "image_url": "/media/refinery-sector-emerges-as-top-psx-performer-in-2026-12-30-e4cf2a.webp",
+      "image_is_ai": true,
+      "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
       ],
@@ -722,9 +722,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Q2lGcWdpQXM1UjBhOFdjVTk0U0wxenMtLVhyVHZibHBkeWVaSWFqODFlTFk1SHhMc1BDaTJVSlZINUVWM3lLZk1GVnlvb1Z0MlJxUVBEaDBqaVA5UjJRV0tFZHhrNUs5dnoydTFjclM5T2tBdTBmVlN5UjE?oc=5",
-      "image_url": "",
+      "image_url": "/media/attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-30-61970f.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "markets"
       ],
@@ -1427,7 +1427,8 @@
       "tags": [
         "social",
         "instagram"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "instagram-singapore-airlines-reveals-trending-wellness-destinations-for-2027-2026-12-30-39ee36",
@@ -1457,7 +1458,8 @@
       "tags": [
         "social",
         "instagram"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "instagram-the-22-most-scenic-walks-in-europe-2026-12-30-270146",
@@ -1474,19 +1476,20 @@
       "title_ur": "یورپ میں 22 انتہائی خوبصورت سیر۔",
       "summary_en": "The 22 most scenic walks in Europe.",
       "summary_ur": "یورپ میں 22 انتہائی خوبصورت سیر۔",
-      "body_en": "The 22 most scenic walks in Europe.",
+      "body_en": "Samaria Gorge in Crete, Greece, where a rugged mountain trail winds between towering limestone cliffs and forested slopes.\n\nThere’s more to a European vacation than ticking famous landmarks off a sightseeing list. Some of the most interesting places are found along the way, between small towns, mountain villages and stretches of coastline that you might never see from a tour bus. Walking gives you time to explore these places without rushing from one attraction to the next.\n\nA trip through Europe can look very different when you leave the usual transportation routes behind. Instead of spending much of the day getting from one destination to another, you can take a trail through the countryside, stop for lunch in a village or spend an afternoon exploring a place that wasn’t originally on your itinerary.\n\nThat’s part of the appeal of walking holidays Europe . Depending on where you go, a walking trip can bring together mountain scenery, historic landmarks, regional food and opportunities to experience local life. You don’t necessarily need to be an experienced hiker, either. Europe has routes ranging from relaxed countryside walks to demanding trails that require several days of preparation.",
       "body_ur": "یورپ میں 22 انتہائی خوبصورت سیر۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPXzlELURXbFhmU1dBTGYtVl9XdVpxemRYeDJKVmtiVjZXdkoxa3hSQkRsQl9mQkJzQ1o5dHRCMzRrNXRLdUhWS19BeTY3TU43R1FiSl9vaWNIZllvbkpPWWhUOTN5ZExyMlVRMGJBTEJQRzRxNTJsWXBZVndvQXNHQnhNMmI?oc=5",
+      "source_url": "https://www.argophilia.com/news/walking-holidays-europe-scenic-destinations/252972/",
       "image_url": "/media/instagram-the-22-most-scenic-walks-in-europe-2026-12-30-270146.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "instagram"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-no-indo-pak-cricket-no-money-wasim-akram-2026-12-30-38bb8b",
@@ -1515,7 +1518,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-kashmir-snow-nightmare-10-feet-of-snow-buries-2026-12-30-96e745",
@@ -1533,19 +1537,20 @@
       "title_ur": "کشمیر کا برفانی خواب: سونمرگ کے کچھ حصوں میں 10 فٹ برف دب گئی، وائرل ویڈیو میں ہوٹل سے باہر نکلنے کو روکا ہوا دکھایا گیا ہے۔",
       "summary_en": "Kashmir snow nightmare: 10 feet of snow buries parts of Sonamarg, viral video shows blocked hotel exits.",
       "summary_ur": "کشمیر کا برفانی خواب: سونمرگ کے کچھ حصوں میں 10 فٹ برف دب گئی، وائرل ویڈیو میں ہوٹل سے باہر نکلنے کو روکا ہوا دکھایا گیا ہے۔",
-      "body_en": "Kashmir snow nightmare: 10 feet of snow buries parts of Sonamarg, viral video shows blocked hotel exits.",
+      "body_en": "Heavy snowfall has buried large parts of Sonamarg under several feet of snow, with accumulation reaching up to 15 feet in some locations as Kashmir experiences its harshest winter in a decade. Rescue operations are underway, while authorities are dealing with widespread disruption caused by heavy snowfall, rain and avalanches.\n\nThe situation in Sonamarg has raised particular concern for tourists staying in the popular destination. Several hotels have been covered in snow, prompting authorities to shift tourists from ground floors to upper levels amid evacuation warnings.\n\nVisuals from the area show vehicles almost completely submerged, while roads, residential buildings and hotels have become difficult to identify beneath thick layers of snow. Snow accumulation in several areas has reached between 10 and 13 feet, with some locations reporting even higher levels.\n\nThe Army, Jammu and Kashmir Police and the State Disaster Response Force (SDRF) have joined rescue efforts to deal with the situation.",
       "body_ur": "کشمیر کا برفانی خواب: سونمرگ کے کچھ حصوں میں 10 فٹ برف دب گئی، وائرل ویڈیو میں ہوٹل سے باہر نکلنے کو روکا ہوا دکھایا گیا ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdlVISkFHQ0tMUDAyQVA5OFpXRzN4LWxaajlQWmRhZ3pid0JOMVlZc0E1dEhPQi1YU3NHYjl2enNpQWpkYXhOTWpyUUdTMlRQM2p6SExnWExFZlRCTDNRcTFoaG1Zdzhjc2dsOE9ZNGRaVHNuSHBLLWt2WTZLUkh1R28tdE8zMTV3cjQzamR2THJCemdIWkRiVURlazk2dG9oRXEzRWRTcGI3RmVLbFUtLUhjSl9SODlkUFp6TlJwbko2bzBieHZwWldlOFF2dklnbmxkLXRKLTJtanhzQWfSAeIBQVVfeXFMTmlPTGRTZVI1cjVjaTVPRXFSS1gzcUJ1eldUdmIzcGpUNXdZbUh5bWp0NmJSdzdJT2ZVTktGbGtWTTVhSkFTd0daM09VTzVvRkk3TG5STmkwYVNLbTktV0REQzVtTERSeThVTDZWNWplVGg4LXFLaGhYQzRIQU8wLTlNVkRSeDY1Vmk1UzJSUVFmM3hvWEtVaktTY2ZMMDdwU3cwQ1hKQ3pHNmJnTlEwN2tKZGNITmpGSTlKekROWms4aDZJXzlJcUlmcWRLV1I2VVJVZ0NZZ1RnU293a0hMWXA0QQ?oc=5",
+      "source_url": "https://apnlive.com/india-news/sonamarg-15-feet-snow-kashmir-winter/",
       "image_url": "/media/youtube-kashmir-snow-nightmare-10-feet-of-snow-buries-2026-12-30-96e745.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-fact-check-viral-video-of-tariq-jameel-praying-2026-12-30-103710",
@@ -1563,19 +1568,20 @@
       "title_ur": "حقائق کی جانچ پڑتال: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو",
       "summary_en": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated.",
       "summary_ur": "حقائق کی جانچ: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو AI سے تیار کی گئی ہے۔",
-      "body_en": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated.",
+      "body_en": "Video is AI-generated, visuals of the religious scholar predate inauguration of the hospital by more than two years.\n\nMultiple people, including PTI supporters, have been sharing a video across social media platforms since December 28, 2026, claiming that it shows Maulana Tariq Jameel praying for PTI founder Imran Khan’s release a day before the inauguration of Shaukat Khanum Hospital in Karachi. However, the video is AI-generated.\n\nOn December 29, cancer survivor Wajiha Khan inaugurated the Shaukat Khanum Memorial Cancer Hospital and Research Centre in Karachi, marking the opening of the country’s third and largest such facility after Lahore and Peshawar. The inauguration ceremony was held at DHA City, where the hospital is located. An empty chair, apparently reserved for Imran, who is currently incarcerated, was also placed on the stage.\n\nOn Dec 28, a TikTok user, who repeatedly shares AI-generated videos of Maulana Tariq Jameel, shared a video purportedly showing him praying for Imran’s release ahead of the inauguration of Shaukat Khanum Hospital in Karachi.",
       "body_ur": "حقائق کی جانچ: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو AI سے تیار کی گئی ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGk1LVhKMENacVhEb0NLd1ljQmVwWkRmaXlIUjFzemMxd2w5aHZaMnMyZGZldlJVLXdnc3o5LUVvZnVfb3pQOXdHbS1VUVRrcFZsd3VPWEJnWFI0Ry1Cbms4Z1JOWWcwdjJqREF3V3BDWHduUC14dUhPYmZXMjNBNFdGQmY3MHQtY3NpR1ZScWNOWWRxazVndEtUb3NNWmt6R3JaMGplRTB6Zkhxc1RfMHJtZ3d6azNMNURSZzUtZWZzMmZqem1ETHdodnpTSVFT0gHYAUFVX3lxTE5iNm1FWm93MUtzVWt5clFFUy1qdTRYX1czSVJOOU5aLVFMN1EyUElJc3lzS3RLX1J1cW9BbWpKMTFLcGY1Y1h1NlgwOWFialNDYmJHdkN6d2JKV3Nfck5tR0pZSkluanJyZVlUTENkMDdVa0RrWFJxUlk4ak9HdlRWU3A5QnY0QVdGS3lXVENBcHVQT0pmZTQyc0VtbGdfbTJUSW9iX0hNckFkWHg3NHl3UDRGUHBkbG5UU2ZCWVJFazlZVW9xa0NZRk5lWDdoZm9pekluQnRrMw?oc=5",
+      "source_url": "https://tribune.com.pk/story/2648009/fact-check-viral-video-of-tariq-jameel-praying-for-imrans-release-ahead-of-shaukat-khanum-hospital",
       "image_url": "/media/youtube-fact-check-viral-video-of-tariq-jameel-praying-2026-12-30-103710.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "the-oil-market-could-be-collateral-damage-in-2026-12-30-5aa5bc",
@@ -1604,7 +1610,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "how-spiking-oil-prices-could-hurt-stock-prices-2026-12-30-eb720d",
@@ -1632,7 +1639,8 @@
       "image_note": "",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "gold-oil-stocks-and-the-dollar-what-2027-2026-12-30-81b9dd",
@@ -1660,7 +1668,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "oil-prices-are-surging-and-it-s-making-2026-12-30-b0cb43",
@@ -1688,7 +1697,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "gold-geopolitics-et-al-navigating-the-economic-and-2026-12-30-06eed4",
@@ -1716,7 +1726,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "stock-market-swings-won-t-sink-the-economy-2026-12-30-478dda",
@@ -1744,7 +1755,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-5-las-vegas-food-trends-that-need-to-2026-12-30-f413ec",
@@ -1774,7 +1786,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-harrowing-moment-vegas-flight-narrowly-avoids-runway-disaster-2026-12-30-14ac43",
@@ -1803,7 +1816,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-david-ellison-beat-netflix-to-hbo-max-lachlan-2026-12-30-389565",
@@ -1820,19 +1834,20 @@
       "title_ur": "ڈیوڈ ایلیسن نے نیٹ فلکس کو HBO میکس سے شکست دی۔ لچلن مرڈوک نے روکو کی ہوم اسکرین خریدی۔",
       "summary_en": "David Ellison Beat Netflix to HBO Max. Lachlan Murdoch Bought Roku’s Home Screen.",
       "summary_ur": "ڈیوڈ ایلیسن نے نیٹ فلکس کو HBO میکس سے شکست دی۔ لچلن مرڈوک نے روکو کی ہوم اسکرین خریدی۔",
-      "body_en": "David Ellison Beat Netflix to HBO Max. Lachlan Murdoch Bought Roku’s Home Screen.",
+      "body_en": "David Ellison outbid Netflix for Warner Bros. Discovery , cable networks and all. When the deal closed Oct. 6, his company, Skydance, paid Warner shareholders $77.95 billion in cash for their common stock. Now Ellison wants to sell you HBO Max alongside Paramount+.\n\nLachlan Murdoch bought Roku for Fox . His finance chief, Steve Tomsic , has a different bundle in mind. Say you’re planning to watch the Carolina Panthers play the Pittsburgh Steelers on Fox at 1 p.m. ET on Sunday, Dec. 27. Under Tomsic’s proposal, a sponsor could buy a commercial during the game and a spot on your TV’s home screen before you even pick a channel.\n\nBuying a company didn’t always mean getting to combine the two businesses. On Dec. 11, a federal appeals court upheld an order barring Nexstar Media Group from further integrating Tegna . Nexstar valued the deal at $6.2 billion , including Tegna’s net debt and estimated fees and expenses. An antitrust trial is set for July 6, 2027 .\n\nHere’s who bought control of media audiences in 2026 and who’s still waiting.",
       "body_ur": "ڈیوڈ ایلیسن نے نیٹ فلکس کو HBO میکس سے شکست دی۔ لچلن مرڈوک نے روکو کی ہوم اسکرین خریدی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR3RsY1NQY2YwUnZkN3hoaVVvYXY2WjZxaUNhRWUyVGoyZ1FBUF8tR1FJTXoxZmZFUEI4dXBVWHZEUndsZU1tTG9oR3VxTENMTTAzdF9tcG9WMXJBanhNYUdqd2ZyTVpOSWpBZVl0RVNNU1cyZGdZd2twNE44UUJ3bUVn?oc=5",
-      "image_url": "",
+      "source_url": "https://observer.com/2026/12/david-ellison-lachlan-murdoch-2026-media-deals/",
+      "image_url": "/media/tiktok-david-ellison-beat-netflix-to-hbo-max-lachlan-2026-12-30-389565.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-curry-barker-obsession-director-age-new-movie-trailer-2026-12-30-fb18fd",
@@ -1861,7 +1876,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-ush1-which-films-will-be-nominated-for-best-2026-12-30-2f8444",
@@ -1890,7 +1906,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-celebrity-chef-s-sprawling-39m-california-estate-featured-2026-12-30-2575ea",
@@ -1919,7 +1936,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karachi-braces-for-colder-weather-as-temperatures-expected-2026-12-30-26af9f",
@@ -1936,18 +1954,19 @@
       "title_ur": "کراچی میں موسم سرد ہونے کی وجہ سے درجہ حرارت مزید گرنے کا امکان ہے۔",
       "summary_en": "Karachi braces for colder weather as temperatures expected to dip further.",
       "summary_ur": "کراچی میں موسم سرد ہونے کی وجہ سے درجہ حرارت مزید گرنے کا امکان ہے۔",
-      "body_en": "Karachi braces for colder weather as temperatures expected to dip further.",
+      "body_en": "KARACHI: Temperatures remained low across several parts of the country on Saturday morning as cold weather persisted, while Karachi is also expected to experience chilly nights, the Pakistan Meteorological Department (PMD) said.\n\nThe Met Office forecast dry weather in Karachi over the next 24 hours, with cold conditions expected at night. The minimum temperature is likely to drop to 4°C, while the maximum temperature is expected to remain between 22°C and 24°C.\n\nThe department, however, ruled out any possibility of rain in the port city for now.\n\nThe Met Office forecast sunny weather for Sunday, with temperatures expected to range between 10°C and 12°C.",
       "body_ur": "کراچی میں موسم سرد ہونے کی وجہ سے درجہ حرارت مزید گرنے کا امکان ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmxuOTlwRndBdzl2NDEzZS1XdklPbmUtbnBXUlFvY2dnV3IzNjJTMGQtVWFueVJJdnVpNmN5ZU9kV0VzUDVLZllsOWRPT0hDal9SY2M0MTlhRTZaeXdMbTVkZkxmcWpPbTVEb1ZHY2JxMzhPMVNnWi1hLVgwZGtIbzViNEI1VjBXUE1MOEkxamRsekRFTEpVeTNxVjdycGRyclJiSnRfMXJMUQ?oc=5",
+      "source_url": "https://www.geo.tv/latest/696562-karachi-braces-for-colder-weather-as-temperatures-expected-to-dip-further",
       "image_url": "/media/karachi-braces-for-colder-weather-as-temperatures-expected-2026-12-30-26af9f.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karachi-police-arrest-house-help-for-triple-murder-2026-12-30-3725f9",
@@ -1964,18 +1983,19 @@
       "title_ur": "کراچی پولیس نے پی ای سی ایچ ایس میں تہرے قتل کے الزام میں گھر کا مددگار گرفتار کرلیا۔",
       "summary_en": "Karachi police arrest house help for triple murder in PECHS.",
       "summary_ur": "کراچی پولیس نے پی ای سی ایچ ایس میں تہرے قتل کے الزام میں گھر کا مددگار گرفتار کرلیا۔",
-      "body_en": "Karachi police arrest house help for triple murder in PECHS.",
+      "body_en": "Suspect allegedly killed retired man, his wife and daughter following an argument with the latter.\n\nThe Karachi police on Friday arrested the prime suspect in the murder of three members of a family at their residence in PECHS Block 6, solving the case within hours of the incident.\n\nThree members of a family — 71-year-old Ghulam Habib, his 60-year-old wife, Maryam, and their 35-year-old daughter, Hina — were found murdered at their residence in PECHS Block 6 on Thursday, with police suspecting the involvement of a nursing attendant who has gone missing since the incident.\n\nAccording to a police statement, the suspect was identified as Lance Anthony, alias Marshall, who worked as domestic help at the victims’ house.",
       "body_ur": "کراچی پولیس نے پی ای سی ایچ ایس میں تہرے قتل کے الزام میں گھر کا مددگار گرفتار کرلیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmYwRHJxeVcwbEpYRmtmbWltNjVpeTlkTnR5TUd0S2Y5QzRmU0hiZWRkWU9jTHA0aWl5YVhkdWF1NHltRUc3YlBNT3JkZUE1V0xxd3d3eE1wYkhnOW9rQmh3V09nRDVIOHYxUjVQaHBhY0VwaEx4RENDUGt4N2FkV1BlZ05UTktTcE1qSF83V3FQTnd6enpBbHgtbzk?oc=5",
+      "source_url": "https://tribune.com.pk/story/2647399/karachi-police-arrest-house-help-for-triple-murder-in-pechs",
       "image_url": "/media/karachi-police-arrest-house-help-for-triple-murder-2026-12-30-3725f9.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karachi-did-not-record-freezing-temperature-pmd-clarifies-2026-12-30-fadb51",
@@ -2003,7 +2023,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "dense-fog-forces-closure-of-m-2-motorway-2026-12-30-f6b3c6",
@@ -2021,18 +2042,19 @@
       "title_ur": "گھنی دھند کے باعث M-2 موٹر وے بند، لاہور میں ٹریفک میں خلل - The Nation (Pakistan)",
       "summary_en": "Dense fog forces closure of M-2 motorway, disrupts traffic in Lahore - The Nation (Pakistan ).",
       "summary_ur": "گھنی دھند کے باعث M-2 موٹر وے بند، لاہور میں ٹریفک میں خلل - The Nation (Pakistan)",
-      "body_en": "Dense fog forces closure of M-2 motorway, disrupts traffic in Lahore - The Nation (Pakistan ).",
+      "body_en": "Dense fog engulfed several areas of Punjab on Sunday, reducing visibility and disrupting road traffic, prompting authorities to close multiple motorway sections.\n\nAccording to a spokesperson for the Motorway Police Central Region, the M-II motorway between Lahore and Islamabad was closed due to poor visibility.\n\nThe M-III section from Jaranwala to Darkhana, the M-IV from Pindi Bhattian to Shershah in Multan, and the M-V from Shershah to Jalalpur were also closed.\n\nThe National Highways and Motorway Police (NH&MP) has advised citizens to avoid unnecessary travel amid dense fog , warning that reduced visibility could increase the risk of road accidents.",
       "body_ur": "گھنی دھند کے باعث M-2 موٹر وے بند، لاہور میں ٹریفک میں خلل - The Nation (Pakistan)",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXkyV1U3Z21QTzBrOExFcDJ4NDNSQjFQSHBXZzhKbkhpdXF0eWRrQ1RvX1RSenlLR3FDZVhLYWFGeVNLbWFRYkdORnByelpfUEhDMTlpYzFhdUwzUHRfeDVDZzJiZUoxTVpMdjdTdkw3WVNLYk5Pc05lM1B6VnBiSUhvSjM0d1lJazUwc09Zdmpkd1lzUUdEMEV6OFVGa0RQ?oc=5",
+      "source_url": "https://www.nation.com.pk/27-Dec-2026/dense-fog-disrupts-traffic-forces-motorway-closures-punjab",
       "image_url": "/media/dense-fog-forces-closure-of-m-2-motorway-2026-12-30-f6b3c6.webp",
       "image_is_ai": false,
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "cold-intensifies-across-punjab-as-lahore-experiences-a-2026-12-30-480cff",
@@ -2049,18 +2071,19 @@
       "title_ur": "پنجاب بھر میں سردی کی شدت میں اضافہ، لاہور میں مزید سردی - آج نیوز",
       "summary_en": "Cold Intensifies Across Punjab as Lahore Experiences a Further Chill - Aaj News.",
       "summary_ur": "پنجاب بھر میں سردی کی شدت میں اضافہ، لاہور میں مزید سردی - آج نیوز",
-      "body_en": "Cold Intensifies Across Punjab as Lahore Experiences a Further Chill - Aaj News.",
+      "body_en": "Summary Following the rainfall, air quality in Lahore also improved, with the city moving to seventh place among the world's most polluted cities.\n\nLAHORE (Dunya News) – Several cities across Punjab and Balochistan received intermittent rainfall on Thursday, while snowfall in mountainous areas added to the intensity of cold weather.\n\nIn Lahore, rain continued from the previous night, with different parts of the city, including Jail Road, Mall Road, Ferozepur Road, Qartaba Chowk, Garhi Shahu, Railway Station, Dharampura and Baghbanpura, receiving showers.\n\nThe Pakistan Meteorological Department (PMD) has forecast intermittent rain in the provincial capital today and tomorrow. The temperature is expected to range between 13 and 16 degrees Celsius.",
       "body_ur": "پنجاب بھر میں سردی کی شدت میں اضافہ، لاہور میں مزید سردی - آج نیوز",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9veTJoVVpuZTBVMUVJQUcwc3hUSm1lNlNnb0Nlb285SFFfbGotTTJzandaUWhoWFRzXy1HaUg4YmxBUnhfRTIzSzFvMHHSAUxBVV95cUxPb3kyaFVabmUwVTFFSUFHMHN4VEptZTZTZ29DZW9vOUhRX2xqLU0yc2p3WlFoaFhUc18tR2lIOGJsQVJ4X0UyM0sxbzBx?oc=5",
+      "source_url": "https://dunyanews.tv/en/Pakistan/987476-rain-snowfall-continue-across-punjab-balochistan-as-cold-intensifies",
       "image_url": "/media/cold-intensifies-across-punjab-as-lahore-experiences-a-2026-12-30-480cff.webp",
       "image_is_ai": false,
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "infrastructure-traffic-issues-behind-ferozepur-road-mess-2026-12-30-547254",
@@ -2077,18 +2100,19 @@
       "title_ur": "فیروز پور روڈ گندگی کے پیچھے انفراسٹرکچر، ٹریفک کے مسائل۔",
       "summary_en": "Infrastructure, traffic issues behind Ferozepur Road mess.",
       "summary_ur": "فیروز پور روڈ گندگی کے پیچھے انفراسٹرکچر، ٹریفک کے مسائل۔",
-      "body_en": "Infrastructure, traffic issues behind Ferozepur Road mess.",
+      "body_en": "LAHORE: The Ferozepur Road, one of the city’s most densely populated and vital southern gateways connecting Lahore with Kasur, is faced with the worst traffic mess in the city.\n\nAs per traffic police’s recent report, more than 30pc of the total fatal accidents in Lahore were reported in Kahna, Manga Mandi and Raiwind Road, largely due to dangerous and mismanaged U-turns.\n\nThe Ferozepur Road has around five to six such ‘unmanaged U-turns’ near the Kahna area. These U-turns have not only become a major reason for fatal and other accidents but also cause traffic blockages. Moreover, dangerous pedestrian crossings on the road are also contributing to accidents.\n\nLocal residents said that every day hundreds of commuters, industrial workers and families travelling on the Ferozepur Road remained stuck in hours-long gridlocks on this main artery of the city.",
       "body_ur": "فیروز پور روڈ گندگی کے پیچھے انفراسٹرکچر، ٹریفک کے مسائل۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ3RLVmJjbngzMmtveDliYzNmZzJGRTd5aXZPd3hvTGlMVUdVM25XOUctX1daRjBXcmI1REZNT0hJbDNMYkNzZm05WmJJYTBaM2JQaDhzRUZWQ2MyVWgxSjVOOU9jMkF3MWZWWE1zTVFNWHIxM1FjVFJnZ2lOS0dxVm1rTXNkWDFyX1V0SUtBSVdabjFT?oc=5",
+      "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=26_12_2026_176_007",
       "image_url": "/media/infrastructure-traffic-issues-behind-ferozepur-road-mess-2026-12-30-547254.webp",
       "image_is_ai": false,
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karakoram-highway-blocked-as-snow-halts-gilgit-baltistan-2026-12-30-3b8d96",
@@ -2106,18 +2130,19 @@
       "title_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
       "summary_en": "Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan.",
       "summary_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
-      "body_en": "Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan.",
+      "body_en": "KKH, Baltistan Road closed as six-foot snow isolates upper valleys; health emergency imposed in Astore Rescuers save nine near Skardu; Minimarg avalanche, Diamer floods damage property Rare snowfall blankets Gilgit city; remote areas plunge below -20°C Mercury drops to -11°C in Kalat, -6°C in deserted Quetta; frozen pipes, gas, power woes add to misery; 48-hour cold wave forecast.\n\nGILGIT/QUETTA: Relen­tless snowfall brought life to a standstill and forced emergency measures across Gilgit-Baltistan on Saturday, while icy Siberian winds plunged Quetta and parts of northern and central Balochistan below freezing.\n\nHarsh weather has gripped Gilgit-Baltistan for two weeks, pushing temperatures below minus 20 degrees Celsius in remote areas. The upper areas of Skardu, Shigar, Ghanche, Kharmang, Hunza, Nagar, Ghizer and Diamer received six feet of snow as snowfall continued from Friday.\n\nLandslides and snow blocked the Karakoram Highway at multiple locations and closed inter-province and inter-district roads, stranding residents in upper areas while partially suspending electricity, mobile and internet connectivity.",
       "body_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5",
+      "source_url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes",
       "image_url": "/media/karakoram-highway-blocked-as-snow-halts-gilgit-baltistan-2026-12-30-3b8d96.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-army-fwo-civil-administration-continue-restoration-work-2026-12-30-50e255",
@@ -2147,7 +2172,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "snow-clearance-continues-on-karakoram-highway-at-passu-2026-12-30-2d4765",
@@ -2176,7 +2202,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "snow-spells-misery-across-the-north-2026-12-30-25b1f8",
@@ -2193,18 +2220,19 @@
       "title_ur": "برف باری نے پورے شمال میں تباہی پھیلا دی۔",
       "summary_en": "Snow spells misery across the north.",
       "summary_ur": "برف باری نے پورے شمال میں تباہی پھیلا دی۔",
-      "body_en": "Snow spells misery across the north.",
+      "body_en": "Six dead as avalanches, landslides and bridge collapse block highways.\n\nAt least four people were killed and eight others injured in weather-related incidents triggered by heavy snowfall and harsh winter conditions in Azad Jammu and Kashmir (Kashmir), while a woman and a child died after being hit by an avalanche in Gilgit-Baltistan (G-B), officials said on Sunday.\n\nHeavy snowfall, landslides and other incidents also caused extensive damage to infrastructure and private property, leaving 20 houses completely and 11 partially damaged. Meanwhile, the Karakoram Highway in Upper Kohistan district of Khyber-Pakhtunkhwa was blocked at several points by landslides.\n\nThe State Disaster Management Authority (SDMA) said three people lost their lives in Neelum Valley and one in Jhelum Valley. Officials said three shops, four vehicles and several livestock sheds were also damaged, while eight animals perished.",
       "body_ur": "برف باری نے پورے شمال میں تباہی پھیلا دی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZTHVrSjBhT1hlNjFhT2d3Z1Nybkg4eW1OYkZVaHl1SEE5OHVCQjR6NFBxTldtbXBER0g1LXZrOG5rTXdqV2phVTZmMzdTODJxSmxBbEppM1hLaFA2MXU1cEJxV1h4UEthZnYtaVJ0Y2Y3NWRPaVJGalg3QVHSAYQBQVVfeXFMUGsxbU9Cd1pDbzdQSDdLdzlCQzRqTlA2WWlvdTF4Mk1hZjdtamtRcTFlODgzTjB0OHZGWXhJR3VicTVZMGpxNmVIT3dUU2FnRnF1c182czVuUmdTXzlGTzRSY1hmVjRlZW15dElTTDlQSld0R3lUcXJEOVJmMy1ncWNyWU9M?oc=5",
+      "source_url": "https://tribune.com.pk/story/2647731/snow-spells-misery-across-the-north",
       "image_url": "/media/snow-spells-misery-across-the-north-2026-12-30-25b1f8.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "two-brothers-killed-as-rock-hits-tourists-pickup-2026-12-30-4fab30",
@@ -2232,7 +2260,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heavy-snow-brings-deaths-and-transport-disruption-across-2026-12-30-24e4ae",
@@ -2250,18 +2279,19 @@
       "title_ur": "شدید برف باری سے کشمیر بھر میں اموات اور ٹرانسپورٹ میں خلل پڑتا ہے۔",
       "summary_en": "Heavy snow brings deaths and transport disruption across Kashmir.",
       "summary_ur": "شدید برف باری سے کشمیر بھر میں اموات اور ٹرانسپورٹ میں خلل پڑتا ہے۔",
-      "body_en": "Heavy snow brings deaths and transport disruption across Kashmir.",
+      "body_en": "Blocked highways, collapsed homes, extreme weather disrupt daily life.\n\nThe death toll from avalanches in Indian-administered Kashmir has risen to 23, the Indian media reported on Tuesday.\n\nSix more bodies were recovered from different areas of Gurez, taking the reported death toll to 23. The reports said more than two dozen avalanches struck different parts of the region during heavy snowfall.\n\nFour Indian soldiers were among those killed. Several houses collapsed and a number of vehicles were buried under snow, while major roads were closed and several communities were cut off.",
       "body_ur": "شدید برف باری سے کشمیر بھر میں اموات اور ٹرانسپورٹ میں خلل پڑتا ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjYtWkJjUktLTnpmNldSNlJzOXMxYmJWei12S2FGeE9tako3Yk5RWEc3ZFd2aDN5UUU5X1pmY3dSVUhMM0lHZEtRNWQ3TkVFZU9mQmE2ckhwTndzNEtHUTdxTGh2ZUpRMm1zd2N6VUljZHZBb2FHUFBTS1pXcmU4RldfMnlvTkIxV2VwUDRPYkFtYmRiMlIxZDFn?oc=5",
+      "source_url": "https://www.samaa.tv/2087363046-death-toll-from-avalanches-in-occupied-kashmir-rises-to-23",
       "image_url": "/media/heavy-snow-brings-deaths-and-transport-disruption-across-2026-12-30-24e4ae.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "quetta-weather-north-balochistan-cold-wave-gas-and-2026-12-30-94074a",
@@ -2289,7 +2319,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "cold-wave-disrupts-life-in-balochistan-2026-12-30-cdb147",
@@ -2306,18 +2337,19 @@
       "title_ur": "بلوچستان میں سردی کی لہر نے نظام زندگی درہم برہم کر دیا۔",
       "summary_en": "Cold wave disrupts life in Balochistan.",
       "summary_ur": "بلوچستان میں سردی کی لہر نے نظام زندگی درہم برہم کر دیا۔",
-      "body_en": "Cold wave disrupts life in Balochistan.",
+      "body_en": "QUETTA: A severe cold wave disrupted daily life in Quetta and parts of northern and central Balochistan on Sunday, keeping residents indoors as icy Siberian winds continued to sweep the region despite sunshine.\n\nTemperatures continued to fall across several districts following nearly 36 hours of freezing winds, with Kalat recording the lowest minimum temperature at minus 12 degrees Celsius over the past 24 hours.\n\nZiarat recorded minus 9.6°C, followed by Dalbandin at minus 6.5°C, while Quetta and Nokundi both recorded minus 5°C. Temperatures in Panjgur and Zhob fell to minus 2°C, while Khuzdar recorded minus 1°C.\n\nThe cold wave affected several areas, including Quetta, Kalat, Mastung, Ziarat, Pishin, Qila Abdullah, Chaman, Khanozai, Muslim Bagh and Harnai, where residents continued to face freezing conditions despite sunny weather.",
       "body_ur": "بلوچستان میں سردی کی لہر نے نظام زندگی درہم برہم کر دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fUG14QURLbnoxWFI4cGk3YksyN1FjN2pmZWxicTZjQVRtbENTVDFieDN2NmhybGVmSVE0dERYRS1qSWczVzZoOQ?oc=5",
+      "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=28_12_2026_005_004",
       "image_url": "/media/cold-wave-disrupts-life-in-balochistan-2026-12-30-cdb147.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "over-25-000-road-accidents-killed-447-in-2026-12-30-7e6c43",
@@ -2346,7 +2378,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes-2026-12-30-cd2a0a",
@@ -2365,18 +2398,19 @@
       "title_ur": "شدید برف باری نے گلگت بلتستان کو مفلوج کر کے بلوچستان کو جما دیا۔",
       "summary_en": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes.",
       "summary_ur": "شدید برف باری نے گلگت بلتستان کو مفلوج کر کے بلوچستان کو جما دیا۔",
-      "body_en": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes.",
+      "body_en": "KKH, Baltistan Road closed as six-foot snow isolates upper valleys; health emergency imposed in Astore Rescuers save nine near Skardu; Minimarg avalanche, Diamer floods damage property Rare snowfall blankets Gilgit city; remote areas plunge below -20°C Mercury drops to -11°C in Kalat, -6°C in deserted Quetta; frozen pipes, gas, power woes add to misery; 48-hour cold wave forecast.\n\nGILGIT/QUETTA: Relen­tless snowfall brought life to a standstill and forced emergency measures across Gilgit-Baltistan on Saturday, while icy Siberian winds plunged Quetta and parts of northern and central Balochistan below freezing.\n\nHarsh weather has gripped Gilgit-Baltistan for two weeks, pushing temperatures below minus 20 degrees Celsius in remote areas. The upper areas of Skardu, Shigar, Ghanche, Kharmang, Hunza, Nagar, Ghizer and Diamer received six feet of snow as snowfall continued from Friday.\n\nLandslides and snow blocked the Karakoram Highway at multiple locations and closed inter-province and inter-district roads, stranding residents in upper areas while partially suspending electricity, mobile and internet connectivity.",
       "body_ur": "شدید برف باری نے گلگت بلتستان کو مفلوج کر کے بلوچستان کو جما دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFcThLbkhNcm5qeTVZWEFBQkhLc182TUZBVHZKWHJKTS1WUmgzeXBLMVpDbEtoOGF6RFhmRjREcTgxLTQ0OEQzZw?oc=5",
+      "source_url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes",
       "image_url": "/media/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes-2026-12-30-cd2a0a.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-steps-up-rescue-efforts-after-deadly-snowfall-2026-12-30-7ffbf6",
@@ -2406,7 +2440,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "rawalpindi-police-finalize-security-traffic-plan-for-christmas-2026-12-30-4d181c",
@@ -2994,9 +3029,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUl8xYldPNWcta0ZLcUVJbkZFbWg1Tms5Slc1dFg5VkFpZmh4WlBmcmVWcGdWYXdBT2JCLUUtR1J5eWo1WllUQTNyazluRno5RXAwLVhjdEo1cEl1eDFvaTJoWXFiWnduMm4zcFVZZkRUSkd4eTNYeGx0dmY0WHhlWS1seGlSYjY1ZW5zUUlmUUwxNTdBTmJLQ1k0SGNzX01raktNOGI1NEhIaG5UcTVKczRKQXpjZzEzU0pCakR6QQ?oc=5",
-      "image_url": "",
+      "image_url": "/media/air-canada-plane-hits-auckland-bound-flight-at-2026-12-30-7b5db3.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
       ]
@@ -3275,9 +3310,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlBBdHZwdUZUZXJjaW5JSHJ3Slg2cW9hbzBMT3JyMDM0UjBSd2thR2l4VWhoSGl3NVFpU2N0NDBlOElFR0hNUUVGd2lVeDhuc3laVkkwSzV1Nl9uRkFGbG83UVZxVXRsUjhlZ3F6QktWdFM4MU5CMXJSSlFOWndLSkQwejJOSGhqeFhfaXhfS3I?oc=5",
-      "image_url": "",
+      "image_url": "/media/russia-is-targeting-london-s-global-finance-hub-2026-12-30-19a192.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
       ]
@@ -3756,9 +3791,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQTJ4U0pFMHNNN1lmd2FGWFFQbW9yNlhUYzRCd05DVEZGSEZ0ZE9JYXRUN0ZVNHZJbXFxR3ZyTEpNdHBDMkliNTk5dU9HZUI1S3ZlcFpYMjU2VTBGOEhCR3A3UzRFbWQ3NXJDdkpyMjdXWEZoMVRzOWxGVWFwTXRud1RzSHNfRmpOWXVIQ0RtV2pXcGNBSlZUVmVQSDJHTUE2enZ2YmU5bnZONldQ?oc=5",
-      "image_url": "",
+      "image_url": "/media/houston-beats-california-city-in-ranking-of-america-2026-12-30-189a3e.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
       ]
@@ -4390,9 +4425,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
-      "image_url": "",
+      "image_url": "/media/russia-denounces-us-strike-on-cuba-as-act-2026-12-30-a2750c.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
       ]
