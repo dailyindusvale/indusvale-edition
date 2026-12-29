@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29 02:55 PKT",
+  "updated_at": "2026-12-29 23:38 PKT",
   "price_date": "2026-12-29",
-  "status": "Verified at 02:55 AM PKT — Rates Unchanged",
+  "status": "Verified at 11:38 PM PKT — Rates Unchanged",
   "is_holiday_or_weekend": false,
   "holiday_name": "",
   "sources_checked": [
@@ -79,6 +79,14 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-30",
+      "petrol": 305.0,
+      "hsd": 314.0,
+      "kerosene": 229.16,
+      "ldo": 183.55,
+      "note": "Verified at 11:38 PM PKT — Rates Unchanged"
+    },
     {
       "date": "2026-12-29",
       "petrol": 305.0,
