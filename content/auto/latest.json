@@ -1,374 +1,231 @@
 {
-  "generated_at": "2026-12-30 01:30 PKT",
-  "total_archive": 592,
+  "generated_at": "2026-12-30 04:21 PKT",
+  "total_archive": 617,
   "stories": [
     {
-      "id": "burnham-says-uk-has-not-seen-the-evidence-2026-12-30-e609d8",
-      "slug": "burnham-says-uk-has-not-seen-the-evidence-2026-12-30-e609d8",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "London",
-      "cities": [
-        "London",
-        "New York"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Burnham says UK has not seen the evidence to back US strike on Cuba.",
-      "title_ur": "",
-      "summary_en": "LONDON: Britain cannot support the United States’ strike on Cuba because it has not seen any evidence that would have justified the military action, Prime Minister Andy Burnham said on Tuesday.",
-      "summary_ur": "",
-      "body_en": "LONDON: Britain cannot support the United States’ strike on Cuba because it has not seen any evidence that would have justified the military action, Prime Minister Andy Burnham said on Tuesday.\n\nHis comments stopped short of those of French President Emmanuel Macron, who on Monday condemned the strikes as a violation of international law.\n\n“We haven’t seen evidence to justify US action in Cuba and can’t support it,” Burnham posted on X.\n\n“We are focusing on de-escalation and diplomacy and are in touch with the US and partners.”.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455874/burnham-says-uk-has-not-seen-the-evidence-to-back-us-strike-on-cuba",
-      "image_url": "https://i.brecorder.com/large/2026/12/29234712b78853e.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "pakistan-jordan-agree-to-expand-cooperation-in-energy-2026-12-30-36333c",
-      "slug": "pakistan-jordan-agree-to-expand-cooperation-in-energy-2026-12-30-36333c",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Pakistan, Jordan agree to expand cooperation in energy and minerals sectors.",
-      "title_ur": "",
-      "summary_en": "Pakistan and Jordan have agreed to explore new avenues for cooperation in the energy and minerals sectors, including oil and gas exploration, mineral development, gas transmission, and technical collaboration.",
-      "summary_ur": "",
-      "body_en": "Pakistan and Jordan have agreed to explore new avenues for cooperation in the energy and minerals sectors, including oil and gas exploration, mineral development, gas transmission, and technical collaboration.\n\nThe development came as Federal Minister for Petroleum Ali Pervaiz Malik met Jordanian Ambassador Dr Maen Khreasat on Tuesday, according to a statement from the Petroleum Division on Tuesday.\n\n“Federal Minister for Petroleum Ali Pervaiz Malik held a meeting with Ambassador of the Hashemite Kingdom of Jordan to Pakistan, H.E. Dr. Maen KHREASAT, to discuss opportunities for expanding bilateral cooperation between Pakistan and Jordan, particularly in the energy and minerals sectors.\n\nDuring the meeting, both sides agreed that there is significant potential to deepen cooperation and translate the existing partnership into tangible areas of mutual benefit,” the statement read.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455873/pakistan-jordan-agree-to-expand-cooperation-in-energy-and-minerals-sectors",
-      "image_url": "https://i.brecorder.com/large/2026/12/292318220a17523.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "jazzcash-rolls-out-mobile-app-upgrade-to-further-2026-12-30-2bdb6c",
-      "slug": "jazzcash-rolls-out-mobile-app-upgrade-to-further-2026-12-30-2bdb6c",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "JazzCash rolls out mobile app upgrade to further strengthen security.",
-      "title_ur": "",
-      "summary_en": "JazzCash has rolled out an upgraded version of its mobile application as part of its commitment to strengthen platform security and enhance protection for customer accounts.",
-      "summary_ur": "",
-      "body_en": "JazzCash has rolled out an upgraded version of its mobile application as part of its commitment to strengthen platform security and enhance protection for customer accounts.\n\nThe upgrade builds on the company’s broader investment in modernising its technology infrastructure, including its cloud-native architecture, enhancing platform resilience and strengthening security controls in response to the evolving digital threat landscape.\n\nDuring the upgrade, some customers may experience intermittent delays in accessing the app or completing transactions due to increased customer activity associated with downloading the upgraded application, completing the upgrade process and logging back into their accounts.\n\nJazzCash teams are actively managing the increased activity to minimise disruption and restore a seamless experience for all customers. The company appreciates customers’ patience and understanding and remains committed to delivering secure, reliable and seamless digital financial services.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455872/jazzcash-rolls-out-mobile-app-upgrade-to-further-strengthen-security",
-      "image_url": "https://i.brecorder.com/large/2026/08/2510500030329be.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "apns-congratulates-mazhar-abbas-on-election-as-karachi-2026-12-30-a787ea",
-      "slug": "apns-congratulates-mazhar-abbas-on-election-as-karachi-2026-12-30-a787ea",
+      "id": "saeed-congratulates-democrats-panel-on-its-success-in-2026-12-30-4dd432",
+      "slug": "saeed-congratulates-democrats-panel-on-its-success-in-2026-12-30-4dd432",
       "desk": "WIRE",
       "platform": "",
       "region": "Karachi",
       "cities": [
-        "Karachi",
-        "Islamabad"
+        "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "APNS congratulates Mazhar Abbas on election as Karachi Press Club president.",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Saeed congratulates ‘Democrats Panel’ on its success in KPC elections.",
       "title_ur": "",
-      "summary_en": "The All Pakistan Newspapers Society (APNS) has congratulated senior journalist Mazhar Abbas on his election as President of the Karachi Press Club (KPC).",
+      "summary_en": "KARACHI: Sindh Labour Minister Saeed Ghani has congratulated the Democrats Panel on securing its 19th consecutive victory in the Karachi Press Club elections for 2027.",
       "summary_ur": "",
-      "body_en": "The All Pakistan Newspapers Society (APNS) has congratulated senior journalist Mazhar Abbas on his election as President of the Karachi Press Club (KPC).\n\nIn a statement, APNS President Senator Sarmad Ali and Secretary General Mohammad Ather Kazi said Abbas and his panel had secured a thumping majority in the KPC annual elections, with the Democrats Panel achieving a clean sweep.\n\nThey said Abbas’s election reflected the confidence reposed in him by the journalist community and recognised his longstanding contributions to press freedom, democratic values, and journalists’ welfare.\n\nThe APNS leadership expressed confidence that under Abbas’s leadership, the Karachi Press Club would continue to uphold freedom of expression, safeguard journalists’ rights, and strengthen democratic institutions in the country.",
+      "body_en": "KARACHI: Sindh Labour Minister Saeed Ghani has congratulated the Democrats Panel on securing its 19th consecutive victory in the Karachi Press Club elections for 2027.\n\nIn a statement, he congratulated newly elected President Mazhar Abbas, Secretary Aslam Khan, Vice President Saeed Sarbazi, Treasurer Muhammad Munsef and Joint Secretary Farooq Sami.\n\nHe also congratulated the successful candidates for the governing body, including Shazia Hassan, Sheema Siddiqui, Rashid Khan, Khalil Ahmed, Liaquat Mughal and Salahuddin Abbasi.\n\nSaeed Ghani said the Karachi Press Club had played a significant role in the country’s democratic movements and struggles against authoritarian rule.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455871/apns-congratulates-mazhar-abbas-on-election-as-karachi-press-club-president",
-      "image_url": "https://i.brecorder.com/large/2026/12/29225933c2991a6.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "govt-hikes-petrol-price-by-re1-cuts-diesel-2026-12-30-dff615",
-      "slug": "govt-hikes-petrol-price-by-re1-cuts-diesel-2026-12-30-dff615",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Govt hikes petrol price by Re1, cuts diesel rate by Re1 per litre.",
-      "title_ur": "",
-      "summary_en": "Pakistan government increased the price of petrol by Re1 to Rs306 per litre and decreased the diesel rate by Re1 to Rs313 per litre, effective for Wednesday, December 30, 2026.",
-      "summary_ur": "",
-      "body_en": "Pakistan government increased the price of petrol by Re1 to Rs306 per litre and decreased the diesel rate by Re1 to Rs313 per litre, effective for Wednesday, December 30, 2026.\n\nThe Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Tuesday, saying they were determined under the petroleum products pricing mechanism approved by the federal government.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455869/govt-hikes-petrol-price-by-re1-cuts-diesel-rate-by-re1-per-litre",
-      "image_url": "https://i.brecorder.com/large/2026/10/12234111c092490.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "pakistan-adb-sign-165mn-loan-agreements-2026-12-30-0a8742",
-      "slug": "pakistan-adb-sign-165mn-loan-agreements-2026-12-30-0a8742",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Pakistan, ADB sign $165mn loan agreements.",
-      "title_ur": "",
-      "summary_en": "Pakistan and the Asian Development Bank (ADB) on Tuesday signed two loan agreements worth USD 165 million to improve water supply, sanitation services and urban infrastructure in Sindh.",
-      "summary_ur": "",
-      "body_en": "Pakistan and the Asian Development Bank (ADB) on Tuesday signed two loan agreements worth USD 165 million to improve water supply, sanitation services and urban infrastructure in Sindh.\n\nThe agreements include a USD 150 million concessional loan for Phase-I of the Sindh Transformational Accelerated Rural Water Supply, Sanitation and Hygiene Services Project (STAR WASH) and a USD 15 million Project Readiness Financing (PRF) loan for preparing urban and water infrastructure projects in the province, the Ministry of Economic Affairs said in a statement.\n\nThe first phase of STAR WASH will cover 10 underserved districts of Sindh, improve rural water supply and sanitation services, and strengthen sector governance, benefiting approximately 1.5 million people.\n\nSecretary Economic Affairs Division M Humair Karim Kidwai said the STAR WASH project had an overall cost of USD 540 million, comprising USD 150 million from the ADB, USD 300 million from the World Bank and USD 90 million in counterpart funding from the Sindh government.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455868/pakistan-adb-sign-165mn-loan-agreements",
-      "image_url": "https://i.brecorder.com/large/2026/12/292130545422786.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "un-chief-urges-end-to-military-action-in-2026-12-30-9c2246",
-      "slug": "un-chief-urges-end-to-military-action-in-2026-12-30-9c2246",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "UN chief urges end to military action in Cuba after US strikes.",
-      "title_ur": "",
-      "summary_en": "UNITED NATIONS: UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council.",
-      "summary_ur": "",
-      "body_en": "UNITED NATIONS: UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council.\n\n“All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation,” Guterres said.\n\nHe added that at a time of growing division and dangerous confrontation, “the force of law must prevail over the law of force.”.\n\nThe session was requested by Russia and China, and Cuba had also called for the emergency meeting.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455866/un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-      "image_url": "https://i.brecorder.com/large/2026/02/23182432acde347.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "zelensky-warns-russia-planning-massive-attack-before-new-2026-12-30-ff8486",
-      "slug": "zelensky-warns-russia-planning-massive-attack-before-new-2026-12-30-ff8486",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Moscow",
-      "cities": [
-        "Moscow"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Zelensky warns Russia planning massive attack before New Year ceasefire.",
-      "title_ur": "",
-      "summary_en": "KYIV: Ukrainian President Volodymyr Zelensky warned on Tuesday Russia was planning a massive missile attack on Ukraine before a New Year truce starts Wednesday evening – similar to a 24-hour long attack that preceded a Christmas ceasefire.",
-      "summary_ur": "",
-      "body_en": "KYIV: Ukrainian President Volodymyr Zelensky warned on Tuesday Russia was planning a massive missile attack on Ukraine before a New Year truce starts Wednesday evening – similar to a 24-hour long attack that preceded a Christmas ceasefire.\n\n“Russia is preparing another massive strike against our cities and communities – just ahead of the New Year and the second phase of the ceasefire,” Zelensky said on social media.\n\nIt was the third time the Ukrainian leader has issued such a warning in the past week.\n\nHe said Russia had “prepared around 70 missiles”, an assessment based on “the information we have from our intelligence”, without elaborating.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455864/zelensky-warns-russia-planning-massive-attack-before-new-year-ceasefire",
-      "image_url": "https://i.brecorder.com/large/2026/10/04190857b5a0737.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "pakistan-calls-for-utmost-restraint-as-unsc-meets-2026-12-30-8310c1",
-      "slug": "pakistan-calls-for-utmost-restraint-as-unsc-meets-2026-12-30-8310c1",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "New York"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba.",
-      "title_ur": "",
-      "summary_en": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba .",
-      "summary_ur": "",
-      "body_en": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba .\n\nMeanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will.\n\nTrump announced before dawn on Monday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island’s drone programme posed a threat to US national security.\n\nThe Caribbean island’s leadership responded to the predawn strikes by severing diplomatic ties with Washington and presenting a united front by joining a demonstration outside the US embassy in Havana.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
-      "image_url": "https://i.dawn.com/large/2026/12/29213945ab851ac.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
-      "slug": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions.",
-      "title_ur": "",
-      "summary_en": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.",
-      "summary_ur": "",
-      "body_en": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.\n\nHis remarks followed public complaints that many digital banking services, including the digital wallets Easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers.\n\nEasypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack.\n\nAsked about the reports of cyberattacks and disruption to banking services on Samaa TV programme ‘Nadeem Malik Live’, Kayani said he has received some “initial feedback and it is a continuous process”.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
-      "image_url": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "govt-announces-power-relief-package-for-industries-in-2026-12-30-9b8327",
-      "slug": "govt-announces-power-relief-package-for-industries-in-2026-12-30-9b8327",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Govt announces power relief package for industries in bid to boost exports.",
-      "title_ur": "",
-      "summary_en": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027.",
-      "summary_ur": "",
-      "body_en": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027.\n\nAddressing a ceremony in Islamabad organised for the package, the premier said, “Starting January, for industries across all of Pakistan, whether large scale, medium scale, small scale, or industries that export […] the cost of electricity will now be nine cents per unit, which means Rs25.20.”.\n\nChief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir, Deputy Prime Minister and Foreign Minister Ishaq Dar, Power Minister Awais Leghari, other federal ministers, and civil and military officials attended the event.\n\nPM Shehbaz said the new rate would remain in force for “many years” to come, adding that it would be reduced further.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
-      "image_url": "https://i.dawn.com/large/2026/12/29195710dd525d1.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "govt-raises-petrol-price-lowers-diesel-rate-by-2026-12-30-e763ac",
-      "slug": "govt-raises-petrol-price-lowers-diesel-rate-by-2026-12-30-e763ac",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Govt raises petrol price, lowers diesel rate by Re1.",
-      "title_ur": "",
-      "summary_en": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount.",
-      "summary_ur": "",
-      "body_en": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount.\n\nThe prices are applicable for Dec 30 (Wednesday), according to a notification issued by the Oil and Gas Regulatory Authority (Ogra).\n\nFollowing the revision, diesel will retail at Rs313 per litre, while petrol will cost Rs306 per litre.\n\nPetrol is mainly used in private transport, small vehicles, rickshaws and two-wheelers, and changes in its price affect the middle and lower-middle classes.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054587/govt-raises-petrol-price-lowers-diesel-rate-by-re1",
-      "image_url": "https://i.dawn.com/large/2023/09/0107170405ff271.jpg",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
-      "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
-      "desk": "SOCIAL",
-      "platform": "X",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
-      "title_ur": "",
-      "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
-      "summary_ur": "",
-      "body_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdm9JcFU5YjV5QU03SkktSmxHX04zUGlQXzIxMG5ZcFBhY2JhdEtfUzZoNHU5TG9YSkxCN3BNUW14TWN6U0JpSXY1Tmt0NjdOR3ZtMXppNmtzTm9vb3ZJazNUZExRRGVmQjF4OEw2N0ZWUFBYRlJOSjVoX2Vqc1VobEVEM1lGR1NTcUp1S2dZMlM5cmRpWmVVV0U4ZUZzM0s3RUxDVTJaV3ZIRmhjM2wzMmQxVGpHbnBBNzhjOXZYTDcyZ0c2NXVzc0I2bkRIcFJ5RVHSAdcBQVVfeXFMTlRnQXJJNklTSDY5S1FhUjFlSTB2UGNYZl85d1RUR2xpd2dINWNrbU5iZ19TUmhfaXJSZ242cjl6eGtsV1p5Qk5aUXB0Q3hHMUVGNTlFYzZ2Zms5NERKenAtV2Y5R1JaYnFsN2Uyelp3WUhNRTlpRVZCRGt4X0gzYmluRXg4MFBSbENnV3F1RjJIMnpFZlhYVk1vaHR6VW5PWE9UZFBRX0J5Ml9QaDJVU2ZCTDhrdmR6RUZTQ3NNbkdIS3BCa1hlMzg1NXRsZzVXRFRrM1k3NUU?oc=5",
+      "source_url": "https://www.brecorder.com/news/40455916/saeed-congratulates-democrats-panel-on-its-success-in-kpc-elections",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "social",
-        "x"
+        "wire"
+      ]
+    },
+    {
+      "id": "protection-of-human-rights-defenders-civil-society-urges-2026-12-30-cd4111",
+      "slug": "protection-of-human-rights-defenders-civil-society-urges-2026-12-30-cd4111",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Protection of human rights defenders: Civil society urges Sindh Assembly to enact law.",
+      "title_ur": "",
+      "summary_en": "KARACHI: Representatives of civil society organisations and human rights defenders on Tuesday called upon the Sindh government and the Provincial Assembly to enact comprehensive legislation for the protection of human rights defenders, expressing serious concerns over growing incidents.",
+      "summary_ur": "",
+      "body_en": "KARACHI: Representatives of civil society organisations and human rights defenders on Tuesday called upon the Sindh government and the Provincial Assembly to enact comprehensive legislation for the protection of human rights defenders, expressing serious concerns over growing incidents of intimidation, harassment, arrests and misuse of laws against journalists, political activists, labour.\n\nThe demands were made during a meeting of a civil society delegation with Deputy Speaker of the Sindh Assembly Naveed Anthony at the Deputy Speaker’s Chamber. MPA Mahesh Kumar Hasija also attended the meeting.\n\nThe civil society delegation presented a set of recommendations seeking legislative and institutional reforms to ensure a safe and enabling environment for human rights defenders across the province, particularly those working in rural and remote areas.\n\nThey also held a briefing for media persons at the Sindh Parliamentarian Reporters Association Office at the Sindh Assembly premises.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455917/protection-of-human-rights-defenders-civil-society-urges-sindh-assembly-to-enact-law",
+      "image_url": "https://i.brecorder.com/large/2026/09/10014313ec3db34.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "pso-turns-50-with-nearly-half-of-pakistan-2026-12-30-5dbfd7",
+      "slug": "pso-turns-50-with-nearly-half-of-pakistan-2026-12-30-5dbfd7",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "PSO Turns 50 with nearly half of Pakistan’s white oil market and AAA rating.",
+      "title_ur": "",
+      "summary_en": "KARACHI: Pakistan State Oil (PSO) completes 50 years of service to the nation today, entering its second half-century as a thriving, profitable state-owned enterprise (SOE).",
+      "summary_ur": "",
+      "body_en": "KARACHI: Pakistan State Oil (PSO) completes 50 years of service to the nation today, entering its second half-century as a thriving, profitable state-owned enterprise (SOE). In the first quarter of FY27, PSO’s white oil market share rose to 48.6 percent from 41.9 percent a year earlier and its petroleum sales grew 17.8 percent against industry growth of 7.1 percent.\n\nThe milestone follows one of the most demanding years in the company’s history. When disruption in the Strait of Hormuz affected almost 80 percent of the country’s import supplies, PSO worked with the Government of Pakistan to keep fuel moving to homes, farms, industry, airports and essential services.\n\nEstablished on December 30, 1976, through the merger of Premier Oil Company Limited and State Oil Company Limited, PSO has evolved from a national oil marketing company into a diversified energy group. It supplies approximately 22 million litres of liquid fuel every day through 3,727 retail outlets, backed by 1.2 million tonnes of storage, and supports around 10,000 jobs.\n\nProfitable state-owned enterprises are a strength to the country and its exchequer. In FY2025-26, PSO contributed in excess of Rs 900 billion to the national exchequer, equivalent to around 0.7 percent of GDP and Rs 35 billion more than the previous year. Its aviation business earned approximately USD 364 million in foreign exchange by refuelling international airlines.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455918/pso-turns-50-with-nearly-half-of-pakistans-white-oil-market-and-aaa-rating",
+      "image_url": "https://i.brecorder.com/large/2025/03/24071021508afe0.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "preparations-under-way-for-shahbaz-qalandar-urs-2026-12-30-d60f1e",
+      "slug": "preparations-under-way-for-shahbaz-qalandar-urs-2026-12-30-d60f1e",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Preparations under way for Shahbaz Qalandar Urs.",
+      "title_ur": "",
+      "summary_en": "HYDERABAD: Deputy Commissioner Jamshoro Ghazanfar Ali Qadri has said that the 775th annual three-day Urs of the revered Sufi saint Hazrat Lal Shahbaz Qalandar (RA) will be observed with traditional devotion and respect this year.",
+      "summary_ur": "",
+      "body_en": "HYDERABAD: Deputy Commissioner Jamshoro Ghazanfar Ali Qadri has said that the 775th annual three-day Urs of the revered Sufi saint Hazrat Lal Shahbaz Qalandar (RA) will be observed with traditional devotion and respect this year.\n\nHe directed all relevant departments and institutions to play their respective roles effectively to ensure the provision of adequate facilities to devotees arriving from across the country.\n\nHe said that the commencement of the Urs was subject to the sighting of the moon of Shaban-ul-Moazzam. However, the celebrations were expected to take place from January 26 to 28, 2027.\n\nThe opening ceremony is expected to be performed by Sindh Governor Syed Muhammad Nehal Hashmi, while Chief Minister Sindh Syed Murad Ali Shah is expected to attend the concluding ceremony.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455919/preparations-under-way-for-shahbaz-qalandar-urs",
+      "image_url": "https://i.brecorder.com/large/2026/02/080029369198520.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "paa-issues-new-advisory-to-all-airlines-2026-12-30-c50f1c",
+      "slug": "paa-issues-new-advisory-to-all-airlines-2026-12-30-c50f1c",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Lahore",
+      "cities": [
+        "Lahore",
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "PAA issues new advisory to all airlines.",
+      "title_ur": "",
+      "summary_en": "LAHORE: The Pakistan Airports Authority (PAA) has issued a new advisory to all airlines regarding operational restrictions at Allama Iqbal International Airport in Lahore due to upcoming construction work.",
+      "summary_ur": "",
+      "body_en": "LAHORE: The Pakistan Airports Authority (PAA) has issued a new advisory to all airlines regarding operational restrictions at Allama Iqbal International Airport in Lahore due to upcoming construction work.\n\nAccording to the advisory, parking bays 9, 10, and 11 will remain closed for aircraft parking from January 1 to March 31, 2027, to facilitate construction work. While the maintenance project on the three bays is set to span four months, the specific parking restriction will take effect on January 1, 2027.\n\nDuring this period, airlines have been directed not to designate Lahore airport as an alternate airport for flights. The PAA further stated that long-term aircraft parking will also not be permitted at the airport until the restrictions are lifted.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455923/paa-issues-new-advisory-to-all-airlines",
+      "image_url": "https://i.brecorder.com/large/2024/03/660472b34f849.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "punjab-police-finalize-security-plan-for-new-year-2026-12-30-88b6be",
+      "slug": "punjab-police-finalize-security-plan-for-new-year-2026-12-30-88b6be",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Lahore",
+      "cities": [
+        "Lahore"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Punjab police finalize security plan for New Year’s eve.",
+      "title_ur": "",
+      "summary_en": "LAHORE: Punjab police have finalized a comprehensive security plan for New Year’s eve, deploying more than 26,000 officers and personnel across the province to maintain law and order and protect the lives and property of citizens.",
+      "summary_ur": "",
+      "body_en": "LAHORE: Punjab police have finalized a comprehensive security plan for New Year’s eve, deploying more than 26,000 officers and personnel across the province to maintain law and order and protect the lives and property of citizens.\n\nInspector General of Police Punjab Abdul Kareem has ordered a high security alert in Lahore and other districts in view of New Year celebrations and the prevailing security situation. According to a Punjab Police spokesperson, the deployment will include 445 inspectors, 1,285 sub-inspectors, 2,376 assistant sub-inspectors, 1,750 head constables, 18,058 constables and 1,755 lady constables.\n\nThe spokesperson said all New Year’s Eve activities would be monitored through CCTV cameras to ensure effective surveillance and a prompt response to any untoward incident.\n\nThe IG directed police officers to remain on high alert, particularly in view of the prevailing border situation. Personnel deployed at inter-provincial border checkpoints have been instructed to perform their duties with utmost vigilance.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455927/punjab-police-finalize-security-plan-for-new-years-eve",
+      "image_url": "https://i.brecorder.com/large/2022/11/638690683994f.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "people-s-square-reopens-after-renovation-2026-12-30-d62e72",
+      "slug": "people-s-square-reopens-after-renovation-2026-12-30-d62e72",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "People’s Square reopens after renovation.",
+      "title_ur": "",
+      "summary_en": "KARACHI: Mayor Karachi Barrister Murtaza Wahab on Tuesday inaugurated the renovated People’s Square in Saddar, featuring a children’s recreational area, modern lighting, fountains, a food court and other public amenities.",
+      "summary_ur": "",
+      "body_en": "KARACHI: Mayor Karachi Barrister Murtaza Wahab on Tuesday inaugurated the renovated People’s Square in Saddar, featuring a children’s recreational area, modern lighting, fountains, a food court and other public amenities.\n\nSpeaking at the ceremony, Mayor said the improvements aimed to provide families with an accessible recreational space, particularly for residents of Saddar and adjoining areas.\n\nHe said the facility had been restored after remaining closed due to legal proceedings.\n\nOriginally inaugurated by PPP Chairman Bilawal Bhutto Zardari, People’s Square has now been reopened following restoration work undertaken by the Karachi Metropolitan Corporation (KMC), the Culture Department and other relevant stakeholders.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455928/peoples-square-reopens-after-renovation",
+      "image_url": "https://i.brecorder.com/large/2025/12/2208220551c8834.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "research-institutions-farmers-and-private-sector-call-for-2026-12-30-9c2b1c",
+      "slug": "research-institutions-farmers-and-private-sector-call-for-2026-12-30-9c2b1c",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Lahore",
+      "cities": [
+        "Lahore"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Research institutions, farmers and private sector: Call for strengthening research linkages.",
+      "title_ur": "",
+      "summary_en": "FAISALABAD: Agricultural experts have called for strengthening linkages between research institutions, farmers and the private sector to improve crop productivity, the development and adoption of climate-resilient technologies and ensure sustainable food security amid growing environmental.",
+      "summary_ur": "",
+      "body_en": "FAISALABAD: Agricultural experts have called for strengthening linkages between research institutions, farmers and the private sector to improve crop productivity, the development and adoption of climate-resilient technologies and ensure sustainable food security amid growing environmental and resource challenges.\n\nThe call was made at a meeting of the Regional Agriculture Forum, Central Punjab, chaired by University of Agriculture Faisalabad (UAF) Vice Chancellor Prof Dr Zulfiqar Ali. The participants reviewed the prevailing challenges facing major crops, including wheat, cotton, rice, sugarcane, maize and oilseeds, and discussed strategies to enhance domestic production, reduce reliance on imports.\n\nThe forum underscored the need to bridge the gap between scientific research and its practical application in farmers’ fields, stressing that research priorities must be guided by the actual needs of farming communities.\n\nAddressing the meeting, Prof Dr Zulfiqar Ali said the growing challenges of climate change, water scarcity, shrinking natural resources and rising food demand required a coordinated and integrated approach.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455929/research-institutions-farmers-and-private-sector-call-for-strengthening-research-linkages",
+      "image_url": "https://i.brecorder.com/large/2023/12/658608c8eb3ea.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
       ]
     },
     {
@@ -381,7 +238,7 @@
         "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
       "title_ur": "",
       "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
@@ -410,7 +267,7 @@
         "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
       "title_ur": "",
       "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
@@ -439,7 +296,7 @@
         "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
       "title_ur": "",
       "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
@@ -468,7 +325,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
       "title_ur": "",
       "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
@@ -488,6 +345,119 @@
       ]
     },
     {
+      "id": "pakistan-calls-for-utmost-restraint-as-unsc-meets-2026-12-30-8310c1",
+      "slug": "pakistan-calls-for-utmost-restraint-as-unsc-meets-2026-12-30-8310c1",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "New York"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba.",
+      "title_ur": "",
+      "summary_en": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba .",
+      "summary_ur": "",
+      "body_en": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba .\n\nMeanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will.\n\nTrump announced before dawn on Monday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island’s drone programme posed a threat to US national security.\n\nThe Caribbean island’s leadership responded to the predawn strikes by severing diplomatic ties with Washington and presenting a united front by joining a demonstration outside the US embassy in Havana.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+      "image_url": "https://i.dawn.com/large/2026/12/29213945ab851ac.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
+      "slug": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions.",
+      "title_ur": "",
+      "summary_en": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.",
+      "summary_ur": "",
+      "body_en": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.\n\nHis remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers.\n\nEasypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack.\n\nAsked about the reports of cyberattacks and disruption to banking services on Samaa TV programme ‘Nadeem Malik Live’, Kayani said he has received some “initial feedback and it is a continuous process”.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+      "image_url": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "govt-announces-power-relief-package-for-industries-in-2026-12-30-9b8327",
+      "slug": "govt-announces-power-relief-package-for-industries-in-2026-12-30-9b8327",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Govt announces power relief package for industries in bid to boost exports.",
+      "title_ur": "",
+      "summary_en": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027.",
+      "summary_ur": "",
+      "body_en": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027.\n\nAddressing a ceremony in Islamabad organised for the package, the premier said, “Starting January, for industries across all of Pakistan, whether large scale, medium scale, small scale, or industries that export […] the cost of electricity will now be nine cents per unit, which means Rs25.20.”.\n\nChief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir, Deputy Prime Minister and Foreign Minister Ishaq Dar, Power Minister Awais Leghari, other federal ministers, and civil and military officials attended the event.\n\nPM Shehbaz said the new rate would remain in force for “many years” to come, adding that it would be reduced further.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
+      "image_url": "https://i.dawn.com/large/2026/12/29195710dd525d1.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "govt-raises-petrol-price-lowers-diesel-rate-by-2026-12-30-e763ac",
+      "slug": "govt-raises-petrol-price-lowers-diesel-rate-by-2026-12-30-e763ac",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Govt raises petrol price, lowers diesel rate by Re1.",
+      "title_ur": "",
+      "summary_en": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount.",
+      "summary_ur": "",
+      "body_en": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount.\n\nThe prices are applicable for Dec 30 (Wednesday), according to a notification issued by the Oil and Gas Regulatory Authority (Ogra).\n\nFollowing the revision, diesel will retail at Rs313 per litre, while petrol will cost Rs306 per litre.\n\nPetrol is mainly used in private transport, small vehicles, rickshaws and two-wheelers, and changes in its price affect the middle and lower-middle classes.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054587/govt-raises-petrol-price-lowers-diesel-rate-by-re1",
+      "image_url": "https://i.dawn.com/large/2023/09/0107170405ff271.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
       "id": "x-heavy-snow-hailstorms-lash-northern-india-in-weather-2026-12-30-03d101",
       "slug": "x-heavy-snow-hailstorms-lash-northern-india-in-weather-2026-12-30-03d101",
       "desk": "SOCIAL",
@@ -497,7 +467,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Heavy snow hailstorms lash northern India in weather warning.",
       "title_ur": "",
       "summary_en": "Heavy snow hailstorms lash northern India in weather warning.",
@@ -526,7 +496,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -555,7 +525,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
       "title_ur": "",
       "summary_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
@@ -575,27 +545,26 @@
       ]
     },
     {
-      "id": "gold-price-in-pakistan-rises-rs1-900-per-2026-12-30-527270",
-      "slug": "gold-price-in-pakistan-rises-rs1-900-per-2026-12-30-527270",
+      "id": "refinery-sector-emerges-as-top-psx-performer-in-2026-12-30-e4cf2a",
+      "slug": "refinery-sector-emerges-as-top-psx-performer-in-2026-12-30-e4cf2a",
       "desk": "MARKETS",
       "platform": "",
-      "region": "Islamabad",
+      "region": "Karachi",
       "cities": [
-        "Islamabad",
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Gold price in Pakistan rises Rs1,900 per tola.",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Refinery sector emerges as top PSX performer in 2026.",
       "title_ur": "",
-      "summary_en": "Gold price in Pakistan rises Rs1,900 per tola.",
+      "summary_en": "Refinery sector emerges as top PSX performer in 2026.",
       "summary_ur": "",
-      "body_en": "Gold price in Pakistan rises Rs1,900 per tola.",
+      "body_en": "Refinery sector emerges as top PSX performer in 2026.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdndkaUh3OHhJR1lCUzk0eFBZYTczT2VfRVd5TnFFVWZveXZLeFVLRFZqUDR4OGtDdzd4V056OFpOcElqY1RYRFZDcF92eFZJMzBWZy03TmVza1F3a0lhdnlUNEV5bHpwSEtmYVNjLTI3LW5MbjgySmZxVjFybnRXZjhB?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iRlBXUG9NRU8wdWpZX05MSVRYU19UMURNWERYbEkxbWo4VF9CRFN2NnhScjdsbHB5WTJ2SDIwc0lwYlhMS0xOaEtLaHQxbmFGT3RGeTBn0gFWQVVfeXFMTWJGUFdQb01FTzB1allfTkxJVFhTX1QxRE1YRFhsSTFtajhUX0JEU3Y2eFJyN2xscHlZMnZIMjBzSXBiWExLTE5oS0todDFuYUZPdEZ5MGc?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -614,7 +583,7 @@
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Gold Prices Rise Again in Pakistan After Previous Decline, Per Tola Rate Reaches Rs384,436.",
       "title_ur": "",
       "summary_en": "Gold Prices Rise Again in Pakistan After Previous Decline, Per Tola Rate Reaches Rs384,436.",
@@ -643,7 +612,7 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Attock Cement Pakistan Limited Market Cap – PSX:FALCON.",
       "title_ur": "",
       "summary_en": "Attock Cement Pakistan Limited Market Cap – PSX:FALCON.",
@@ -662,64 +631,6 @@
       ]
     },
     {
-      "id": "gold-price-per-tola-rises-rs1-900-in-2026-12-30-d55fdf",
-      "slug": "gold-price-per-tola-rises-rs1-900-in-2026-12-30-d55fdf",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Gold price per tola rises Rs1,900 in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Gold price per tola rises Rs1,900 in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Gold price per tola rises Rs1,900 in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uQTAza2tPQUdWaDI2MlRrYnhveng2S2VSUDBGWGx2RzZrM0stSWJ3cmcwVXo3ek9EbEE5anFBdUtueEw2UDQtV09xUTB4cUxo0gFWQVVfeXFMTnFHd1J5blhkMGxockhRYlFGR3ZzUldVRDlMbGRkTTI5RXFHSHZDOG1LY0hfZFhXLVlPVENnbWJndEJqSlczMHc1anZITUVkRkwyOFFUdHc?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "gold-rate-in-pakistan-today-tuesday-29-december-2026-12-30-103410",
-      "slug": "gold-rate-in-pakistan-today-tuesday-29-december-2026-12-30-103410",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Gold rate in Pakistan today, Tuesday 29 December: Rs384,436 per tola.",
-      "title_ur": "",
-      "summary_en": "Gold rate in Pakistan today, Tuesday 29 December: Rs384,436 per tola.",
-      "summary_ur": "",
-      "body_en": "Gold rate in Pakistan today, Tuesday 29 December: Rs384,436 per tola.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXJEMFN5SDNVVGQ1QUNpZDNwWDM3QTh4VDBGX0cySzFvRm4xUkNqVzRhS0ptUVREdUZyS0JDcWJSdktiTUtCa3dqQy14bW1razJtNkwybXlwdFRfbzlCZnQ3bnNKYnNDLUFvcmNKcGw1S0k3NjE3cllmc1dIWkVKdXFZUkh1eGl4a2xCck1rdVdqcHdxNVl0NGtxa1pwemZpS1QteWQxN2c2amgxVVE?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
       "id": "pakistan-refinery-restarts-karachi-plant-after-fire-2026-12-30-e51215",
       "slug": "pakistan-refinery-restarts-karachi-plant-after-fire-2026-12-30-e51215",
       "desk": "MARKETS",
@@ -730,7 +641,7 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Pakistan Refinery restarts Karachi plant after fire.",
       "title_ur": "",
       "summary_en": "Pakistan Refinery restarts Karachi plant after fire.",
@@ -749,6 +660,93 @@
       ]
     },
     {
+      "id": "gold-rate-in-pakistan-today-tuesday-29-december-2026-12-30-103410",
+      "slug": "gold-rate-in-pakistan-today-tuesday-29-december-2026-12-30-103410",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Gold rate in Pakistan today, Tuesday 29 December: Rs384,436 per tola.",
+      "title_ur": "",
+      "summary_en": "Gold rate in Pakistan today, Tuesday 29 December: Rs384,436 per tola.",
+      "summary_ur": "",
+      "body_en": "Gold rate in Pakistan today, Tuesday 29 December: Rs384,436 per tola.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXJEMFN5SDNVVGQ1QUNpZDNwWDM3QTh4VDBGX0cySzFvRm4xUkNqVzRhS0ptUVREdUZyS0JDcWJSdktiTUtCa3dqQy14bW1razJtNkwybXlwdFRfbzlCZnQ3bnNKYnNDLUFvcmNKcGw1S0k3NjE3cllmc1dIWkVKdXFZUkh1eGl4a2xCck1rdVdqcHdxNVl0NGtxa1pwemZpS1QteWQxN2c2amgxVVE?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-30-61970f",
+      "slug": "attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-30-61970f",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "title_ur": "",
+      "summary_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "summary_ur": "",
+      "body_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Q2lGcWdpQXM1UjBhOFdjVTk0U0wxenMtLVhyVHZibHBkeWVaSWFqODFlTFk1SHhMc1BDaTJVSlZINUVWM3lLZk1GVnlvb1Z0MlJxUVBEaDBqaVA5UjJRV0tFZHhrNUs5dnoydTFjclM5T2tBdTBmVlN5UjE?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
+      "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
+      "desk": "SOCIAL",
+      "platform": "X",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "title_ur": "",
+      "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "summary_ur": "",
+      "body_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdm9JcFU5YjV5QU03SkktSmxHX04zUGlQXzIxMG5ZcFBhY2JhdEtfUzZoNHU5TG9YSkxCN3BNUW14TWN6U0JpSXY1Tmt0NjdOR3ZtMXppNmtzTm9vb3ZJazNUZExRRGVmQjF4OEw2N0ZWUFBYRlJOSjVoX2Vqc1VobEVEM1lGR1NTcUp1S2dZMlM5cmRpWmVVV0U4ZUZzM0s3RUxDVTJaV3ZIRmhjM2wzMmQxVGpHbnBBNzhjOXZYTDcyZ0c2NXVzc0I2bkRIcFJ5RVHSAdcBQVVfeXFMTlRnQXJJNklTSDY5S1FhUjFlSTB2UGNYZl85d1RUR2xpd2dINWNrbU5iZ19TUmhfaXJSZ242cjl6eGtsV1p5Qk5aUXB0Q3hHMUVGNTlFYzZ2Zms5NERKenAtV2Y5R1JaYnFsN2Uyelp3WUhNRTlpRVZCRGt4X0gzYmluRXg4MFBSbENnV3F1RjJIMnpFZlhYVk1vaHR6VW5PWE9UZFBRX0J5Ml9QaDJVU2ZCTDhrdmR6RUZTQ3NNbkdIS3BCa1hlMzg1NXRsZzVXRFRrM1k3NUU?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "x"
+      ]
+    },
+    {
       "id": "threads-why-moms-are-quiet-quitting-christmas-this-year-2026-12-30-381bd3",
       "slug": "threads-why-moms-are-quiet-quitting-christmas-this-year-2026-12-30-381bd3",
       "desk": "SOCIAL",
@@ -758,7 +756,7 @@
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "Why moms are quiet-quitting Christmas this year — and calling it ‘best decision ever’.",
       "title_ur": "",
       "summary_en": "Why moms are quiet-quitting Christmas this year — and calling it ‘best decision ever’.",
@@ -788,7 +786,7 @@
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
       "title_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
       "title_ur": "",
       "summary_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
@@ -808,8 +806,8 @@
       ]
     },
     {
-      "id": "threads-jealousy-is-a-really-ugly-thing-former-ncaa-2026-12-30-ef99d3",
-      "slug": "threads-jealousy-is-a-really-ugly-thing-former-ncaa-2026-12-30-ef99d3",
+      "id": "threads-ces-2027-car-trends-on-the-horizon-2026-12-30-7840d2",
+      "slug": "threads-ces-2027-car-trends-on-the-horizon-2026-12-30-7840d2",
       "desk": "SOCIAL",
       "platform": "THREADS",
       "region": "Dubai",
@@ -817,17 +815,17 @@
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "CES 2027: Car trends on the horizon.",
       "title_ur": "",
-      "summary_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
+      "summary_en": "CES 2027: Car trends on the horizon.",
       "summary_ur": "",
-      "body_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
+      "body_en": "CES 2027: Car trends on the horizon.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORE1jWjI3Y2JQTG93dGNrQ1FUMVpIZS1zWUFMVkhIcHBPZ1g0VTZfUW92eXhWSVZ0TVV1SzJxWEpqMVBsX1RodktLMnlNeWltRW1QVmdOYUp6R2tock1fekx4b1lJRV9ybHkxSHotOThNYWl0NnowNklLUUhtdXJNRy1zLUtuZi10NHNaZ25LZmZjRF90TWJKcnNQZEZLSHBiRmFmU21hMWpCZTl4N0I0QjMzdWV4d2VZYzFRTjQ3ckZoZzhOUzc4UFNlcG85SDRiTktmTTV2VXIydU41WHJKMG9IWG5YR09sVWlaMkwzRDY1ZWZ6cElLYnFPSmJMYWxSYm9vbVFvWHB1ZHU4SE1VeV8tT2IyQWl4LVBKZktPU0s5T0ZR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVNDFWN3hZdy1Pa0RrZWJGQmpxOUZteWZFUk1Fb0c0U3Z1amd4SVhFOTA1R1YtbjExc041LWdjaEpzMFlUamFVZ19rYVFnWWNCYmVId3RsSFFPRkNKUzlTbHc1akpnUQ?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -837,26 +835,27 @@
       ]
     },
     {
-      "id": "facebook-mumbai-police-arrest-pvt-bodyguard-for-threatening-cab-2026-12-30-c81498",
-      "slug": "facebook-mumbai-police-arrest-pvt-bodyguard-for-threatening-cab-2026-12-30-c81498",
+      "id": "facebook-avalanche-falling-boulder-kill-7-in-india-occupied-2026-12-30-4034ae",
+      "slug": "facebook-avalanche-falling-boulder-kill-7-in-india-occupied-2026-12-30-4034ae",
       "desk": "SOCIAL",
       "platform": "FACEBOOK",
-      "region": "Karachi",
+      "region": "Srinagar",
       "cities": [
-        "Karachi"
+        "Srinagar",
+        "Muzaffarabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T01:30:03.191408+05:00",
-      "title_en": "Mumbai Police Arrest pvt bodyguard for Threatening Cab Driver With Revolver in road rage case after the i.",
+      "published_at": "2026-12-30T04:21:46.152961+05:00",
+      "title_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
       "title_ur": "",
-      "summary_en": "Mumbai Police Arrest pvt bodyguard for Threatening Cab Driver With Revolver in road rage case after the i.",
+      "summary_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
       "summary_ur": "",
-      "body_en": "Mumbai Police Arrest pvt bodyguard for Threatening Cab Driver With Revolver in road rage case after the i.",
+      "body_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNTlZydE56aHhJbHdGMVktQ3JkUHVXU3RYdnMtQWRvOHNpczQ0M3BuZno4b0pTQTZRVGcxOUQ5dUlkMmJNdHFTMlI0NVNobGh3bXc1WlFzUkhjcFBucmRfMU5XTURhMTFQak10a00tMkJMdFhtX3JCQ0swQWlkOUVySUFKQzdMSDJhdXhfZTBGMG5fbl9zWlg2VFVhYTdCZjEzbGlUVERVc1djay15SExCRUt5RTNNN2dJRzkxcjFOSWg3UlJ6QWJYd0tSZXVYMnpGY0dQNzUzMGlKcFNiWVVGUWlCNm8yZk9oNGJ2MFlzZVJEMVBESElsNUlDdkd0a1RfYjEzWWk4akpkMHNsOTVyb1lSbUFmeE9JREFPVHE4TjgyQ1IzNXdaMW1oWdIBsAJBVV95cUxPblE3TnJOQnpBWkhuY05XSXRLUHlxRVgyYWJOb1lGZjhQLXBCNUtheEEwcVVfSkIzQkozWXpNVVVvQy1OSkNMTUZMWlpmZHhKOFJsdUh5NjlhQWFFWGRCSUwtYVdud0ladTlyam41Zzd4aGpsdjRhNnFadUhJc2tuZXVJQmNmajlnSWNwSEhKN0dITExlZy1ObWxTbVRLRVJYcTlFdm1qVWtVR05GdWVNZ29ENWNqWWFMdlBSaVJxR3ppM1NRTFBsRlB2TjJNUnhqN3JrNm93ZGxhTWZhQW05R1A3VUhtc2tIZV9PZGg3TnFTVjZ5ZXhhMVBXekZJREpON18zRHZXc2NMM3lwRjlRZFNKNHNqMFRNUVJrS1FJb0dEODdvdV9lN1dWV0g1RjBt?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXy1rajV1MkRabGxJRDdaZ0ZBZlB2aEtsbHc4bGdjV3Z2QzN2RnBuLU4xRWZkbjVnSVpKd2RaZGFNclpCSUdzemhtdVJXZU92SkNLcE4wZHBhU1prRWNHRUxBUXpSV1dicTVBS2RBcFZQVTNja0c2Q0xNTHdkRkNEV1RSb3dTYjZCejhjQnNxaDlNRlRMVm1mbGlWb3lhbFJrWWFFMkU4ZHZlaU56UWFyMVJBWQ?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
