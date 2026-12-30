@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30 19:39 PKT",
-  "total_archive": 762,
+  "generated_at": "2026-12-30 22:29 PKT",
+  "total_archive": 794,
   "stories": [
     {
-      "id": "oracle-borrowing-up-to-16-billion-to-buy-2026-12-30-025da5",
-      "slug": "oracle-borrowing-up-to-16-billion-to-buy-2026-12-30-025da5",
+      "id": "pakistan-kills-record-4-813-terrorists-in-2026-2026-12-30-6e6834",
+      "slug": "pakistan-kills-record-4-813-terrorists-in-2026-2026-12-30-6e6834",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -12,18 +12,18 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, reports.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Pakistan kills record 4,813 terrorists in 2026: ministry.",
       "title_ur": "",
-      "summary_en": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI’s custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.",
+      "summary_en": "Pakistan’s security forces and law enforcement agencies killed a record 4,813 terrorists in 2026, an increase of 85% compared to the previous year, the Ministry of Information and Broadcasting said on Wednesday.",
       "summary_ur": "",
-      "body_en": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI’s custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday.\n\nBroadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said, citing people familiar with the matter.\n\nThe total value of Oracle’s chip purchases could exceed the loan amount, according to the report.\n\nReuters could not immediately verify the report. Oracle declined to comment. Broadcom and OpenAI did not immediately respond to Reuters requests for comment outside regular business hours.",
+      "body_en": "Pakistan’s security forces and law enforcement agencies killed a record 4,813 terrorists in 2026, an increase of 85% compared to the previous year, the Ministry of Information and Broadcasting said on Wednesday.\n\nIn its annual assessment of counter-terrorism operations, the ministry said security forces conducted 77,610 operations across the country during the year.\n\nThe ministry attributed the increased operational effectiveness to intensified counter-terrorism efforts, technological integration, improved inter-agency coordination and intelligence-based precision.\n\nPakistan also extended its counter-terrorism operations beyond its borders, targeting suspected terrorist sanctuaries in Afghanistan.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports",
-      "image_url": "https://i.brecorder.com/large/2025/07/1514193335ca5c8.jpg",
+      "source_url": "https://www.brecorder.com/news/40456046/pakistan-kills-record-4813-terrorists-in-2026-ministry",
+      "image_url": "https://i.brecorder.com/large/2026/12/302221058fcda8c.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -31,8 +31,36 @@
       ]
     },
     {
-      "id": "saudi-airstrike-kills-12-people-in-yemen-health-2026-12-30-e6f1bd",
-      "slug": "saudi-airstrike-kills-12-people-in-yemen-health-2026-12-30-e6f1bd",
+      "id": "govt-decreases-diesel-price-by-rs2-per-litre-2026-12-30-32c463",
+      "slug": "govt-decreases-diesel-price-by-rs2-per-litre-2026-12-30-32c463",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Govt decreases diesel price by Rs2 per litre, keeps petrol rate unchanged.",
+      "title_ur": "",
+      "summary_en": "Pakistan government decreased the price of diesel by Rs2 to Rs311 per litre and kept the petrol rate unchanged at Rs306 per litre, effective for Thursday, December 31, 2026.",
+      "summary_ur": "",
+      "body_en": "Pakistan government decreased the price of diesel by Rs2 to Rs311 per litre and kept the petrol rate unchanged at Rs306 per litre, effective for Thursday, December 31, 2026.\n\nThe Oil and Gas Regulatory Authority (OGRA) announced the prices in a press release on Wednesday, saying they were determined under the petroleum products pricing mechanism approved by the federal government.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456045/govt-decreases-diesel-price-by-rs2-per-litre-keeps-petrol-rate-unchanged",
+      "image_url": "https://i.brecorder.com/large/2026/11/16221815e4f4324.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "services-chiefs-conference-reviews-regional-security-defence-modernisation-2026-12-30-7ef048",
+      "slug": "services-chiefs-conference-reviews-regional-security-defence-modernisation-2026-12-30-7ef048",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -40,18 +68,18 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Saudi airstrike kills 12 people in Yemen, health ministry says.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Services Chiefs’ Conference reviews regional security, defence modernisation, and tri-service coordination.",
       "title_ur": "",
-      "summary_en": "A Saudi airstrike on a vehicle killed 12 people in Yemen’s Al Dalea province on Wednesday, a spokesman for the health ministry said. There was no immediate comment from Saudi Arabia.",
+      "summary_en": "The Services Chiefs’ Conference, chaired by Chief of Army Staff and Chief of Defence Forces (COAS & CDF) Field Marshal Syed Asim Munir, was held at General Headquarters (GHQ), Rawalpindi, to review the evolving regional security situation, operational preparedness, and modernisation of Pakistan’s.",
       "summary_ur": "",
-      "body_en": "A Saudi airstrike on a vehicle killed 12 people in Yemen’s Al Dalea province on Wednesday, a spokesman for the health ministry said.\n\nFighting between Saudi Arabia and the Houthis has intensified since the group seized strategic areas along Yemen’s Red Sea coast in September, advancing towards the Bab el-Mandeb Strait.\n\nOn Tuesday, the health ministry said the death toll from what it described as a Saudi airstrike on the Red Sea port city of Mocha had risen to 37.\n\nThe Houthis, who control Yemen’s most populous areas, including the capital Sanaa, have launched missiles and drones at Saudi targets since Yemen’s civil war reignited in July.",
+      "body_en": "The Services Chiefs’ Conference, chaired by Chief of Army Staff and Chief of Defence Forces (COAS & CDF) Field Marshal Syed Asim Munir, was held at General Headquarters (GHQ), Rawalpindi, to review the evolving regional security situation, operational preparedness, and modernisation of Pakistan’s armed forces, the military’s media wing said on Wednesday.\n\nThe conference was also attended by Chief of the Naval Staff Admiral Naveed Ashraf, Chief of the Air Staff Air Chief Marshal Zaheer Ahmed Baber Sidhu, and Commander National Strategic Command General Syed Aamer Raza.\n\nInstituted following the establishment of Defence Forces Headquarters, the conference serves as a platform for enhanced integration, coordination, and cross-domain synergy among the three services.\n\n“The conference reviewed matters of professional interest, the evolving regional and internal security environment and the changing character of warfare amid shifting geopolitical realities. Discussions focused on multi-domain transformation and modernisation of the Defence Forces, enhanced tri-service integration, operational preparedness and institutional and technological capabilities,”.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456036/saudi-airstrike-kills-12-people-in-yemen-health-ministry-says",
-      "image_url": "https://i.brecorder.com/large/2026/12/13135743280864b.webp",
+      "source_url": "https://www.brecorder.com/news/40456042/services-chiefs-conference-reviews-regional-security-defence-modernisation-and-tri-service-coordination",
+      "image_url": "https://i.brecorder.com/large/2026/12/3020380820c7db0.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -59,27 +87,28 @@
       ]
     },
     {
-      "id": "russia-ukraine-swap-350-pows-each-in-us-2026-12-30-dee41d",
-      "slug": "russia-ukraine-swap-350-pows-each-in-us-2026-12-30-dee41d",
+      "id": "trump-says-strong-feeling-putin-wants-to-end-2026-12-30-6d365b",
+      "slug": "trump-says-strong-feeling-putin-wants-to-end-2026-12-30-6d365b",
       "desk": "WIRE",
       "platform": "",
-      "region": "Moscow",
+      "region": "New York",
       "cities": [
+        "New York",
         "Moscow"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Russia, Ukraine swap 350 POWs each in US-brokered exchange: Moscow.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Trump says 'strong feeling' Putin wants to end Ukraine war.",
       "title_ur": "",
-      "summary_en": "MOSCOW: Russia and Ukraine on Wednesday swapped 350 prisoners of war each, the Russian defence ministry said, in the latest stage of a large-scale exchange that saw hundreds return home earlier this month.",
+      "summary_en": "WEST PALM BEACH: US President Donald Trump said Wednesday that he believes Vladimir Putin wants to end the Ukraine war, in a statement sent just as an explosion rocked an office building in Kyiv and both countries accused each other of deadly new attacks.",
       "summary_ur": "",
-      "body_en": "MOSCOW: Russia and Ukraine on Wednesday swapped 350 prisoners of war each, the Russian defence ministry said, in the latest stage of a large-scale exchange that saw hundreds return home earlier this month.\n\nThe swap will see Kyiv and Moscow exchange 3,404 fighters in total and would be the “largest” of its kind, according to the United States, which helped broker it at talks in Abu Dhabi in November.\n\n“Three hundred and fifty Russian service members have been returned” from territory controlled by Ukraine, and “in exchange, 350 Ukrainian Armed Forces prisoners of war were handed over”, the Russian ministry said on the state-backed Max social media platform.\n\nUS President Donald Trump said this week that Russia and Ukraine will exchange a total of 1,400 prisoners of war over the two-day swap set to continue on Thursday.",
+      "body_en": "WEST PALM BEACH: US President Donald Trump said Wednesday that he believes Vladimir Putin wants to end the Ukraine war, in a statement sent just as an explosion rocked an office building in Kyiv and both countries accused each other of deadly new attacks.\n\n“I get the strong feeling that President Putin would like to end the War, and see PEACE!” Trump said on his Truth Social platform, adding that he had just spoken to the Russian leader about the conflict.\n\nRussia and Ukraine have been at war since Moscow’s invasion in February 2022, starting Europe’s bloodiest conflict since World War II.\n\nIn his post, Trump also touted a prisoner swap between the warring sides.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456035/russia-ukraine-swap-350-pows-each-in-us-brokered-exchange-moscow",
-      "image_url": "https://i.brecorder.com/large/2025/08/24175330ac6c88c.jpg",
+      "source_url": "https://www.brecorder.com/news/40456044/trump-says-strong-feeling-putin-wants-to-end-ukraine-war",
+      "image_url": "https://i.brecorder.com/large/2025/05/6829163b94ba8.jpg",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -87,27 +116,28 @@
       ]
     },
     {
-      "id": "gulf-bourses-gain-as-investors-shrug-off-shipping-2026-12-30-b2441e",
-      "slug": "gulf-bourses-gain-as-investors-shrug-off-shipping-2026-12-30-b2441e",
+      "id": "us-stocks-steady-after-two-straight-down-days-2026-12-30-d603d8",
+      "slug": "us-stocks-steady-after-two-straight-down-days-2026-12-30-d603d8",
       "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
       "cities": [
-        "Islamabad"
+        "Islamabad",
+        "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Gulf bourses gain as investors shrug off shipping risks, geopolitics.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "US stocks steady after two straight down days.",
       "title_ur": "",
-      "summary_en": "Most Gulf stock markets ended higher on Wednesday, though gains were limited as investors weighed the latest Houthi strikes on Saudi Arabia and risks to regional shipping. Saudi Arabia’s benchmark index rose 0.2%, led by a 1% rise in Al Rajhi Bank and a 0.2% increase in oil major Saudi Aramco.",
+      "summary_en": "NEW YORK: Wall Street stocks treaded water early Wednesday to open the penultimate session of 2026, with markets looking ahead to the release of Federal Reserve minutes. Major US indices have fallen the last two days in a negative but controlled response to the US bombing of Cuba.",
       "summary_ur": "",
-      "body_en": "Most Gulf stock markets ended higher on Wednesday, though gains were limited as investors weighed the latest Houthi strikes on Saudi Arabia and risks to regional shipping.\n\nSaudi Arabia’s benchmark index rose 0.2%, led by a 1% rise in Al Rajhi Bank and a 0.2% increase in oil major Saudi Aramco.\n\nAn unidentified projectile struck a tanker at Saudi Aramco’s Jazan refinery. The crew was safe and no environmental impact was identified, the British navy-affiliated UKMTO said on Wednesday.\n\nSeparately, the Saudi Arabian civil defence mechanism sounded a brief alert in Jazan before declaring the threat over, as Yemen’s Houthis threaten Saudi energy facilities and Red Sea ports.",
+      "body_en": "NEW YORK: Wall Street stocks treaded water early Wednesday to open the penultimate session of 2026, with markets looking ahead to the release of Federal Reserve minutes.\n\nMajor US indices have fallen the last two days in a negative but controlled response to the US bombing of Cuba. Analysts expect limited economic fallout from the attack but have tied a jump in bond yields to worries about the impact on the US fiscal picture.\n\nFed minutes released later Wednesday are expected to shed further light on the central bank’s plans for 2027 after it raised interest rates in December and signaled it is eyeing additional hikes next year.\n\nAbout 10 minutes into trading, the Dow Jones Industrial Average was unchanged at 50,452.86.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456034/gulf-bourses-gain-as-investors-shrug-off-shipping-risks-geopolitics",
-      "image_url": "https://i.brecorder.com/large/2025/11/1713592327141f0.webp",
+      "source_url": "https://www.brecorder.com/news/40456043/us-stocks-steady-after-two-straight-down-days",
+      "image_url": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -115,121 +145,8 @@
       ]
     },
     {
-      "id": "yearender-pakistan-s-ipo-market-breaks-records-in-2026-12-30-7a4877",
-      "slug": "yearender-pakistan-s-ipo-market-breaks-records-in-2026-12-30-7a4877",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Yearender: Pakistan's IPO market breaks records in 2026. Here are the 10 biggest listings.",
-      "title_ur": "",
-      "summary_en": "The outgoing 2026 proved to be one of the best years for initial public offerings (IPOs) at the Pakistan Stock Exchange (PSX), as the equities market witnessed a record revival with 14 companies and funds raising Rs27.2 billion through listings on the bourse.",
-      "summary_ur": "",
-      "body_en": "The outgoing 2026 proved to be one of the best years for initial public offerings (IPOs) at the Pakistan Stock Exchange (PSX), as the equities market witnessed a record revival with 14 companies and funds raising Rs27.2 billion through listings on the bourse.\n\nThe number of IPOs more than doubled from seven offerings in each of the previous two years, marking the highest IPO activity in over two decades. Total funds raised reached a record Rs27.2 billion, including pre-IPO proceeds, up 6.3 times year-on-year and surpassing the previous high of Rs19.9 billion recorded in 2021.\n\nService Long March Tyres led the fundraising activity, raising Rs7.775 billion in June, followed by Sitara Petroleum Service at Rs4.837 billion, Ghani Dairies at Rs3.439 billion and Select Technologies at Rs3.022 billion.\n\nThe four largest offerings collectively raised approximately Rs19.1 billion, accounting for over 70% of total IPO proceeds during the year.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455155/yearender-pakistans-ipo-market-breaks-records-in-2026-here-are-the-10-biggest-listings",
-      "image_url": "https://i.brecorder.com/large/2026/12/24121745a5c6874.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "santos-goalkeeper-diogenes-dies-in-boating-accident-aged-2026-12-30-a8af40",
-      "slug": "santos-goalkeeper-diogenes-dies-in-boating-accident-aged-2026-12-30-a8af40",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Rio de Janeiro",
-      "cities": [
-        "Rio de Janeiro"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Santos goalkeeper Diogenes dies in boating accident aged 25.",
-      "title_ur": "",
-      "summary_en": "RIO DE JANEIRO/SAO PAULO: Santos goalkeeper Diogenes Vinicius has died following a boating accident off the coast of Brazil’s Rio de Janeiro state, the Brazilian Serie A club said on Wednesday. He was 25.",
-      "summary_ur": "",
-      "body_en": "RIO DE JANEIRO/SAO PAULO: Santos goalkeeper Diogenes Vinicius has died following a boating accident off the coast of Brazil’s Rio de Janeiro state, the Brazilian Serie A club said on Wednesday. He was 25.\n\nThe accident near the coastal resort town of Buzios on Tuesday also claimed the lives of his 11-month-old son Miguel Vinicius, the player’s mother Vilma Maria Silva and the child’s nanny Katia Regina Nunes, Santos said in a statement.\n\n“It is with immeasurable pain that Santos Futebol Clube announces the death of goalkeeper Diogenes Vinicius,” the club said, adding that it had declared three days of official mourning and would provide assistance to the family.\n\nAccording to preliminary information released by Buzios City Hall on Tuesday, the vessel did not sink but tilted in strong winds and waves, throwing its occupants into the sea.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456033/santos-goalkeeper-diogenes-dies-in-boating-accident-aged-25",
-      "image_url": "https://i.brecorder.com/large/2026/12/30182430ff43bca.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "israel-behind-assassination-of-scientist-near-tehran-iran-2026-12-30-c866e1",
-      "slug": "israel-behind-assassination-of-scientist-near-tehran-iran-2026-12-30-c866e1",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Tel Aviv",
-      "cities": [
-        "Tel Aviv"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Israel behind assassination of scientist near Tehran: Iran state media.",
-      "title_ur": "",
-      "summary_en": "TEHRAN: Iranian state media said Wednesday that Israel was behind an attack earlier this month in a county near Tehran that killed at least two people including a scientist.",
-      "summary_ur": "",
-      "body_en": "TEHRAN: Iranian state media said Wednesday that Israel was behind an attack earlier this month in a county near Tehran that killed at least two people including a scientist.\n\n“The body of Ali-Asghar Abhari, a Basij-affiliated scientist who was assassinated by the usurping Zionist regime in Malard county, will be taken on a funeral procession in Tabriz on Friday,” the state broadcaster said on its website.\n\nOn December 20, Iranian state media reported an explosion in Malard, without identifying the victims or those responsible.\n\nIranian media later identified one of the victims as Reza Shahrabi-Farahni, an engineer who was also described as a scientist.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456032/israel-behind-assassination-of-scientist-near-tehran-iran-state-media",
-      "image_url": "https://i.brecorder.com/large/2026/12/21012444d29a690.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "aluminium-carves-out-fresh-lows-after-middle-east-2026-12-30-b35efe",
-      "slug": "aluminium-carves-out-fresh-lows-after-middle-east-2026-12-30-b35efe",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "London",
-      "cities": [
-        "London"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Aluminium carves out fresh lows after Middle East smelter returns.",
-      "title_ur": "",
-      "summary_en": "LONDON: Aluminium prices extended losses on Wednesday to their lowest in 18 months after the largest smelter in the Middle East resumed full output following an attack during the Iran war.",
-      "summary_ur": "",
-      "body_en": "LONDON: Aluminium prices extended losses on Wednesday to their lowest in 18 months after the largest smelter in the Middle East resumed full output following an attack during the Iran war.\n\nBenchmark three-month aluminium on the LME was down 0.6% at $2,535 a metric ton by 1115 GMT, after touching its lowest since June 2025 at $2,511.\n\nEmirates Global Aluminium said on Wednesday its Al Taweelah smelter, with capacity of 1.5 million metric tons per year, has returned to full production ahead of schedule.\n\nMany analysts expect a surplus next year due to rising output in Indonesia and a recovery of production in the Middle East following disruptions due to the Iran war.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456031/aluminium-carves-out-fresh-lows-after-middle-east-smelter-returns",
-      "image_url": "https://i.brecorder.com/large/2026/12/2318330020aa979.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "pm-thanks-mbs-after-saudi-cabinet-authorises-signing-2026-12-30-c422b0",
-      "slug": "pm-thanks-mbs-after-saudi-cabinet-authorises-signing-2026-12-30-c422b0",
+      "id": "india-s-jio-financial-services-reports-cyber-incident-2026-12-30-3e641d",
+      "slug": "india-s-jio-financial-services-reports-cyber-incident-2026-12-30-3e641d",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -237,18 +154,18 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "India's Jio Financial Services reports cyber incident at payments bank unit.",
       "title_ur": "",
-      "summary_en": "Prime Minister Shehbaz Sharif on Wednesday expressed his gratitude to Saudi Crown Prince Mohammed bin Salman and the kingdom’s cabinet for authorising the signing of a proposed free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council (GCC).",
+      "summary_en": "Jio Financial Services said on Wednesday a cyber incident had been detected in a vendor system used by its subsidiary, Jio Payments Bank. The company said the incident does not have any material impact.",
       "summary_ur": "",
-      "body_en": "Prime Minister Shehbaz Sharif on Wednesday expressed his gratitude to Saudi Crown Prince Mohammed bin Salman and the kingdom’s cabinet for authorising the signing of a proposed free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council (GCC).\n\nSaudi Press Agency reported on Tuesday that the cabinet had authorised the industry ministry and the General Authority of Foreign Trade to sign a draft FTA between GCC members and Pakistan.\n\nIn a post on X, PM Shehbaz described it as “a huge and proud step for our brotherly nations”.\n\nAlhamdolillah! My deepest expression of gratitude to my dear brother HRH Crown Prince Mohammed bin Salman Al Saud and the Saudi Cabinet for authorising the signing of the Pakistan-GCC Free Trade Agreement. A huge and proud step for our brotherly nations. We look forward to….",
+      "body_en": "Jio Financial Services said on Wednesday a cyber incident had been detected in a vendor system used by its subsidiary, Jio Payments Bank.\n\nThe company said the incident does not have any material impact.\n\nThe incident was identified on December 19 and the affected system was shut down within 32 minutes, following which corrective measures, including a forensic investigation, root cause analysis and remediation, were carried out, Jio Financial Services said.\n\nJio Payments Bank’s cyber security incident add to a string of similar breaches affecting Indian financial firms, raising concerns over vulnerabilities in the digital infrastructures used by lenders.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
-      "image_url": "https://i.dawn.com/large/2026/04/16014855ad6647c.webp",
+      "source_url": "https://www.brecorder.com/news/40456041/indias-jio-financial-services-reports-cyber-incident-at-payments-bank-unit",
+      "image_url": "https://i.brecorder.com/large/2026/07/16192259927498c.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -256,36 +173,8 @@
       ]
     },
     {
-      "id": "at-least-4-cops-martyred-as-terrorists-attack-2026-12-30-e9cbd7",
-      "slug": "at-least-4-cops-martyred-as-terrorists-attack-2026-12-30-e9cbd7",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Peshawar",
-      "cities": [
-        "Peshawar"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "At least 4 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan.",
-      "title_ur": "",
-      "summary_en": "At least four cops were martyred after Fitna al Hindustan terrorists attacked a police vehicle in Khyber Pakhtunkhwa’s Dera Ismail Khan area, the interior ministry said on Wednesday.",
-      "summary_ur": "",
-      "body_en": "At least four cops were martyred after Fitna al Hindustan terrorists attacked a police vehicle in Khyber Pakhtunkhwa’s Dera Ismail Khan area, the interior ministry said on Wednesday.\n\nThe state has designated Balochistan-based terrorist groups as Fitna al Hindustan to highlight India’s alleged role in terrorism and destabilisation across Pakistan.\n\nIn a post on X, Interior Minister Mohsin Naqvi “strongly” condemned the attack, paid tribute to the martyred police officers and offered condolences to the bereaved families.\n\nوفاقی وزیرداخلہ محسن نقوی کی ڈیرہ اسماعیل خان کے علاقے میں پولیس موبائل پر فتنہ الہندوستان کے دہشتگردوں کے حملے کی پرزور مذمت وزیرداخلہ کا جام شہادت نوش کرنے والے 4 پولیس اہلکاروں کو خراج عقیدت وزیرداخلہ کا شہید پولیس اہلکاروں کے لواحقین سے دلی ہمدردی و اظہار تعزیت.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054772/at-least-4-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
-      "image_url": "https://i.dawn.com/large/2026/11/11180958dbf9aa4.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "pm-vows-zero-tolerance-for-tax-evasion-orders-2026-12-30-880eb2",
-      "slug": "pm-vows-zero-tolerance-for-tax-evasion-orders-2026-12-30-880eb2",
+      "id": "india-asks-banks-to-simulate-cyberattacks-as-ai-2026-12-30-16e30f",
+      "slug": "india-asks-banks-to-simulate-cyberattacks-as-ai-2026-12-30-16e30f",
       "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
@@ -293,18 +182,18 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "PM vows zero tolerance for tax evasion, orders digital monitoring of production.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say.",
       "title_ur": "",
-      "summary_en": "Prime Minister Shehbaz Sharif on Wednesday pledged to maintain a zero-tolerance policy against tax evasion, directing that the digital monitoring system of production in key economic sectors be completed and made operational.",
+      "summary_en": "MUMBAI: India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said.",
       "summary_ur": "",
-      "body_en": "Prime Minister Shehbaz Sharif on Wednesday pledged to maintain a zero-tolerance policy against tax evasion, directing that the digital monitoring system of production in key economic sectors be completed and made operational.\n\nThe development came as the prime minister had directed the Federal Board of Revenue (FBR) to complete the digital monitoring system of production in major industries by the end of December.\n\nAccording to a statement by the Prime Minister’s Office (PMO), the premier held a weekly meeting on ongoing FBR reforms in Islamabad.\n\nوزیراعظم محمد شہباز شریف کی زیر صدارت ایف بی آر میں جاری اصلاحات پر ہفتہ وار جائزہ اجلاس آج اسلام آباد میں منعقد ہوا۔ معیشت کے ہر شعبے میں ٹیکس چوری کے حوالے سے زیرو ٹالرنس کی پالیسی پر کار بند رہیں گے، وزیراعظم وزیراعظم کی معیشت کے اہم شعبوں میں پیداوار کی ڈیجیٹل مانیٹرنگ کا… pic.twitter.com/b9oyiSXkBP.",
+      "body_en": "MUMBAI: India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said.\n\nThe Reserve Bank of India (RBI), in a written advisory issued last week, asked lenders to assess their ability to withstand and respond to attacks that could compromise customer data and funds, the sources said, requesting anonymity because the instructions were confidential.\n\nThe central bank’s advisory to banks has not been previously reported.\n\nBanks must submit the results to the central bank within 10 days of completing the tests, the first of the three sources said. The RBI did not immediately respond to an email seeking comment.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
-      "image_url": "https://i.dawn.com/large/2026/12/30164740660c7f3.webp",
+      "source_url": "https://www.brecorder.com/news/40456040/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+      "image_url": "https://i.brecorder.com/large/2023/08/111922355b237a5.jpg",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -312,8 +201,8 @@
       ]
     },
     {
-      "id": "medical-board-says-bushra-bibi-facing-chronic-eye-2026-12-30-9ecaa1",
-      "slug": "medical-board-says-bushra-bibi-facing-chronic-eye-2026-12-30-9ecaa1",
+      "id": "musk-altman-among-ai-bosses-to-face-us-2026-12-30-2291aa",
+      "slug": "musk-altman-among-ai-bosses-to-face-us-2026-12-30-2291aa",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -321,109 +210,22 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Medical board says Bushra Bibi facing chronic eye issues, notes overall fitness after limited check-up.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation.",
       "title_ur": "",
-      "summary_en": "ISLAMABAD: A high-powered medical board constituted to evaluate the health of Bushra Bibi, the wife of former prime minister Imran Khan, has declared her medically fit apart from having “chronic ocular complications”, a report revealed on Wednesday.",
+      "summary_en": "Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading US AI companies who will testify before Congress on February 9, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry.",
       "summary_ur": "",
-      "body_en": "ISLAMABAD: A high-powered medical board constituted to evaluate the health of Bushra Bibi, the wife of former prime minister Imran Khan, has declared her medically fit apart from having “chronic ocular complications”, a report revealed on Wednesday.\n\nThe report regarding the Dec 16 examination, submitted in the Islamabad High Court (IHC), noted that Bushra Bibi was comfortable and free of pain, though she may choose to undergo upcoming surgical interventions.\n\nAccording to the document titled ‘Medical Board Report of Bushra Bibi W/O Imran Ahmad Khan’, a four-member panel examined.\n\nThe board was chaired by Prof Dr Nadeem Qureshi, head of the Vitreo Retina Department at Al-Shifa Trust Eye Hospital in Rawalpindi.",
+      "body_en": "Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading US AI companies who will testify before Congress on February 9, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry.\n\nAlphabet’s Sundar Pichai and Meta’s Mark Zuckerberg will also testify before the House Energy and Commerce Committee, incoming Chairman Frank Pallone Jr. said on Tuesday. The hearing will be among the first held by the new Congress.\n\nDemocrats swept November’s midterm elections after campaigning heavily on tighter AI regulation, setting the stage for increased scrutiny of an industry that has faced relatively little federal oversight.\n\nCongress has so far largely left the fast-moving industry unregulated, while US President Donald Trump has favored a light-touch approach and opposed state-level AI laws.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up",
-      "image_url": "https://i.dawn.com/large/2026/12/301746233aed91e.webp",
+      "source_url": "https://www.brecorder.com/news/40456039/musk-altman-among-ai-bosses-to-face-us-congress-as-democrats-seek-regulation",
+      "image_url": "https://i.brecorder.com/large/2026/12/27101634a18628e.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
         "wire"
-      ]
-    },
-    {
-      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2026-12-30-3a221f",
-      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2026-12-30-3a221f",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
-      "title_ur": "",
-      "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
-      "summary_ur": "",
-      "body_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFYUGpFbloxTVVQakJOU1ZxR1REVmctQzBKQkwwRWNEX3lOTHVjZjVSeGVFVEVfY3d6eVAwaUthQ1drMExyMHNwX3hhLUZENXljbXFvMUV6elQzMzFUSFltTGF5blhkOHZTcnlPZTk4b3RiR2Q2ZVBuTzZuTVpuVlU3bzUzM0haRW1OSVl1WWhSRXJNMm8wRkJQci1UcXZ3UkhkaWo1TU5oeU5IUDI5Nnl1a1FKbEJNNVQxc015cTloU2EwaTc5QWFPUjFERjA?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2026-12-30-37a3f6",
-      "slug": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2026-12-30-37a3f6",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
-      "title_ur": "",
-      "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
-      "summary_ur": "",
-      "body_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2N0T1RVUDhqemZINWxmUVZNZEplWFVzcC1Xd1d0N3Vqd3hUWEpaR0pHREJhQkQtNmlOZ3RsbDVwOFFkd3lQc09jeTFtLUhXWno5RkdfUVIwRTZ1NE9RNDFvTUdZRXVzT2xoc0wzWDZ6NnBHZWVxcmhHbXFnVzV5cUVOZXgta0NLSDR4U0liaVV1WnZHYmVRZWtOdUpBNF82TldNclEtcW9vTkNOcGFLZVBzSGFOdmpOY0tGZ3JjOGdpZTAwcDhvZVVNNGNNcWs?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "reddit-the-16-memes-that-defined-an-extremely-online-2026-12-30-4bf871",
-      "slug": "reddit-the-16-memes-that-defined-an-extremely-online-2026-12-30-4bf871",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
-      "title_ur": "",
-      "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
-      "summary_ur": "",
-      "body_en": "The 16 Memes That Defined an Extremely Online 2026.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJhdDc2dk1acWpwSTNIeF90dEhfb1hzOC1HNmZ6dTkzRlU0cmV6MHExOXlrQ2JVTE4xbEM5NmRXSlo4ZlZuWUN1VHVWZG9ZUXRLRVBOak9seEg3N3poT3FvUS1VMWc4NFh3VmZYSHJLY0xKQWhQdWU3MmEwMko0LXdwYm9JSUwxSURLXw?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
       ]
     },
     {
@@ -436,7 +238,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
       "title_ur": "",
       "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
@@ -465,7 +267,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "Seven viral food trends that took Kerala by storm in 2026.",
       "title_ur": "",
       "summary_en": "Seven viral food trends that took Kerala by storm in 2026.",
@@ -485,6 +287,93 @@
       ]
     },
     {
+      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2026-12-30-3a221f",
+      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2026-12-30-3a221f",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "title_ur": "",
+      "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "summary_ur": "",
+      "body_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFYUGpFbloxTVVQakJOU1ZxR1REVmctQzBKQkwwRWNEX3lOTHVjZjVSeGVFVEVfY3d6eVAwaUthQ1drMExyMHNwX3hhLUZENXljbXFvMUV6elQzMzFUSFltTGF5blhkOHZTcnlPZTk4b3RiR2Q2ZVBuTzZuTVpuVlU3bzUzM0haRW1OSVl1WWhSRXJNMm8wRkJQci1UcXZ3UkhkaWo1TU5oeU5IUDI5Nnl1a1FKbEJNNVQxc015cTloU2EwaTc5QWFPUjFERjA?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2026-12-30-37a3f6",
+      "slug": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2026-12-30-37a3f6",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
+      "title_ur": "",
+      "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
+      "summary_ur": "",
+      "body_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2N0T1RVUDhqemZINWxmUVZNZEplWFVzcC1Xd1d0N3Vqd3hUWEpaR0pHREJhQkQtNmlOZ3RsbDVwOFFkd3lQc09jeTFtLUhXWno5RkdfUVIwRTZ1NE9RNDFvTUdZRXVzT2xoc0wzWDZ6NnBHZWVxcmhHbXFnVzV5cUVOZXgta0NLSDR4U0liaVV1WnZHYmVRZWtOdUpBNF82TldNclEtcW9vTkNOcGFLZVBzSGFOdmpOY0tGZ3JjOGdpZTAwcDhvZVVNNGNNcWs?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-the-16-memes-that-defined-an-extremely-online-2026-12-30-4bf871",
+      "slug": "reddit-the-16-memes-that-defined-an-extremely-online-2026-12-30-4bf871",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
+      "title_ur": "",
+      "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
+      "summary_ur": "",
+      "body_en": "The 16 Memes That Defined an Extremely Online 2026.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJhdDc2dk1acWpwSTNIeF90dEhfb1hzOC1HNmZ6dTkzRlU0cmV6MHExOXlrQ2JVTE4xbEM5NmRXSlo4ZlZuWUN1VHVWZG9ZUXRLRVBOak9seEg3N3poT3FvUS1VMWc4NFh3VmZYSHJLY0xKQWhQdWU3MmEwMko0LXdwYm9JSUwxSURLXw?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
       "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
       "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
       "desk": "SOCIAL",
@@ -494,7 +383,7 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
       "title_ur": "",
       "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
@@ -514,92 +403,6 @@
       ]
     },
     {
-      "id": "gold-rate-in-pakistan-today-wednesday-30-december-2026-12-30-5d9abb",
-      "slug": "gold-rate-in-pakistan-today-wednesday-30-december-2026-12-30-5d9abb",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Gold rate in Pakistan today, Wednesday 30 December: Rs378,536 per tola.",
-      "title_ur": "",
-      "summary_en": "Gold rate in Pakistan today, Wednesday 30 December: Rs378,536 per tola.",
-      "summary_ur": "",
-      "body_en": "Gold rate in Pakistan today, Wednesday 30 December: Rs378,536 per tola.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmZtMUlxNWpra3BESkwteTVNanhmOU10MUVQSWtNa1U4aWFZR0JSVFVGYW5Nbmp5aFFieDd5dmViSjhPQ3hRaTJiY2RyRm54b2NFNmtBMUluNDI4NTlINHZ2cmtIOHVFdnlQd0NxSE44VnVoSV9SVzdxeG96ckx0aWMtRjRtUnJMZzBZbTFQT1ItblY4NnFDWlE1Wll2RXUyVFplRWJHMWpHSlRMQ0lfaA?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "sbp-assures-customers-funds-remain-safe-urges-banks-2026-12-30-28eccc",
-      "slug": "sbp-assures-customers-funds-remain-safe-urges-banks-2026-12-30-28eccc",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "SBP assures customers' funds remain safe, urges banks to strengthen defences amid rising cyber threats.",
-      "title_ur": "",
-      "summary_en": "SBP assures customers' funds remain safe, urges banks to strengthen defences amid rising cyber threats.",
-      "summary_ur": "",
-      "body_en": "SBP assures customers' funds remain safe, urges banks to strengthen defences amid rising cyber threats.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWxrNTFFRGJRSFRwdmowcGFkQUxlckZEcFVXTnQyUmVjeHN4VHVKTTBTTmVwc3VFLU1yMG8zVmZwWEtkeGpJT2hOdXNteVQ2Zi1rbmdYbF9yMXh6YkxNeTZiRXNvckRKZG9tdGRTMWxtMkJNYTJrdXVjQ3dqQXhXMkZVeExVV0EzWFQtU1lPLU5hUUJkSkdDZ1pFQ3lyZHRFSENYR0U2YkJIbGtsTU0tOEJsWU45UQ?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "gold-prices-in-pakistan-fall-by-rs-5-2026-12-30-8dfb40",
-      "slug": "gold-prices-in-pakistan-fall-by-rs-5-2026-12-30-8dfb40",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Gold prices in Pakistan fall by Rs 5,900 per tola - The Nation (Pakistan ).",
-      "title_ur": "",
-      "summary_en": "Gold prices in Pakistan fall by Rs 5,900 per tola - The Nation (Pakistan ).",
-      "summary_ur": "",
-      "body_en": "Gold prices in Pakistan fall by Rs 5,900 per tola - The Nation (Pakistan ).",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3VUUzgxVDJZTE1TdnVhdHhLSnJJUDNkeWk5cmZtaUlWeWRiYVlteVA0TWNIdlV6RVVxa0tPNUNTQXRYSDU2SFFjM3kwYTB6ZXRkZkp1RU9aYVA0ZTVNVy1icUV3bm9mTGlnUlVENjdIeUdVRVdkWnRLU0x3cERrWlp0QklUb1Z4?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
       "id": "cyber-scare-in-pakistan-banks-halt-digital-services-2026-12-30-f8602b",
       "slug": "cyber-scare-in-pakistan-banks-halt-digital-services-2026-12-30-f8602b",
       "desk": "MARKETS",
@@ -610,7 +413,7 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "Cyber Scare In Pakistan: Banks Halt Digital Services; SBP Moves To Calm Nerves On Deposits.",
       "title_ur": "",
       "summary_en": "Cyber Scare In Pakistan: Banks Halt Digital Services; SBP Moves To Calm Nerves On Deposits.",
@@ -629,8 +432,8 @@
       ]
     },
     {
-      "id": "gold-prices-fall-sharply-in-pakistan-new-rates-2026-12-30-1a919a",
-      "slug": "gold-prices-fall-sharply-in-pakistan-new-rates-2026-12-30-1a919a",
+      "id": "gold-prices-in-pakistan-fall-by-rs-5-2026-12-30-8dfb40",
+      "slug": "gold-prices-in-pakistan-fall-by-rs-5-2026-12-30-8dfb40",
       "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
@@ -639,17 +442,17 @@
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Gold Prices Fall Sharply in Pakistan, New Rates Announced.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Gold prices in Pakistan fall by Rs 5,900 per tola - The Nation (Pakistan ).",
       "title_ur": "",
-      "summary_en": "Gold Prices Fall Sharply in Pakistan, New Rates Announced.",
+      "summary_en": "Gold prices in Pakistan fall by Rs 5,900 per tola - The Nation (Pakistan ).",
       "summary_ur": "",
-      "body_en": "Gold Prices Fall Sharply in Pakistan, New Rates Announced.",
+      "body_en": "Gold prices in Pakistan fall by Rs 5,900 per tola - The Nation (Pakistan ).",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON3dBbGFqSGtKQ2ZRZWFPVHhZeW9reEF1S0tFWnF5T2ozbmVjTUh4OVBQdDA2dWpTeXMyNnNjbUpGRkhoNUhyNUFRcEJDVkl4dXhPT1dWQjdDSWtoWnlEMElYMzRSQzBjNXg3QlU4ajA3QWNQTFRzU1F1MkVDVXE3Q1cxUGFodGFZWUx6YjVrd3hYMG9HQ0paYWVobVR0akdwalE?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3VUUzgxVDJZTE1TdnVhdHhLSnJJUDNkeWk5cmZtaUlWeWRiYVlteVA0TWNIdlV6RVVxa0tPNUNTQXRYSDU2SFFjM3kwYTB6ZXRkZkp1RU9aYVA0ZTVNVy1icUV3bm9mTGlnUlVENjdIeUdVRVdkWnRLU0x3cERrWlp0QklUb1Z4?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -658,9 +461,37 @@
       ]
     },
     {
-      "id": "after-banking-disruptions-pakistan-sets-up-task-force-2026-12-30-ac1ddb",
-      "slug": "after-banking-disruptions-pakistan-sets-up-task-force-2026-12-30-ac1ddb",
-      "desk": "WIRE",
+      "id": "sbp-assures-customers-funds-remain-safe-urges-banks-2026-12-30-28eccc",
+      "slug": "sbp-assures-customers-funds-remain-safe-urges-banks-2026-12-30-28eccc",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "SBP assures customers' funds remain safe, urges banks to strengthen defences amid rising cyber threats.",
+      "title_ur": "",
+      "summary_en": "SBP assures customers' funds remain safe, urges banks to strengthen defences amid rising cyber threats.",
+      "summary_ur": "",
+      "body_en": "SBP assures customers' funds remain safe, urges banks to strengthen defences amid rising cyber threats.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZWxrNTFFRGJRSFRwdmowcGFkQUxlckZEcFVXTnQyUmVjeHN4VHVKTTBTTmVwc3VFLU1yMG8zVmZwWEtkeGpJT2hOdXNteVQ2Zi1rbmdYbF9yMXh6YkxNeTZiRXNvckRKZG9tdGRTMWxtMkJNYTJrdXVjQ3dqQXhXMkZVeExVV0EzWFQtU1lPLU5hUUJkSkdDZ1pFQ3lyZHRFSENYR0U2YkJIbGtsTU0tOEJsWU45UQ?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-rate-in-pakistan-today-wednesday-30-december-2026-12-30-5d9abb",
+      "slug": "gold-rate-in-pakistan-today-wednesday-30-december-2026-12-30-5d9abb",
+      "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
       "cities": [
@@ -668,27 +499,85 @@
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "After banking disruptions, Pakistan sets up task force to fight AI attacks.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Gold rate in Pakistan today, Wednesday 30 December: Rs378,536 per tola.",
       "title_ur": "",
-      "summary_en": "After banking disruptions, Pakistan sets up task force to fight AI attacks.",
+      "summary_en": "Gold rate in Pakistan today, Wednesday 30 December: Rs378,536 per tola.",
       "summary_ur": "",
-      "body_en": "After banking disruptions, Pakistan sets up task force to fight AI attacks.",
+      "body_en": "Gold rate in Pakistan today, Wednesday 30 December: Rs378,536 per tola.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dFZmZnhBTWhoRHpzaEp6NmZOY3lHaFViQVJLVnFXUVlpY1FVTEFmM0tBMkloMjd0aFQ1eWsyNWRzUzFjSVJhazJwRFZVLXdo0gFWQVVfeXFMT3lTSklHSE85ZW5VbkthaG9OZU9BREx3ZkJUQWFaRGlBQ0lGazR2NXc1V0phRTdWUDVpak1TcDZLUzFUVXJlVVA1TkNnYjJMOVU0bVZvY3c?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmZtMUlxNWpra3BESkwteTVNanhmOU10MUVQSWtNa1U4aWFZR0JSVFVGYW5Nbmp5aFFieDd5dmViSjhPQ3hRaTJiY2RyRm54b2NFNmtBMUluNDI4NTlINHZ2cmtIOHVFdnlQd0NxSE44VnVoSV9SVzdxeG96ckx0aWMtRjRtUnJMZzBZbTFQT1ItblY4NnFDWlE1Wll2RXUyVFplRWJHMWpHSlRMQ0lfaA?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
-      "id": "x-heavy-snow-hailstorms-lash-northern-india-in-weather-2026-12-30-03d101",
-      "slug": "x-heavy-snow-hailstorms-lash-northern-india-in-weather-2026-12-30-03d101",
+      "id": "gold-price-drops-by-rs5-900-per-tola-2026-12-30-a8c00b",
+      "slug": "gold-price-drops-by-rs5-900-per-tola-2026-12-30-a8c00b",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Gold price drops by Rs5,900 per tola in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Gold price drops by Rs5,900 per tola in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Gold price drops by Rs5,900 per tola in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHpaTlVUeHEtUk5YMzl0LXVxb0M4aHNRQWx5aFVucGRwbU12S3dicnp2VGdwR3Rfd0otQVdZUmtaUFBjTlJ4QUtSZzV4LTVqbU5FazdyY0hVWERtRmRtQllua3ZMeVh0VE9PaU5XVXRqUm1USGJZcHg5TjYtZnZuVTdRQVhmN2wza1JKMHY5X3fSAVZBVV95cUxOSXB5UTFOa1NsaFJmT0w5UnYzLWRtcGdKSnRjNm9aeDUzLWNBQWNMZVNZaTBOSXFVYzdTRlJka3djRnBBQmFqd1c5ZjFvc0V1anZ3N1c2UQ?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "sbp-reaffirms-safety-soundness-of-pakistan-s-banking-2026-12-30-e7dd4a",
+      "slug": "sbp-reaffirms-safety-soundness-of-pakistan-s-banking-2026-12-30-e7dd4a",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "SBP reaffirms safety, soundness of Pakistan’s banking system.",
+      "title_ur": "",
+      "summary_en": "SBP reaffirms safety, soundness of Pakistan’s banking system.",
+      "summary_ur": "",
+      "body_en": "SBP reaffirms safety, soundness of Pakistan’s banking system.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlg3dVVsVGdFSTdxcUVvUDFYUHBQUHJHNy0yUmtXT2wtM2FBdzcwWk1GQllveFQyUmFyd3VkbzIwTEtIWDZBVzNadVlJQlB6WlFqNXBJNFI1ZUxKc0taZlppUXkwd2FJV3VBblRjUnJodkVMWk5GaUFsVS1RUm1KcENMQ0ZrSS1PZkVNMDdhOUpHWjFuN3c?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "x-england-cold-health-alert-who-is-most-at-2026-12-30-f06fe7",
+      "slug": "x-england-cold-health-alert-who-is-most-at-2026-12-30-f06fe7",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
@@ -696,17 +585,17 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "Heavy snow hailstorms lash northern India in weather warning.",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "title_ur": "",
-      "summary_en": "Heavy snow hailstorms lash northern India in weather warning.",
+      "summary_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "summary_ur": "",
-      "body_en": "Heavy snow hailstorms lash northern India in weather warning.",
+      "body_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSk1TZGYtRDUyNXY1YmlvMS1fOFYtVnZHNjM1c0RIUzM4aUthVEYxQ1hYQVUtOG0tU012QzJlYS1TQ1lwQ19FR2pJV01kOXhuaVpSQ1VkZHJoSE5iT0J3RXAweWhQRnkwZnRWZ3EzX3pQbjR4bmtmQ2xScEgxOEZmYzI5cWJmVjR5RkszTTJTLUNtUjBDTFE?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVh5UW90Nkpjd2VVMG81R2doelhiTl9iTkpCMVBncFJLQTRWWnVMdnNyT0JTT1RsX0twM2JIRTdnY1pXbTBzRUdxOUFGNThMaGhhMk83WjFWZ3F6ZzFwcGFFekh2MzdwMElCM2ljY0llQThSN2FMMS1ENm5HUkYtVk9ndTd6Zk1uZUxlYzNfY3FRZGtZOVFsWmhFNA?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -725,7 +614,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -754,7 +643,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
       "title_ur": "",
       "summary_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
@@ -774,6 +663,118 @@
       ]
     },
     {
+      "id": "services-chiefs-stress-modernising-defence-forces-institutionalising-lessons-2026-12-30-ba7c48",
+      "slug": "services-chiefs-stress-modernising-defence-forces-institutionalising-lessons-2026-12-30-ba7c48",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR.",
+      "title_ur": "",
+      "summary_en": "The Services Chiefs’ Conference at General Headquarters (GHQ) on Wednesday stressed the importance of the multi-domain transformation of the defence forces and of “institutionalising” lessons learned during the brief military conflict with India last year, the military’s media wing said.",
+      "summary_ur": "",
+      "body_en": "The Services Chiefs’ Conference at General Headquarters (GHQ) on Wednesday stressed the importance of the multi-domain transformation of the defence forces and of “institutionalising” lessons learned during the brief military conflict with India last year, the military’s media wing said.\n\nAccording to the Inter-Services Public Relations (ISPR), the meeting was chaired by Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir, while Chief of Naval Staff Admiral Naveed Ashraf, Chief of Air Staff Air Chief Marshal Zaheer Ahmed Babar Sidhu and Commander National Strategic Command General Syed Aamer Raza were in attendance.\n\n“Instituted following the establishment of Defence Forces Headquarters, the conference serves as a platform for enhanced integration, coordination and cross-domain synergy among the three services,” a statement read.\n\n“The conference also reviewed matters of professional interest, the evolving regional and internal security environment and the changing character of warfare amid shifting geopolitical realities.”.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054794/services-chiefs-stress-modernising-defence-forces-institutionalising-lessons-from-marka-i-haq-ispr",
+      "image_url": "https://i.dawn.com/large/2026/12/301914184f407ac.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "diesel-rate-reduced-by-rs2-per-litre-petrol-2026-12-30-e00e97",
+      "slug": "diesel-rate-reduced-by-rs2-per-litre-petrol-2026-12-30-e00e97",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Diesel rate reduced by Rs2 per litre; petrol price unchanged.",
+      "title_ur": "",
+      "summary_en": "The government on Wednesday cut the price of high-speed diesel by Rs2 per litre, while the rate of petrol remained unchanged at Rs306 per litre.",
+      "summary_ur": "",
+      "body_en": "The government on Wednesday cut the price of high-speed diesel by Rs2 per litre, while the rate of petrol remained unchanged at Rs306 per litre.\n\nThe prices are applicable for Dec 31 (Thursday), according to a notification issued by the Oil and Gas Regulatory Authority (Ogra).\n\nFollowing the revision, diesel will retail at Rs311 per litre.\n\nPetrol is mainly used in private transport, small vehicles, rickshaws and two-wheelers, and changes in its price affect the middle and lower-middle classes.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054797/diesel-rate-reduced-by-rs2-per-litre-petrol-price-unchanged",
+      "image_url": "https://i.dawn.com/large/2026/07/1803022932159df.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "5-cops-martyred-as-terrorists-attack-police-vehicle-2026-12-30-c8e68a",
+      "slug": "5-cops-martyred-as-terrorists-attack-police-vehicle-2026-12-30-c8e68a",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Peshawar",
+      "cities": [
+        "Peshawar"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan.",
+      "title_ur": "",
+      "summary_en": "Five cops were martyred after terrorists opened fire on a police vehicle during a counter-terrorism operation in Khyber Pakhtunkhwa’s Dera Ismail Khan district, police said.",
+      "summary_ur": "",
+      "body_en": "Five cops were martyred after terrorists opened fire on a police vehicle during a counter-terrorism operation in Khyber Pakhtunkhwa’s Dera Ismail Khan district, police said.\n\nIn a statement, the police said a heavy exchange of fire ensued between the cops and Fitna Al Khawarij , during which five of the personnel embraced martyrdom.\n\nFitna al Khawarij is a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan (TTP).\n\nPolice further said there were reports of six terrorists being killed, while the rest of the “coward Kharijis ” fled, leaving behind the vehicle they were using.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054772/5-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
+      "image_url": "https://i.dawn.com/large/2026/11/11180958dbf9aa4.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "proposed-islamabad-administrative-unit-to-devolve-powers-to-2026-12-30-8a8f95",
+      "slug": "proposed-islamabad-administrative-unit-to-devolve-powers-to-2026-12-30-8a8f95",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "Proposed Islamabad administrative unit to devolve powers to its assembly head: Tariq Fazal.",
+      "title_ur": "",
+      "summary_en": "Parliamentary Affairs Minister Tariq Fazal Chaudhry on Wednesday said that the proposed Islamabad administrative unit would have its own legislative assembly with powers devolved to its head to manage public services.",
+      "summary_ur": "",
+      "body_en": "Parliamentary Affairs Minister Tariq Fazal Chaudhry on Wednesday said that the proposed Islamabad administrative unit would have its own legislative assembly with powers devolved to its head to manage public services.\n\nEarlier this month, the minister stated that Islamabad would “very soon” become an “independent administrative unit” with its own legislative assembly and a share of the National Finance Commission (NFC) award.\n\nHe had said there was “verbal consensus among all political parties” on this matter.\n\nAddressing the inaugural ceremony of a hepatitis C screening campaign in Islamabad’s Bhara Kahu on Wednesday, the minister reiterated the government’s plans.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal",
+      "image_url": "https://i.dawn.com/large/2026/12/30182800e30de4e.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
       "id": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2026-12-30-4f8c10",
       "slug": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2026-12-30-4f8c10",
       "desk": "SOCIAL",
@@ -784,7 +785,7 @@
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
       "title_ur": "",
       "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
@@ -804,6 +805,35 @@
       ]
     },
     {
+      "id": "threads-va-woman-tied-to-ilhan-omar-fights-grand-2026-12-30-6abe0c",
+      "slug": "threads-va-woman-tied-to-ilhan-omar-fights-grand-2026-12-30-6abe0c",
+      "desk": "SOCIAL",
+      "platform": "THREADS",
+      "region": "Dubai",
+      "cities": [
+        "Dubai"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
+      "title_en": "VA woman tied to Ilhan Omar fights grand jury subpoena with at least 80 issued: Report.",
+      "title_ur": "",
+      "summary_en": "VA woman tied to Ilhan Omar fights grand jury subpoena with at least 80 issued: Report.",
+      "summary_ur": "",
+      "body_en": "VA woman tied to Ilhan Omar fights grand jury subpoena with at least 80 issued: Report.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcVpleU1Db1RIa090M2kxdm4td1hJS0tOX3RhTGwxdVhNSmVvMVFDUEFiVktRalNKV0VDUXF6RFZXVFRCNlhYbGJzMzFhWlJuUE5Uc1RxSXB2YV9wV2hPamFKZVRJLU9OY3pTa0ExMUo4b2R0Ty1lNXI3ZWFpRlBIT0tpRmVSb09CWDU4c3BxM3ZDTTdOOFRoc2RXZnZkWElpaWtfN0xjekdDUy1rWG8wSy1kMnpRbEc2ejc1bzZZbFpkbUEyZEhOZXB4Q0xLUHFOV2xHcEt1YkVBcUF1V0d2OXRCVFVSYzA3YjRZbGtzaw?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "threads"
+      ]
+    },
+    {
       "id": "threads-new-york-giants-fans-suddenly-have-aaron-rodgers-2026-12-30-ec86bc",
       "slug": "threads-new-york-giants-fans-suddenly-have-aaron-rodgers-2026-12-30-ec86bc",
       "desk": "SOCIAL",
@@ -814,7 +844,7 @@
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
+      "published_at": "2026-12-30T22:29:53.816538+05:00",
       "title_en": "New York Giants fans suddenly have Aaron Rodgers fever, but no one beyond John Harbaugh knows if it is serious.",
       "title_ur": "",
       "summary_en": "New York Giants fans suddenly have Aaron Rodgers fever, but no one beyond John Harbaugh knows if it is serious.",
@@ -825,35 +855,6 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDRjM1htNkVueUdKcC1vU3dYUzZlTlZCQWN1aU1Ka3k2S3JibnZOYlRCNXQ0cGNHTVZfeEg3eFdpN3NTcmJ3dDlMWHAxaHVKSVk3eWJ1QUdJQS1lX0JLY0IxNDJOcVFHWnRkNnlOS0drVE5HaTV5RlVrX1lqSFZiZklGMG9qRWZDVzQtS25HNnJiMVZENkNsNk5ZbVpzZ211c3BrajdPcUowYnc?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "threads"
-      ]
-    },
-    {
-      "id": "threads-jealousy-is-a-really-ugly-thing-former-ncaa-2026-12-30-ef99d3",
-      "slug": "threads-jealousy-is-a-really-ugly-thing-former-ncaa-2026-12-30-ef99d3",
-      "desk": "SOCIAL",
-      "platform": "THREADS",
-      "region": "Dubai",
-      "cities": [
-        "Dubai"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T19:39:10.779176+05:00",
-      "title_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
-      "title_ur": "",
-      "summary_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
-      "summary_ur": "",
-      "body_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORE1jWjI3Y2JQTG93dGNrQ1FUMVpIZS1zWUFMVkhIcHBPZ1g0VTZfUW92eXhWSVZ0TVV1SzJxWEpqMVBsX1RodktLMnlNeWltRW1QVmdOYUp6R2tock1fekx4b1lJRV9ybHkxSHotOThNYWl0NnowNklLUUhtdXJNRy1zLUtuZi10NHNaZ25LZmZjRF90TWJKcnNQZEZLSHBiRmFmU21hMWpCZTl4N0I0QjMzdWV4d2VZYzFRTjQ3ckZoZzhOUzc4UFNlcG85SDRiTktmTTV2VXIydU41WHJKMG9IWG5YR09sVWlaMkwzRDY1ZWZ6cElLYnFPSmJMYWxSYm9vbVFvWHB1ZHU4SE1VeV8tT2IyQWl4LVBKZktPU0s5T0ZR?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
