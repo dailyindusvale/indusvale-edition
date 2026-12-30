@@ -1,29 +1,114 @@
 {
-  "generated_at": "2026-12-30 07:37 PKT",
-  "total_archive": 634,
+  "generated_at": "2026-12-30 10:40 PKT",
+  "total_archive": 663,
   "stories": [
     {
-      "id": "saeed-congratulates-democrats-panel-on-its-success-in-2026-12-30-4dd432",
-      "slug": "saeed-congratulates-democrats-panel-on-its-success-in-2026-12-30-4dd432",
-      "desk": "WIRE",
+      "id": "rupiah-hits-record-low-on-foreign-capital-outflows-2026-12-30-0f19fc",
+      "slug": "rupiah-hits-record-low-on-foreign-capital-outflows-2026-12-30-0f19fc",
+      "desk": "MARKETS",
       "platform": "",
-      "region": "Karachi",
+      "region": "Islamabad",
       "cities": [
-        "Karachi"
+        "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Saeed congratulates ‘Democrats Panel’ on its success in KPC elections.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Rupiah hits record low on foreign capital outflows, fiscal woes.",
       "title_ur": "",
-      "summary_en": "KARACHI: Sindh Labour Minister Saeed Ghani has congratulated the Democrats Panel on securing its 19th consecutive victory in the Karachi Press Club elections for 2027.",
+      "summary_en": "The Indonesian rupiah slid to a fresh low on Wednesday, pressured by concerns over the country’s fiscal position and foreign capital outflows, while stocks traded flat on the final day of their worst year in nearly two decades.",
       "summary_ur": "",
-      "body_en": "KARACHI: Sindh Labour Minister Saeed Ghani has congratulated the Democrats Panel on securing its 19th consecutive victory in the Karachi Press Club elections for 2027.\n\nIn a statement, he congratulated newly elected President Mazhar Abbas, Secretary Aslam Khan, Vice President Saeed Sarbazi, Treasurer Muhammad Munsef and Joint Secretary Farooq Sami.\n\nHe also congratulated the successful candidates for the governing body, including Shazia Hassan, Sheema Siddiqui, Rashid Khan, Khalil Ahmed, Liaquat Mughal and Salahuddin Abbasi.\n\nSaeed Ghani said the Karachi Press Club had played a significant role in the country’s democratic movements and struggles against authoritarian rule.",
+      "body_en": "The Indonesian rupiah slid to a fresh low on Wednesday, pressured by concerns over the country’s fiscal position and foreign capital outflows, while stocks traded flat on the final day of their worst year in nearly two decades.\n\nThe rupiah fell to 18,495 per US dollar before slightly recovering to around 18,490, losing around 0.4% over three straight sessions. That puts the currency on course to become Asia’s worst performer in 2026, with a loss of nearly 10%.\n\nIndonesian assets have borne the brunt of mounting investor scepticism over the country’s fiscal policy outlook and the independence of its central bank, while its MSCI market classification remains in limbo.\n\nMoreover, ratings agency Fitch flagged growing risks to Indonesian companies from regulatory changes, a weaker domestic currency and higher interest rates in 2027, which could weigh on consumer spending and profitability.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455916/saeed-congratulates-democrats-panel-on-its-success-in-kpc-elections",
-      "image_url": "",
+      "source_url": "https://www.brecorder.com/news/40455991/rupiah-hits-record-low-on-foreign-capital-outflows-fiscal-woes",
+      "image_url": "https://i.brecorder.com/large/2024/05/664552592255e.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "china-stocks-slip-as-tech-shares-weigh-despite-2026-12-30-95c865",
+      "slug": "china-stocks-slip-as-tech-shares-weigh-despite-2026-12-30-95c865",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "China stocks slip as tech shares weigh, despite buyback guidance.",
+      "title_ur": "",
+      "summary_en": "SHANGHAI: Mainland China stocks fell on Wednesday , dragged lower by tech shares as they tracked losses in regional peers, despite fresh official guidance aimed at stabilising the capital market and restoring investor confidence.",
+      "summary_ur": "",
+      "body_en": "SHANGHAI: Mainland China stocks fell on Wednesday , dragged lower by tech shares as they tracked losses in regional peers, despite fresh official guidance aimed at stabilising the capital market and restoring investor confidence.\n\nAt the midday break, the benchmark Shanghai Composite index inched down 0.1%, while the blue-chip CSI300 index edged up 0.2%.\n\nChina will guide centrally administered state-owned enterprises to step up share buybacks and stake increases, state-run Xinhua news agency reported on Tuesday, citing comments made by the country’s state-owned assets administrator.\n\nThe smaller Shenzhen index fell 1.4%, the startup board ChiNext Composite index lost 1% and Shanghai’s tech-focused STAR50 index eased 0.9%.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455990/china-stocks-slip-as-tech-shares-weigh-despite-buyback-guidance",
+      "image_url": "https://i.brecorder.com/large/2026/08/21110145cfc2b46.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "softer-oil-us-yields-buoy-india-bonds-ahead-2026-12-30-415688",
+      "slug": "softer-oil-us-yields-buoy-india-bonds-ahead-2026-12-30-415688",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Softer oil, US yields buoy India bonds ahead of New Year.",
+      "title_ur": "",
+      "summary_en": "MUMBAI: Indian government bonds strengthened on Wednesday, as softer crude and declining US Treasury yields propped up sentiment in a year-end lull.",
+      "summary_ur": "",
+      "body_en": "MUMBAI: Indian government bonds strengthened on Wednesday, as softer crude and declining US Treasury yields propped up sentiment in a year-end lull.\n\nBrent crude slipped 1% to a near two-week low of $88.50 per barrel in Asian trade, while the benchmark US 10-year yield retreated from a high of 5.10% to 5.0640% in the previous session, and was little changed early on Wednesday.\n\nEnergy price moves have a direct impact on import-dependent India’s inflation trajectory, and softer US yields widen the premium offered by riskier Indian debt.\n\nThe benchmark 6.94% 2036 bond yield was down 2.5 basis point at 7.2782% by 10:40 a.m. IST (0510 GMT), after ending Tuesday at a three-week high.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455989/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year",
+      "image_url": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "new-zealand-174-runs-from-victory-nine-wickets-2026-12-30-8a693c",
+      "slug": "new-zealand-174-runs-from-victory-nine-wickets-2026-12-30-8a693c",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Sydney",
+      "cities": [
+        "Sydney",
+        "Auckland"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "New Zealand 174 runs from victory, nine wickets in hand in third Test v Australia.",
+      "title_ur": "",
+      "summary_en": "MELBOURNE: New Zealand needed 174 runs for victory at tea on day five of the third Test in Melbourne on Wednesday, with nine wickets in hand after Devon Conway was run out. New Zealand, who lead the series 1-0, were 27 for one at the break in the fourth innings.",
+      "summary_ur": "",
+      "body_en": "MELBOURNE: New Zealand needed 174 runs for victory at tea on day five of the third Test in Melbourne on Wednesday, with nine wickets in hand after Devon Conway was run out.\n\nNew Zealand, who lead the series 1-0, were 27 for one at the break in the fourth innings. They have 39 overs to chase down the runs after tea.\n\nRachin Ravindra was seven not out after being promoted to opener in place of Tom Latham. Number three Henry Nicholls was on one.\n\nOpener Conway raced to 19 from 21 balls but was run out by Josh Inglis after being slow out of the blocks for a single.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455988/new-zealand-174-runs-from-victory-nine-wickets-in-hand-in-third-test-v-australia",
+      "image_url": "https://i.brecorder.com/large/2026/12/11115712c124049.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -31,27 +116,27 @@
       ]
     },
     {
-      "id": "protection-of-human-rights-defenders-civil-society-urges-2026-12-30-cd4111",
-      "slug": "protection-of-human-rights-defenders-civil-society-urges-2026-12-30-cd4111",
+      "id": "after-banking-disruptions-pakistan-sets-up-task-force-2026-12-30-ac1ddb",
+      "slug": "after-banking-disruptions-pakistan-sets-up-task-force-2026-12-30-ac1ddb",
       "desk": "WIRE",
       "platform": "",
-      "region": "Karachi",
+      "region": "Islamabad",
       "cities": [
-        "Karachi"
+        "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Protection of human rights defenders: Civil society urges Sindh Assembly to enact law.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "After banking disruptions, Pakistan sets up task force to fight AI attacks.",
       "title_ur": "",
-      "summary_en": "KARACHI: Representatives of civil society organisations and human rights defenders on Tuesday called upon the Sindh government and the Provincial Assembly to enact comprehensive legislation for the protection of human rights defenders, expressing serious concerns over growing incidents.",
+      "summary_en": "Pakistan will strengthen its national cybersecurity defences against rising AI-enabled threats, the IT ministry said on Wednesday, with a new task force chaired by the IT minister to oversee a three-tier system for threat monitoring and coordinated incident response.",
       "summary_ur": "",
-      "body_en": "KARACHI: Representatives of civil society organisations and human rights defenders on Tuesday called upon the Sindh government and the Provincial Assembly to enact comprehensive legislation for the protection of human rights defenders, expressing serious concerns over growing incidents of intimidation, harassment, arrests and misuse of laws against journalists, political activists, labour.\n\nThe demands were made during a meeting of a civil society delegation with Deputy Speaker of the Sindh Assembly Naveed Anthony at the Deputy Speaker’s Chamber. MPA Mahesh Kumar Hasija also attended the meeting.\n\nThe civil society delegation presented a set of recommendations seeking legislative and institutional reforms to ensure a safe and enabling environment for human rights defenders across the province, particularly those working in rural and remote areas.\n\nThey also held a briefing for media persons at the Sindh Parliamentarian Reporters Association Office at the Sindh Assembly premises.",
+      "body_en": "Pakistan will strengthen its national cybersecurity defences against rising AI-enabled threats, the IT ministry said on Wednesday, with a new task force chaired by the IT minister to oversee a three-tier system for threat monitoring and coordinated incident response.\n\nThe development comes as firms worldwide face a wave of cyberattacks, as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks, and target a broader range of companies.\n\nOn Tuesday, customers of several Pakistani banks and digital payment services reported difficulties accessing accounts and completing transactions amid reports of cyberattacks affecting financial institutions internationally.\n\n“The rapid advancement and growing misuse of Artificial Intelligence have fundamentally transformed the global cyber threat landscape. AI-enabled attacks are now faster, automated, more adaptive, and increasingly difficult to detect through conventional cybersecurity mechanisms.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455917/protection-of-human-rights-defenders-civil-society-urges-sindh-assembly-to-enact-law",
-      "image_url": "https://i.brecorder.com/large/2026/09/10014313ec3db34.webp",
+      "source_url": "https://www.brecorder.com/news/40455987/after-banking-disruptions-pakistan-sets-up-task-force-to-fight-ai-attacks",
+      "image_url": "https://i.brecorder.com/large/2026/12/301011122f50338.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -59,9 +144,9 @@
       ]
     },
     {
-      "id": "pso-turns-50-with-nearly-half-of-pakistan-2026-12-30-5dbfd7",
-      "slug": "pso-turns-50-with-nearly-half-of-pakistan-2026-12-30-5dbfd7",
-      "desk": "WIRE",
+      "id": "psx-buying-continues-kse-100-gains-over-500-2026-12-30-7da29c",
+      "slug": "psx-buying-continues-kse-100-gains-over-500-2026-12-30-7da29c",
+      "desk": "MARKETS",
       "platform": "",
       "region": "Karachi",
       "cities": [
@@ -69,75 +154,103 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "PSO Turns 50 with nearly half of Pakistan’s white oil market and AAA rating.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "PSX: buying continues, KSE-100 gains over 500 points.",
       "title_ur": "",
-      "summary_en": "KARACHI: Pakistan State Oil (PSO) completes 50 years of service to the nation today, entering its second half-century as a thriving, profitable state-owned enterprise (SOE).",
+      "summary_en": "Buying interest was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 500 points during the opening minutes of trading on Wednesday. At 9:40am, the benchmark index hovered at 167,581.89, up 530.60 points or 0.32%.",
       "summary_ur": "",
-      "body_en": "KARACHI: Pakistan State Oil (PSO) completes 50 years of service to the nation today, entering its second half-century as a thriving, profitable state-owned enterprise (SOE). In the first quarter of FY27, PSO’s white oil market share rose to 48.6 percent from 41.9 percent a year earlier and its petroleum sales grew 17.8 percent against industry growth of 7.1 percent.\n\nThe milestone follows one of the most demanding years in the company’s history. When disruption in the Strait of Hormuz affected almost 80 percent of the country’s import supplies, PSO worked with the Government of Pakistan to keep fuel moving to homes, farms, industry, airports and essential services.\n\nEstablished on December 30, 1976, through the merger of Premier Oil Company Limited and State Oil Company Limited, PSO has evolved from a national oil marketing company into a diversified energy group. It supplies approximately 22 million litres of liquid fuel every day through 3,727 retail outlets, backed by 1.2 million tonnes of storage, and supports around 10,000 jobs.\n\nProfitable state-owned enterprises are a strength to the country and its exchequer. In FY2025-26, PSO contributed in excess of Rs 900 billion to the national exchequer, equivalent to around 0.7 percent of GDP and Rs 35 billion more than the previous year. Its aviation business earned approximately USD 364 million in foreign exchange by refuelling international airlines.",
+      "body_en": "Buying interest was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 500 points during the opening minutes of trading on Wednesday.\n\nAt 9:40am, the benchmark index hovered at 167,581.89, up 530.60 points or 0.32%.\n\nBuying was observed in key sectors, including automobile assemblers, cement, commercial banks, oil and gas exploration companies, OMCs, power generation and refineries. Index-heavy stocks, including ARL, HUBCO, MARI, OGDC, PSO, POL, HBL, MEBL, NBP and UBL, traded in the green.\n\nOn Tuesday, PSX closed higher as selective buying in major blue-chip stocks helped the Index although profit-taking at higher levels and relatively low market participation limited the gains. The benchmark KSE-100 Index gained 312.01 points, or 0.19%, to close at 167,051.29 points.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455918/pso-turns-50-with-nearly-half-of-pakistans-white-oil-market-and-aaa-rating",
-      "image_url": "https://i.brecorder.com/large/2025/03/24071021508afe0.jpg",
+      "source_url": "https://www.brecorder.com/news/40455986/psx-buying-continues-kse-100-gains-over-500-points",
+      "image_url": "https://i.brecorder.com/large/2026/12/30095706186d384.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
-      "id": "preparations-under-way-for-shahbaz-qalandar-urs-2026-12-30-d60f1e",
-      "slug": "preparations-under-way-for-shahbaz-qalandar-urs-2026-12-30-d60f1e",
-      "desk": "WIRE",
+      "id": "indian-shares-seen-opening-higher-on-easing-crude-2026-12-30-1a9dea",
+      "slug": "indian-shares-seen-opening-higher-on-easing-crude-2026-12-30-1a9dea",
+      "desk": "MARKETS",
       "platform": "",
-      "region": "Karachi",
+      "region": "Islamabad",
       "cities": [
-        "Karachi"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Preparations under way for Shahbaz Qalandar Urs.",
-      "title_ur": "",
-      "summary_en": "HYDERABAD: Deputy Commissioner Jamshoro Ghazanfar Ali Qadri has said that the 775th annual three-day Urs of the revered Sufi saint Hazrat Lal Shahbaz Qalandar (RA) will be observed with traditional devotion and respect this year.",
-      "summary_ur": "",
-      "body_en": "HYDERABAD: Deputy Commissioner Jamshoro Ghazanfar Ali Qadri has said that the 775th annual three-day Urs of the revered Sufi saint Hazrat Lal Shahbaz Qalandar (RA) will be observed with traditional devotion and respect this year.\n\nHe directed all relevant departments and institutions to play their respective roles effectively to ensure the provision of adequate facilities to devotees arriving from across the country.\n\nHe said that the commencement of the Urs was subject to the sighting of the moon of Shaban-ul-Moazzam. However, the celebrations were expected to take place from January 26 to 28, 2027.\n\nThe opening ceremony is expected to be performed by Sindh Governor Syed Muhammad Nehal Hashmi, while Chief Minister Sindh Syed Murad Ali Shah is expected to attend the concluding ceremony.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455919/preparations-under-way-for-shahbaz-qalandar-urs",
-      "image_url": "https://i.brecorder.com/large/2026/02/080029369198520.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "paa-issues-new-advisory-to-all-airlines-2026-12-30-c50f1c",
-      "slug": "paa-issues-new-advisory-to-all-airlines-2026-12-30-c50f1c",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Lahore",
-      "cities": [
-        "Lahore",
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "PAA issues new advisory to all airlines.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Indian shares seen opening higher on easing crude.",
       "title_ur": "",
-      "summary_en": "LAHORE: The Pakistan Airports Authority (PAA) has issued a new advisory to all airlines regarding operational restrictions at Allama Iqbal International Airport in Lahore due to upcoming construction work.",
+      "summary_en": "Indian shares looked poised to open higher on Wednesday as crude prices eased with investors weighing the chances of a US-Iran diplomatic breakthrough amid ongoing attacks on ​shipping in the Strait of Hormuz. The GIFT Nifty futures traded at 25,458 ‌points at 8:11 a.m.",
       "summary_ur": "",
-      "body_en": "LAHORE: The Pakistan Airports Authority (PAA) has issued a new advisory to all airlines regarding operational restrictions at Allama Iqbal International Airport in Lahore due to upcoming construction work.\n\nAccording to the advisory, parking bays 9, 10, and 11 will remain closed for aircraft parking from January 1 to March 31, 2027, to facilitate construction work. While the maintenance project on the three bays is set to span four months, the specific parking restriction will take effect on January 1, 2027.\n\nDuring this period, airlines have been directed not to designate Lahore airport as an alternate airport for flights. The PAA further stated that long-term aircraft parking will also not be permitted at the airport until the restrictions are lifted.",
+      "body_en": "Indian shares looked poised to open higher on Wednesday as crude prices eased with investors weighing the chances of a US-Iran diplomatic breakthrough amid ongoing attacks on ​shipping in the Strait of Hormuz.\n\nThe GIFT Nifty futures traded at 25,458 ‌points at 8:11 a.m. IST (0241 GMT), indicating a positive start for the benchmark Nifty 50, which fell to 25,274.85 on Tuesday.\n\nBrent crude fell 0.8% to $88.70 a barrel, as data showed a rise in US ​crude inventories. The market shrugged off fresh Houthi strikes in Saudi Arabia ​and the US attack on Cuba.\n\n“Reduced immediate geopolitical concerns following US decision ⁠against military action on Iran have eased some risk premium, while hopes of direct US-Iran ​negotiations have eased some concerns as well,” said Siddhartha Khemka, head of research, wealth ​management, at Motilal Oswal Financial Services.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455923/paa-issues-new-advisory-to-all-airlines",
-      "image_url": "https://i.brecorder.com/large/2024/03/660472b34f849.jpg",
+      "source_url": "https://www.brecorder.com/news/40455985/indian-shares-seen-opening-higher-on-easing-crude",
+      "image_url": "https://i.brecorder.com/large/2026/12/30082044089b591.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "indian-rupee-poised-for-muted-start-traders-eye-2026-12-30-ce48f2",
+      "slug": "indian-rupee-poised-for-muted-start-traders-eye-2026-12-30-ce48f2",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Indian rupee poised for muted start; traders eye equity-linked, corporate flows.",
+      "title_ur": "",
+      "summary_en": "MUMBAI: The Indian rupee is expected to open little changed on Wednesday with traders gauging the impact of foreign equity inflows ​and corporate demand for dollars in thinned-out trading near the end ‌of the year.",
+      "summary_ur": "",
+      "body_en": "MUMBAI: The Indian rupee is expected to open little changed on Wednesday with traders gauging the impact of foreign equity inflows ​and corporate demand for dollars in thinned-out trading near the end ‌of the year.\n\nThe Indian rupee is expected to open in a 93.55 to 93.60 range, per traders, having settled at 93.5675 to the dollar on Tuesday.\n\nAfter struggling near record ​lows for much of the year, the rupee has steadied over ​the last two months and traders say the recent rangebound ⁠behaviour may persist into early 2027.\n\nThe year was a tumultuous one marked ​by conflict in the Middle East, a surge in global bond yields, volatility ​in capital flows alongside positive cues from a spate of free trade deals struck by India and robust domestic growth.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40455984/indian-rupee-poised-for-muted-start-traders-eye-equity-linked-corporate-flows",
+      "image_url": "https://i.brecorder.com/large/2026/12/3008182836399be.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "islamabad-serves-as-mediator-of-choice-in-major-2026-12-30-6e4aa0",
+      "slug": "islamabad-serves-as-mediator-of-choice-in-major-2026-12-30-6e4aa0",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "New York"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Islamabad serves as ‘mediator of choice’ in major disputes: envoy.",
+      "title_ur": "",
+      "summary_en": "WASHINGTON: Pakistan has often been the “mediator of choice” in major international disputes, as demonstrated during the Iran-US war, Islamabad’s ambassador in Washington, Rizwan Saeed Sheikh, observed on Monday.",
+      "summary_ur": "",
+      "body_en": "WASHINGTON: Pakistan has often been the “mediator of choice” in major international disputes, as demonstrated during the Iran-US war, Islamabad’s ambassador in Washington, Rizwan Saeed Sheikh, observed on Monday.\n\nLinking the country’s diplomatic role to Quaid-i-Azam Muhammad Ali Jinnah’s vision of Pakistan as “the pivot of the world”, the ambassador described how the country’s strategic location further enhances its global significance.\n\nSpeaking at the inauguration of a “Quaid Corner” at the Pakistan embassy in Washington, Ambassador Sheikh said Islamabad had repeatedly demonstrated its ability to bridge differences between major powers.\n\nThe Quaid Corner is a dedicated space showcasing a curated collection of rare photographs tracing Jinnah’s life and political journey, from his early career as a successful barrister to his emergence as a prominent political leader in the subcontinent and ultimately as the founder of Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy",
+      "image_url": "https://i.dawn.com/large/2025/05/031215072bf4cab.png",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -145,27 +258,55 @@
       ]
     },
     {
-      "id": "punjab-police-finalize-security-plan-for-new-year-2026-12-30-88b6be",
-      "slug": "punjab-police-finalize-security-plan-for-new-year-2026-12-30-88b6be",
-      "desk": "WIRE",
+      "id": "industry-to-get-power-boost-for-many-years-2026-12-30-ea0b3e",
+      "slug": "industry-to-get-power-boost-for-many-years-2026-12-30-ea0b3e",
+      "desk": "MARKETS",
       "platform": "",
-      "region": "Lahore",
+      "region": "Islamabad",
       "cities": [
-        "Lahore"
+        "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Punjab police finalize security plan for New Year’s eve.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Industry to get power boost for ‘many years’: PM.",
       "title_ur": "",
-      "summary_en": "LAHORE: Punjab police have finalized a comprehensive security plan for New Year’s eve, deploying more than 26,000 officers and personnel across the province to maintain law and order and protect the lives and property of citizens.",
+      "summary_en": "Says tariff cut by half since 2024 to take effect from Jan 1, 2027 Acknowledges support, efforts of DPM, CDF, ministers Aurangzeb terms move an important milestone for export-led growth Power minister claims bill recovery reached 98pc Traders, industrialists hail step towards economic revival.",
       "summary_ur": "",
-      "body_en": "LAHORE: Punjab police have finalized a comprehensive security plan for New Year’s eve, deploying more than 26,000 officers and personnel across the province to maintain law and order and protect the lives and property of citizens.\n\nInspector General of Police Punjab Abdul Kareem has ordered a high security alert in Lahore and other districts in view of New Year celebrations and the prevailing security situation. According to a Punjab Police spokesperson, the deployment will include 445 inspectors, 1,285 sub-inspectors, 2,376 assistant sub-inspectors, 1,750 head constables, 18,058 constables and 1,755 lady constables.\n\nThe spokesperson said all New Year’s Eve activities would be monitored through CCTV cameras to ensure effective surveillance and a prompt response to any untoward incident.\n\nThe IG directed police officers to remain on high alert, particularly in view of the prevailing border situation. Personnel deployed at inter-provincial border checkpoints have been instructed to perform their duties with utmost vigilance.",
+      "body_en": "Says tariff cut by half since 2024 to take effect from Jan 1, 2027 Acknowledges support, efforts of DPM, CDF, ministers Aurangzeb terms move an important milestone for export-led growth Power minister claims bill recovery reached 98pc Traders, industrialists hail step towards economic revival.\n\nISLAMABAD: Prime Minister Shehbaz Sharif on Tuesday announced a major power relief package for industries, reducing the electricity tariff to Rs25.20 per unit for the “next many years”.\n\nThe new electricity tariff will take effect from Jan 1, 2027, compared with the existing rate of Rs36.82 per unit. This represents a reduction of almost 50 per cent since the incumbent government came to power , when the tariff stood at Rs49.19 per unit.\n\nWhile announcing the package, the prime minister urged local industrialists to acquire the latest technologies to improve production, explore new international markets for their products and create more jobs.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455927/punjab-police-finalize-security-plan-for-new-years-eve",
-      "image_url": "https://i.brecorder.com/large/2022/11/638690683994f.jpg",
+      "source_url": "https://www.dawn.com/news/2054726/industry-to-get-power-boost-for-many-years-pm",
+      "image_url": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
+      "slug": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions.",
+      "title_ur": "",
+      "summary_en": "State Minister for Finance Bilal Azhar Kayani said on Tuesday the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.",
+      "summary_ur": "",
+      "body_en": "State Minister for Finance Bilal Azhar Kayani said on Tuesday the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.\n\nHis remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers.\n\nEasypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack.\n\nAsked about the reports of cyberattacks and disruption to banking services on Samaa TV programme ‘Nadeem Malik Live’, Kayani said he has received some “initial feedback and it is a continuous process”.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+      "image_url": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -173,55 +314,27 @@
       ]
     },
     {
-      "id": "people-s-square-reopens-after-renovation-2026-12-30-d62e72",
-      "slug": "people-s-square-reopens-after-renovation-2026-12-30-d62e72",
+      "id": "pakistan-jordan-agree-to-deepen-oil-gas-minerals-2026-12-30-db7b90",
+      "slug": "pakistan-jordan-agree-to-deepen-oil-gas-minerals-2026-12-30-db7b90",
       "desk": "WIRE",
       "platform": "",
-      "region": "Karachi",
+      "region": "Islamabad",
       "cities": [
-        "Karachi"
+        "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "People’s Square reopens after renovation.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Pakistan, Jordan agree to deepen oil, gas, minerals cooperation.",
       "title_ur": "",
-      "summary_en": "KARACHI: Mayor Karachi Barrister Murtaza Wahab on Tuesday inaugurated the renovated People’s Square in Saddar, featuring a children’s recreational area, modern lighting, fountains, a food court and other public amenities.",
+      "summary_en": "ISLAMABAD: Paki­s­tan and Jordan on Tuesday agreed to deepen bilateral cooperation in oil, gas and mineral sectors, with particular focus on joint exploration and tapping into Jordan’s vast potash reserves to support Pakis­tan’s fertiliser industry.",
       "summary_ur": "",
-      "body_en": "KARACHI: Mayor Karachi Barrister Murtaza Wahab on Tuesday inaugurated the renovated People’s Square in Saddar, featuring a children’s recreational area, modern lighting, fountains, a food court and other public amenities.\n\nSpeaking at the ceremony, Mayor said the improvements aimed to provide families with an accessible recreational space, particularly for residents of Saddar and adjoining areas.\n\nHe said the facility had been restored after remaining closed due to legal proceedings.\n\nOriginally inaugurated by PPP Chairman Bilawal Bhutto Zardari, People’s Square has now been reopened following restoration work undertaken by the Karachi Metropolitan Corporation (KMC), the Culture Department and other relevant stakeholders.",
+      "body_en": "ISLAMABAD: Paki­s­tan and Jordan on Tuesday agreed to deepen bilateral cooperation in oil, gas and mineral sectors, with particular focus on joint exploration and tapping into Jordan’s vast potash reserves to support Pakis­tan’s fertiliser industry.\n\nDuring a meeting between Petroleum Mini­ster Ali Pervaiz Malik and Jordanian Ambassador Dr Maen Khreasat, both sides decided to appoint focal persons and arrange virtual business-to-business sessions to fast-track practical collaboration.\n\nDuring the meeting, the two countries agreed that there is significant potential to deepen cooperation and translate the existing partnership into tangible areas of mutual benefit.\n\nThe Jordanian envoy highlighted his country’s strong mineral resource base, identifying opportunities for Pakistani companies to benefit from technical collaboration and knowledge exchange.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455928/peoples-square-reopens-after-renovation",
-      "image_url": "https://i.brecorder.com/large/2025/12/2208220551c8834.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "research-institutions-farmers-and-private-sector-call-for-2026-12-30-9c2b1c",
-      "slug": "research-institutions-farmers-and-private-sector-call-for-2026-12-30-9c2b1c",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Lahore",
-      "cities": [
-        "Lahore"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Research institutions, farmers and private sector: Call for strengthening research linkages.",
-      "title_ur": "",
-      "summary_en": "FAISALABAD: Agricultural experts have called for strengthening linkages between research institutions, farmers and the private sector to improve crop productivity, the development and adoption of climate-resilient technologies and ensure sustainable food security amid growing environmental.",
-      "summary_ur": "",
-      "body_en": "FAISALABAD: Agricultural experts have called for strengthening linkages between research institutions, farmers and the private sector to improve crop productivity, the development and adoption of climate-resilient technologies and ensure sustainable food security amid growing environmental and resource challenges.\n\nThe call was made at a meeting of the Regional Agriculture Forum, Central Punjab, chaired by University of Agriculture Faisalabad (UAF) Vice Chancellor Prof Dr Zulfiqar Ali. The participants reviewed the prevailing challenges facing major crops, including wheat, cotton, rice, sugarcane, maize and oilseeds, and discussed strategies to enhance domestic production, reduce reliance on imports.\n\nThe forum underscored the need to bridge the gap between scientific research and its practical application in farmers’ fields, stressing that research priorities must be guided by the actual needs of farming communities.\n\nAddressing the meeting, Prof Dr Zulfiqar Ali said the growing challenges of climate change, water scarcity, shrinking natural resources and rising food demand required a coordinated and integrated approach.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40455929/research-institutions-farmers-and-private-sector-call-for-strengthening-research-linkages",
-      "image_url": "https://i.brecorder.com/large/2023/12/658608c8eb3ea.jpg",
+      "source_url": "https://www.dawn.com/news/2054715/pakistan-jordan-agree-to-deepen-oil-gas-minerals-cooperation",
+      "image_url": "https://i.dawn.com/large/2026/12/30074332aceb00d.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -238,7 +351,7 @@
         "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
       "title_ur": "",
       "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
@@ -267,7 +380,7 @@
         "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
       "title_ur": "",
       "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
@@ -296,7 +409,7 @@
         "New York"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
       "title_ur": "",
       "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
@@ -316,35 +429,6 @@
       ]
     },
     {
-      "id": "reddit-people-are-begging-for-one-of-2026-s-2026-12-30-0f7d34",
-      "slug": "reddit-people-are-begging-for-one-of-2026-s-2026-12-30-0f7d34",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "Srinagar",
-      "cities": [
-        "Srinagar"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
-      "title_ur": "",
-      "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
-      "summary_ur": "",
-      "body_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk9TYjVzSlpSLU14UTloYkdVZjI3dUhRMkxFWkVBZm5IajdxeDRFWFI5c2NTNTM1cXUxQU1TRm9ncmVGdUZiQVh0eDVOS3hPM1dta2hhLUowVURjYzB3MXdFX1NrT0JseDBuZERXOE95TzJ3VlhPVWdSZG55aW5rVkhVSFhwUjdXNEp2Nkh4T1NSbGd5TG9EUWRIVVE2cHM?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
       "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
       "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2026-12-30-4c50ed",
       "desk": "SOCIAL",
@@ -354,7 +438,7 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
       "title_ur": "",
       "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
@@ -383,7 +467,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Heavy snow hailstorms lash northern India in weather warning.",
       "title_ur": "",
       "summary_en": "Heavy snow hailstorms lash northern India in weather warning.",
@@ -412,7 +496,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -441,7 +525,7 @@
         "Srinagar"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
       "title_ur": "",
       "summary_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
@@ -461,112 +545,28 @@
       ]
     },
     {
-      "id": "pakistan-calls-for-utmost-restraint-as-unsc-meets-2026-12-30-8310c1",
-      "slug": "pakistan-calls-for-utmost-restraint-as-unsc-meets-2026-12-30-8310c1",
-      "desk": "WIRE",
+      "id": "gold-price-in-pakistan-for-today-december-30-2026-12-30-b4bf5a",
+      "slug": "gold-price-in-pakistan-for-today-december-30-2026-12-30-b4bf5a",
+      "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad",
-        "New York"
+        "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Gold price in Pakistan for today, December 30, 2026.",
       "title_ur": "",
-      "summary_en": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba .",
+      "summary_en": "Gold price in Pakistan for today, December 30, 2026.",
       "summary_ur": "",
-      "body_en": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba .\n\nMeanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will.\n\nTrump announced before dawn on Monday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island’s drone programme posed a threat to US national security.\n\nThe Caribbean island’s leadership responded to the predawn strikes by severing diplomatic ties with Washington and presenting a united front by joining a demonstration outside the US embassy in Havana.",
+      "body_en": "Gold price in Pakistan for today, December 30, 2026.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
-      "image_url": "https://i.dawn.com/large/2026/12/29213945ab851ac.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "industry-to-get-power-boost-for-many-years-2026-12-30-ea0b3e",
-      "slug": "industry-to-get-power-boost-for-many-years-2026-12-30-ea0b3e",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Industry to get power boost for ‘many years’: PM.",
-      "title_ur": "",
-      "summary_en": "Says tariff cut by half since 2024 to take effect from Jan 1, 2027 Acknowledges support, efforts of DPM, CDF, ministers Aurangzeb terms move an important milestone for export-led growth Power minister claims bill recovery reached 98pc Traders, industrialists hail step towards economic revival.",
-      "summary_ur": "",
-      "body_en": "Says tariff cut by half since 2024 to take effect from Jan 1, 2027 Acknowledges support, efforts of DPM, CDF, ministers Aurangzeb terms move an important milestone for export-led growth Power minister claims bill recovery reached 98pc Traders, industrialists hail step towards economic revival.\n\nISLAMABAD: Prime Minister Shehbaz Sharif on Tuesday announced a major power relief package for industries, reducing the electricity tariff to Rs25.20 per unit for the “next many years”.\n\nThe new electricity tariff will take effect from Jan 1, 2027, compared with the existing rate of Rs36.82 per unit. This represents a reduction of almost 50 per cent since the incumbent government came to power , when the tariff stood at Rs49.19 per unit.\n\nWhile announcing the package, the prime minister urged local industrialists to acquire the latest technologies to improve production, explore new international markets for their products and create more jobs.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054726/industry-to-get-power-boost-for-many-years-pm",
-      "image_url": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
-      "slug": "state-minister-assures-bank-deposits-secure-amid-cyberattack-2026-12-30-7a0ed5",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions.",
-      "title_ur": "",
-      "summary_en": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.",
-      "summary_ur": "",
-      "body_en": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure.\n\nHis remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers.\n\nEasypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack.\n\nAsked about the reports of cyberattacks and disruption to banking services on Samaa TV programme ‘Nadeem Malik Live’, Kayani said he has received some “initial feedback and it is a continuous process”.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
-      "image_url": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "govt-raises-petrol-price-lowers-diesel-rate-by-2026-12-30-e763ac",
-      "slug": "govt-raises-petrol-price-lowers-diesel-rate-by-2026-12-30-e763ac",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Govt raises petrol price, lowers diesel rate by Re1.",
-      "title_ur": "",
-      "summary_en": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount.",
-      "summary_ur": "",
-      "body_en": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount.\n\nThe prices are applicable for Dec 30 (Wednesday), according to a notification issued by the Oil and Gas Regulatory Authority (Ogra).\n\nFollowing the revision, diesel will retail at Rs313 per litre, while petrol will cost Rs306 per litre.\n\nPetrol is mainly used in private transport, small vehicles, rickshaws and two-wheelers, and changes in its price affect the middle and lower-middle classes.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2054587/govt-raises-petrol-price-lowers-diesel-rate-by-re1",
-      "image_url": "https://i.dawn.com/large/2023/09/0107170405ff271.jpg",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVlU4ZmphN09XTEY3cjF0SkZpNkFPWXNMU1d3elAzQS1lcjJVdWc1a241Q05TNDZKclgzUWF4RVRibm9kLVJCVFpLVGkwc292ODloaUZmVnU0RDlER3hLbXRCOUJRR25FdklZejZqemhIVUl2NGR1UHNBWmRPeEQzRmlvRHpyQ0x4SmF1R3pmajN5dTEyWDJfaFpDQTQ?oc=5",
+      "image_url": "",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -583,7 +583,7 @@
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "PSX closes marginally higher on value-hunting.",
       "title_ur": "",
       "summary_en": "PSX closes marginally higher on value-hunting.",
@@ -612,7 +612,7 @@
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Gold Prices Rise Again in Pakistan After Previous Decline, Per Tola Rate Reaches Rs384,436.",
       "title_ur": "",
       "summary_en": "Gold Prices Rise Again in Pakistan After Previous Decline, Per Tola Rate Reaches Rs384,436.",
@@ -631,8 +631,37 @@
       ]
     },
     {
-      "id": "attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-30-61970f",
-      "slug": "attock-cement-pakistan-limited-balance-sheet-psx-falcon-2026-12-30-61970f",
+      "id": "pakistan-constitutes-cybersecurity-task-force-to-protect-digital-2026-12-30-d62e1e",
+      "slug": "pakistan-constitutes-cybersecurity-task-force-to-protect-digital-2026-12-30-d62e1e",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2026-12-30",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Pakistan constitutes cybersecurity task force to protect digital economy amid rising AI-enabled threats.",
+      "title_ur": "",
+      "summary_en": "Pakistan constitutes cybersecurity task force to protect digital economy amid rising AI-enabled threats.",
+      "summary_ur": "",
+      "body_en": "Pakistan constitutes cybersecurity task force to protect digital economy amid rising AI-enabled threats.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUJScUpsSTNSWnI1Szkya1QyQ05DZ2Zncld6emh0SjQwbjdhZ3FYSEVCZUlpSjNhaHI3X2gway0zT0Z1Y2JuSFRRX09Nb2xIRHVmcXJHdVFBelJvRmdnNkRjcmNXdkV1V3lxUHVsNEVSNmpWcjFmdHZhM0RXWjhYLTR1MHFERUo0VGc3S2tWeFJiUllhbDhNNEFCSWQwOWhFcloyRW12cFdROFNaR2JpUGNMR3EyejlfUWdUazNlbUF4TUtWZ2o4NHMtblZqQQ?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "attock-cement-pakistan-limited-market-cap-psx-falcon-2026-12-30-4b92a5",
+      "slug": "attock-cement-pakistan-limited-market-cap-psx-falcon-2026-12-30-4b92a5",
       "desk": "MARKETS",
       "platform": "",
       "region": "Karachi",
@@ -641,17 +670,17 @@
         "Islamabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Attock Cement Pakistan Limited Market Cap – PSX:FALCON.",
       "title_ur": "",
-      "summary_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "summary_en": "Attock Cement Pakistan Limited Market Cap – PSX:FALCON.",
       "summary_ur": "",
-      "body_en": "Attock Cement Pakistan Limited Balance Sheet – PSX:FALCON.",
+      "body_en": "Attock Cement Pakistan Limited Market Cap – PSX:FALCON.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Q2lGcWdpQXM1UjBhOFdjVTk0U0wxenMtLVhyVHZibHBkeWVaSWFqODFlTFk1SHhMc1BDaTJVSlZINUVWM3lLZk1GVnlvb1Z0MlJxUVBEaDBqaVA5UjJRV0tFZHhrNUs5dnoydTFjclM5T2tBdTBmVlN5UjE?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNQVdFZ3VYSlAta3JMTGdaZXNxSjN6LW9XREtEY1p3eVVRXzFVSVZ6MUxTOWlCSkExZ1pKNngyRFJ1a3NPZ054cGRnWklQcUpLMlBoc0h6cUJ6XzFtaFdIc2xFZlBjNlJ3NzYxbS1HVVhUUjlrOGJYTA?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -669,7 +698,7 @@
         "Karachi"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Refinery sector emerges as top PSX performer in 2026.",
       "title_ur": "",
       "summary_en": "Refinery sector emerges as top PSX performer in 2026.",
@@ -688,35 +717,6 @@
       ]
     },
     {
-      "id": "pakistan-refinery-restarts-karachi-plant-after-fire-2026-12-30-e51215",
-      "slug": "pakistan-refinery-restarts-karachi-plant-after-fire-2026-12-30-e51215",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "Pakistan Refinery restarts Karachi plant after fire.",
-      "title_ur": "",
-      "summary_en": "Pakistan Refinery restarts Karachi plant after fire.",
-      "summary_ur": "",
-      "body_en": "Pakistan Refinery restarts Karachi plant after fire.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnBYUXZ5bHBmVWczdnd6UXQ3OHBxUzFFdEdsLTZ4WkkxTVR5d29kTUhBSFVRcE1yZjlRbDNueXRUZU9DQWpBOHA1elF6VzY3LURZdnJMREZXM25MQVc3M1dxbENpdXpxbDItVHgtQmtpWlNUdm5qbUZsZ01sNG1IZXpDYTVLdnRkek9PVHI4dk54aHJNNEVmUDdR?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
       "id": "threads-why-moms-are-quiet-quitting-christmas-this-year-2026-12-30-381bd3",
       "slug": "threads-why-moms-are-quiet-quitting-christmas-this-year-2026-12-30-381bd3",
       "desk": "SOCIAL",
@@ -726,7 +726,7 @@
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Why moms are quiet-quitting Christmas this year — and calling it ‘best decision ever’.",
       "title_ur": "",
       "summary_en": "Why moms are quiet-quitting Christmas this year — and calling it ‘best decision ever’.",
@@ -746,26 +746,27 @@
       ]
     },
     {
-      "id": "threads-ces-2027-car-trends-on-the-horizon-2026-12-30-7840d2",
-      "slug": "threads-ces-2027-car-trends-on-the-horizon-2026-12-30-7840d2",
+      "id": "threads-nyt-connections-hints-and-answers-for-december-28-2026-12-30-1081fc",
+      "slug": "threads-nyt-connections-hints-and-answers-for-december-28-2026-12-30-1081fc",
       "desk": "SOCIAL",
       "platform": "THREADS",
-      "region": "Dubai",
+      "region": "Sydney",
       "cities": [
+        "Sydney",
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "CES 2027: Car trends on the horizon.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "NYT Connections hints and answers for December 28, Tips to solve 'Connections' #1297.",
       "title_ur": "",
-      "summary_en": "CES 2027: Car trends on the horizon.",
+      "summary_en": "NYT Connections hints and answers for December 28, Tips to solve 'Connections' #1297.",
       "summary_ur": "",
-      "body_en": "CES 2027: Car trends on the horizon.",
+      "body_en": "NYT Connections hints and answers for December 28, Tips to solve 'Connections' #1297.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVNDFWN3hZdy1Pa0RrZWJGQmpxOUZteWZFUk1Fb0c0U3Z1amd4SVhFOTA1R1YtbjExc041LWdjaEpzMFlUamFVZ19rYVFnWWNCYmVId3RsSFFPRkNKUzlTbHc1akpnUQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkN5d0Q1QzRHSWNGQ25xekh4Ulo4TzU1ak0yamc0cTc3RmNmdUtlTktpM3hGV3FOd1BuNmlXcXdVMDQ0eHJkMnllTHpxQXRSRWY1elZnV1A4NkxiREcwSWo4Wm4zTk1yMVpQSGhTRzF0eVBGM0pGeTZfYzNWOXdFVkdIdkl3UUR2a2FvTnJB?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -775,26 +776,27 @@
       ]
     },
     {
-      "id": "threads-jealousy-is-a-really-ugly-thing-former-ncaa-2026-12-30-ef99d3",
-      "slug": "threads-jealousy-is-a-really-ugly-thing-former-ncaa-2026-12-30-ef99d3",
+      "id": "threads-dan-quinn-is-facing-massive-heat-in-washington-2026-12-30-747551",
+      "slug": "threads-dan-quinn-is-facing-massive-heat-in-washington-2026-12-30-747551",
       "desk": "SOCIAL",
       "platform": "THREADS",
-      "region": "Dubai",
+      "region": "New York",
       "cities": [
+        "New York",
         "Dubai"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
-      "title_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
+      "title_en": "Dan Quinn Is Facing Massive Heat in Washington and His Future As Coach Is Hanging By a Thread - NewsBreak: Local News & Alerts.",
       "title_ur": "",
-      "summary_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
+      "summary_en": "Dan Quinn Is Facing Massive Heat in Washington and His Future As Coach Is Hanging By a Thread - NewsBreak: Local News & Alerts.",
       "summary_ur": "",
-      "body_en": "“Jealousy Is a Really Ugly Thing”: Former NCAA Star Voices Frustration Over Sophie Cunningham’s Snub From Trending Athletes Rankings.",
+      "body_en": "Dan Quinn Is Facing Massive Heat in Washington and His Future As Coach Is Hanging By a Thread - NewsBreak: Local News & Alerts.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORE1jWjI3Y2JQTG93dGNrQ1FUMVpIZS1zWUFMVkhIcHBPZ1g0VTZfUW92eXhWSVZ0TVV1SzJxWEpqMVBsX1RodktLMnlNeWltRW1QVmdOYUp6R2tock1fekx4b1lJRV9ybHkxSHotOThNYWl0NnowNklLUUhtdXJNRy1zLUtuZi10NHNaZ25LZmZjRF90TWJKcnNQZEZLSHBiRmFmU21hMWpCZTl4N0I0QjMzdWV4d2VZYzFRTjQ3ckZoZzhOUzc4UFNlcG85SDRiTktmTTV2VXIydU41WHJKMG9IWG5YR09sVWlaMkwzRDY1ZWZ6cElLYnFPSmJMYWxSYm9vbVFvWHB1ZHU4SE1VeV8tT2IyQWl4LVBKZktPU0s5T0ZR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdDBBU2NNcG1zOHJ6cXFyYUEzbWNhRDdxWnV6VmxhbmVHWkhhUzNMXzNjYzJZc1ZvTWxwRHNKRHVtVWpCc3hwQ0V6OVhiWXQwVjg4QkZ1elM0WXdiaDhxYmRIMkV2eFdGeEd4Rm05cF8zdkkyVXhIaUV6bDVrM0xyRWdPZmJjcjgyZDk0dE5Ba2J0MEFodTh1YlBsZkJwajY1UDlqSXRYVm43d0tFd1dDbkRHSUJ5T0kwcGVkZkpMdnk4bTBYTVVnRDhtd1hlZFZLMWJpcndNd09xdEhWOURmWUNIMUwyM1lxUEt3MDVSZw?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -814,7 +816,7 @@
         "Muzaffarabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
       "title_ur": "",
       "summary_en": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall.",
@@ -844,7 +846,7 @@
         "Muzaffarabad"
       ],
       "date": "2026-12-30",
-      "published_at": "2026-12-30T07:37:33.234035+05:00",
+      "published_at": "2026-12-30T10:40:49.334709+05:00",
       "title_en": "School Holiday Today, December 28: Delhi, UP, Haryana & Rajasthan students take note; Jammu & Kashmir rema.",
       "title_ur": "",
       "summary_en": "School Holiday Today, December 28: Delhi, UP, Haryana & Rajasthan students take note; Jammu & Kashmir rema.",
