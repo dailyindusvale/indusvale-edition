@@ -8,7 +8,7 @@
   "wti_usd": 76.89,
   "brent_usd": 84.94,
   "kse100": 400700.0,
-  "petrol_pkr": 305.0,
+  "petrol_pkr": 306.0,
   "prev": {
     "usd_pkr": 267.7,
     "gbp_pkr": 342.06,
@@ -36,7 +36,7 @@
     "wti_usd": -2.58,
     "brent_usd": -4.96,
     "kse100": -0.29,
-    "petrol_pkr": 0.0
+    "petrol_pkr": 0.33
   },
   "sources": [
     "YahooFX",

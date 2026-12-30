@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29 23:38 PKT",
-  "price_date": "2026-12-29",
-  "status": "Verified at 11:38 PM PKT — Rates Unchanged",
+  "updated_at": "2026-12-30 23:36 PKT",
+  "price_date": "2026-12-30",
+  "status": "Revised Rates Notified (Effective 2026-12-31)",
   "is_holiday_or_weekend": false,
   "holiday_name": "",
   "sources_checked": [
@@ -22,8 +22,8 @@
       "name_ur": "پیٹرول (سپر)",
       "unit": "Litre",
       "yesterday": 305.0,
-      "today": 305.0,
-      "effective_date": "2026-12-25",
+      "today": 306.0,
+      "effective_date": "2026-12-31",
       "min_bound": 150.0,
       "max_bound": 600.0
     },
@@ -32,8 +32,8 @@
       "name_ur": "ہائی اسپیڈ ڈیزل",
       "unit": "Litre",
       "yesterday": 314.0,
-      "today": 314.0,
-      "effective_date": "2026-12-24",
+      "today": 313.0,
+      "effective_date": "2026-12-31",
       "min_bound": 150.0,
       "max_bound": 600.0
     },
@@ -41,7 +41,7 @@
       "name_en": "Kerosene Oil (SKO)",
       "name_ur": "مٹی کا تیل (کیروسین)",
       "unit": "Litre",
-      "yesterday": 229.34,
+      "yesterday": 229.16,
       "today": 229.16,
       "effective_date": "2026-12-26",
       "min_bound": 100.0,
@@ -51,7 +51,7 @@
       "name_en": "Light Diesel Oil (LDO)",
       "name_ur": "لائٹ ڈیزل آئل",
       "unit": "Litre",
-      "yesterday": 182.39,
+      "yesterday": 183.55,
       "today": 183.55,
       "effective_date": "2026-12-24",
       "min_bound": 100.0,
@@ -79,6 +79,14 @@
     }
   },
   "history": [
+    {
+      "date": "2026-12-31",
+      "petrol": 306.0,
+      "hsd": 313.0,
+      "kerosene": 229.16,
+      "ldo": 183.55,
+      "note": "Revised Rates Notified (Effective 2026-12-31)"
+    },
     {
       "date": "2026-12-30",
       "petrol": 305.0,
