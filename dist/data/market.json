@@ -19,7 +19,7 @@
     "wti_usd": 76.36,
     "brent_usd": 87.03,
     "kse100": 401187.37,
-    "petrol_pkr": 305.0
+    "petrol_pkr": 306.0
   },
   "updated_at": "2026-12-31 22:33 PKT",
   "notes": {
@@ -36,7 +36,7 @@
     "wti_usd": 6.0,
     "brent_usd": 3.4,
     "kse100": -0.29,
-    "petrol_pkr": 0.33
+    "petrol_pkr": 0.0
   },
   "sources": [
     "YahooFX",

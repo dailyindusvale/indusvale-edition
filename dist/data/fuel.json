@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30 23:36 PKT",
-  "price_date": "2026-12-30",
-  "status": "Revised Rates Notified (Effective 2026-12-31)",
+  "updated_at": "2026-12-31 23:35 PKT",
+  "price_date": "2026-12-31",
+  "status": "Revised Rates Notified (Effective 2027-01-01)",
   "is_holiday_or_weekend": false,
   "holiday_name": "",
   "sources_checked": [
@@ -21,7 +21,7 @@
       "name_en": "Petrol (Super / MS)",
       "name_ur": "پیٹرول (سپر)",
       "unit": "Litre",
-      "yesterday": 305.0,
+      "yesterday": 306.0,
       "today": 306.0,
       "effective_date": "2026-12-31",
       "min_bound": 150.0,
@@ -31,9 +31,9 @@
       "name_en": "High-Speed Diesel (HSD)",
       "name_ur": "ہائی اسپیڈ ڈیزل",
       "unit": "Litre",
-      "yesterday": 314.0,
-      "today": 313.0,
-      "effective_date": "2026-12-31",
+      "yesterday": 313.0,
+      "today": 311.0,
+      "effective_date": "2027-01-01",
       "min_bound": 150.0,
       "max_bound": 600.0
     },
@@ -79,6 +79,14 @@
     }
   },
   "history": [
+    {
+      "date": "2027-01-01",
+      "petrol": 306.0,
+      "hsd": 311.0,
+      "kerosene": 229.16,
+      "ldo": 183.55,
+      "note": "Revised Rates Notified (Effective 2027-01-01)"
+    },
     {
       "date": "2026-12-31",
       "petrol": 306.0,
