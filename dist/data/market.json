@@ -1,12 +1,12 @@
 {
   "usd_pkr": 276.14,
-  "gbp_pkr": 350.56,
+  "gbp_pkr": 350.29,
   "aed_pkr": 75.19,
   "sar_pkr": 73.64,
-  "inr_pkr": 2.94,
-  "gold_pkr_tola": 371549,
-  "wti_usd": 79.19,
-  "brent_usd": 87.27,
+  "inr_pkr": 2.95,
+  "gold_pkr_tola": 369892,
+  "wti_usd": 79.85,
+  "brent_usd": 87.86,
   "kse100": 400700.0,
   "petrol_pkr": 306.0,
   "prev": {
@@ -21,20 +21,20 @@
     "kse100": 401187.37,
     "petrol_pkr": 305.0
   },
-  "updated_at": "2026-12-31 10:40 PKT",
+  "updated_at": "2026-12-31 13:41 PKT",
   "notes": {
     "fx_source": "open.er-api.com (60s browser sync + 3h snapshot)",
     "commodities_mode": "snapshot + optional COMMODITIES_JSON_URL override"
   },
   "changes": {
     "usd_pkr": 3.22,
-    "gbp_pkr": 2.91,
+    "gbp_pkr": 2.83,
     "aed_pkr": 3.22,
     "sar_pkr": 3.22,
-    "inr_pkr": 2.93,
-    "gold_pkr_tola": 4.81,
-    "wti_usd": 3.71,
-    "brent_usd": 0.28,
+    "inr_pkr": 3.04,
+    "gold_pkr_tola": 4.34,
+    "wti_usd": 4.57,
+    "brent_usd": 0.95,
     "kse100": -0.29,
     "petrol_pkr": 0.33
   },
