@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 16:37:12 PKT",
+  "updated_at": "2026-12-31 18:29:29 PKT",
   "total_stories": 949,
   "stories": [
     {
@@ -871,9 +871,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://indianexpress.com/article/india/kashmir-gurez-avalanche-update-death-toll-rescue-indian-army-air-force-omar-abdullah-11028194/",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
+      "image_url": "/media/facebook-avalanche-buries-entire-kashmir-village-under-snow-2026-12-31-bf430e.webp",
+      "image_is_ai": true,
+      "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "facebook"
@@ -1205,9 +1205,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM09uMy1hcEVQdEtzSXBvZzVWSW5DaG5maGhWbDQtUFVzU2E0SzhUeVc1WS1EaVFCbEtueGM1NUUxb2ZiRlN0Nmt1N3duWEczekRIUThJUGpOdWVnU084VEE0QTRkS3d4QlRnVWEwLVNjNEZybWNQSy15ZzVKeHVNQ3BhUGJzNE5hMGtraTZlM1NsdVQwYWxXYVVFenppUVZ1WVAwc1Y5MmNPc2pqVUk4M0cyX1EtWHpCYlU4?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
+      "image_url": "/media/facebook-ishowspeed-makes-teh-tarik-at-famed-restaurant-in-2026-12-31-0eb271.webp",
+      "image_is_ai": true,
+      "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "facebook"
@@ -2461,7 +2461,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "5-6-magnitude-earthquake-jolts-parts-of-khyber-2026-12-31-cefc59",
@@ -2479,18 +2480,19 @@
       "title_ur": "خیبرپختونخوا کے کچھ حصوں میں 5.6 شدت کے زلزلے کے جھٹکے - دی نیشن (پاکستان)۔",
       "summary_en": "5.6-magnitude earthquake jolts parts of Khyber Pakhtunkhwa - The Nation (Pakistan ).",
       "summary_ur": "خیبرپختونخوا کے کچھ حصوں میں 5.6 شدت کے زلزلے کے جھٹکے - دی نیشن (پاکستان)۔",
-      "body_en": "5.6-magnitude earthquake jolts parts of Khyber Pakhtunkhwa - The Nation (Pakistan ).",
+      "body_en": "ISLAMABAD: A 5.6-magnitude earthquake jolted several parts of Khyber Pakhtunkhwa, including Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral and Swat, early Monday, triggering panic among residents who rushed out of their homes.\n\nThe earthquake was recorded at a depth of 225 kilometres, with its epicentre in Afghanistan's Hindu Kush region, according to the Pakistan Meteorological Department's (PMD) National Seismic Monitoring Centre.\n\nResidents came out of their homes while reciting the Kalma Tayyaba as tremors shook the affected areas. No casualties or damage to property had been reported so far.\n\nThe Hindu Kush region, which extends across parts of Afghanistan and neighbouring areas, is a frequent source of earthquakes felt in northwestern Pakistan.",
       "body_ur": "خیبرپختونخوا کے کچھ حصوں میں 5.6 شدت کے زلزلے کے جھٹکے - دی نیشن (پاکستان)۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQU1hWmd5N192M1BWNjE5VUJrZk1ES0xZUVhfMDdqdkFwUE1KTl8xWDdQOFVNd0RoN1NEN2ZLSzVNenZHVXg0NGdkVHVDVVp5UGRObm1EMDYxLTVNd1dMM3IteW1yR19ZMWxjcFJZVXdCYzVta1dzZWRnMWhKQWpiTEpCc29SclJpaVdwd3JhVjdrS1hWbm1zVA?oc=5",
+      "source_url": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas",
       "image_url": "/media/5-6-magnitude-earthquake-jolts-parts-of-khyber-2026-12-31-cefc59.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "bomb-kills-at-least-27-people-at-funeral-2026-12-31-e01fa7",
@@ -2519,7 +2521,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes-2026-12-31-173ef9",
@@ -2538,18 +2541,19 @@
       "title_ur": "شدید برف باری نے گلگت بلتستان کو مفلوج کر کے بلوچستان کو جما دیا۔",
       "summary_en": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes.",
       "summary_ur": "شدید برف باری نے گلگت بلتستان کو مفلوج کر کے بلوچستان کو جما دیا۔",
-      "body_en": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes.",
+      "body_en": "KKH, Baltistan Road closed as six-foot snow isolates upper valleys; health emergency imposed in Astore Rescuers save nine near Skardu; Minimarg avalanche, Diamer floods damage property Rare snowfall blankets Gilgit city; remote areas plunge below -20°C Mercury drops to -11°C in Kalat, -6°C in deserted Quetta; frozen pipes, gas, power woes add to misery; 48-hour cold wave forecast.\n\nGILGIT/QUETTA: Relen­tless snowfall brought life to a standstill and forced emergency measures across Gilgit-Baltistan on Saturday, while icy Siberian winds plunged Quetta and parts of northern and central Balochistan below freezing.\n\nHarsh weather has gripped Gilgit-Baltistan for two weeks, pushing temperatures below minus 20 degrees Celsius in remote areas. The upper areas of Skardu, Shigar, Ghanche, Kharmang, Hunza, Nagar, Ghizer and Diamer received six feet of snow as snowfall continued from Friday.\n\nLandslides and snow blocked the Karakoram Highway at multiple locations and closed inter-province and inter-district roads, stranding residents in upper areas while partially suspending electricity, mobile and internet connectivity.",
       "body_ur": "شدید برف باری نے گلگت بلتستان کو مفلوج کر کے بلوچستان کو جما دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFcThLbkhNcm5qeTVZWEFBQkhLc182TUZBVHZKWHJKTS1WUmgzeXBLMVpDbEtoOGF6RFhmRjREcTgxLTQ0OEQzZw?oc=5",
+      "source_url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes",
       "image_url": "/media/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes-2026-12-31-173ef9.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-steps-up-rescue-efforts-after-deadly-snowfall-2026-12-31-e20a38",
@@ -2579,7 +2583,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karakoram-highway-blocked-as-snow-halts-gilgit-baltistan-2026-12-31-024575",
@@ -2597,18 +2602,19 @@
       "title_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
       "summary_en": "Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan.",
       "summary_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
-      "body_en": "Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan.",
+      "body_en": "Thousands stranded in Astore, other districts following avalanches Unusual, record-breaking snowfall continued intermittently across Gilgit-Baltistan.\n\nGILGIT: Three people were killed and one was injured when an avalanche struck Astore district. Thousands of people remain stranded without mobile phone and internet services as the region continues to receive snowfall for the fourth consecutive day.\n\nA mother and her son were killed when an avalanche struck their house in Parashing, while another man died after an avalanche hit the Gorikot area on Sunday.\n\nAn official of the district administration confirmed to Dawn that three people had died in avalanches. The official said the administration was utilising all available resources to restore road connectivity with the upper areas.",
       "body_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5",
+      "source_url": "https://www.dawn.com/news/2054425/3-killed-as-gilgit-baltistan-remains-paralysed-due-to-heavy-snowfall",
       "image_url": "/media/karakoram-highway-blocked-as-snow-halts-gilgit-baltistan-2026-12-31-024575.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-army-fwo-civil-administration-continue-restoration-work-2026-12-31-60eb32",
@@ -2638,7 +2644,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "snow-clearance-continues-on-karakoram-highway-at-passu-2026-12-31-809977",
@@ -2667,7 +2674,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heaviest-snowfall-in-decades-kills-25-in-indian-2026-12-31-26602c",
@@ -2695,7 +2703,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "kashmir-srinagar-sees-heaviest-snowfall-in-decades-2026-12-31-29c468",
@@ -2723,7 +2732,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "snowfall-brings-life-to-a-halt-in-indian-2026-12-31-4d699e",
@@ -2740,18 +2750,19 @@
       "title_ur": "ہندوستان کے زیر انتظام کشمیر میں برف باری سے نظام زندگی درہم برہم ہے۔",
       "summary_en": "Snowfall brings life to a halt in Indian-controlled Kashmir.",
       "summary_ur": "ہندوستان کے زیر انتظام کشمیر میں برف باری سے نظام زندگی درہم برہم ہے۔",
-      "body_en": "Snowfall brings life to a halt in Indian-controlled Kashmir.",
+      "body_en": "The heaviest snowfall in a decade has disrupted normal life across Indian-controlled Kashmir, cutting off villages, disrupting electricity and communication networks, and triggering avalanches and landslides that have killed at least nine people, officials said today (28 December).\n\nHeavy snowfall and rainfall since Friday have triggered avalanches, house collapses and flash floods in several areas. At least three people were killed, and another went missing after around six houses collapsed under accumulated snow in the northwestern Kupwara area on Saturday.\n\nIn southern Banihal, a massive boulder struck a minivan taxi on a highway, killing at least four tourists from India's Odisha state and injuring four others, police said.\n\nTwo more people died overnight in the Drass region after an avalanche swept away a public transport terminal. Authorities rescued at least 60 people.",
       "body_ur": "ہندوستان کے زیر انتظام کشمیر میں برف باری سے نظام زندگی درہم برہم ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5",
+      "source_url": "https://www.tbsnews.net/worldbiz/asia/heavy-snowfall-paralyses-indian-controlled-kashmir-kills-least-9-1645091",
       "image_url": "/media/snowfall-brings-life-to-a-halt-in-indian-2026-12-31-4d699e.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-charges-megaspeed-over-alleged-illegal-transfers-of-2026-12-31-244949",
@@ -2779,7 +2790,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-pm-says-economy-grew-faster-than-expected-2026-12-31-bc856f",
@@ -2807,7 +2819,8 @@
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips-2026-12-31-7e92b5",
@@ -2835,7 +2848,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "magnitude-4-3-earthquake-hits-central-tokyo-2026-12-31-2c3b85",
@@ -2852,18 +2866,19 @@
       "title_ur": "وسطی ٹوکیو میں 4.3 شدت کا زلزلہ۔",
       "summary_en": "Magnitude 4.3 Earthquake Hits Central Tokyo.",
       "summary_ur": "وسطی ٹوکیو میں 4.3 شدت کا زلزلہ۔",
-      "body_en": "Magnitude 4.3 Earthquake Hits Central Tokyo.",
+      "body_en": "A 5.7-magnitude earthquake struck central Japan's Shizuoka region early Sunday, injuring at least 24 people, damaging shops and disrupting train services, including Shinkansen bullet trains. No tsunami warning was issued. A separate 4.3-magnitude quake hit Kumamoto later.\n\nA strong 5.7-magnitude earthquake shook central Japan early Sunday, injuring dozens of people, shattering windows and disrupting train services, officials and local media said.\n\nThe quake struck at 1:04 am (1604 GMT Saturday) in Shizuoka Prefecture, west of Tokyo, the Japan Meteorological Agency said. No tsunami warning was issued.",
       "body_ur": "وسطی ٹوکیو میں 4.3 شدت کا زلزلہ۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrSE0xZTVkRExnM0lzUDllTlUyemh1aVJZRzdKRS1YSTZBeEJHTkRXYl94Zk9oRnlER0s2bmxjV2NFeFJfNnNWLU41dUlJSm1CQ1Fqd0djRE9fWmZ5Mk5lMFVaaHpmY0hnVlQyVEJLbVFQTkVoUk5DZA?oc=5",
+      "source_url": "https://www.mid-day.com/news/world-news/article/central-japan-rocked-by-5-7-magnitude-earthquake-no-tsunami-warning-issued-23659040",
       "image_url": "/media/magnitude-4-3-earthquake-hits-central-tokyo-2026-12-31-2c3b85.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "japan-s-record-budget-rides-tax-windfall-but-2026-12-31-17efe3",
@@ -2880,18 +2895,19 @@
       "title_ur": "جاپان کے ریکارڈ بجٹ نے ٹیکسوں کو نقصان پہنچایا، لیکن طویل مدتی مالیاتی خطرات کم ہیں۔",
       "summary_en": "Japan's record budget rides tax windfall, but long-term fiscal risks loom.",
       "summary_ur": "جاپان کے ریکارڈ بجٹ نے ٹیکسوں کو نقصان پہنچایا، لیکن طویل مدتی مالیاتی خطرات کم ہیں۔",
-      "body_en": "Japan's record budget rides tax windfall, but long-term fiscal risks loom.",
+      "body_en": "Japanese Prime Minister Sanae Takaichi's cabinet on Friday approved a record $937 billion budget for the next fiscal year, putting her aggressive spending agenda into action while raising fresh doubts about its long-term fiscal sustainability.\n\nThe 151.7 trillion yen budget, nearly 30 trillion yen above this year's initial plan, underscores Takaichi's push to spur growth through public investment, defence spending and temporary tax relief.\n\nI'm very pleased that we've been able to demonstrate that fiscal health can only improve sustainably when the economy grows steadily amid moderate inflation,\" Finance Minister Satsuki Katayama said at a news conference.\n\nI'm absolutely convinced these budget figures would not have been possible under an austerity-minded approach,\" she added.",
       "body_ur": "جاپان کے ریکارڈ بجٹ نے ٹیکسوں کو نقصان پہنچایا، لیکن طویل مدتی مالیاتی خطرات کم ہیں۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
+      "source_url": "https://tribune.com.pk/story/2647450/japans-record-budget-rides-tax-windfall",
       "image_url": "/media/japan-s-record-budget-rides-tax-windfall-but-2026-12-31-17efe3.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heavy-snow-falls-in-areas-along-sea-of-2026-12-31-dae59b",
@@ -2908,18 +2924,19 @@
       "title_ur": "بحیرہ جاپان کے ساتھ والے علاقوں میں شدید برف باری، زیادہ متوقع۔",
       "summary_en": "Heavy snow falls in areas along Sea of Japan, more expected.",
       "summary_ur": "بحیرہ جاپان کے ساتھ والے علاقوں میں شدید برف باری، زیادہ متوقع۔",
-      "body_en": "Heavy snow falls in areas along Sea of Japan, more expected.",
+      "body_en": "The Japan Meteorological Agency and the transport ministry have issued an emergency announcement. Rough conditions are forecast from Friday across wide areas of northern to western Japan. Heavy snow may fall along the Sea of Japan coast.\n\nA low-pressure system with a front is moving over waters south of Honshu on Thursday. This has brought rain and snow to wide areas of Japan.\n\nA winter pressure pattern will then likely strengthen. Winds are expected to pick up from northern to western Japan on Friday and Saturday. A strong cold air mass will likely bring heavy snow, mainly along the Sea of Japan coast.\n\nIt is expected to move toward the Hokuriku region and then linger, potentially causing severe blizzards in northern Japan and Niigata Prefecture.",
       "body_ur": "بحیرہ جاپان کے ساتھ والے علاقوں میں شدید برف باری، زیادہ متوقع۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uLWVpSEc3RHZsLXlJbEQwaVRWQ19RY08zR0ExcS1EOHRPakFKeEhqWnA3YV9Scm5rQnJ5N21ST1NQY1F4UHJFTzJpOFdqZTFiS0NkX19VU2htUQ?oc=5",
+      "source_url": "https://www3.nhk.or.jp/nhkworld/news/20261230de99555/",
       "image_url": "/media/heavy-snow-falls-in-areas-along-sea-of-2026-12-31-dae59b.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "malaysians-return-to-cash-amid-digital-payment-disruptions-2026-12-31-a69fee",
@@ -2936,18 +2953,19 @@
       "title_ur": "ڈیجیٹل ادائیگی میں رکاوٹوں کے درمیان ملائیشین نقد رقم کی طرف لوٹ رہے ہیں۔",
       "summary_en": "Malaysians return to cash amid digital payment disruptions.",
       "summary_ur": "ڈیجیٹل ادائیگی میں رکاوٹوں کے درمیان ملائیشین نقد رقم کی طرف لوٹ رہے ہیں۔",
-      "body_en": "Malaysians return to cash amid digital payment disruptions.",
+      "body_en": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.\n\nThe National Security Council raised Malaysia’s cyber threat level from “Moderate” to “Caution” effective Dec. 24, prompting banks to temporarily restrict or suspend selected digital functions.\n\nnline banking disruptions of late have prompted Malaysian consumers like admin staff Jackie Ha to keep cash on hand and maintain more than one bank account.\n\nHa, 46, said carrying cash used to be seen as old-fashioned, inconvenient and even unsafe.",
       "body_ur": "ڈیجیٹل ادائیگی میں رکاوٹوں کے درمیان ملائیشین نقد رقم کی طرف لوٹ رہے ہیں۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEg4V19yRndFZGtJbVd1aHdveWFuam5OMm8xY2lXbmtRMzRJRmFaUWZfSUxUbHY2bno3eVVHOTFzZzFaTG05cEsxaDFHc3RIYzllT08tdDZ4UVRjTnR0a0xLSUw1R3h0SWFZbGtmNXRxdHBiMWhycFpxaHlZVVQ3YVJiZ3dDRWtQN2pQNkJxZDI1c0VGV21KZXo3Y0ZUbHY3eHVCNFB3YjZCR2N4aWc?oc=5",
+      "source_url": "https://www.thejakartapost.com/business/2026/12/28/malaysians-return-to-cash-amid-digital-payment-disruptions",
       "image_url": "/media/malaysians-return-to-cash-amid-digital-payment-disruptions-2026-12-31-a69fee.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "a-malaysian-punk-gig-charged-rice-for-entry-2026-12-31-ff884c",
@@ -2975,7 +2993,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "analysis-malaysian-royals-growing-influence-tests-limits-of-2026-12-31-b0d817",
@@ -3003,7 +3022,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "australia-s-east-coast-battered-by-rare-christmas-2026-12-31-f003b4",
@@ -3031,7 +3051,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "australia-s-sydney-shivers-through-coldest-christmas-in-2026-12-31-8dde13",
@@ -3059,7 +3080,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "sydney-records-coldest-christmas-in-14-years-2026-12-31-27ec51",
@@ -3076,18 +3098,19 @@
       "title_ur": "سڈنی میں 14 سال کی سرد ترین کرسمس ریکارڈ کی گئی۔",
       "summary_en": "Sydney records coldest Christmas in 14 years.",
       "summary_ur": "سڈنی میں 14 سال کی سرد ترین کرسمس ریکارڈ کی گئی۔",
-      "body_en": "Sydney records coldest Christmas in 14 years.",
+      "body_en": "Sydney will have one of its coldest Christmas Days on record this year, with chilly conditions, rain and thunderstorms predicted for December 25.\n\nTemperatures across the city are expected to reach a minimum of 15 degrees and a maximum of 21 on Friday, but will feel far colder due to strong winds, with a “feels like” maximum of just 15 degrees.\n\n“It’s going to be pretty unpleasant, frankly,” Bureau of Meteorology senior meteorologist David Crock said. In Sydney, temperatures will be 5 to 10 degrees lower than average for this time of year, he said.\n\nSydney’s coldest Christmas Day on record was in 1962, when temperatures reached a maximum of 17.6 degrees.",
       "body_ur": "سڈنی میں 14 سال کی سرد ترین کرسمس ریکارڈ کی گئی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGphVWZhZ0VueGFqR21ZRENPcWI1YXJhYWxYczNZSEJyN3RwRFRtUnU4YmF6UnJ0bm5ia1dwRmNkdEJaNGxfS0R4TVhHQ0N0Zl95ZTdfTDhLcU9PXzZpSVZuUno2UFZMQ2dqWGoxZEI2N2E3d3JRdThtTlBFbmhPN1Z5NNIBgwFBVV95cUxQS256SGJDRmg3S3Y2d0J3MFUyVzBPVC1xUTc3V09nOTV1UGh3XzR4SV95dEFtWHo3czBXWVdNcXhTVlVIYURfQ2REc1VpOGp1bWVVZk5Kc1drYzRZX0NTRU5HOV8wMktTQVZUdXF5M1hBVjRBVmNkcGtFVjhJekgwa2JzRQ?oc=5",
+      "source_url": "https://www.smh.com.au/national/nsw/sydney-to-shiver-through-coldest-christmas-day-in-years-20261223-p61oi7.html",
       "image_url": "/media/sydney-records-coldest-christmas-in-14-years-2026-12-31-27ec51.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "u-a-e-says-co-pilot-in-flydubai-2026-12-31-841b3e",
@@ -3115,7 +3138,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "uae-orders-trial-of-flydubai-co-pilot-over-2026-12-31-92a283",
@@ -3144,7 +3168,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "uae-orders-trial-of-flydubai-co-pilot-for-2026-12-31-75dd27",
@@ -3172,7 +3197,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "from-berlin-germany-to-holly-pond-al-a-2026-12-31-5b3129",
@@ -3200,7 +3226,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "german-police-seek-to-question-hospitalized-man-over-2026-12-31-e8a297",
@@ -3217,18 +3244,19 @@
       "title_ur": "جرمن پولیس عمارت کے گرنے کے موقع پر ہونے والے دھماکے کے بارے میں ہسپتال میں داخل شخص سے پوچھ گچھ کرنے کی کوشش کر رہی ہے جس میں 8 افراد ہلاک ہو گئے - ABC News - بریکنگ نیوز، تازہ ترین خبریں۔",
       "summary_en": "German police seek to question hospitalized man over explosion at building collapse that killed 8 - ABC News - Breaking News, Latest News.",
       "summary_ur": "جرمن پولیس عمارت کے گرنے کے موقع پر ہونے والے دھماکے کے بارے میں ہسپتال میں داخل شخص سے پوچھ گچھ کرنے کی کوشش کر رہی ہے جس میں 8 افراد ہلاک ہو گئے - ABC News - بریکنگ نیوز، تازہ ترین خبریں۔",
-      "body_en": "German police seek to question hospitalized man over explosion at building collapse that killed 8 - ABC News - Breaking News, Latest News.",
+      "body_en": "Rescue workers search through the rubble of the collapsed residential building in Leverkusen, Germany, Tuesday, Dec. 29, 2026. Credit: AP/Christoph Reichwein.\n\nBERLIN — Authorities in western Germany have been unable to question a suspect who is in critical condition following an explosion that may have caused a deadly apartment building collapse on Monday.\n\nThe 56-year-old suspect has been hospitalized and unresponsive since the collapse that killed eight people in Leverkusen, Sinan Sengöz, a spokesperson for the Cologne prosecutor’s office, told German news agency dpa.\n\nFirefighters worked from Monday until early Wednesday to recover all the bodies from the rubble, dpa reported. One person escaped and three others were rescued from the debris and taken to a hospital.",
       "body_ur": "جرمن پولیس عمارت کے گرنے کے موقع پر ہونے والے دھماکے کے بارے میں ہسپتال میں داخل شخص سے پوچھ گچھ کرنے کی کوشش کر رہی ہے جس میں 8 افراد ہلاک ہو گئے - ABC News - بریکنگ نیوز، تازہ ترین خبریں۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXgyUllZUGNsQ3A3LWhBd2pZSmdTXzlVbFRzdDVxOVlkY0F4TDFOWWhVeHlOaGloNW1CU25XWE5iczJOekdaWFNKNTdTWU4wWHdLblZsSTZfWkg3d0FaUTkwWEZNaGxlUC1VR0VuOVpHOE4wb28tbldpRlgya1djRmdrU05FMDREUFY3THJZSjU4VU1lRi1FZ3ZkTWtGMFJmME9ucE9yR2hWSkRnWnJrcUg1YXhIVHRh0gG-AUFVX3lxTFBBcUJmUXFibUtieklPRkxRaWllUGFwSFBPR2dHNF85M1MwX251Nm5rTV90Y0FyaWgtMVhfQmRaZC1lNmd3TWpwWFN3Y1UzNklfWWJGakFvQlhsQXRDMGRlZXlac2hhZ2JGYTk3OFNLUDZYSEw0ZnNPeEJqWEZ4V1p1bzBZbzBGN2EwWXdGb0FtSkdLSmdRUWV4ZGJ0WFJwbVJyTHk0WjlGYVhuOVIwNVNKdVBKbUlTT3U4b3NVRFE?oc=5",
+      "source_url": "https://www.newsday.com/news/nation/leverkusen-germany-building-collapse-explosion-m31710",
       "image_url": "/media/german-police-seek-to-question-hospitalized-man-over-2026-12-31-e8a297.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "15-hr-tech-companies-in-berlin-to-know-2026-12-31-f0de41",
@@ -3245,18 +3273,19 @@
       "title_ur": "برلن میں 15 HR ٹیک کمپنیاں جاننے کے لیے۔",
       "summary_en": "15 HR Tech Companies in Berlin to Know.",
       "summary_ur": "برلن میں 15 HR ٹیک کمپنیاں جاننے کے لیے۔",
-      "body_en": "15 HR Tech Companies in Berlin to Know.",
+      "body_en": "HR technology covers the software companies use to manage hiring, payroll, benefits and workforce planning. As organizations grow more distributed, this software has become central to how employers track performance, forecast staffing needs and stay compliant across different labor markets.\n\nBerlin has long served as a hub for enterprise software in Germany, and HR tech fits naturally into that ecosystem. The city’s mix of established corporations and growing mid-sized businesses creates demand for platforms that can handle both local labor regulations and multinational payroll requirements.\n\nBelow are some of the top HR tech companies — and they all have offices in Berlin.\n\nHiBob operates a Berlin office, opened in 2022 to support HR teams across the DACH region. The company builds Bob, a cloud-based human capital management platform that unifies core HR, payroll and finance data into a single system of record for mid-sized and multinational employers.",
       "body_ur": "برلن میں 15 HR ٹیک کمپنیاں جاننے کے لیے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TVUxCLTFLRWhRanRHNGs5d3g4Vks1WXRNU2VFRTNER1NCNlY4SnZReC1JdmVYMWU1Ny1pbHdveUxmR1ZjaFBpbXNmalVTZlVCN2pLMUw2TGtrZ3htaXpKdWlkMm5iaEJpMmxVVEJ3?oc=5",
+      "source_url": "https://builtin.com/articles/hr-tech-companies-berlin-germany",
       "image_url": "/media/15-hr-tech-companies-in-berlin-to-know-2026-12-31-f0de41.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "south-pacific-islands-first-to-welcome-2027-as-2026-12-31-6c9a26",
@@ -3284,7 +3313,8 @@
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "brisbane-international-and-asb-classic-2027-top-players-2026-12-31-24008b",
@@ -3301,18 +3331,19 @@
       "title_ur": "برسبین انٹرنیشنل اور اے ایس بی کلاسک 2027: سرفہرست کھلاڑی اور کہاں دیکھنا ہے - نیوز بریک: مقامی خبریں اور الرٹس۔",
       "summary_en": "Brisbane International And ASB Classic 2027: Top Players And Where To Watch - NewsBreak: Local News & Alerts.",
       "summary_ur": "برسبین انٹرنیشنل اور اے ایس بی کلاسک 2027: سرفہرست کھلاڑی اور کہاں دیکھنا ہے - نیوز بریک: مقامی خبریں اور الرٹس۔",
-      "body_en": "Brisbane International And ASB Classic 2027: Top Players And Where To Watch - NewsBreak: Local News & Alerts.",
+      "body_en": "The Brisbane International presented by ANZ begins the new season alongside the ASB Classic and United Cup, and a loaded field is heading to Queensland.\n\nThe WTA Tour Driven by Mercedes-Benz' top three players will make their season debuts in Brisbane, including No. 1 Elena Rybakina and two-time defending champion Aryna Sabalenka.\n\nHere is everything to know about this year’s Brisbane International.\n\nMain-draw play from Queensland Tennis Centre begins Sunday, Jan. 3, and concludes Sunday, Jan. 10 with the singles final, not before 5 p.m.. The doubles final will be held Saturday, Jan. 9, not before 8 p.m.",
       "body_ur": "برسبین انٹرنیشنل اور اے ایس بی کلاسک 2027: سرفہرست کھلاڑی اور کہاں دیکھنا ہے - نیوز بریک: مقامی خبریں اور الرٹس۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOenNOcW4zVnltQzhHWkNHeUNZVXRMdmtVNjQtZ0ZpOVhvUUF1N1liMFhJdjdnMzV1RXh3bzFPSzRJZ1V6R0NxcU9oQ3RTeWFNVU4ybENvaXEzRUF6NXRDdFFORDFiTFR3UWtvTDJYbi1FZGNYQ08ta0t5cEtfRnBrYmRabmY2SmJ4OU9QSkJpc1VsQjBFc0lEZld5RnRnX1Nsb2pIaE5ybVJydUFBbVBBX1M2bUhyNGZnSzR1WTRaREI2MVNFd1FwMDBfSmpHaXVa?oc=5",
+      "source_url": "https://www.wtatennis.com/news/4624459/brisbane-international-2027-preview-everything-you-need-to-know-dates-draws-prize-money",
       "image_url": "/media/brisbane-international-and-asb-classic-2027-top-players-2026-12-31-24008b.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "behind-the-lens-of-the-america-s-cup-2026-12-31-73bb10",
@@ -3329,18 +3360,19 @@
       "title_ur": "امریکہ کے کپ ریکون یونٹ کے عینک کے پیچھے۔",
       "summary_en": "Behind the Lens of the America's Cup Recon Unit.",
       "summary_ur": "امریکہ کے کپ ریکون یونٹ کے عینک کے پیچھے۔",
-      "body_en": "Behind the Lens of the America's Cup Recon Unit.",
+      "body_en": "The recon unit's view of Emirates Team New Zealand in training: footage shot from the boat that follows the AC75 around the course, with Logan Sutherland reporting and driving and Sam Thom behind the camera. It comes from the official Joint Reconnaissance Programme, so it's the same angle the other teams get on the Defender.\n\nEmirates Team New Zealand turns the lens on the America's Cup's official spy unit, with footage from the Louis Vuitton 38th America's Cup Joint Reconnaissance Programme.\n\nG See more Live Sail Die in Google: add us as a preferred source →.\n\nYour email address won't be published. Required fields are marked *.",
       "body_ur": "امریکہ کے کپ ریکون یونٹ کے عینک کے پیچھے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXl4aDlncnFRY0dVR2x0b2hzOEhxQnRyUkV0QXFnWTFnbHlvcEFqdThqLXBVXzlPTGFyT3VuZjFIcVdyV1NMVHRhWE9FMDEzQmt5QzdITGxWMEVwQ0V5SUpxRFprSm8xX3NSd3hQRHJfUlhidlpfZU03X0ZISTA1VGltYzVydw?oc=5",
+      "source_url": "https://www.livesaildie.com/what-the-americas-cup-recon-unit-sees-from-its-boat",
       "image_url": "/media/behind-the-lens-of-the-america-s-cup-2026-12-31-73bb10.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "metro-rer-disruptions-this-week-from-december-28-2026-12-31-7243a5",
@@ -3357,18 +3389,19 @@
       "title_ur": "میٹرو، آر ای آر: اس ہفتے رکاوٹیں، 28 دسمبر 2026 سے 3 جنوری 2027 تک - پیرس کی ترتیب۔",
       "summary_en": "Metro, RER: disruptions this week, from December 28, 2026, to January 3, 2027 - Sortir à Paris.",
       "summary_ur": "میٹرو، آر ای آر: اس ہفتے رکاوٹیں، 28 دسمبر 2026 سے 3 جنوری 2027 تک - پیرس کی ترتیب۔",
-      "body_en": "Metro, RER: disruptions this week, from December 28, 2026, to January 3, 2027 - Sortir à Paris.",
+      "body_en": "RATP and SNCF service updates are worth keeping a close eye on this New Year’s weekend , from Friday, January 1, to Sunday, January 3, 2027. In Paris and the Île-de-France , most metro , RER and Transilien lines are running, but the RER B remains suspended south of the city, the RER C stops running earlier on two of the three evenings, and metro line 12 closes at 10 p.m. on Sunday.\n\nSo it all depends on the day, the time and the destination. Residents of Essonne have the most changes to plan for. Here’s how to plan your journeys, based on the information available this Wednesday, December 30.\n\nGood news to start the year: public transport is free until noon throughout the region, except for travel to the airports, the RATP says. In the afternoon, you’ll need your Navigo pass or ticket again.\n\nAs January 1 is a public holiday , there are fewer trains than on an ordinary Friday. Some trains are also cancelled on RER lines A and C and lines H, J and L because of the reduced holiday service, according to Bonjour RATP . In the evening, RER line C service stops south of Paris-Austerlitz from 11 p.m.",
       "body_ur": "میٹرو، آر ای آر: اس ہفتے رکاوٹیں، 28 دسمبر 2026 سے 3 جنوری 2027 تک - پیرس کی ترتیب۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNzRkMDVqTmg2d1BQSWU3cVBpMlJWRExPVTFjLURWRktMY01Ic3o4UWdWa0IyY3hHZG1xN0cwZVpoWjk0cmNSbjZZUm9LQkNfWjZZd051NmU5eUxxanctU19pX0w1WlJEWDNXcDl4Uk1FMTEzZUNiOWU2SEd2SW43VWhxeVBBWVU4dlVLOTFTOWdjd1AwRTBFNkZrSVZTUVA5RURiTlRuRUtuX2tJR1JmZ1ZlYTJYdTh2N3VTU3U1VUZ1OTRvalVj?oc=5",
+      "source_url": "https://www.sortiraparis.com/en/news/in-paris/articles/270094-metro-and-rer-lines-to-avoid-this-weekend-december-26-and-27-in-paris-and-ile-de-france",
       "image_url": "/media/metro-rer-disruptions-this-week-from-december-28-2026-12-31-7243a5.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "from-paris-to-canada-here-are-the-new-2026-12-31-d9278f",
@@ -3385,18 +3418,19 @@
       "title_ur": "پیرس سے کینیڈا: 2027 میں ڈینور سے اڑان بھرنے والی نئی پروازیں یہ ہیں۔",
       "summary_en": "From Paris to Canada: Here are the new flights taking off from Denver in 2027.",
       "summary_ur": "پیرس سے کینیڈا: 2027 میں ڈینور سے اڑان بھرنے والی نئی پروازیں یہ ہیں۔",
-      "body_en": "From Paris to Canada: Here are the new flights taking off from Denver in 2027.",
+      "body_en": "Coloradans looking to fly around the country and world will have even more options out of Denver International Airport starting in 2027.\n\nAccording to DIA officials there are 25 commercial airlines that fly to 236 nonstop destinations from the airport, which makes it one of the most connected airports in the United States.\n\nThere will be even more global reach starting in 2027, officials said, as new routes are added.\n\nOne of the biggest is a daily flight between Denver and Paris, France. That service on united will begin May 27, 2027 and the flights will be year-round.",
       "body_ur": "پیرس سے کینیڈا: 2027 میں ڈینور سے اڑان بھرنے والی نئی پروازیں یہ ہیں۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzZPbFhueFdOZV9leHMtUUpCME1oMlBGWC1DOHlJTDVxdUJJaHpNWkFkXzFQVnl6LVdsT3ZHdUxkRDNBSzhxejByWHJqQmx6aFI3NFZtOVZvaUd1QldUNzFQWFNlWGFpdTB5cnN0eFpGdE5GMHJteW5aWUJVWEVRNk5ZbGtuTVpFbkpCMlg0OEIxTjBlaEI5WlhwcHl2MmFSMTRjQjBLNmdsT3hQelNFRmVyaTg0Nkk?oc=5",
+      "source_url": "https://www.denver7.com/news/local-news/from-paris-to-canada-here-are-the-new-flights-taking-off-from-denver-in-2027",
       "image_url": "/media/from-paris-to-canada-here-are-the-new-2026-12-31-d9278f.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "major-storm-set-to-hit-northern-and-western-2026-12-31-86cd81",
@@ -3424,7 +3458,8 @@
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "the-grand-hotel-oslo-behind-the-doors-of-2026-12-31-506ed4",
