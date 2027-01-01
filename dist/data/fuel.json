@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 23:35 PKT",
-  "price_date": "2026-12-31",
-  "status": "Revised Rates Notified (Effective 2027-01-01)",
-  "is_holiday_or_weekend": false,
-  "holiday_name": "",
+  "updated_at": "2027-01-01 23:31 PKT",
+  "price_date": "2027-01-01",
+  "status": "No Revision — New Year Bank Holiday (OGRA Working-Day Schedule)",
+  "is_holiday_or_weekend": true,
+  "holiday_name": "New Year Bank Holiday",
   "sources_checked": [
     "Finance / Profit",
     "Kerosene / LDO",
@@ -31,7 +31,7 @@
       "name_en": "High-Speed Diesel (HSD)",
       "name_ur": "ہائی اسپیڈ ڈیزل",
       "unit": "Litre",
-      "yesterday": 313.0,
+      "yesterday": 311.0,
       "today": 311.0,
       "effective_date": "2027-01-01",
       "min_bound": 150.0,
