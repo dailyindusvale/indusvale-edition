@@ -1,18 +1,46 @@
 {
-  "generated_at": "2027-01-01 22:27 PKT",
-  "total_archive": 1220,
+  "generated_at": "2027-01-02 01:25 PKT",
+  "total_archive": 1237,
   "stories": [
     {
-      "id": "pakistan-says-islamabad-mou-can-never-be-dead-2027-01-01-5d8aa1",
-      "slug": "pakistan-says-islamabad-mou-can-never-be-dead-2027-01-01-5d8aa1",
+      "id": "petrol-diesel-prices-to-remain-unchanged-for-next-2027-01-02-bb60b8",
+      "slug": "petrol-diesel-prices-to-remain-unchanged-for-next-2027-01-02-bb60b8",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
+      "title_en": "Petrol, diesel prices to remain unchanged for next three days.",
+      "title_ur": "",
+      "summary_en": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday through Monday, as the Oil and Gas Regulatory Authority (OGRA) did not announce a revised price schedule on Friday.",
+      "summary_ur": "",
+      "body_en": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday through Monday, as the Oil and Gas Regulatory Authority (OGRA) did not announce a revised price schedule on Friday.\n\nOn Thursday, the government increased the price of petrol by Rs2 to Rs308 per litre and decreased the diesel rate by Rs2 to Rs309 per litre, effective for Friday, January 1, 2027.\n\nThe same rates will remain effective from Saturday, January 2, till Monday, January 4, 2027.\n\n“No price today. Holiday in Singapore,” the OGRA spokesperson said in a short statement on Friday.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
+      "image_url": "https://i.brecorder.com/large/2026/10/12234111c092490.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "pakistan-says-islamabad-mou-can-never-be-dead-2027-01-02-871822",
+      "slug": "pakistan-says-islamabad-mou-can-never-be-dead-2027-01-02-871822",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Pakistan says Islamabad MoU ‘can never be dead’.",
       "title_ur": "",
       "summary_en": "Pakistan Foreign Ministry spokesperson Ambassador Sajjad Haider Khan said on Friday the Islamabad MoU remained the only document providing a future course for negotiations towards regional peace.",
@@ -31,16 +59,16 @@
       ]
     },
     {
-      "id": "saudi-arabia-approves-67-billion-borrowing-plan-for-2027-01-01-dac826",
-      "slug": "saudi-arabia-approves-67-billion-borrowing-plan-for-2027-01-01-dac826",
+      "id": "saudi-arabia-approves-67-billion-borrowing-plan-for-2027-01-02-1e9a4e",
+      "slug": "saudi-arabia-approves-67-billion-borrowing-plan-for-2027-01-02-1e9a4e",
       "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure.",
       "title_ur": "",
       "summary_en": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday.",
@@ -59,16 +87,16 @@
       ]
     },
     {
-      "id": "cuba-nicaragua-depending-on-china-for-drone-systems-2027-01-01-ad1341",
-      "slug": "cuba-nicaragua-depending-on-china-for-drone-systems-2027-01-01-ad1341",
+      "id": "cuba-nicaragua-depending-on-china-for-drone-systems-2027-01-02-94bd6b",
+      "slug": "cuba-nicaragua-depending-on-china-for-drone-systems-2027-01-02-94bd6b",
       "desk": "WIRE",
       "platform": "",
       "region": "New York",
       "cities": [
         "New York"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says.",
       "title_ur": "",
       "summary_en": "WASHINGTON: Cuba and Nicaragua are relying heavily on China to develop uncrewed drone systems, according to declassified US intelligence seen by Reuters on Friday.",
@@ -87,16 +115,16 @@
       ]
     },
     {
-      "id": "un-force-says-begins-orderly-withdrawal-from-lebanon-2027-01-01-99ca63",
-      "slug": "un-force-says-begins-orderly-withdrawal-from-lebanon-2027-01-01-99ca63",
+      "id": "un-force-says-begins-orderly-withdrawal-from-lebanon-2027-01-02-c1414d",
+      "slug": "un-force-says-begins-orderly-withdrawal-from-lebanon-2027-01-02-c1414d",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "UN force says begins 'orderly' withdrawal from Lebanon.",
       "title_ur": "",
       "summary_en": "BEIRUT, LEBANON: The United Nations Interim Force in Lebanon (UNIFIL) said on Friday that it has begun its phased withdrawal from the south of the country, which is set to be completed by the end of the year.",
@@ -115,16 +143,16 @@
       ]
     },
     {
-      "id": "us-chip-curbs-on-china-set-to-become-2027-01-01-b75848",
-      "slug": "us-chip-curbs-on-china-set-to-become-2027-01-01-b75848",
+      "id": "us-chip-curbs-on-china-set-to-become-2027-01-02-49a596",
+      "slug": "us-chip-curbs-on-china-set-to-become-2027-01-02-49a596",
       "desk": "WIRE",
       "platform": "",
       "region": "New York",
       "cities": [
         "New York"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "US chip curbs on China set to become law, risking renewed trade tensions.",
       "title_ur": "",
       "summary_en": "Sweeping new restrictions on Chinese access to sensitive American computer chip technology are likely to become law if President Donald Trump sticks to a pledge not to veto the measure, risking renewed trade tensions between the world’s two biggest economies.",
@@ -143,16 +171,16 @@
       ]
     },
     {
-      "id": "barcelona-s-lamine-yamal-available-for-espanyol-derby-2027-01-01-278088",
-      "slug": "barcelona-s-lamine-yamal-available-for-espanyol-derby-2027-01-01-278088",
+      "id": "barcelona-s-lamine-yamal-available-for-espanyol-derby-2027-01-02-d321e7",
+      "slug": "barcelona-s-lamine-yamal-available-for-espanyol-derby-2027-01-02-d321e7",
       "desk": "WIRE",
       "platform": "",
       "region": "Barcelona",
       "cities": [
         "Barcelona"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Barcelona's Lamine Yamal available for Espanyol derby after month out.",
       "title_ur": "",
       "summary_en": "Barcelona forward Lamine Yamal is available for Saturday’s LaLiga clash at Espanyol after missing a month with an injured right hamstring, manager Hansi Flick said.",
@@ -171,16 +199,16 @@
       ]
     },
     {
-      "id": "anthropic-to-audit-data-practices-vendor-ties-after-2027-01-01-0fb39f",
-      "slug": "anthropic-to-audit-data-practices-vendor-ties-after-2027-01-01-0fb39f",
+      "id": "anthropic-to-audit-data-practices-vendor-ties-after-2027-01-02-9caafe",
+      "slug": "anthropic-to-audit-data-practices-vendor-ties-after-2027-01-02-9caafe",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents.",
       "title_ur": "",
       "summary_en": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday.",
@@ -199,44 +227,16 @@
       ]
     },
     {
-      "id": "dg-ispr-questions-legitimacy-of-afghan-taliban-regime-2027-01-01-a0dec1",
-      "slug": "dg-ispr-questions-legitimacy-of-afghan-taliban-regime-2027-01-01-a0dec1",
+      "id": "national-cybersecurity-capabilities-must-be-aligned-with-modern-2027-01-02-996a9b",
+      "slug": "national-cybersecurity-capabilities-must-be-aligned-with-modern-2027-01-02-996a9b",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
-      "title_en": "DG ISPR questions legitimacy of Afghan Taliban regime.",
-      "title_ur": "",
-      "summary_en": "Director General Inter-Services Public Relations (DG ISPR) Lieutenant General Ahmed Sharif Chaudhry has said Pakistan has made it clear to Afghanistan that any terrorist infiltration from its territory into Pakistan would invite a response, questioning the legitimacy of the Afghan Taliban regime.",
-      "summary_ur": "",
-      "body_en": "Director General Inter-Services Public Relations (DG ISPR) Lieutenant General Ahmed Sharif Chaudhry has said Pakistan has made it clear to Afghanistan that any terrorist infiltration from its territory into Pakistan would invite a response, questioning the legitimacy of the Afghan Taliban regime and saying it does not qualify as a government, Aaj News reported on Friday, citing the military.\n\nIn an exclusive interview with Caitlin Doornbos, the military spokesperson discussed regional peace, Pakistan’s relations with Saudi Arabia and Turkiye, terrorism and the evolving situation in Afghanistan.\n\nHe said Pakistan desired regional and global peace and believed all countries should respect each other’s national interests rather than attempting to impose their will on others.\n\nThe DG ISPR said Pakistan, Saudi Arabia and Turkiye shared historic ties that extended beyond governments to people-to-people relations. He added that efforts were under way to promote collective defence for regional peace.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456354/dg-ispr-questions-legitimacy-of-afghan-taliban-regime",
-      "image_url": "https://i.brecorder.com/large/2027/01/011851443f9fdde.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "national-cybersecurity-capabilities-must-be-aligned-with-modern-2027-01-01-1866de",
-      "slug": "national-cybersecurity-capabilities-must-be-aligned-with-modern-2027-01-01-1866de",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "National cybersecurity capabilities must be aligned with modern requirements, PM says.",
       "title_ur": "",
       "summary_en": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats.",
@@ -255,16 +255,16 @@
       ]
     },
     {
-      "id": "pakistan-rejects-indian-criticism-of-psl-s-spending-2027-01-01-e290a6",
-      "slug": "pakistan-rejects-indian-criticism-of-psl-s-spending-2027-01-01-e290a6",
+      "id": "pakistan-rejects-indian-criticism-of-psl-s-spending-2027-01-02-ce5420",
+      "slug": "pakistan-rejects-indian-criticism-of-psl-s-spending-2027-01-02-ce5420",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted.",
       "title_ur": "",
       "summary_en": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”.",
@@ -283,16 +283,16 @@
       ]
     },
     {
-      "id": "cuba-says-drones-built-at-military-site-bombed-2027-01-01-9d730c",
-      "slug": "cuba-says-drones-built-at-military-site-bombed-2027-01-01-9d730c",
+      "id": "cuba-says-drones-built-at-military-site-bombed-2027-01-02-bfe68c",
+      "slug": "cuba-says-drones-built-at-military-site-bombed-2027-01-02-bfe68c",
       "desk": "WIRE",
       "platform": "",
       "region": "New York",
       "cities": [
         "New York"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Cuba says drones built at military site bombed by US were strictly for defence.",
       "title_ur": "",
       "summary_en": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility.",
@@ -311,16 +311,16 @@
       ]
     },
     {
-      "id": "there-will-be-retribution-dg-ispr-warns-afghan-2027-01-01-d4068a",
-      "slug": "there-will-be-retribution-dg-ispr-warns-afghan-2027-01-01-d4068a",
+      "id": "there-will-be-retribution-dg-ispr-warns-afghan-2027-01-02-a9c870",
+      "slug": "there-will-be-retribution-dg-ispr-warns-afghan-2027-01-02-a9c870",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups.",
       "title_ur": "",
       "summary_en": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry has warned the Afghan Taliban of “retribution” if it continues to harbour terrorist groups on its soil.",
@@ -339,16 +339,16 @@
       ]
     },
     {
-      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-01-e69b60",
-      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-01-e69b60",
+      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
+      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
       "desk": "SOCIAL",
       "platform": "REDDIT",
       "region": "New York",
       "cities": [
         "New York"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
       "title_ur": "",
       "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
@@ -368,16 +368,16 @@
       ]
     },
     {
-      "id": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-01-5bb999",
-      "slug": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-01-5bb999",
+      "id": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-02-7ecae1",
+      "slug": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-02-7ecae1",
       "desk": "SOCIAL",
       "platform": "REDDIT",
       "region": "New York",
       "cities": [
         "New York"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
       "title_ur": "",
       "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
@@ -397,16 +397,16 @@
       ]
     },
     {
-      "id": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-01-036409",
-      "slug": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-01-036409",
+      "id": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-02-287054",
+      "slug": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-02-287054",
       "desk": "SOCIAL",
       "platform": "REDDIT",
       "region": "New York",
       "cities": [
         "New York"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
       "title_ur": "",
       "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
@@ -426,16 +426,16 @@
       ]
     },
     {
-      "id": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-01-f6c846",
-      "slug": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-01-f6c846",
+      "id": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-02-9ef0cd",
+      "slug": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-02-9ef0cd",
       "desk": "SOCIAL",
       "platform": "REDDIT",
       "region": "Srinagar",
       "cities": [
         "Srinagar"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
       "title_ur": "",
       "summary_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
@@ -455,16 +455,16 @@
       ]
     },
     {
-      "id": "reddit-the-rh-cloud-couch-costs-over-8-000-2027-01-01-0390ea",
-      "slug": "reddit-the-rh-cloud-couch-costs-over-8-000-2027-01-01-0390ea",
+      "id": "reddit-the-rh-cloud-couch-costs-over-8-000-2027-01-02-dfc287",
+      "slug": "reddit-the-rh-cloud-couch-costs-over-8-000-2027-01-02-dfc287",
       "desk": "SOCIAL",
       "platform": "REDDIT",
       "region": "Srinagar",
       "cities": [
         "Srinagar"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
       "title_ur": "",
       "summary_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
@@ -484,16 +484,16 @@
       ]
     },
     {
-      "id": "reddit-seven-viral-food-trends-that-took-kerala-by-2027-01-01-016330",
-      "slug": "reddit-seven-viral-food-trends-that-took-kerala-by-2027-01-01-016330",
+      "id": "reddit-seven-viral-food-trends-that-took-kerala-by-2027-01-02-7c05f0",
+      "slug": "reddit-seven-viral-food-trends-that-took-kerala-by-2027-01-02-7c05f0",
       "desk": "SOCIAL",
       "platform": "REDDIT",
       "region": "Srinagar",
       "cities": [
         "Srinagar"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Seven viral food trends that took Kerala by storm in 2026.",
       "title_ur": "",
       "summary_en": "Seven viral food trends that took Kerala by storm in 2026.",
@@ -513,16 +513,16 @@
       ]
     },
     {
-      "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-01-64c1da",
-      "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-01-64c1da",
+      "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-02-ba3620",
+      "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-02-ba3620",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
       "title_ur": "",
       "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
@@ -542,16 +542,160 @@
       ]
     },
     {
-      "id": "x-england-cold-health-alert-who-is-most-at-2027-01-01-4e2e59",
-      "slug": "x-england-cold-health-alert-who-is-most-at-2027-01-01-4e2e59",
+      "id": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
+      "slug": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
+      "title_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "title_ur": "",
+      "summary_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "summary_ur": "",
+      "body_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3R6N3BCSy1lQkhHZ2I2YVZ1dFpQYmJOV3lYNHZObmprbE9sdGRVNi1abVhfQ3Njd1VyM1V1RGVrTjEySzVic0t2WlUwa3g2dHhnRkNnU01keG1uUkxJVFdHX2ZxWklfMDJONWFrM1MzSFRSX1BQbXp5Y1d5ck9XY0dRQUNpU1Ytb09rNDRvRUNLSERpSWZBMEhKQ3VIcDlsakgwdy1kVFBsTmZrMThDMg?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "gold-price-per-tola-rises-rs1-600-in-2027-01-02-4a7c16",
+      "slug": "gold-price-per-tola-rises-rs1-600-in-2027-01-02-4a7c16",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
+      "title_en": "Gold price per tola rises Rs1,600 in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Gold price per tola rises Rs1,600 in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Gold price per tola rises Rs1,600 in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YcmxYR0h5eHNCd2QtMHA0ZE9aNWtTM2NTT09tU05Mc2F4c2xid3l3Y1dRSk5SRkNWZDBzX0I0bFpnV1owTDZtY29Nd0hkNVRJ0gFWQVVfeXFMTTBhTzdEaG5Ua3V6VVQtenV3b1Y0UjFBMjZUb2dlbTBKbmxici04MTRndms3LTZRbTJSTjQ5QVY1QUtBeDctWGpsMkNhVzZOZWJNTUNFcFE?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-02-8ca391",
+      "slug": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-02-8ca391",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
+      "title_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
+      "title_ur": "",
+      "summary_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
+      "summary_ur": "",
+      "body_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXI3MWk2UXMwLTh6ZWwwMV9KaEdkOXFOWGJsQWE2U2VNOVZBbkRWdVo3WVlXMjRUYk5RbzZSRXQyVGt5ZEEtZDlvZm1zRDZMM3Z4UUx4akVIbFZOajFKV2VRSFRXMzE5eHR0X25yYkpMdTRuYTY3cllkMlJWRy01VEhxOGpyLWZRTGFlbXpuSjJiZmFvODdBcXNYc3pfYmhwcUJZZ1VzSHVoVmlmeFVINkg2b3hjU3RUcGxMN2xtWUVyajZKeC0tMk5WcEdSZw?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "best-to-worst-a-decade-of-asset-returns-2027-01-02-3573b6",
+      "slug": "best-to-worst-a-decade-of-asset-returns-2027-01-02-3573b6",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
+      "title_en": "Best to worst: a decade of asset returns in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Best to worst: a decade of asset returns in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Best to worst: a decade of asset returns in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPenlLd0doUHd2TFdaZll6MEMwQWlYcG9tdmRXYXBvclV5SF9hZ0gzdEtsandxTjlMMERwQjFROUZIUjhNR0d1UmNTYUttam5fUnZVTG4taXl0bU5ncnhzNWZyTGQyR0ZzSmloUHd6S204eVQ5MGZieDdtdG9FT1hYT2RTbFZBMm43dml3?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "gold-silver-rates-on-1-jan-2027-2027-01-02-be48bd",
+      "slug": "gold-silver-rates-on-1-jan-2027-2027-01-02-be48bd",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
+      "title_en": "Gold, silver rates on 1-Jan-2027.",
+      "title_ur": "",
+      "summary_en": "Gold, silver rates on 1-Jan-2027.",
+      "summary_ur": "",
+      "body_en": "Gold, silver rates on 1-Jan-2027.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjWjFTMVBqSmFWX3RGcDZMVzFRU0l3UzlJUFFpaW1uWndNOXZHdm14YXBMMnl0U1E5YXRfaWsxM1NXYk12XzNRQzl1QWg5cU9QZkVpalhqVndkd2ZMYV9TcW8xTlRXUGk0OC1zRTg1OEItVS1HZWNZdDA3b9IBVkFVX3lxTE4wR3RfWWVkVHM2NFR6R2psRWV2QnpMSWtyYUtBanpfNk8xX1FadVNyT3o1MDhBaHk3cTIyRkVkRGdDcTQ4XzBNWFJIRDk1TW4zU3VqWTRB?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "x-england-cold-health-alert-who-is-most-at-2027-01-02-73d195",
+      "slug": "x-england-cold-health-alert-who-is-most-at-2027-01-02-73d195",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
       "cities": [
         "Srinagar"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "title_ur": "",
       "summary_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
@@ -571,16 +715,16 @@
       ]
     },
     {
-      "id": "x-delhi-to-srinagar-flights-all-operations-cancelled-on-2027-01-01-6d6fcf",
-      "slug": "x-delhi-to-srinagar-flights-all-operations-cancelled-on-2027-01-01-6d6fcf",
+      "id": "x-delhi-to-srinagar-flights-all-operations-cancelled-on-2027-01-02-672bae",
+      "slug": "x-delhi-to-srinagar-flights-all-operations-cancelled-on-2027-01-02-672bae",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
       "cities": [
         "Srinagar"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -600,16 +744,16 @@
       ]
     },
     {
-      "id": "x-rose-parade-2027-postponed-what-happens-now-after-2027-01-01-e160d0",
-      "slug": "x-rose-parade-2027-postponed-what-happens-now-after-2027-01-01-e160d0",
+      "id": "x-rose-parade-2027-postponed-what-happens-now-after-2027-01-02-cd4218",
+      "slug": "x-rose-parade-2027-postponed-what-happens-now-after-2027-01-02-cd4218",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
       "cities": [
         "Srinagar"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Rose Parade 2027 postponed: What happens now after historic storm delay.",
       "title_ur": "",
       "summary_en": "Rose Parade 2027 postponed: What happens now after historic storm delay.",
@@ -629,160 +773,16 @@
       ]
     },
     {
-      "id": "gold-price-per-tola-rises-rs1-600-in-2027-01-01-172319",
-      "slug": "gold-price-per-tola-rises-rs1-600-in-2027-01-01-172319",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
-      "title_en": "Gold price per tola rises Rs1,600 in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Gold price per tola rises Rs1,600 in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Gold price per tola rises Rs1,600 in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YcmxYR0h5eHNCd2QtMHA0ZE9aNWtTM2NTT09tU05Mc2F4c2xid3l3Y1dRSk5SRkNWZDBzX0I0bFpnV1owTDZtY29Nd0hkNVRJ0gFWQVVfeXFMTTBhTzdEaG5Ua3V6VVQtenV3b1Y0UjFBMjZUb2dlbTBKbmxici04MTRndms3LTZRbTJSTjQ5QVY1QUtBeDctWGpsMkNhVzZOZWJNTUNFcFE?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-01-04846c",
-      "slug": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-01-04846c",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
-      "title_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
-      "title_ur": "",
-      "summary_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
-      "summary_ur": "",
-      "body_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXI3MWk2UXMwLTh6ZWwwMV9KaEdkOXFOWGJsQWE2U2VNOVZBbkRWdVo3WVlXMjRUYk5RbzZSRXQyVGt5ZEEtZDlvZm1zRDZMM3Z4UUx4akVIbFZOajFKV2VRSFRXMzE5eHR0X25yYkpMdTRuYTY3cllkMlJWRy01VEhxOGpyLWZRTGFlbXpuSjJiZmFvODdBcXNYc3pfYmhwcUJZZ1VzSHVoVmlmeFVINkg2b3hjU3RUcGxMN2xtWUVyajZKeC0tMk5WcEdSZw?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "best-to-worst-a-decade-of-asset-returns-2027-01-01-c40722",
-      "slug": "best-to-worst-a-decade-of-asset-returns-2027-01-01-c40722",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
-      "title_en": "Best to worst: a decade of asset returns in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Best to worst: a decade of asset returns in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Best to worst: a decade of asset returns in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPenlLd0doUHd2TFdaZll6MEMwQWlYcG9tdmRXYXBvclV5SF9hZ0gzdEtsandxTjlMMERwQjFROUZIUjhNR0d1UmNTYUttam5fUnZVTG4taXl0bU5ncnhzNWZyTGQyR0ZzSmloUHd6S204eVQ5MGZieDdtdG9FT1hYT2RTbFZBMm43dml3?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "gold-silver-rates-on-1-jan-2027-2027-01-01-c7b78f",
-      "slug": "gold-silver-rates-on-1-jan-2027-2027-01-01-c7b78f",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
-      "title_en": "Gold, silver rates on 1-Jan-2027.",
-      "title_ur": "",
-      "summary_en": "Gold, silver rates on 1-Jan-2027.",
-      "summary_ur": "",
-      "body_en": "Gold, silver rates on 1-Jan-2027.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjWjFTMVBqSmFWX3RGcDZMVzFRU0l3UzlJUFFpaW1uWndNOXZHdm14YXBMMnl0U1E5YXRfaWsxM1NXYk12XzNRQzl1QWg5cU9QZkVpalhqVndkd2ZMYV9TcW8xTlRXUGk0OC1zRTg1OEItVS1HZWNZdDA3b9IBVkFVX3lxTE4wR3RfWWVkVHM2NFR6R2psRWV2QnpMSWtyYUtBanpfNk8xX1FadVNyT3o1MDhBaHk3cTIyRkVkRGdDcTQ4XzBNWFJIRDk1TW4zU3VqWTRB?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "gold-price-rises-rs1-600-per-tola-in-2027-01-01-1f0087",
-      "slug": "gold-price-rises-rs1-600-per-tola-in-2027-01-01-1f0087",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
-      "title_en": "Gold price rises Rs1,600 per tola in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Gold price rises Rs1,600 per tola in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Gold price rises Rs1,600 per tola in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc0N5WDh4cXJYaTFqUHNmeU5tOEVOT0pvd0drdTZEMjdvTHF5XzRRaS0xTHhFQ002RFpkLVFRZVlQT21tbFlFck01blpOWi1nelRMcW1kTXVXWE5BaXFObTRrc1NSV1pUQkI1a1hfMTdyYnIyQUIta3pJZk9zd0k5XzA4SzJWOXNaVDdsclVmRmxodw?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-01-cad443",
-      "slug": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-01-cad443",
+      "id": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-02-3758e5",
+      "slug": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-02-3758e5",
       "desk": "SOCIAL",
       "platform": "THREADS",
       "region": "Dubai",
       "cities": [
         "Dubai"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Meta AI chief apologizes for using a slur at private event.",
       "title_ur": "",
       "summary_en": "Meta AI chief apologizes for using a slur at private event.",
@@ -802,8 +802,8 @@
       ]
     },
     {
-      "id": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2027-01-01-5fd7c4",
-      "slug": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2027-01-01-5fd7c4",
+      "id": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2027-01-02-0866af",
+      "slug": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2027-01-02-0866af",
       "desk": "SOCIAL",
       "platform": "THREADS",
       "region": "New York",
@@ -811,8 +811,8 @@
         "New York",
         "Dubai"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
       "title_ur": "",
       "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
@@ -832,8 +832,8 @@
       ]
     },
     {
-      "id": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-01-03eb3b",
-      "slug": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-01-03eb3b",
+      "id": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-02-2af8ee",
+      "slug": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-02-2af8ee",
       "desk": "SOCIAL",
       "platform": "THREADS",
       "region": "New York",
@@ -841,8 +841,8 @@
         "New York",
         "Dubai"
       ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T22:27:57.043015+05:00",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T01:25:28.519723+05:00",
       "title_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
       "title_ur": "",
       "summary_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
