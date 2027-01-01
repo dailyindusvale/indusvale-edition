@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 10:46:54 PKT",
+  "updated_at": "2027-01-01 10:48:03 PKT",
   "total_stories": 1105,
   "stories": [
     {
@@ -663,9 +663,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://profit.pakistantoday.com.pk/2027/01/01/pakistans-rupee-ends-2026-nearly-15percent-stronger-against-dollar-despite-gulf-war-oil-price-shock",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
+      "image_url": "/media/pakistan-s-rupee-ends-2026-nearly-1-5-2027-01-01-e4ad21.webp",
+      "image_is_ai": true,
+      "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
       ],
@@ -722,9 +722,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://www.lhrtimes.com/2026/12/31/psx-kse-100-closes-2026-168255-down-3-3-percent-year-review-2027-targets/",
-      "image_url": "",
+      "image_url": "/media/kse-100-2026-psx-ends-year-down-3-2027-01-01-9e3e29.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "markets"
       ],
@@ -1422,7 +1422,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-fact-check-viral-video-of-tariq-jameel-praying-2027-01-01-d1bc72",
@@ -1439,19 +1440,20 @@
       "title_ur": "حقائق کی جانچ پڑتال: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو",
       "summary_en": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated.",
       "summary_ur": "حقائق کی جانچ: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو AI سے تیار کی گئی ہے۔",
-      "body_en": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated.",
+      "body_en": "Video is AI-generated, visuals of the religious scholar predate inauguration of the hospital by more than two years.\n\nMultiple people, including PTI supporters, have been sharing a video across social media platforms since December 28, 2026, claiming that it shows Maulana Tariq Jameel praying for PTI founder Imran Khan’s release a day before the inauguration of Shaukat Khanum Hospital in Karachi. However, the video is AI-generated.\n\nOn December 29, cancer survivor Wajiha Khan inaugurated the Shaukat Khanum Memorial Cancer Hospital and Research Centre in Karachi, marking the opening of the country’s third and largest such facility after Lahore and Peshawar. The inauguration ceremony was held at DHA City, where the hospital is located. An empty chair, apparently reserved for Imran, who is currently incarcerated, was also placed on the stage.\n\nOn Dec 28, a TikTok user, who repeatedly shares AI-generated videos of Maulana Tariq Jameel, shared a video purportedly showing him praying for Imran’s release ahead of the inauguration of Shaukat Khanum Hospital in Karachi.",
       "body_ur": "حقائق کی جانچ: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو AI سے تیار کی گئی ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGk1LVhKMENacVhEb0NLd1ljQmVwWkRmaXlIUjFzemMxd2w5aHZaMnMyZGZldlJVLXdnc3o5LUVvZnVfb3pQOXdHbS1VUVRrcFZsd3VPWEJnWFI0Ry1Cbms4Z1JOWWcwdjJqREF3V3BDWHduUC14dUhPYmZXMjNBNFdGQmY3MHQtY3NpR1ZScWNOWWRxazVndEtUb3NNWmt6R3JaMGplRTB6Zkhxc1RfMHJtZ3d6azNMNURSZzUtZWZzMmZqem1ETHdodnpTSVFT0gHYAUFVX3lxTE5iNm1FWm93MUtzVWt5clFFUy1qdTRYX1czSVJOOU5aLVFMN1EyUElJc3lzS3RLX1J1cW9BbWpKMTFLcGY1Y1h1NlgwOWFialNDYmJHdkN6d2JKV3Nfck5tR0pZSkluanJyZVlUTENkMDdVa0RrWFJxUlk4ak9HdlRWU3A5QnY0QVdGS3lXVENBcHVQT0pmZTQyc0VtbGdfbTJUSW9iX0hNckFkWHg3NHl3UDRGUHBkbG5UU2ZCWVJFazlZVW9xa0NZRk5lWDdoZm9pekluQnRrMw?oc=5",
+      "source_url": "https://tribune.com.pk/story/2648009/fact-check-viral-video-of-tariq-jameel-praying-for-imrans-release-ahead-of-shaukat-khanum-hospital",
       "image_url": "/media/tiktok-fact-check-viral-video-of-tariq-jameel-praying-2027-01-01-d1bc72.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-malaysia-steals-the-show-as-ishowspeed-s-stream-2027-01-01-255550",
@@ -1469,19 +1471,20 @@
       "title_ur": "IShowSpeed ​​کی اسٹریم نے 10 ملین آراء حاصل کرنے کے ساتھ ہی ملائیشیا نے شو کو چوری کیا۔",
       "summary_en": "Malaysia steals the show as IShowSpeed’s stream draws 10 million views.",
       "summary_ur": "IShowSpeed ​​کی اسٹریم نے 10 ملین آراء حاصل کرنے کے ساتھ ہی ملائیشیا نے شو کو چوری کیا۔",
-      "body_en": "Malaysia steals the show as IShowSpeed’s stream draws 10 million views.",
+      "body_en": "IShowSpeed’s Malaysia stream tops 10.6 million views after he tries sepak takraw and meets local rapper Zamaera.\n\nAt the Malaysia Sepak Takraw Academy, Speed watched players demonstrate an acrobatic kick and then attempted a scissor kick himself. In the three-person team format, the sport resembles volleyball, but players use their feet, knees, chests and heads to send the ball over the net. The streamer acknowledged the difficulty of the game before adding, “I really want to learn it.”.\n\nMohamad Azlan Alias, Amirul Zazwan Amir and Muhammad Zarif Marican were among the athletes who joined Speed on the court. All three helped Malaysia win the men’s team regu gold medal at September’s Asian Games in Japan. Speed also tried badminton alongside former All England doubles champion Tan Boon Heong.\n\nAfter the sports session, Speed connected with Malaysia’s Hip-Hop scene when rapper and singer Zamaera walked with him along Kuala Lumpur’s River of Life. She founded Mean Malaya Entertainment in 2021 to support independent artists and later created Queendomfest to give women in music a platform. Her South by Southwest profile billed her as the presenter of an all-Malaysian music showcase in Austin, Texas, in March.",
       "body_ur": "IShowSpeed ​​کی اسٹریم نے 10 ملین آراء حاصل کرنے کے ساتھ ہی ملائیشیا نے شو کو چوری کیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdXpkWlhSdDJPWmdMYkRlMVRvOV9NMXY4bkNNam9RaTNxOUcyMFoyQTlPbm9zSnFkbEtIRTRlMk4xb0k0ZHE3Z0ZDakk0UE9JWDYxeVA4T2hCRnBpd0FyekczXzVrekozbm92cUVIb1d1MzAzZjRaVE9jVXQxZElZQkpSdEF5TnRGeGRhdEpkcExTY1d3ZEQySlo2X3VnUmZ0b2NOd3ZFOWlLZnM2emJUSm9IVXhUTWFkSWxLOEVXeTRfeDljYXJaRENUZTZINkJpd0QwQjdld9IB1wFBVV95cUxQdXpkWlhSdDJPWmdMYkRlMVRvOV9NMXY4bkNNam9RaTNxOUcyMFoyQTlPbm9zSnFkbEtIRTRlMk4xb0k0ZHE3Z0ZDakk0UE9JWDYxeVA4T2hCRnBpd0FyekczXzVrekozbm92cUVIb1d1MzAzZjRaVE9jVXQxZElZQkpSdEF5TnRGeGRhdEpkcExTY1d3ZEQySlo2X3VnUmZ0b2NOd3ZFOWlLZnM2emJUSm9IVXhUTWFkSWxLOEVXeTRfeDljYXJaRENUZTZINkJpd0QwQjdldw?oc=5",
+      "source_url": "https://allhiphop.com/news/ishowspeed-malaysia-sepak-takraw-livestream/",
       "image_url": "/media/tiktok-malaysia-steals-the-show-as-ishowspeed-s-stream-2027-01-01-255550.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-well-known-cooking-youtuber-che-nom-to-skip-2027-01-01-78d9fb",
@@ -1511,7 +1514,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-youtube-tv-to-drop-multiview-on-older-devices-2027-01-01-607323",
@@ -1540,7 +1544,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-no-indo-pak-cricket-no-money-wasim-akram-2027-01-01-9b01a8",
@@ -1569,7 +1574,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-fact-check-viral-video-of-tariq-jameel-praying-2027-01-01-ad6993",
@@ -1587,19 +1593,20 @@
       "title_ur": "حقائق کی جانچ پڑتال: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو",
       "summary_en": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated.",
       "summary_ur": "حقائق کی جانچ: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو AI سے تیار کی گئی ہے۔",
-      "body_en": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated.",
+      "body_en": "Video is AI-generated, visuals of the religious scholar predate inauguration of the hospital by more than two years.\n\nMultiple people, including PTI supporters, have been sharing a video across social media platforms since December 28, 2026, claiming that it shows Maulana Tariq Jameel praying for PTI founder Imran Khan’s release a day before the inauguration of Shaukat Khanum Hospital in Karachi. However, the video is AI-generated.\n\nOn December 29, cancer survivor Wajiha Khan inaugurated the Shaukat Khanum Memorial Cancer Hospital and Research Centre in Karachi, marking the opening of the country’s third and largest such facility after Lahore and Peshawar. The inauguration ceremony was held at DHA City, where the hospital is located. An empty chair, apparently reserved for Imran, who is currently incarcerated, was also placed on the stage.\n\nOn Dec 28, a TikTok user, who repeatedly shares AI-generated videos of Maulana Tariq Jameel, shared a video purportedly showing him praying for Imran’s release ahead of the inauguration of Shaukat Khanum Hospital in Karachi.",
       "body_ur": "حقائق کی جانچ: شوکت خانم اسپتال کراچی کے افتتاح سے قبل طارق جمیل کی عمران کی رہائی کے لیے دعا کرنے کی وائرل ویڈیو AI سے تیار کی گئی ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGk1LVhKMENacVhEb0NLd1ljQmVwWkRmaXlIUjFzemMxd2w5aHZaMnMyZGZldlJVLXdnc3o5LUVvZnVfb3pQOXdHbS1VUVRrcFZsd3VPWEJnWFI0Ry1Cbms4Z1JOWWcwdjJqREF3V3BDWHduUC14dUhPYmZXMjNBNFdGQmY3MHQtY3NpR1ZScWNOWWRxazVndEtUb3NNWmt6R3JaMGplRTB6Zkhxc1RfMHJtZ3d6azNMNURSZzUtZWZzMmZqem1ETHdodnpTSVFT0gHYAUFVX3lxTE5iNm1FWm93MUtzVWt5clFFUy1qdTRYX1czSVJOOU5aLVFMN1EyUElJc3lzS3RLX1J1cW9BbWpKMTFLcGY1Y1h1NlgwOWFialNDYmJHdkN6d2JKV3Nfck5tR0pZSkluanJyZVlUTENkMDdVa0RrWFJxUlk4ak9HdlRWU3A5QnY0QVdGS3lXVENBcHVQT0pmZTQyc0VtbGdfbTJUSW9iX0hNckFkWHg3NHl3UDRGUHBkbG5UU2ZCWVJFazlZVW9xa0NZRk5lWDdoZm9pekluQnRrMw?oc=5",
+      "source_url": "https://tribune.com.pk/story/2648009/fact-check-viral-video-of-tariq-jameel-praying-for-imrans-release-ahead-of-shaukat-khanum-hospital",
       "image_url": "/media/youtube-fact-check-viral-video-of-tariq-jameel-praying-2027-01-01-ad6993.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "youtube-pakistan-teacher-viral-video-new-teacher-viral-video-2027-01-01-08454f",
@@ -1628,7 +1635,8 @@
       "tags": [
         "social",
         "youtube"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-5-las-vegas-food-trends-that-need-to-2027-01-01-d80df8",
@@ -1658,7 +1666,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-highlights-new-york-sirens-at-vegas-vanguards-december-2027-01-01-614101",
@@ -1688,7 +1697,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tiktok-las-vegas-fireworks-crews-prepare-for-new-year-2027-01-01-a91e8b",
@@ -1718,7 +1728,8 @@
       "tags": [
         "social",
         "tiktok"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karachi-braces-for-colder-weather-as-temperatures-expected-2027-01-01-0050d2",
@@ -1735,18 +1746,19 @@
       "title_ur": "کراچی میں موسم سرد ہونے کی وجہ سے درجہ حرارت مزید گرنے کا امکان ہے۔",
       "summary_en": "Karachi braces for colder weather as temperatures expected to dip further.",
       "summary_ur": "کراچی میں موسم سرد ہونے کی وجہ سے درجہ حرارت مزید گرنے کا امکان ہے۔",
-      "body_en": "Karachi braces for colder weather as temperatures expected to dip further.",
+      "body_en": "PMD forecasts rain, snowfall from Jan 1-4 as westerly weather system expected to enter country from Iran.\n\nCold weather is expected to intensify in Karachi from Friday, with strong winds from Quetta likely to sweep across the city and reach speeds of more than 45 kilometres per hour, the Pakistan Meteorological Department (PMD) said on Thursday.\n\nThe department said strong winds were recorded across most parts of Karachi for much of Wednesday, while wind speeds on Thursday were moderate compared with the previous day.\n\nIn a weather advisory, the PMD forecast rain and snowfall in parts of the country from January 1 to 4 as a westerly weather system was expected to enter the country from Iran. The system was likely to reach the western parts of the country on Friday night, spread to upper regions on Saturday and persist until Monday morning.",
       "body_ur": "کراچی میں موسم سرد ہونے کی وجہ سے درجہ حرارت مزید گرنے کا امکان ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmxuOTlwRndBdzl2NDEzZS1XdklPbmUtbnBXUlFvY2dnV3IzNjJTMGQtVWFueVJJdnVpNmN5ZU9kV0VzUDVLZllsOWRPT0hDal9SY2M0MTlhRTZaeXdMbTVkZkxmcWpPbTVEb1ZHY2JxMzhPMVNnWi1hLVgwZGtIbzViNEI1VjBXUE1MOEkxamRsekRFTEpVeTNxVjdycGRyclJiSnRfMXJMUQ?oc=5",
+      "source_url": "https://tribune.com.pk/story/2648289/karachi-braces-for-stronger-winds-colder-weather-from-jan-1",
       "image_url": "/media/karachi-braces-for-colder-weather-as-temperatures-expected-2027-01-01-0050d2.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karachi-police-arrest-house-help-for-triple-murder-2027-01-01-11ce9d",
@@ -1763,18 +1775,19 @@
       "title_ur": "کراچی پولیس نے پی ای سی ایچ ایس میں تہرے قتل کے الزام میں گھر کا مددگار گرفتار کرلیا۔",
       "summary_en": "Karachi police arrest house help for triple murder in PECHS.",
       "summary_ur": "کراچی پولیس نے پی ای سی ایچ ایس میں تہرے قتل کے الزام میں گھر کا مددگار گرفتار کرلیا۔",
-      "body_en": "Karachi police arrest house help for triple murder in PECHS.",
+      "body_en": "Suspect allegedly killed retired man, his wife and daughter following an argument with the latter.\n\nThe Karachi police on Friday arrested the prime suspect in the murder of three members of a family at their residence in PECHS Block 6, solving the case within hours of the incident.\n\nThree members of a family — 71-year-old Ghulam Habib, his 60-year-old wife, Maryam, and their 35-year-old daughter, Hina — were found murdered at their residence in PECHS Block 6 on Thursday, with police suspecting the involvement of a nursing attendant who has gone missing since the incident.\n\nAccording to a police statement, the suspect was identified as Lance Anthony, alias Marshall, who worked as domestic help at the victims’ house.",
       "body_ur": "کراچی پولیس نے پی ای سی ایچ ایس میں تہرے قتل کے الزام میں گھر کا مددگار گرفتار کرلیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmYwRHJxeVcwbEpYRmtmbWltNjVpeTlkTnR5TUd0S2Y5QzRmU0hiZWRkWU9jTHA0aWl5YVhkdWF1NHltRUc3YlBNT3JkZUE1V0xxd3d3eE1wYkhnOW9rQmh3V09nRDVIOHYxUjVQaHBhY0VwaEx4RENDUGt4N2FkV1BlZ05UTktTcE1qSF83V3FQTnd6enpBbHgtbzk?oc=5",
+      "source_url": "https://tribune.com.pk/story/2647399/karachi-police-arrest-house-help-for-triple-murder-in-pechs",
       "image_url": "/media/karachi-police-arrest-house-help-for-triple-murder-2027-01-01-11ce9d.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karachi-did-not-record-freezing-temperature-pmd-clarifies-2027-01-01-b5a1a6",
@@ -1802,7 +1815,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "arrangements-for-new-year-s-eve-finalised-in-2027-01-01-008b5b",
@@ -1819,18 +1833,19 @@
       "title_ur": "لاہور میں سال نو کی تقریبات کے انتظامات کو حتمی شکل دے دی گئی۔",
       "summary_en": "Arrangements for New Year’s Eve finalised in Lahore.",
       "summary_ur": "لاہور میں سال نو کی تقریبات کے انتظامات کو حتمی شکل دے دی گئی۔",
-      "body_en": "Arrangements for New Year’s Eve finalised in Lahore.",
+      "body_en": "LAHORE: The city administration has finalised security, traffic and logistical arrangements for the New Year celebrations at Liberty Chowk, Gulberg, saying the venue will be sealed at 6pm and adjoining roads closed to traffic from 8pm on Dec 31.\n\nThe celebrations will begin at 10pm on Thursday and continue until 12:07am on Jan 1, featuring fireworks, a musical programme, a countdown, a 360-degree stage, large LED screens and a laser show.\n\nThe arrangements were reviewed at a meeting presided over by chief minister’s advisor Zeeshan Malik, and attended by Lahore Deputy Commissioner retired Capt Ali Ijaz and DIG (Operations) Faisal Kamran.\n\nAccording to the administration, eight parking zones have been designated and a comprehensive traffic management plan, including phased arrangements for the dispersal of visitors, has been finalised. Separate arrangements will also be made for women and families.",
       "body_ur": "لاہور میں سال نو کی تقریبات کے انتظامات کو حتمی شکل دے دی گئی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GdnZrd2pxTjB3UHFuZWtpVHFOVFp3S0ZxWmVoV0pycDM0WnhLeW5yTFFhdVQ0dm9HNnltcjVaRzRPckJHRkRTaA?oc=5",
+      "source_url": "https://www.dawn.com/news/2054863",
       "image_url": "/media/arrangements-for-new-year-s-eve-finalised-in-2027-01-01-008b5b.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "new-year-s-eve-karachi-lahore-traffic-police-2027-01-01-869b53",
@@ -1848,18 +1863,19 @@
       "title_ur": "نئے سال کی شام: کراچی، لاہور ٹریفک پولیس نے سڑکیں بند کرنے، موڑ موڑنے کا اعلان کر دیا۔",
       "summary_en": "New Year's Eve: Karachi, Lahore traffic police announce road closures, diversions.",
       "summary_ur": "نئے سال کی شام: کراچی، لاہور ٹریفک پولیس نے سڑکیں بند کرنے، موڑ موڑنے کا اعلان کر دیا۔",
-      "body_en": "New Year's Eve: Karachi, Lahore traffic police announce road closures, diversions.",
+      "body_en": "Karachi traffic police announces one-way arrangements for people visiting Clifton, Bagh Ibn-e-Qasim and Sea View.\n\nThe Karachi and Lahore traffic police issued traffic advisories ahead of New Year celebrations on Thursday, announcing road closures, diversions and designated parking areas to facilitate people visiting popular public spots in the two cities.\n\nIn Karachi, the traffic police announced one-way arrangements and diversions for people visiting Clifton, Bagh Ibn-e-Qasim and Sea View. According to a traffic police press release, Sea View Road would remain one-way from McDonald's towards the Clock Tower during the night between December 31, 2026, and January 1, 2027. Traffic would not be allowed to travel from the Clock Tower towards McDonald's.\n\nVehicles travelling from McDonald's Sea View towards the Clock Tower would be directed towards Do Darya or routed via Khayaban-e-Ittehad and Ayesha Mosque towards Qayyumabad or Akhtar Colony. Traffic coming from Akhtar Colony would be diverted left at the Clock Tower towards Do Darya via Khayaban-e-Ittehad and Ayesha Mosque.",
       "body_ur": "نئے سال کی شام: کراچی، لاہور ٹریفک پولیس نے سڑکیں بند کرنے، موڑ موڑنے کا اعلان کر دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVlkOWRTT0NNQzhoaGpOSkVUdHVVcUF4czc4RE1TQnJlaTVGajZvNnVXQnZOSWRjWk9KbzdGV0JZb3RJWVdiN2hvZ3VKMV9YTFhOVkFRMmQwV3VMaHQ1eGJHTDdIa1gyUVZWWjVGLXBfTEg4eWRLbDU0dk9aUURYUjkxQXdrdkpKamQtMEFjWmlKRkRJWEU2Z2d6OWI0RW1tVk92ZnpUTlBINUlPbmxtaEIxV1Y?oc=5",
+      "source_url": "https://tribune.com.pk/story/2648274/new-years-eve-karachi-lahore-traffic-police-announce-road-closures-diversions",
       "image_url": "/media/new-year-s-eve-karachi-lahore-traffic-police-2027-01-01-869b53.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "lahore-new-year-celebrations-traffic-security-plan-announced-2027-01-01-e271ba",
@@ -1876,18 +1892,19 @@
       "title_ur": "لاہور نئے سال کی تقریبات | ٹریفک اور سیکورٹی پلان کا اعلان آج نیوز۔",
       "summary_en": "Lahore New Year Celebrations | Traffic & Security Plan Announced | Aaj News.",
       "summary_ur": "لاہور نئے سال کی تقریبات | ٹریفک اور سیکورٹی پلان کا اعلان آج نیوز۔",
-      "body_en": "Lahore New Year Celebrations | Traffic & Security Plan Announced | Aaj News.",
+      "body_en": "Major cities across Pakistan have finalized preparations to welcome New Year 2027 with grand celebrations. Officials in Islamabad, Lahore, Karachi, Peshawar, and Quetta arranged fireworks, concerts, and family festivals tonight. Simultaneously, police and traffic authorities issued comprehensive security and traffic plans to ensure public safety.\n\nIn Islamabad, Park View City will host a musical event featuring singers Ali Zafar and Asim Azhar. The evening includes a special midnight countdown alongside a vibrant fireworks display for attendees. Additionally, Capital Enclave on Islamabad Expressway arranged a free family event beginning at 7 pm. Visitors will enjoy food stalls, a children’s magic show, and grand midnight fireworks without registration.\n\nLahore has completed arrangements for fireworks at nine locations, including Liberty Market and Park View Society. The main celebration at Liberty features a DJ concert and a grand midnight fireworks show. Starting at 7:30 pm, traffic police will close routes toward Liberty from Kalma Chowk underpass. Authorities designated nine parking sites around Liberty, including Sunfort, Football Stadium, and LDA Plaza.\n\nIn Karachi, the city administration arranged a musical concert and fireworks at Bagh Ibne Qasim. Popular singers Urooj Fatima and Noor Bakhsh will perform live for attending families and crowds. Furthermore, Port Grand and Five Star Chowrangi in North Nazimabad will host festive fireworks displays. Meanwhile, Peshawar will celebrate officially at Arbab Niaz Stadium with concerts and bright midnight fireworks.",
       "body_ur": "لاہور نئے سال کی تقریبات | ٹریفک اور سیکورٹی پلان کا اعلان آج نیوز۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mVlFLM1d3UVpYdnZmaFNQaDl3SWpEWUtHVElNTWxQQUpUUUdNWVVrbGt3UnZ0b1UwZE44b25PbVJueFAyZ1RrcWlkTzTSAUxBVV95cUxNZlZRSzNXd1FaWHZ2ZmhTUGg5d0lqRFlLR1RJTU1sUEFKVFFHTVlVa2xrd1J2dG9VMGROOG9uT21SbnhQMmdUa3FpZE80?oc=5",
+      "source_url": "https://dailytimes.com.pk/1604530/major-pakistani-cities-finalize-new-year-celebrations-and-security-plans/",
       "image_url": "/media/lahore-new-year-celebrations-traffic-security-plan-announced-2027-01-01-e271ba.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "murree-rawalpindi-police-announce-new-year-traffic-plans-2027-01-01-dc43d1",
@@ -1904,18 +1921,19 @@
       "title_ur": "مری، راولپنڈی پولیس نے نئے سال کے ٹریفک پلان کا اعلان کر دیا۔",
       "summary_en": "Murree, Rawalpindi police announce New Year traffic plans.",
       "summary_ur": "مری، راولپنڈی پولیس نے نئے سال کے ٹریفک پلان کا اعلان کر دیا۔",
-      "body_en": "Murree, Rawalpindi police announce New Year traffic plans.",
+      "body_en": "Traffic police in Murree and Rawalpindi have prepared special traffic plans for New Year’s Eve 2027, deploying more than 1,080 personnel to manage traffic, prevent dangerous driving and facilitate visitors.\n\nMurree Traffic Police will deploy over 500 personnel across important roads, intersections, entry and exit points and tourist attractions. Authorities have also formed seven special squads and established 56 checking pickets to prevent one-wheeling.\n\nThe department has cancelled personnel leaves and announced a zero-tolerance policy against traffic violations. Chief Traffic Officer Munir Ahmed Hashmi said Mall Road would remain completely closed to all vehicles on New Year’s Eve.\n\nHe advised tourists and residents to use alternative routes and designated parking areas. Special squads will also assist visitors and respond to emergencies.",
       "body_ur": "مری، راولپنڈی پولیس نے نئے سال کے ٹریفک پلان کا اعلان کر دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FNGtRLXFnWHNDNVFBa1M3bkZrcHJhRkxNQVBMM0VNaWUwcjQwNmdfUWNNbmdrNmlTa0ZYZWpNamNjYkh0WG9uTQ?oc=5",
+      "source_url": "https://propakistani.pk/2026/12/31/special-traffic-plans-announced-for-new-years-eve-in-murree-and-rawalpindi/",
       "image_url": "/media/murree-rawalpindi-police-announce-new-year-traffic-plans-2027-01-01-dc43d1.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "traffic-warden-suspended-over-assault-2027-01-01-69e461",
@@ -1932,18 +1950,19 @@
       "title_ur": "تشدد پر ٹریفک وارڈن معطل۔",
       "summary_en": "Traffic warden suspended over assault.",
       "summary_ur": "تشدد پر ٹریفک وارڈن معطل۔",
-      "body_en": "Traffic warden suspended over assault.",
+      "body_en": "Video shows injured motorcyclist with blood-stained clothes.\n\nA City Traffic Police warden allegedly subjected a citizen to severe physical violence on Girja Road, leaving him bleeding and prompting angry reactions from passersby and other citizens.\n\nA video of the incident was recorded and sent to senior authorities. Taking notice of the matter, Chief Traffic Officer (CTO) Rawalpindi Farhan Aslam suspended the warden, issued him a charge sheet and ordered registration of a case against him.\n\nComplaints regarding alleged mistreatment of citizens by City Traffic Police personnel in Rawalpindi have continued to surface. Another incident of alleged misconduct and violence by a traffic warden against a citizen was reported on Girja Road.",
       "body_ur": "تشدد پر ٹریفک وارڈن معطل۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZdjdEVXpDNGZGakVMVF9mSXhBNlIzVmZmcFBJV3duMmZMQjA1el82dzE0R3pJZWZ4YjZPVlJNM1A0cXZVR3FaRHF0NkZBSkVMTzhWY3dIU18ydk9fTWJmSUJZc2NmWXNjTHBoYWRRRHgteU5lb1JEd1RnNlMxUlXSAYcBQVVfeXFMTTZvZmNzNEF0WlZtbjFvMVVEQWpVeVRVUFRyY3BKLUM2RmMxaW96REE4Z0FfWTBQU0s5YWlmU3FrN0tzUm5ucjdnQnB4V0hVMnd6aXdxd2tlXzN6OWtIYWhTUWU3US1aODB5MV9leXhGSHM1cDRkTlZ2RVlQUmRsTXZjRFRMc1dB?oc=5",
+      "source_url": "https://tribune.com.pk/story/2647744/traffic-warden-suspended-over-assault",
       "image_url": "/media/traffic-warden-suspended-over-assault-2027-01-01-69e461.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "islamabad-international-airport-history-institutions-and-traffic-data-2027-01-01-002aa8",
@@ -1966,12 +1985,13 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2RTVFpsNGJ1bkN3aDNid3plbVllNktDdnVxVDdCTzRZclJncktlMHJON081N3NLem00aGFyOVMzN2tMVm9sNE1qSU55TFV5dmZfUENueFk2RDBWS2VmSEo1anJwNEFLZGNfYS1UVmhGdjF0c01CZ3dOa056VEdTMG0taw?oc=5",
-      "image_url": "",
+      "image_url": "/media/islamabad-international-airport-history-institutions-and-traffic-data-2027-01-01-002aa8.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-s-khyber-pakhtunkhwa-records-60-percent-increase-2027-01-01-d08e3f",
@@ -2000,7 +2020,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "5-6-magnitude-earthquake-jolts-parts-of-khyber-2027-01-01-79050d",
@@ -2018,18 +2039,19 @@
       "title_ur": "5.6 شدت کے زلزلے کے جھٹکے خیبرپختونخوا کے کچھ حصوں میں - دی نیشن (پاکستان)۔",
       "summary_en": "5.6-magnitude earthquake jolts parts of Khyber Pakhtunkhwa - The Nation (Pakistan ).",
       "summary_ur": "5.6 شدت کے زلزلے کے جھٹکے خیبرپختونخوا کے کچھ حصوں میں - دی نیشن (پاکستان)۔",
-      "body_en": "5.6-magnitude earthquake jolts parts of Khyber Pakhtunkhwa - The Nation (Pakistan ).",
+      "body_en": "ISLAMABAD: A 5.6-magnitude earthquake jolted several parts of Khyber Pakhtunkhwa, including Lower Dir, Malakand, Peshawar, Mardan, Charsadda, Chitral and Swat, early Monday, triggering panic among residents who rushed out of their homes.\n\nThe earthquake was recorded at a depth of 225 kilometres, with its epicentre in Afghanistan's Hindu Kush region, according to the Pakistan Meteorological Department's (PMD) National Seismic Monitoring Centre.\n\nResidents came out of their homes while reciting the Kalma Tayyaba as tremors shook the affected areas. No casualties or damage to property had been reported so far.\n\nThe Hindu Kush region, which extends across parts of Afghanistan and neighbouring areas, is a frequent source of earthquakes felt in northwestern Pakistan.",
       "body_ur": "5.6 شدت کے زلزلے کے جھٹکے خیبرپختونخوا کے کچھ حصوں میں - دی نیشن (پاکستان)۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQU1hWmd5N192M1BWNjE5VUJrZk1ES0xZUVhfMDdqdkFwUE1KTl8xWDdQOFVNd0RoN1NEN2ZLSzVNenZHVXg0NGdkVHVDVVp5UGRObm1EMDYxLTVNd1dMM3IteW1yR19ZMWxjcFJZVXdCYzVta1dzZWRnMWhKQWpiTEpCc29SclJpaVdwd3JhVjdrS1hWbm1zVA?oc=5",
+      "source_url": "https://www.geo.tv/latest/696737-56-magnitude-earthquake-jolts-lower-dir-malakand-and-adjoining-areas",
       "image_url": "/media/5-6-magnitude-earthquake-jolts-parts-of-khyber-2027-01-01-79050d.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "ardc-vows-to-restore-peace-in-terrorism-hit-2027-01-01-3e107a",
@@ -2046,18 +2068,19 @@
       "title_ur": "اے آر ڈی سی نے کے پی میں دہشت گردی سے متاثرہ اضلاع میں امن بحال کرنے کا عزم کیا۔",
       "summary_en": "ARDC vows to restore peace in terrorism-hit districts in KP.",
       "summary_ur": "اے آر ڈی سی نے کے پی میں دہشت گردی سے متاثرہ اضلاع میں امن بحال کرنے کا عزم کیا۔",
-      "body_en": "ARDC vows to restore peace in terrorism-hit districts in KP.",
+      "body_en": "PESHAWAR: Area Representative and Development Council (ARDC) held its maiden meeting here on Tuesday and discussed elimination of terrorism, accelerating development, promoting public welfare and improving administrative affairs in the designated districts.\n\nThe meeting took place with the ARDC Chairman Engineer Shaukatullah in the chair and was also attended by vice chairman Malik Khan Marjan, additional chief secretary for the designated districts Muhammad Yahya Akhunzada, additional inspector general of police, adviser for Information, Area Development Secretariat, various administrative secretaries and members of the ARDC.\n\nAddressing a press conference regarding the decisions and proceedings of the first ARDC meeting, Adviser for Information, Area Development Secretariat, Mehmood Jan Babar, said that the meeting was of exceptional significance, as approximately 70pc of terrorist incidents in Pakistan occur in these 12 designated districts.\n\nHe emphasised that bringing all stakeholders together on a single platform was the need of the hour.",
       "body_ur": "اے آر ڈی سی نے کے پی میں دہشت گردی سے متاثرہ اضلاع میں امن بحال کرنے کا عزم کیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtYTZGbXpWaTVtdnl2OGNENEVJQjZpNmxXTXB3RHpacGNYcTZBOVJ5QnBBVTRrcU4waVRxRFR2WFJkcGxQNmJ4Rg?oc=5",
+      "source_url": "https://www.dawn.com/news/2054609/ardc-vows-to-restore-peace-in-terrorism-hit-districts-in-kp",
       "image_url": "/media/ardc-vows-to-restore-peace-in-terrorism-hit-2027-01-01-3e107a.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "3-killed-over-290-rescued-amid-kashmir-snowfall-2027-01-01-4603ad",
@@ -2075,18 +2098,19 @@
       "title_ur": "کشمیر میں برف باری کے دوران 3 افراد ہلاک، 290 سے زائد کو بچا لیا گیا۔",
       "summary_en": "3 killed, over 290 rescued amid Kashmir snowfall.",
       "summary_ur": "کشمیر میں برف باری کے دوران 3 افراد ہلاک، 290 سے زائد کو بچا لیا گیا۔",
-      "body_en": "3 killed, over 290 rescued amid Kashmir snowfall.",
+      "body_en": "The avalanche hit a village in Gurez subdivision of Bandipora early Saturday (Image Source: PTI).\n\nSrinagar, News 24 Digital: At least three people, including a 5-year-old child, were killed after an avalanche hit Bandipora district in Jammu and Kashmir early Saturday. Another 5-year-old girl was also reported missing following the deadly incident in Angayikot village in Gurez, Bandipora’s Department of Information & PR said in a post on X.\n\nAccording to reports, the victims were identified as 35-year-old Ashaya Begum, 21-year-old Nazeera Bano and 5-year-old Azan Khan, while the missing child has been named Shagufta Banoo. Officials said the snow slide also destroyed around seven to eight houses. “Snow clearance operations underway in Gurez Sub-Division to restore road connectivity and facilitate movement,” Bandipora DIPR said.\n\nSnow clearance operations underway in Gurez Sub-Division to restore road connectivity and facilitate movement.",
       "body_ur": "کشمیر میں برف باری کے دوران 3 افراد ہلاک، 290 سے زائد کو بچا لیا گیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QRGVtLUlJeGtJMlhRN2VJREtYbHYwNk5qOUVJaDJtMHdqeTB0VmtlTHVkRlBYcVAwc0VHSkxGYXJOdF9JaENHYw?oc=5",
+      "source_url": "https://news24online.com/india/jammu-kashmir-3-dead-5-year-old-girl-missing-after-avalanche-strikes-bandipora-damages-7-8-houses/966163/",
       "image_url": "/media/3-killed-over-290-rescued-amid-kashmir-snowfall-2027-01-01-4603ad.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "rain-snowfall-expected-in-western-upper-parts-from-2027-01-01-f54550",
@@ -2103,18 +2127,19 @@
       "title_ur": "آج سے مغربی اور بالائی علاقوں میں بارش اور برفباری کا امکان۔",
       "summary_en": "Rain, snowfall expected in western, upper parts from today.",
       "summary_ur": "آج سے مغربی اور بالائی علاقوں میں بارش اور برفباری کا امکان۔",
-      "body_en": "Rain, snowfall expected in western, upper parts from today.",
+      "body_en": "Pakistan is set to begin 2027 with a fresh spell of rain and snowfall across its western and upper regions as a westerly weather system approaches from Iran as the Pakistan Meteorological Department (PMD) forecasts precipitation from Friday night through Monday morning, January 4.\n\nThe system is expected to bring rain and snowfall to parts of Balochistan from Friday night, extending to Khyber-Pakhtunkhwa (K-P), Azad Jammu and Kashmir (Kashmir) and Gilgit-Baltistan (G-B) over the weekend.\n\nLight rain is also likely in Islamabad and parts of Punjab, while Murree may receive snowfall.\n\nHowever, most districts of Sindh are expected to remain cold and dry, although Karachi is bracing for stronger winds and a further intensification of the winter chill.",
       "body_ur": "آج سے مغربی اور بالائی علاقوں میں بارش اور برفباری کا امکان۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OZ2lCN3hGeGNrZmFINThrY0lObk5tX2RleEYzWE1xcFctR2o5bzY1RXZoc25lZ0J3R3JlSFFReVdCLVlsdGFmWTJFWVFENGRmX2hYQ0JB0gFWQVVfeXFMTk5naUI3eEZ4Y2tmYUg1OGtjSU5uTm1fZGV4RjNYTXFwVy1HajlvNjVFdmhzbmVnQndHcmVIUVF5V0ItWWx0YWZZMkVZUUQ0ZGZfaFhDQkE?oc=5",
-      "image_url": "",
+      "source_url": "https://tribune.com.pk/story/2648393/rain-snow-herald-2027-in-pakistan",
+      "image_url": "/media/rain-snowfall-expected-in-western-upper-parts-from-2027-01-01-f54550.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "rainfall-snow-predicted-across-parts-of-country-on-2027-01-01-60dc6b",
@@ -2131,18 +2156,19 @@
       "title_ur": "نئے سال پر ملک کے مختلف حصوں میں بارشوں اور برفباری کی پیشگوئی۔",
       "summary_en": "Rainfall, snow predicted across parts of country on new year.",
       "summary_ur": "نئے سال پر ملک کے مختلف حصوں میں بارشوں اور برفباری کی پیشگوئی۔",
-      "body_en": "Rainfall, snow predicted across parts of country on new year.",
+      "body_en": "The Pakistan Meteorological Department (PMD) has predicted rainfall and snow in the western and upper parts of the country starting January 1 (Friday), as the country prepares to welcome the new year.\n\nIn an advisory issued on Thursday, the Met Office said that a westerly wave is currently located over Iran and likely to enter western parts of the country on January 1.\n\nThe westerly wave is likely to grip upper parts of the country on January 2 and may persist till January 4, it added.\n\nUnder the influence of the system, weather is likely to remain cloudy with chances of rain in Islamabad, Rawalpindi, Attock, Jhelum, Chakwal, Murree, Narowal, Gujrat, Gujranwala and Mianwali on January 2 and January 3.",
       "body_ur": "نئے سال پر ملک کے مختلف حصوں میں بارشوں اور برفباری کی پیشگوئی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWTluVk1aTFVOT2JyQnZEUnVnUWN1Rnl2WnBfVjdoN1dlNnVCeG9jOEg5TzgyV3lDLTFKN29TbmhKdVNwZ1YxVXBjQjk1bTBiUFBqV0NCWFh0WXZqQXh4cUpzWWMxd0RhYm44RVJVLUxUbDBXbkVjWUZUdVhpeC1oSUlqUkFUVHlrQ2p0cmFmRmllVjhsWjc0?oc=5",
+      "source_url": "https://www.geo.tv/latest/697182-rainfall-snow-predicted-across-parts-of-country-on-new-year",
       "image_url": "/media/rainfall-snow-predicted-across-parts-of-country-on-2027-01-01-60dc6b.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "cold-wave-disrupts-life-in-balochistan-2027-01-01-b32fb5",
@@ -2159,18 +2185,19 @@
       "title_ur": "بلوچستان میں سردی کی لہر نے نظام زندگی درہم برہم کر دیا۔",
       "summary_en": "Cold wave disrupts life in Balochistan.",
       "summary_ur": "بلوچستان میں سردی کی لہر نے نظام زندگی درہم برہم کر دیا۔",
-      "body_en": "Cold wave disrupts life in Balochistan.",
+      "body_en": "QUETTA: A severe cold wave disrupted daily life in Quetta and parts of northern and central Balochistan on Sunday, keeping residents indoors as icy Siberian winds continued to sweep the region despite sunshine.\n\nTemperatures continued to fall across several districts following nearly 36 hours of freezing winds, with Kalat recording the lowest minimum temperature at minus 12 degrees Celsius over the past 24 hours.\n\nZiarat recorded minus 9.6°C, followed by Dalbandin at minus 6.5°C, while Quetta and Nokundi both recorded minus 5°C. Temperatures in Panjgur and Zhob fell to minus 2°C, while Khuzdar recorded minus 1°C.\n\nThe cold wave affected several areas, including Quetta, Kalat, Mastung, Ziarat, Pishin, Qila Abdullah, Chaman, Khanozai, Muslim Bagh and Harnai, where residents continued to face freezing conditions despite sunny weather.",
       "body_ur": "بلوچستان میں سردی کی لہر نے نظام زندگی درہم برہم کر دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fUG14QURLbnoxWFI4cGk3YksyN1FjN2pmZWxicTZjQVRtbENTVDFieDN2NmhybGVmSVE0dERYRS1qSWczVzZoOQ?oc=5",
+      "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=28_12_2026_005_004",
       "image_url": "/media/cold-wave-disrupts-life-in-balochistan-2027-01-01-b32fb5.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "over-25-000-road-accidents-killed-447-in-2027-01-01-bcd32c",
@@ -2199,7 +2226,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-s-two-front-battle-in-balochistan-2027-01-01-a2b62d",
@@ -2217,18 +2245,19 @@
       "title_ur": "بلوچستان میں پاکستان کی دو محاذ جنگ۔",
       "summary_en": "Pakistan’s two-front battle in Balochistan.",
       "summary_ur": "بلوچستان میں پاکستان کی دو محاذ جنگ۔",
-      "body_en": "Pakistan’s two-front battle in Balochistan.",
+      "body_en": "New Delhi, Dec 30 (IANS) The year 2026 has been one of the worst for Pakistan’s security forces. Far from containing attacks, the country has witnessed a 54 per cent surge in strikes by various groups fighting the Pakistani security forces. Annual monitoring data show that Pakistan recorded 1,643 attacks and 1,565 fatalities across the country in 2026.\n\nSecurity personnel accounted for the highest number of deaths, with 759 fatalities. Another 724 civilians and 82 peace committee members were killed in the violence.\n\nAn Intelligence Bureau official said the nature of the attacks had changed significantly. Outfits operating in Khyber Pakhtunkhwa (KP) and Balochistan, which have witnessed the maximum number of strikes, have increasingly targeted security personnel and local intermediaries.\n\n“These groups are not carrying out remote attacks. They are taking on the security apparatus directly and targeting police and army personnel in coordinated and well-planned strikes,” the official said.",
       "body_ur": "بلوچستان میں پاکستان کی دو محاذ جنگ۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMklOaXVXX1NwSzE3TXh0aFZrZ29jMkRScjQzWmRCWnEycDl3OE9YT0Fpb2ktTHFCSklMUllheUp0OTBPWnAxdzY0ZkIyV0Vxa2pmQ1I5anppVHprLXUtREU2V2dMb3Fta1JqWVZJVEF5c0lWTDMtM0YzQUU5UG5sMGNPcWFJcHh3SEU2R01wY2xFQ1FPNk9CQTFVdkpVVGUwcFgycDZrLVYwWEZY0gGzAUFVX3lxTE9iNmlGMllKSE1zdG1IcUJMQ2QyZ2RjODZOT3F0c3diRkQwTEVaYnFVRDJ3Ny1sVExnZG1xZzYxc29oQ0xfbjZLUm1PZEZvZVByc19xNDluVGlGRENWOVFINndBUlM3QjItZ184ZmdWY3dwR1pEcldTSmVhSkFLZDUyMVpFQWVpODl4ZmRWbjVFcGRfcmtxVXVBcG9zQzQ0NVRxSlhuZmhybU5kd0RYV3VEc1gw?oc=5",
+      "source_url": "https://ianslive.in/2026-proves-a-nightmare-for-pakistans-security-forces-as-militant-attacks-surge-54-per-cent--20261230112324",
       "image_url": "/media/pakistan-s-two-front-battle-in-balochistan-2027-01-01-a2b62d.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-steps-up-rescue-efforts-after-deadly-snowfall-2027-01-01-96401a",
@@ -2258,7 +2287,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes-2027-01-01-6ab5cc",
@@ -2288,7 +2318,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "nha-keeps-key-highways-in-kp-gb-open-2027-01-01-18105f",
@@ -2305,18 +2336,19 @@
       "title_ur": "این ایچ اے نے برف باری کے دوران کے پی، جی بی میں اہم شاہراہیں کھلی رکھی ہیں۔ جگلوٹ سکردو روڈ بند۔",
       "summary_en": "NHA keeps key highways in KP, GB open amid snowfall; Jaglot-Skardu Road closed.",
       "summary_ur": "این ایچ اے نے برف باری کے دوران کے پی، جی بی میں اہم شاہراہیں کھلی رکھی ہیں۔ جگلوٹ سکردو روڈ بند۔",
-      "body_en": "NHA keeps key highways in KP, GB open amid snowfall; Jaglot-Skardu Road closed.",
+      "body_en": "ISLAMABAD: The National Highway Authority (NHA) continues its full-scale snow clearance and road restoration operations across Khyber Pakhtunkhwa (KP) and Gilgit-Baltistan (GB) amid persistent snowfall and landslides, ensuring maximum possible connectivity and public safety.\n\nIntermittent snowfall continues in Lowari Tunnel, Chitral, Swat, and Shangla. NHA field formations, equipped with heavy machinery, manpower, and emergency resources, remain actively deployed across the region to keep traffic moving.\n\nAs a result, all key national highways under the NHA KP Region—including N-45 (Lowari Tunnel and Chitral), N-145 (up to 60 km), N-95, and N-90—are currently open to traffic.\n\nAlongside snow clearance, construction of bridges on N-95, launching of a steel bridge at Alpuri on N-90, and anti-encroachment as well as debris removal operations on N-45 are also progressing steadily.",
       "body_ur": "این ایچ اے نے برف باری کے دوران کے پی، جی بی میں اہم شاہراہیں کھلی رکھی ہیں۔ جگلوٹ سکردو روڈ بند۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzh2d1JhbmpNYVdwamZ2cDVmYTlDY3NWeEN5aFNVYmhrZ2lXYnNLc2s0TkFEY2I3MjZNNU1kMi1PS3R5VVd4WWZUTWF0b0c1VERaM0I2OGpnaG5fX0JqNUJ1LU9ZYlZ2cEVLNll1NHJHRFNjY3dtQ3hRLUpqUXlvM0hGZGVfUFgxYnFsUE55SUZmWWdKcDBNSHBZMkNVM2hoajBYQy1meG1IOWtxQTZxSzVPaFE3ODVv?oc=5",
+      "source_url": "https://arynews.tv/nha-sustains-full-scale-snow-clearance-across-kp-and-gb",
       "image_url": "/media/nha-keeps-key-highways-in-kp-gb-open-2027-01-01-18105f.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "pakistan-army-fwo-civil-administration-continue-restoration-work-2027-01-01-2186d9",
@@ -2346,7 +2378,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "karakoram-highway-blocked-as-snow-halts-gilgit-baltistan-2027-01-01-8e54d5",
@@ -2364,18 +2397,19 @@
       "title_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
       "summary_en": "Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan.",
       "summary_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
-      "body_en": "Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan.",
+      "body_en": "The snow stopped on Monday. For families in the high valleys of Astore, the hard part began after that, with no road out and very little power.\n\nGILGIT: Four days of heavy snowfall in Gilgit-Baltistan have killed three people in Astore district and left thousands stranded, as rescue teams work to open the roads to mountain villages.\n\nA mother and her son died when an avalanche hit their house in Parashing. Another man was killed in the Gorikot area on Sunday. Upper parts of Astore, including Minimarg, Chilum and Kamri, received between eight and 10 feet of snow, and residents said it was more than they had seen since 1981.\n\nBaltistan had its heaviest snow in 18 years, with about six feet in the higher areas. Gilgit city saw its first snowfall in three years.",
       "body_ur": "گلگت بلتستان میں برف باری کے باعث شاہراہ قراقرم بلاک۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5",
+      "source_url": "https://www.lhrtimes.com/2026/12/29/gilgit-baltistan-snowfall-astore-avalanche-karakoram-highway-stranded/",
       "image_url": "/media/karakoram-highway-blocked-as-snow-halts-gilgit-baltistan-2027-01-01-8e54d5.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "snow-clearance-continues-on-karakoram-highway-at-passu-2027-01-01-5a12c7",
@@ -2404,7 +2438,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "malaysians-return-to-cash-amid-digital-payment-disruptions-2027-01-01-49370b",
@@ -2483,9 +2518,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkMzLURIYTJIWkJFWTBKeEE1cVdEdEhST2QyTlBmSDJseVJPMTV2R3RaYmZnWTNnSkhOVkxvSVItZFU4eUp5QnBlV0RVN1hYZUZUb191dVZiRW5FX2NUNEx0X3c5TVlCQkFUVDJRVEZsYkw5MHJNc3lwMnlsanhyV3VXYWN2dmIxOXdXV19zXzJsX0RFOFpFYUJ5cnNZUGJlX3l0UVA0dXNpYU1LRWctUWFfanhYQ3FRNlk3eU9ITTZNZDFkOThFV2ZPZE1nLVdMODl4NFk4M1J0Nlo3NFHSAd4BQVVfeXFMT0JDMy1ESGEySFpCRVkwSnhBNXFXRHRIUk9kMk5QZkgybHlSTzE1dkd0WmJmZ1kzZ0pITlZMb0lSLWRVOHlKeUJwZVdEVTdYWGVGVG9fdXVWYkVuRV9jVDRMdF93OU1ZQkJBVFQyUVRGbGJMOTByTXN5cDJ5bGp4cld1V2FjdnZiMTl3V1dfc18ybF9ERThaRWFCeXJzWVBiZV95dFFQNHVzaWFNS0VnLVFhX2p4WENxUTZZN3lPSE02TWQxZDk4RVdmT2RNZy1XTDg5eDRZODNSdDZaNzRR?oc=5",
-      "image_url": "",
+      "image_url": "/media/malaysia-s-care-economy-from-invisible-burden-to-2027-01-01-85896c.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "markets"
       ]
@@ -3469,9 +3504,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmc0p5cC1VUG03ajNDdU0wS3V6OE45TE9vdDRFYU1wVS1Hb1M4aVVNVHlHVnlLNVNFT0ZkTmpXQUhPdjIzWHFFOWN5NWdrRkZJb3hxZ0xRdElabmdTWmpXWC1xM1loY0gxZGc?oc=5",
-      "image_url": "",
+      "image_url": "/media/norway-labour-taxation-economy-2027-01-01-3f38d7.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "markets"
       ]
@@ -3973,9 +4008,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZjUxS3h4YUdxR2ZVdG1oYWUwVUwtYzhrWkdVY0Fmekt4ZmRnUjRpTzJQck9KUHFzTzc3QTV6bTZrX0ZXaWRrdHMxNTBHNUh4eEtTdVB0NFRjZTBZMEtBZzR3Tk03cFpTdUtBTDNpWVVEd2RhOFVnRWxuNm9aMEZBemptS0sxQThk?oc=5",
-      "image_url": "",
+      "image_url": "/media/las-vegas-faces-new-year-s-rain-flooding-2027-01-01-7c46ca.webp",
       "image_is_ai": false,
-      "image_note": "",
+      "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "wire"
       ]

@@ -1,16 +1,16 @@
 {
-  "timestamp": "2027-01-01 10:45:26 PKT",
+  "timestamp": "2027-01-01 10:47:22 PKT",
   "passes": [
     {
       "pass": 1,
       "total_stories": 1105,
       "blocked_red_line": 0,
-      "prose_and_desk_fixes": 3,
-      "web_hydrated_articles": 15,
+      "prose_and_desk_fixes": 0,
+      "web_hydrated_articles": 19,
       "gemini_expanded_articles": 0,
-      "images_repaired": 135,
-      "urdu_repaired": 144,
-      "remaining_missing_images": 9,
+      "images_repaired": 7,
+      "urdu_repaired": 0,
+      "remaining_missing_images": 0,
       "remaining_missing_urdu": 2
     },
     {
@@ -20,9 +20,9 @@
       "prose_and_desk_fixes": 0,
       "web_hydrated_articles": 0,
       "gemini_expanded_articles": 0,
-      "images_repaired": 2,
+      "images_repaired": 0,
       "urdu_repaired": 0,
-      "remaining_missing_images": 7,
+      "remaining_missing_images": 0,
       "remaining_missing_urdu": 2
     },
     {
@@ -34,7 +34,7 @@
       "gemini_expanded_articles": 0,
       "images_repaired": 0,
       "urdu_repaired": 0,
-      "remaining_missing_images": 7,
+      "remaining_missing_images": 0,
       "remaining_missing_urdu": 2
     }
   ]
