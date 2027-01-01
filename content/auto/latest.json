@@ -1,7 +1,36 @@
 {
-  "generated_at": "2027-01-01 07:39 PKT",
-  "total_archive": 1089,
+  "generated_at": "2027-01-01 10:45 PKT",
+  "total_archive": 1105,
   "stories": [
+    {
+      "id": "psx-equities-start-2027-on-positive-note-kse-2027-01-01-ec191e",
+      "slug": "psx-equities-start-2027-on-positive-note-kse-2027-01-01-ec191e",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "PSX: equities start 2027 on positive note, KSE-100 gains nearly 300 points.",
+      "title_ur": "",
+      "summary_en": "The Pakistan Stock Exchange (PSX) commenced its first trading session of the year on a positive note, with the benchmark KSE-100 Index gaining nearly 300 points during the opening minutes of trading on Friday. At 9:50am, the benchmark index hovered at 168,548.27, up 293.53 points or 0.17%.",
+      "summary_ur": "",
+      "body_en": "The Pakistan Stock Exchange (PSX) commenced its first trading session of the year on a positive note, with the benchmark KSE-100 Index gaining nearly 300 points during the opening minutes of trading on Friday.\n\nAt 9:50am, the benchmark index hovered at 168,548.27, up 293.53 points or 0.17%.\n\nBuying was observed in key sectors, including automobile assemblers, commercial banks, oil and gas exploration companies, OMCs and power generation. Index-heavy stocks, including HUBCO, MARI, OGDC, PPL, PSO, MCB, MEBL, NBP and UBL, traded in the green.\n\nOn Thursday, PSX closed the final trading session of calendar year 2026 in positive territory as late buying in select heavyweight stocks, likely driven by year-end portfolio rebalancing, lifted the market amid increased trading activity. The benchmark KSE-100 Index advanced by 1,193.91 points, or 0.71%, to close at 168,254.75 points.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456305/psx-equities-start-2027-on-positive-note-kse-100-gains-nearly-300-points",
+      "image_url": "https://i.brecorder.com/large/2027/01/01100728274f59d.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
     {
       "id": "ssom-ghni-cnergy-lead-kse-100-gainers-in-2027-01-01-abc12e",
       "slug": "ssom-ghni-cnergy-lead-kse-100-gainers-in-2027-01-01-abc12e",
@@ -12,7 +41,7 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "SSOM, GHNI, CNERGY lead KSE-100 gainers in 2026.",
       "title_ur": "",
       "summary_en": "KARACHI: S.S. Oil Mills Limited (SSOM), Ghandhara Industries Limited (GHNI) and Cnergyico PK Limited (CNERGY) emerged as the top three performers in the benchmark KSE-100 Index in 2026, with total returns of 68 percent, 41 percent and 38 percent, respectively.",
@@ -41,7 +70,7 @@
         "Islamabad"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Umair Arif wins 'Scottish Junior Open Squash Championship 2026.",
       "title_ur": "",
       "summary_en": "LAHORE: Pakistan’s rising squash star and BARD Foundation Fellow, Umair Arif, has made the nation proud by winning the Boys’ Under-19 title at the Scottish Junior Open Squash Championship 2026.",
@@ -70,7 +99,7 @@
         "Islamabad"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Pakistan, India urged to release jailed fishermen.",
       "title_ur": "",
       "summary_en": "KARACHI: Fisherfolk and civil society organisations in Pakistan and India have urged both governments to release all imprisoned fishermen, calling for urgent humanitarian measures following the death of a Pakistani fisherman in an Indian jail.",
@@ -98,7 +127,7 @@
         "Lahore"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Punjab plans 209 Ramazan Bazaars, 425 Dastarkhwans for 2027.",
       "title_ur": "",
       "summary_en": "LAHORE: The Punjab government has planned to establish 209 Sahulat Bazaars across the province during Ramazan 2027, up from 74 currently, while 425 Ramazan Dastarkhwans will also be set up to provide relief to people during the holy month.",
@@ -126,7 +155,7 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Sindh governor offers support to foreign investors.",
       "title_ur": "",
       "summary_en": "KARACHI: Sindh Governor Syed Muhammad Nehal Hashmi has assured foreign investors of every possible assistance. The Governor’s House will act as a bridge between the government and the investment community to promote economic activity.",
@@ -154,7 +183,7 @@
         "Peshawar"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "PHC seeks record of bank guarantees encashment in tax recovery case.",
       "title_ur": "",
       "summary_en": "PESHAWAR: Peshawar High Court (PHC)has directed petitioners representing 14 industrial units in the former tribal districts to place on record previous court orders and relevant documents concerning the alleged encashment of bank guarantees despite interim protective orders issued by the court.",
@@ -182,7 +211,7 @@
         "Lahore"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "PDWP approves 19 development schemes worth Rs123bn.",
       "title_ur": "",
       "summary_en": "LAHORE: The Provincial Development Working Party (PDWP) has approved 19 development schemes worth Rs123.248 billion across various sectors in Punjab, including urban infrastructure, road construction, municipal services and institutional development.",
@@ -201,28 +230,83 @@
       ]
     },
     {
-      "id": "rs300m-quetta-customs-warehouse-scandal-panel-questions-accountability-2027-01-01-50cb5f",
-      "slug": "rs300m-quetta-customs-warehouse-scandal-panel-questions-accountability-2027-01-01-50cb5f",
-      "desk": "MARKETS",
+      "id": "iran-ready-for-war-as-trump-weighs-fresh-2027-01-01-a86e7f",
+      "slug": "iran-ready-for-war-as-trump-weighs-fresh-2027-01-01-a86e7f",
+      "desk": "WIRE",
       "platform": "",
-      "region": "Islamabad",
+      "region": "New York",
       "cities": [
-        "Islamabad",
-        "Quetta"
+        "New York"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "Rs300m Quetta Customs warehouse scandal: Panel questions accountability of officials.",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "Iran ready for war as Trump weighs fresh strikes.",
       "title_ur": "",
-      "summary_en": "ISLAMABAD, December 31, 2026: A Senate panel questioned the process of accountability of senior officials in the Rs300 million Quetta Customs warehouse scandal and given the Federal Board of Revenue (FBR) three weeks to rationalise the controversial mobile phone taxation mechanism, amid growing.",
+      "summary_en": "Araghchi says armed forces are ‘loaded and locked’ for confrontation, warns of wider regional fallout Iranian army reports strikes on 13 vessels in Strait of Hormuz MINAB: Iran’s foreign minister on Thursday warned that Tehran was “loaded and locked” after reports that US President Donald Trump.",
       "summary_ur": "",
-      "body_en": "ISLAMABAD, December 31, 2026: A Senate panel questioned the process of accountability of senior officials in the Rs300 million Quetta Customs warehouse scandal and given the Federal Board of Revenue (FBR) three weeks to rationalise the controversial mobile phone taxation mechanism, amid growing concerns over weak institutional oversight and excessive financial burdens on consumers.\n\nThe Senate body also passed the Federal Public Service Commission (Amendment) Bill, 2026, moved by Senator Mohammad Abdul Qadir.\n\nThe Senate Standing Committee on Cabinet Secretariat met here on Thursday with Senator Rana Mahmood-ul-Hassan in the chair.\n\nThe committee discussed measures to curb illegal SIM issuance and excessive eSIM charges.",
+      "body_en": "Araghchi says armed forces are ‘loaded and locked’ for confrontation, warns of wider regional fallout Iranian army reports strikes on 13 vessels in Strait of Hormuz.\n\nMINAB: Iran’s foreign minister on Thursday warned that Tehran was “loaded and locked” after reports that US President Donald Trump was considering a fresh wave of attacks against the country, saying its armed forces were prepared to respond to any new strikes.\n\nForeign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America’s Gulf allies in the early weeks of the war, would respond to any renewed aggression.\n\n“We have heard that there could be another round of strikes against Iran,” Araghchi told reporters in the southern city of Minab.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456297/rs300m-quetta-customs-warehouse-scandal-panel-questions-accountability-of-officials",
-      "image_url": "https://i.brecorder.com/large/2025/11/690e927194202.jpg",
+      "source_url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes",
+      "image_url": "https://i.dawn.com/large/2025/06/1319504737925af.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "2-killed-24-injured-by-aerial-firing-during-2027-01-01-7f6dcc",
+      "slug": "2-killed-24-injured-by-aerial-firing-during-2027-01-01-7f6dcc",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "2 killed, 24 injured by aerial firing during New Year's Eve in Karachi.",
+      "title_ur": "",
+      "summary_en": "KARACHI: At least two people were killed and 24 were injured in aerial firing incidents during New Year’s Eve celebrations in the metropolis, police said on Friday. Incidents of aerial firing are a routine occurrence on occasions such as Independence Day and New Year’s Eve.",
+      "summary_ur": "",
+      "body_en": "KARACHI: At least two people were killed and 24 were injured in aerial firing incidents during New Year’s Eve celebrations in the metropolis, police said on Friday.\n\nIncidents of aerial firing are a routine occurrence on occasions such as Independence Day and New Year’s Eve. Last year, 28 people were wounded in celebratory firing on New Year’s Eve. The year before that, over two dozen citizens were wounded in aerial firing.\n\nAccording to information shared by Karachi Additional Inspector General Azad Khan with Dawn , the two people who died were from East District and Central District. Police had also arrested 116 individuals in connection with aerial firing and recovered 109 weapons, he said.\n\nA day earlier, ahead of the celebrations, Khan visited various locations in District South to review security arrangements, according to a statement issued by his office.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
+      "image_url": "https://i.dawn.com/large/2027/01/011036316b3a541.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "petrol-price-raised-by-rs2-per-litre-diesel-2027-01-01-d504d9",
+      "slug": "petrol-price-raised-by-rs2-per-litre-diesel-2027-01-01-d504d9",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2.",
+      "title_ur": "",
+      "summary_en": "The government on Friday increased the price of petrol by Rs2 per litre and reduced that of high-speed diesel (HSD) by the same amount.",
+      "summary_ur": "",
+      "body_en": "The government on Friday increased the price of petrol by Rs2 per litre and reduced that of high-speed diesel (HSD) by the same amount.\n\nThe prices are applicable for Jan 1 (Friday), according to a notification issued by the Oil and Gas Regulatory Authority (Ogra).\n\nFollowing the revision, petrol will cost Rs308 per litre, while HSD will cost Rs309 per litre.\n\nPetrol is mainly used in private transport, small vehicles, rickshaws and two-wheelers, and changes in its price affect the middle and lower-middle classes.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2055008/petrol-price-raised-by-rs2-per-litre-diesel-rate-cut-by-rs2",
+      "image_url": "https://i.dawn.com/large/2026/12/312027467c8fe94.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -230,90 +314,31 @@
       ]
     },
     {
-      "id": "reddit-people-are-begging-for-one-of-2026-s-2027-01-01-e12ce2",
-      "slug": "reddit-people-are-begging-for-one-of-2026-s-2027-01-01-e12ce2",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "Srinagar",
+      "id": "probe-ordered-into-newborn-s-death-in-rat-2027-01-01-921616",
+      "slug": "probe-ordered-into-newborn-s-death-in-rat-2027-01-01-921616",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
       "cities": [
-        "Srinagar"
+        "Islamabad"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "Probe ordered into newborn’s death in ‘rat attack’ at Khairpur hospital.",
       "title_ur": "",
-      "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "summary_en": "SUKKUR: An inquiry into the death of a newborn at the Lady Willingdon Hospital, Khairpur, was initiated on Thursday after the parents and relatives of the baby alleged that the infant was bitten to death by rats in the hospital’s Neonatal Intensive Care Unit (NICU) on Tuesday (Dec 29).",
       "summary_ur": "",
-      "body_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "body_en": "SUKKUR: An inquiry into the death of a newborn at the Lady Willingdon Hospital, Khairpur, was initiated on Thursday after the parents and relatives of the baby alleged that the infant was bitten to death by rats in the hospital’s Neonatal Intensive Care Unit (NICU) on Tuesday (Dec 29).\n\nThe probe was ordered by the Khairpur Medical College (Civil) Hospital’s medical superintendent on a directive of the Teaching Hospital Management Board Chairman, Prof Dr Javed Ahmed Phulpoto.\n\nA four-member inquiry committee was set up which is led by Prof Dr Zulfiqar Ali Shah (the head of the hospital’s surgical department), with Dr Tabassum Saleem, Dr Syed Najaf Ali Shah and Dr Sheeraz Ali Nawaz being its members.\n\nThe affected couple and their relatives held a noisy demonstration after the baby’s body was handed over to them and claimed that there were marks of stitching on one arm of the newborn.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk9TYjVzSlpSLU14UTloYkdVZjI3dUhRMkxFWkVBZm5IajdxeDRFWFI5c2NTNTM1cXUxQU1TRm9ncmVGdUZiQVh0eDVOS3hPM1dta2hhLUowVURjYzB3MXdFX1NrT0JseDBuZERXOE95TzJ3VlhPVWdSZG55aW5rVkhVSFhwUjdXNEp2Nkh4T1NSbGd5TG9EUWRIVVE2cHM?oc=5",
-      "image_url": "",
+      "source_url": "https://www.dawn.com/news/2055094/probe-ordered-into-newborns-death-in-rat-attack-at-khairpur-hospital",
+      "image_url": "https://i.dawn.com/large/2019/01/5c2b300a84b9b.jpg",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-01-f6c846",
-      "slug": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-01-f6c846",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "Srinagar",
-      "cities": [
-        "Srinagar"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
-      "title_ur": "",
-      "summary_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
-      "summary_ur": "",
-      "body_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSHd4Sk5oUDZGWDhMMDF4NW4tZFFMaERORThzYkljRncyZkR4NFU0aDN2LWpJVXpNMGJNN1hkVnBJRVZubTdHSmxCdC1lTVN2X29PMzJsc1BPVGhYaElQUkN4eE9wc0h3VnBINS1NY25iSjZJYzRwbkdMZVJCRE1KUG1vY0FwMlNwc3ExdjRRbUYzeG44elk0WDRsaE9ORzBFM0tpbzFmVGRQYTNMSURhRFRuOVhqX2FwUjI4OWloQkVXaTlYR0RTZTNiOGdGQk1sc19sOEdka3XSAd4BQVVfeXFMUC0zVjBIYWhyajhzbENvQURuT1Rjbm5YQ3BFdW1VOUpLVXVKcll0dURkcnBQRG95TGVhOE1kMVB1TnN3TFRZSmpfVUpPM0duZ1AzWHdmQ1hmUmJ1cHBYWE15dGF5SjJZbkZ0SWtvWE5sc1hjMm5WS1VnNjFIWGZwdmRCSUpNMVhBR1pDZ3A4TEpTWkpYdC1UQUJLQTJiXzMteVNnR3dBZkZOODJJd3ZXZk1jZHYwWFhKeThxQVczcmFFN2htc05zTFBpRGZNSVJvM0lZQS1PQlpqNHZZbU1R?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "reddit-the-rh-cloud-couch-costs-over-8-000-2027-01-01-0390ea",
-      "slug": "reddit-the-rh-cloud-couch-costs-over-8-000-2027-01-01-0390ea",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "Srinagar",
-      "cities": [
-        "Srinagar"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
-      "title_ur": "",
-      "summary_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
-      "summary_ur": "",
-      "body_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyY000WE14Y281V0pCdVBGak5jV3lKVWxuRWtTNkY3bzlXcWxTcmY3Zm80TmtuVXAzOGVya3dBM3I0S3hQUWxGcDJTX1dkT0pOVDRMOVZLaHFlYkZ1Nm1wV01PU1JvVnFDakdWcGczbzkzdw?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
+        "wire"
       ]
     },
     {
@@ -326,7 +351,7 @@
         "New York"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
       "title_ur": "",
       "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
@@ -355,7 +380,7 @@
         "New York"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
       "title_ur": "",
       "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
@@ -384,7 +409,7 @@
         "New York"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
       "title_ur": "",
       "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
@@ -404,8 +429,95 @@
       ]
     },
     {
-      "id": "x-england-cold-health-alert-who-is-most-at-2027-01-01-4e2e59",
-      "slug": "x-england-cold-health-alert-who-is-most-at-2027-01-01-4e2e59",
+      "id": "reddit-people-are-begging-for-one-of-2026-s-2027-01-01-e12ce2",
+      "slug": "reddit-people-are-begging-for-one-of-2026-s-2027-01-01-e12ce2",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "Srinagar",
+      "cities": [
+        "Srinagar"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "title_ur": "",
+      "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "summary_ur": "",
+      "body_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk9TYjVzSlpSLU14UTloYkdVZjI3dUhRMkxFWkVBZm5IajdxeDRFWFI5c2NTNTM1cXUxQU1TRm9ncmVGdUZiQVh0eDVOS3hPM1dta2hhLUowVURjYzB3MXdFX1NrT0JseDBuZERXOE95TzJ3VlhPVWdSZG55aW5rVkhVSFhwUjdXNEp2Nkh4T1NSbGd5TG9EUWRIVVE2cHM?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-01-f6c846",
+      "slug": "reddit-reddit-ceo-explains-why-21-year-olds-need-2027-01-01-f6c846",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "Srinagar",
+      "cities": [
+        "Srinagar"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
+      "title_ur": "",
+      "summary_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
+      "summary_ur": "",
+      "body_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSHd4Sk5oUDZGWDhMMDF4NW4tZFFMaERORThzYkljRncyZkR4NFU0aDN2LWpJVXpNMGJNN1hkVnBJRVZubTdHSmxCdC1lTVN2X29PMzJsc1BPVGhYaElQUkN4eE9wc0h3VnBINS1NY25iSjZJYzRwbkdMZVJCRE1KUG1vY0FwMlNwc3ExdjRRbUYzeG44elk0WDRsaE9ORzBFM0tpbzFmVGRQYTNMSURhRFRuOVhqX2FwUjI4OWloQkVXaTlYR0RTZTNiOGdGQk1sc19sOEdka3XSAd4BQVVfeXFMUC0zVjBIYWhyajhzbENvQURuT1Rjbm5YQ3BFdW1VOUpLVXVKcll0dURkcnBQRG95TGVhOE1kMVB1TnN3TFRZSmpfVUpPM0duZ1AzWHdmQ1hmUmJ1cHBYWE15dGF5SjJZbkZ0SWtvWE5sc1hjMm5WS1VnNjFIWGZwdmRCSUpNMVhBR1pDZ3A4TEpTWkpYdC1UQUJLQTJiXzMteVNnR3dBZkZOODJJd3ZXZk1jZHYwWFhKeThxQVczcmFFN2htc05zTFBpRGZNSVJvM0lZQS1PQlpqNHZZbU1R?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-here-s-reddit-nfl-football-commanders-vs-vikings-2027-01-01-d45406",
+      "slug": "reddit-here-s-reddit-nfl-football-commanders-vs-vikings-2027-01-01-d45406",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "Srinagar",
+      "cities": [
+        "Srinagar"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "+!+^Here's Reddit NFL Football Ｓｔｒｅａｍｓ – Commanders vs Vikings….",
+      "title_ur": "",
+      "summary_en": "+!+^Here's Reddit NFL Football Ｓｔｒｅａｍｓ – Commanders vs Vikings….",
+      "summary_ur": "",
+      "body_en": "+!+^Here's Reddit NFL Football Ｓｔｒｅａｍｓ – Commanders vs Vikings….",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHlZVzA1RWcxUlFfSGZHRVRIZ0NtMVZ1TjJDejkyczZhaE4wcDJGUS14NXJ2T29BRnI5TWxJR2Zyd1VsVlhicnhrZHZRQmhULWYzYlpRWTliUXItYmxtcUE3OWgzY2VWdHk5eXV5dGNkRThRLXBrUVpvenU0RXAwV1pGX1pNbFozdHppZQ?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "x-heavy-snow-hailstorms-lash-northern-india-in-weather-2027-01-01-1afcb5",
+      "slug": "x-heavy-snow-hailstorms-lash-northern-india-in-weather-2027-01-01-1afcb5",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
@@ -413,17 +525,17 @@
         "Srinagar"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "Heavy snow hailstorms lash northern India in weather warning.",
       "title_ur": "",
-      "summary_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
+      "summary_en": "Heavy snow hailstorms lash northern India in weather warning.",
       "summary_ur": "",
-      "body_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
+      "body_en": "Heavy snow hailstorms lash northern India in weather warning.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVh5UW90Nkpjd2VVMG81R2doelhiTl9iTkpCMVBncFJLQTRWWnVMdnNyT0JTT1RsX0twM2JIRTdnY1pXbTBzRUdxOUFGNThMaGhhMk83WjFWZ3F6ZzFwcGFFekh2MzdwMElCM2ljY0llQThSN2FMMS1ENm5HUkYtVk9ndTd6Zk1uZUxlYzNfY3FRZGtZOVFsWmhFNA?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSk1TZGYtRDUyNXY1YmlvMS1fOFYtVnZHNjM1c0RIUzM4aUthVEYxQ1hYQVUtOG0tU012QzJlYS1TQ1lwQ19FR2pJV01kOXhuaVpSQ1VkZHJoSE5iT0J3RXAweWhQRnkwZnRWZ3EzX3pQbjR4bmtmQ2xScEgxOEZmYzI5cWJmVjR5RkszTTJTLUNtUjBDTFE?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -442,7 +554,7 @@
         "Srinagar"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -462,8 +574,8 @@
       ]
     },
     {
-      "id": "x-season-s-first-major-snowfall-brings-kashmir-to-2027-01-01-a6622b",
-      "slug": "x-season-s-first-major-snowfall-brings-kashmir-to-2027-01-01-a6622b",
+      "id": "x-england-cold-health-alert-who-is-most-at-2027-01-01-4e2e59",
+      "slug": "x-england-cold-health-alert-who-is-most-at-2027-01-01-4e2e59",
       "desk": "SOCIAL",
       "platform": "X",
       "region": "Srinagar",
@@ -471,17 +583,17 @@
         "Srinagar"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "title_ur": "",
-      "summary_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
+      "summary_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "summary_ur": "",
-      "body_en": "Season’s First Major Snowfall Brings Kashmir to a Standstill; Flights Cancelled, Rail Services Hit, Gondola Shut, Traffic Movement.",
+      "body_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUjVyc3hhdnJLdWIzbklGZnFZMEZlOUxNbUNXc3F5WlpObEwtbV9iUmsxa1lIalMyMU1CQjdLVWV5V2N6blZjWjJxcXdTMGhTVUF2RGh6MWN4QVUxYllZVWNoemZHMzhUX1B2RmZaN3hoV0xYUHhRQVBvNFUzSDRSTndTZ1FnTXRTbUtRNnlBaDV2WWhHbm5qU0N3NlhtOURxNHBOeUxZeXduaE5WdjVRSGlSS2pDemJWZmhkRERYb3p6Zm5CRU9wRWQzTmxRWW5KOHA0b0FUb3lKbU14QlJnTDJHa252dUNGREEybXFtUzcxOWlEbHVMbGNQeEg?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVh5UW90Nkpjd2VVMG81R2doelhiTl9iTkpCMVBncFJLQTRWWnVMdnNyT0JTT1RsX0twM2JIRTdnY1pXbTBzRUdxOUFGNThMaGhhMk83WjFWZ3F6ZzFwcGFFekh2MzdwMElCM2ljY0llQThSN2FMMS1ENm5HUkYtVk9ndTd6Zk1uZUxlYzNfY3FRZGtZOVFsWmhFNA?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -500,7 +612,7 @@
         "Islamabad"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
       "title_ur": "",
       "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
@@ -520,8 +632,8 @@
       ]
     },
     {
-      "id": "gold-rate-in-pakistan-today-thursday-31-december-2027-01-01-ca224a",
-      "slug": "gold-rate-in-pakistan-today-thursday-31-december-2027-01-01-ca224a",
+      "id": "pakistan-s-rupee-ends-2026-nearly-1-5-2027-01-01-e4ad21",
+      "slug": "pakistan-s-rupee-ends-2026-nearly-1-5-2027-01-01-e4ad21",
       "desk": "MARKETS",
       "platform": "",
       "region": "Islamabad",
@@ -530,17 +642,17 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "Gold rate in Pakistan today, Thursday 31 December: Rs378,536 per tola.",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "Pakistan’s rupee ends 2026 nearly 1.5% stronger against dollar despite Gulf war, oil price shock.",
       "title_ur": "",
-      "summary_en": "Gold rate in Pakistan today, Thursday 31 December: Rs378,536 per tola.",
+      "summary_en": "Pakistan’s rupee ends 2026 nearly 1.5% stronger against dollar despite Gulf war, oil price shock.",
       "summary_ur": "",
-      "body_en": "Gold rate in Pakistan today, Thursday 31 December: Rs378,536 per tola.",
+      "body_en": "Pakistan’s rupee ends 2026 nearly 1.5% stronger against dollar despite Gulf war, oil price shock.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWpISmhmcnR0RUVNcFpHMHcwdzJXdC1KOC1hd2F6YlppVVdSTHNkVG1TTm1abjJuS0lDdThKWnJfS2FsVXhBaXVlSmZDQjNZQk04YXZZNTliVWZZQ2hqN0c1X1AyZ2ZQT1lkeXJRVnBQYUVpTnFibzVDLTBjR1YzQVdiTkRyTEoyYmxwbEJJQ1dfWHN6Q184NmtrVk15OXNFYXdmM2ItNUpaem1uYVdN?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV01kbzA1S20taG5BS05JRlNEM1QtdjkxUnJKYXhMX0ZfOVI5TjZmSmVHTzF3Uk50dkRXdlF2TS1iaGp2YmhWYTkzOGp2SHlLYXdRak56aHlCU3lLMjdCNXFzYVdBUWo5bm9QVXhZRHVVam84eHQ4OU13ZXBaSWFERl9JanFQT2k0ZlhJazBNUENDcVpKMTFzUUYwczhGc2J2MGRJbGdnTWw2V0piaFI0VkROMFU4VUZHUUV1Ym1hbV9yVWVnOG9ZcVI1bFJJUQ?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -558,7 +670,7 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Gold, silver rates on 31-Dec-2026.",
       "title_ur": "",
       "summary_en": "Gold, silver rates on 31-Dec-2026.",
@@ -577,6 +689,35 @@
       ]
     },
     {
+      "id": "kse-100-2026-psx-ends-year-down-3-2027-01-01-9e3e29",
+      "slug": "kse-100-2026-psx-ends-year-down-3-2027-01-01-9e3e29",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2027-01-01",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
+      "title_en": "KSE-100 2026: PSX Ends Year Down 3.3% at 168,255 – The Pakistan Daily.",
+      "title_ur": "",
+      "summary_en": "KSE-100 2026: PSX Ends Year Down 3.3% at 168,255 – The Pakistan Daily.",
+      "summary_ur": "",
+      "body_en": "KSE-100 2026: PSX Ends Year Down 3.3% at 168,255 – The Pakistan Daily.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lS2thS2kxUER3Y2NiMjlvUUl6QkktYUhqVWZpaTFwVTBWaTZlQjdldjY1X182MlZLZTRV?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
       "id": "sbp-assures-safe-deposits-amid-rising-cyberattack-threats-2027-01-01-5fba75",
       "slug": "sbp-assures-safe-deposits-amid-rising-cyberattack-threats-2027-01-01-5fba75",
       "desk": "MARKETS",
@@ -586,7 +727,7 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "SBP Assures Safe Deposits Amid Rising Cyberattack Threats.",
       "title_ur": "",
       "summary_en": "SBP Assures Safe Deposits Amid Rising Cyberattack Threats.",
@@ -615,7 +756,7 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Gold prices hold steady in Pakistan as 2026 comes to an end.",
       "title_ur": "",
       "summary_en": "Gold prices hold steady in Pakistan as 2026 comes to an end.",
@@ -644,7 +785,7 @@
         "Karachi"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Reko Diq attack dims Pakistan’s copper, gold hopes - EFE.",
       "title_ur": "",
       "summary_en": "Reko Diq attack dims Pakistan’s copper, gold hopes - EFE.",
@@ -663,123 +804,6 @@
       ]
     },
     {
-      "id": "psx-closes-2026-at-168-255-down-3-2027-01-01-e3b6ee",
-      "slug": "psx-closes-2026-at-168-255-down-3-2027-01-01-e3b6ee",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "PSX closes 2026 at 168,255, down 3.3%.",
-      "title_ur": "",
-      "summary_en": "PSX closes 2026 at 168,255, down 3.3%.",
-      "summary_ur": "",
-      "body_en": "PSX closes 2026 at 168,255, down 3.3%.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFR09mQ2xTM3paTU9TQkFVME9tOHJKbE5BN0J1bXVnUUpXbnBibmlGeGtiYnZDTmJzejYxUy1ZOG16UkZYdUZOS1JmcnZjWGZpeS1JNElhOXNLWUpodDcwTTEySG9rQ0pEdUJ6VDI1blNWSGJMcTlNV3FB0gGCAUFVX3lxTE85VHlJOFNCYU83X0EwclAzWktTREVfbWZhZThMTlV2WEw5SzNJZzlZLUlaOU5lZi1SVDN0TU1IQWp6a19OZlNSTDlfUkJ2X2lpZXlBdGJoYWF4S1g4VEtZaUFJblptUG1idm1wSlJ3dlFPdm5QczRGLWx2elpZdkpQSHc?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "facebook-the-new-york-times-dozens-of-people-were-2027-01-01-c8380f",
-      "slug": "facebook-the-new-york-times-dozens-of-people-were-2027-01-01-c8380f",
-      "desk": "SOCIAL",
-      "platform": "FACEBOOK",
-      "region": "New York",
-      "cities": [
-        "New York",
-        "Muzaffarabad"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "The New York Times. . Dozens of people were killed and more were feared trapped after an avalanche struck a remote Himalayan community.",
-      "title_ur": "",
-      "summary_en": "The New York Times. . Dozens of people were killed and more were feared trapped after an avalanche struck a remote Himalayan community.",
-      "summary_ur": "",
-      "body_en": "The New York Times. . Dozens of people were killed and more were feared trapped after an avalanche struck a remote Himalayan community.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTkxNTJGZmM3RmU1bG1JZHhVOVNja3NpQXRWWFdJaDdQUE1fTWNZYTRWRm5RSFpwV001VmFfcHJoYjlNYmtKQUJqRloyc0JCWVJJeU9zT2NhQXRLaXRkak5CMFZiNmdtbUEweUI0Mm9QS1BVVkhZelJtV2dpcTZpTEtJaTV3UGJwbWpYbUNsMnUxOGJyZjh1Y3RodVZFUGNxNl9yYjBFTmhBZ0xvb2JSWE9HLS1qSHFWeFlDMS1sVU1QSEdQMUNWTHI3SlgtdHBDSkQ4eg?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "facebook"
-      ]
-    },
-    {
-      "id": "facebook-dw-news-after-a-video-showing-an-excavator-2027-01-01-56e6f0",
-      "slug": "facebook-dw-news-after-a-video-showing-an-excavator-2027-01-01-56e6f0",
-      "desk": "SOCIAL",
-      "platform": "FACEBOOK",
-      "region": "Muzaffarabad",
-      "cities": [
-        "Muzaffarabad"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "DW News. . After a video showing an excavator tearing into the fragile mountain slopes around Sheshnag Lake, one of the Himalayan lakes.",
-      "title_ur": "",
-      "summary_en": "DW News. . After a video showing an excavator tearing into the fragile mountain slopes around Sheshnag Lake, one of the Himalayan lakes.",
-      "summary_ur": "",
-      "body_en": "DW News. . After a video showing an excavator tearing into the fragile mountain slopes around Sheshnag Lake, one of the Himalayan lakes.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMHlaVE1HMEJlUnNnNEVwdEVQTTZJRXNtald6czktRFcxWW1WckoxY1Zrb3hHQVkxYUdydWNuV3hDN0pfQ05FT1N6TXlaeFpHUU1ZQlZqR0Zzbkw0Z0hnWW0weFV0Z1pSRUNDY3ZFQ2JHaUdxM2xWUWYzY045cEtmbDROUXFWZUs1TzVKeTVnRlRjaFEzZTNFS2xQZ3M4VDFCRlRsTnhKRzFtQUdzaHZnZVV6MDVzWHpVVkg3Y3N4cmhFN2VRcFVzSkdGWlpwXzZfczN3WXItcFlXZW9VZFk2X0N3?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "facebook"
-      ]
-    },
-    {
-      "id": "facebook-avalanche-buries-entire-kashmir-village-under-snow-2027-01-01-a9f84c",
-      "slug": "facebook-avalanche-buries-entire-kashmir-village-under-snow-2027-01-01-a9f84c",
-      "desk": "SOCIAL",
-      "platform": "FACEBOOK",
-      "region": "Srinagar",
-      "cities": [
-        "Srinagar",
-        "Muzaffarabad"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "Avalanche buries entire Kashmir village under snow.",
-      "title_ur": "",
-      "summary_en": "Avalanche buries entire Kashmir village under snow.",
-      "summary_ur": "",
-      "body_en": "Avalanche buries entire Kashmir village under snow.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGVNZW40bXVhOHFEODNQMnhNZHNKSWlGamM0dGtXRW1XOWZDMHlZS3lLb3JYUVFDWkZ1TUpTYndDd21HYWtUMExkaEJqSkNpdUdUUXR5Qi1ES3FvX2czZWJ1d1c3UWdaNTliMEk3Szk3ZGRrbnhJLVlPcHd5ODFRQ0kzbk5DNXhUYUlvbi12VVNSQ2pPa1liNUtYNUN4MTc5NDFONUFfQWMwRWc5bmxyU2NPa1l5OTI2eFBkb2NUNTY4eFZ0Z1VjREg4cjZyWXPSAdYBQVVfeXFMTmw4MUVUOXFMa0NCck5oNV9CSnl4T3NqT3hxVXlhUTc5SkVJWUo5VmpBYnp2aHpOZ2pYR2MzT1d6dVlYQTdhNWN6SkJpS2pfZWNvRm5jdHRZREo4TjFXSEpNUVZJdjdfMFpUajd0WHpXOFNaTXZPbkpLZmZlVVZhS1pycjdFSjVGY3ByWW9EcUVUbmJtRkFrSV9ad3dzdEFvOEx5bFJnVWU5X0dRNVc3VU1ycWZCbl9UbW4zWm13MW51M0hiN0RUS3pPN2hvc1pHajdmSTZQUQ?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "facebook"
-      ]
-    },
-    {
       "id": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-01-cad443",
       "slug": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-01-cad443",
       "desk": "SOCIAL",
@@ -789,7 +813,7 @@
         "Dubai"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Meta AI chief apologizes for using a slur at private event.",
       "title_ur": "",
       "summary_en": "Meta AI chief apologizes for using a slur at private event.",
@@ -819,7 +843,7 @@
         "Dubai"
       ],
       "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
+      "published_at": "2027-01-01T10:45:08.718327+05:00",
       "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
       "title_ur": "",
       "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
@@ -830,36 +854,6 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnB4TnA5RDRjVDZNbjlHUlkxN1FpcFdsbjBtWVFwTHVFYUZKV3BDMEl2OE5zdVhZUlVTa3FMbUxZVWNsWW5ONVBnU0dzdGpnQzBpYVh3WWNuQnE0R1lBdC15M2d4b0ZILTZqZ3ZoV21kVXJJWjl4UG9SWmlrQzc3VmxwemZrUjVhVy1mcENPbHdTeTJWLVVzZHpZS2lMUXYwRWxGdnM0dW9fUG9KV1g5ZW40RXNFSWNJTV9Z?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "threads"
-      ]
-    },
-    {
-      "id": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-01-03eb3b",
-      "slug": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-01-03eb3b",
-      "desk": "SOCIAL",
-      "platform": "THREADS",
-      "region": "New York",
-      "cities": [
-        "New York",
-        "Dubai"
-      ],
-      "date": "2027-01-01",
-      "published_at": "2027-01-01T07:39:56.243926+05:00",
-      "title_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
-      "title_ur": "",
-      "summary_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
-      "summary_ur": "",
-      "body_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94VFZKU2hfN3BDakRWQVZPSDhQWS1iMEhOb1dhdEJrN3pnSkdRLWdvd0ROcnpoZ21SeVh1UnhMSWRvSDFvb3VuWVN0UURJVFQ0YU5WdVJPcTdSalpxc2NoSjZpekVLTHBX?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
