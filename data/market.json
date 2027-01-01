@@ -1,6 +1,6 @@
 {
   "usd_pkr": 276.13,
-  "gbp_pkr": 349.77,
+  "gbp_pkr": 350.05,
   "aed_pkr": 75.19,
   "sar_pkr": 73.63,
   "inr_pkr": 2.95,
@@ -21,14 +21,14 @@
     "kse100": 401187.37,
     "petrol_pkr": 306.0
   },
-  "updated_at": "2027-01-02 01:25 PKT",
+  "updated_at": "2027-01-02 04:20 PKT",
   "notes": {
     "fx_source": "open.er-api.com (60s browser sync + 3h snapshot)",
     "commodities_mode": "snapshot + optional COMMODITIES_JSON_URL override"
   },
   "changes": {
     "usd_pkr": 3.45,
-    "gbp_pkr": 3.17,
+    "gbp_pkr": 3.25,
     "aed_pkr": 3.45,
     "sar_pkr": 3.45,
     "inr_pkr": 3.59,
