@@ -21,7 +21,7 @@
     "kse100": 401187.37,
     "petrol_pkr": 306.0
   },
-  "updated_at": "2027-01-01 13:40 PKT",
+  "updated_at": "2027-01-01 16:32 PKT",
   "notes": {
     "fx_source": "open.er-api.com (60s browser sync + 3h snapshot)",
     "commodities_mode": "snapshot + optional COMMODITIES_JSON_URL override"
@@ -31,7 +31,7 @@
     "gbp_pkr": 3.17,
     "aed_pkr": 3.45,
     "sar_pkr": 3.45,
-    "inr_pkr": 3.51,
+    "inr_pkr": 3.59,
     "gold_pkr_tola": 3.22,
     "wti_usd": -0.28,
     "brent_usd": -0.08,
