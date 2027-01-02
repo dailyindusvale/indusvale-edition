@@ -1,260 +1,31 @@
 {
-  "generated_at": "2027-01-02 16:18 PKT",
-  "total_archive": 1357,
+  "generated_at": "2027-01-02 19:24 PKT",
+  "total_archive": 1383,
   "stories": [
     {
-      "id": "russia-halts-airline-flights-to-iran-iraq-israel-2027-01-02-0a4a2c",
-      "slug": "russia-halts-airline-flights-to-iran-iraq-israel-2027-01-02-0a4a2c",
+      "id": "airlines-cancel-flights-after-us-israeli-strikes-on-2027-01-02-c3cd7b",
+      "slug": "airlines-cancel-flights-after-us-israeli-strikes-on-2027-01-02-c3cd7b",
       "desk": "WIRE",
       "platform": "",
-      "region": "Dubai",
+      "region": "London",
       "cities": [
-        "Dubai",
-        "Moscow",
-        "Tel Aviv"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Russia halts airline flights to Iran, Iraq, Israel.",
-      "title_ur": "",
-      "summary_en": "Russia’s aviation authority has instructed Russian airlines to halt flights to Iran, Iraq and Israel and also imposed partial restrictions on the use of UAE and Qatari airspace, the Transport Ministry said on Saturday, citing the security situation in the Middle East.",
-      "summary_ur": "",
-      "body_en": "Russia’s aviation authority has instructed Russian airlines to halt flights to Iran, Iraq and Israel and also imposed partial restrictions on the use of UAE and Qatari airspace, the Transport Ministry said on Saturday, citing the security situation in the Middle East.\n\nIt said the measures would remain in force until further notice.\n\nAir France halts Middle East flights following new Iran strikes.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456467/russia-halts-airline-flights-to-iran-iraq-israel",
-      "image_url": "https://i.brecorder.com/large/2024/03/660472b34f849.jpg",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "pakistan-condemns-attacks-on-iran-iranian-strikes-on-2027-01-02-5b7975",
-      "slug": "pakistan-condemns-attacks-on-iran-iranian-strikes-on-2027-01-02-5b7975",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Dubai"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Pakistan condemns attacks on Iran, Iranian strikes on six countries.",
-      "title_ur": "",
-      "summary_en": "Pakistan on Saturday condemned the attacks against Iran as well as Iranian strikes on six countries, including Saudi Arabia and the United Arab Emirates (UAE), and called on all sides to exercise restraint and return to diplomacy to prevent further escalation in the Middle East.",
-      "summary_ur": "",
-      "body_en": "Pakistan on Saturday condemned the attacks against Iran as well as Iranian strikes on six countries, including Saudi Arabia and the United Arab Emirates (UAE), and called on all sides to exercise restraint and return to diplomacy to prevent further escalation in the Middle East.\n\nIn a statement, the Foreign Office said the renewed hostilities were a setback to diplomatic efforts and peaceful resolution of disputes, warning that they could further destabilise the region and have far-reaching consequences.\n\nPakistan condemned the attacks against Iran, saying they undermined ongoing diplomatic efforts to promote peace and stability.\n\n🔊PR No.0️⃣3️⃣/2️⃣0️⃣2️⃣7️⃣ Press Release 🔗⬇️ pic.twitter.com/GrLOCfvw4o.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456466/pakistan-condemns-attacks-on-iran-iranian-strikes-on-six-countries",
-      "image_url": "https://i.brecorder.com/large/2027/01/02160820795fe32.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "trump-s-new-iran-strikes-test-democrats-power-2027-01-02-2bbddd",
-      "slug": "trump-s-new-iran-strikes-test-democrats-power-2027-01-02-2bbddd",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions.",
-      "title_ur": "",
-      "summary_en": "WASHINGTON: Renewed US attacks on Iran intensified Democrats’ calls to limit President Donald Trump’s ability to carry out further military operations against Iran and Cuba without consulting Congress.",
-      "summary_ur": "",
-      "body_en": "WASHINGTON: Renewed US attacks on Iran intensified Democrats’ calls to limit President Donald Trump’s ability to carry out further military operations against Iran and Cuba without consulting Congress.\n\nDemocrats, who take control of both houses of Congress from Trump’s Republicans on Sunday, argue his actions go far beyond those of past presidents. They hope to show the American public they are keeping their winning 2026 campaign promise to stop Trump’s “forever wars,” including in Iran, that have fueled inflation and stretched the US military.\n\nRepresentative Hakeem Jeffries, the New York Democrat expected to be elected speaker of the House of Representatives, and Senate Democratic Leader Chuck Schumer of New York warned that they will use their new majorities in both chambers to try to end the 10-month war on Iran through war powers legislation.\n\nEU says escalation in the Middle East threatens global peace, urges return to diplomacy.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456465/trumps-new-iran-strikes-test-democrats-power-to-rein-in-his-military-ambitions",
-      "image_url": "https://i.brecorder.com/large/2026/05/280224349d31a84.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "eu-says-escalation-in-the-middle-east-threatens-2027-01-02-459647",
-      "slug": "eu-says-escalation-in-the-middle-east-threatens-2027-01-02-459647",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy.",
-      "title_ur": "",
-      "summary_en": "BRUSSELS: The European Union said on Saturday that the escalation in the Middle East threatened regional and global peace and stability, calling on all parties to return to diplomatic talks on Iran’s nuclear and ballistic programmes.",
-      "summary_ur": "",
-      "body_en": "BRUSSELS: The European Union said on Saturday that the escalation in the Middle East threatened regional and global peace and stability, calling on all parties to return to diplomatic talks on Iran’s nuclear and ballistic programmes.\n\n“We call on all parties to exercise maximum restraint, break the spiral of violence and return to diplomatic talks to address Iran’s nuclear and ballistic programmes,” European Commission President Ursula von der Leyen and European Council President Antonio Costa said in a joint statement posted on X.\n\nUN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility.\n\nThey said freedom of navigation and energy security directly affected European industry and livelihoods, and expressed solidarity with Gulf countries affected by the attacks.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456464/eu-says-escalation-in-the-middle-east-threatens-global-peace-urges-return-to-diplomacy",
-      "image_url": "https://i.brecorder.com/large/2022/04/251304289b0c0bd.jpg",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "un-watchdog-iaea-says-iran-confirms-attacks-on-2027-01-02-21a5b0",
-      "slug": "un-watchdog-iaea-says-iran-confirms-attacks-on-2027-01-02-21a5b0",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility.",
-      "title_ur": "",
-      "summary_en": "Iran’s nuclear regulatory body has officially notified the IAEA of aerial and missile attacks on the Fordow nuclear facility, the UN watchdog said. The agency said no increase in off-site radiation levels had been reported, adding that it continues to closely monitor the situation.",
-      "summary_ur": "",
-      "body_en": "Iran’s nuclear regulatory body has officially notified the IAEA of aerial and missile attacks on the Fordow nuclear facility, the UN watchdog said.\n\nThe agency said no increase in off-site radiation levels had been reported, adding that it continues to closely monitor the situation.\n\nThe update comes after the US and Israel launched a new wave of strikes across Iran, prompting attacks by Tehran across the Middle East.\n\nWith strikes on Cuba and Iran Trump looks past risks to his legacy.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456463/un-watchdog-iaea-says-iran-confirms-attacks-on-fordow-nuclear-facility",
-      "image_url": "https://i.brecorder.com/large/2026/04/0918342233df294.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "loud-explosions-heard-in-the-centre-of-riyadh-2027-01-02-ec153c",
-      "slug": "loud-explosions-heard-in-the-centre-of-riyadh-2027-01-02-ec153c",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Loud explosions heard in the centre of Riyadh.",
-      "title_ur": "",
-      "summary_en": "RIYADH: Explosions rattled windows in the centre of Riyadh on Saturday, an AFP journalist said, following renewed strikes in the Middle East war. The blasts rang out shortly after Western diplomatic sources told AFP that the US embassy in the Saudi capital had been hit by drones.",
-      "summary_ur": "",
-      "body_en": "RIYADH: Explosions rattled windows in the centre of Riyadh on Saturday, an AFP journalist said, following renewed strikes in the Middle East war.\n\nThe blasts rang out shortly after Western diplomatic sources told AFP that the US embassy in the Saudi capital had been hit by drones.\n\nUS, Israel strike Iran in major escalation of 10-month-old war.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456462/loud-explosions-heard-in-the-centre-of-riyadh",
-      "image_url": "https://i.brecorder.com/large/2024/08/66aaeedba39c0.jpg",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "sbp-orders-banks-to-immediately-compensate-customers-for-2027-01-02-626260",
-      "slug": "sbp-orders-banks-to-immediately-compensate-customers-for-2027-01-02-626260",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi",
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "SBP orders banks to ‘immediately compensate’ customers for cyberattack losses.",
-      "title_ur": "",
-      "summary_en": "The State Bank of Pakistan (SBP) has directed banks to immediately compensate customers for financial losses resulting from cyberattacks, provided there is no negligence on the customers’ part and they have taken the precautionary measures provided by the central bank.",
-      "summary_ur": "",
-      "body_en": "The State Bank of Pakistan (SBP) has directed banks to immediately compensate customers for financial losses resulting from cyberattacks, provided there is no negligence on the customers’ part and they have taken the precautionary measures provided by the central bank.\n\n“If there is an incident involving a customer’s funds, we have instructed the banks’ chief executives that they have to immediately compensate the customers,” SBP Governor Jameel Ahmad said during a television interview on Friday.\n\n“If the customer has not shared information, i.e. passwords, PINs and other details, and there is no fault at the customer’s end, then the institution is responsible. The institution is bound to pay compensation to the customer,” he added.\n\nThe assurance comes as firms worldwide face a wave of cyberattacks, as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks, and target a broader range of companies.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456461/sbp-orders-banks-to-immediately-compensate-customers-for-cyberattack-losses",
-      "image_url": "https://i.brecorder.com/large/2027/01/021536576210087.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "air-france-halts-middle-east-flights-following-new-2027-01-02-de3532",
-      "slug": "air-france-halts-middle-east-flights-following-new-2027-01-02-de3532",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Dubai",
-      "cities": [
-        "Dubai",
-        "Paris",
-        "Tel Aviv"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Air France halts Middle East flights following new Iran strikes.",
-      "title_ur": "",
-      "summary_en": "PARIS: All Air France flights to and from Dubai, Tel Aviv and Beirut have been suspended for two days, the French airline said on Saturday, citing the security situation in the region.",
-      "summary_ur": "",
-      "body_en": "PARIS: All Air France flights to and from Dubai, Tel Aviv and Beirut have been suspended for two days, the French airline said on Saturday, citing the security situation in the region.\n\nThe connection to Saudi capital Riyadh had already been suspended previously and will remain shut until end-February, the airline added.\n\nUS, Israel strike Iran in major escalation of 10-month-old war.\n\nThe US and Israel have launched airstrikes across Iran, including attacks on its supreme leader and the use of Washington’s biggest non-nuclear bomb, sparking a wave of Iranian air attacks across the region in a major escalation of the 10-month-old war.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456460/air-france-halts-middle-east-flights-following-new-iran-strikes",
-      "image_url": "https://i.brecorder.com/large/2026/06/07190215ae89b1f.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "us-israel-launch-new-strikes-on-iran-restarting-2027-01-02-5c5065",
-      "slug": "us-israel-launch-new-strikes-on-iran-restarting-2027-01-02-5c5065",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "New York",
-      "cities": [
+        "London",
         "New York",
         "Tel Aviv"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull.",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Airlines cancel flights after US-Israeli strikes on Iran.",
       "title_ur": "",
-      "summary_en": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate.",
+      "summary_en": "LONDON: Airlines cancelled hundreds of flights across the Middle East on Saturday after the United States and Israel launched fresh strikes on Iran, plunging the region into a new conflict.",
       "summary_ur": "",
-      "body_en": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate.\n\nIran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said they were battling Iranian drone and missile attacks.\n\nThe rekindling of the unpopular war triggered by US-Israeli strikes in February comes just a day before Democrats take power in the US Congress as well as ahead of a planned meeting of Middle East nations in Tehran.\n\nUS President Donald Trump posted on his Truth Social platform that Iran was being subjected to “a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era”.",
+      "body_en": "LONDON: Airlines cancelled hundreds of flights across the Middle East on Saturday after the United States and Israel launched fresh strikes on Iran, plunging the region into a new conflict.\n\nAirspace over Iran, Iraq, Kuwait, Israel, Syria, Bahrain and Jordan was virtually empty on Saturday, maps by flight-tracking service Flightradar24 showed.\n\nThe European Union Aviation Safety Agency issued an advisory asking airlines not to operate within Middle East airspace at any flight level or altitude following the new attacks.\n\nSince the first US-Israeli attacks in February 2026, it has recommended airlines not to operate over large parts of the region.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
-      "image_url": "https://i.dawn.com/large/2027/01/02092109860cf0a.webp",
+      "source_url": "https://www.brecorder.com/news/40456478/airlines-cancel-flights-after-us-israeli-strikes-on-iran",
+      "image_url": "https://i.brecorder.com/large/2026/03/1017544586b7531.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -262,8 +33,206 @@
       ]
     },
     {
-      "id": "dar-speaks-to-iran-s-araghchi-stresses-need-2027-01-02-698e9f",
-      "slug": "dar-speaks-to-iran-s-araghchi-stresses-need-2027-01-02-698e9f",
+      "id": "saudi-civil-defence-says-iranian-attacks-kill-12-2027-01-02-5ef0cf",
+      "slug": "saudi-civil-defence-says-iranian-attacks-kill-12-2027-01-02-5ef0cf",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Saudi civil defence says Iranian attacks kill 12, wound 13 in Riyadh.",
+      "title_ur": "",
+      "summary_en": "Iranian attacks killed 12 people and wounded 13 others in Riyadh on Saturday, the Saudi civil defence agency said, the largest single-day death toll from Iranian strikes since the start of the Middle East war.",
+      "summary_ur": "",
+      "body_en": "Iranian attacks killed 12 people and wounded 13 others in Riyadh on Saturday, the Saudi civil defence agency said, the largest single-day death toll from Iranian strikes since the start of the Middle East war.\n\n“Falling debris from an interception of two ballistic missiles launched by Iran in the direction of the Riyadh region killed 12 people and wounded 13, as well as causing property damage” in the south of the capital, the agency said in a statement.\n\nThe development comes amid a major escalation in the region following fresh US and Israeli airstrikes across Iran on Friday, which prompted retaliatory Iranian attacks across the region. The US-Israeli attacks hit some 30 cities in various provinces across the country the Tehran-based news website Didban Iran reported.\n\nOn the other hand, Pakistan has advised its nationals living in or travelling to Saudi Arabia to remain vigilant and follow instructions issued by Saudi authorities amid escalating regional hostilities.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456477/saudi-civil-defence-says-iranian-attacks-kill-12-wound-13-in-riyadh",
+      "image_url": "https://i.brecorder.com/large/2027/01/02183743d8b5bc4.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "five-us-embassies-hit-across-middle-east-2027-01-02-9750a3",
+      "slug": "five-us-embassies-hit-across-middle-east-2027-01-02-9750a3",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Tel Aviv",
+      "cities": [
+        "Tel Aviv"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Five US embassies hit across Middle East.",
+      "title_ur": "",
+      "summary_en": "RIYADH: Five US embassies across the Middle East were hit on Saturday, according to diplomatic sources and officials, as Iran retaliated throughout the region for renewed US-Israeli strikes.",
+      "summary_ur": "",
+      "body_en": "RIYADH: Five US embassies across the Middle East were hit on Saturday, according to diplomatic sources and officials, as Iran retaliated throughout the region for renewed US-Israeli strikes.\n\nAmerican diplomatic missions in Saudi Arabia, Qatar, Kuwait, Bahrain and Iraq were all targeted, including a US consulate in eastern Saudi Arabia.\n\nThe US embassy in the Saudi capital Riyadh was struck three times by drones, Western diplomats told AFP , one of whom said the building was on fire. Smoke could be seen rising from the site, witnesses said.\n\nThe Saudi defence ministry accused Iran of attacking the embassy with two drones, causing a “limited fire” and light material damage but no casualties.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456476/five-us-embassies-hit-across-middle-east",
+      "image_url": "https://i.brecorder.com/large/2027/01/02183316a5c3240.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "tehran-eerily-quiet-except-for-small-pro-govt-2027-01-02-6a12da",
+      "slug": "tehran-eerily-quiet-except-for-small-pro-govt-2027-01-02-6a12da",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Tel Aviv",
+      "cities": [
+        "Tel Aviv"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Tehran eerily quiet except for small pro-govt rallies after US-Israeli strikes.",
+      "title_ur": "",
+      "summary_en": "TEHRAN: In central Tehran, residents waved the red flag of vengeance to the sound of revolutionary chants at a small rally on Saturday, though the rest of the capital was eerily quiet after the US and Israel launched strikes against Iran.",
+      "summary_ur": "",
+      "body_en": "TEHRAN: In central Tehran, residents waved the red flag of vengeance to the sound of revolutionary chants at a small rally on Saturday, though the rest of the capital was eerily quiet after the US and Israel launched strikes against Iran.\n\nResidents of the capital were awakened overnight by several volleys of missiles, as snow fell on the city. An AFP journalist heard a series of explosions whose shock waves rattled the windows of buildings.\n\nThe Middle East war, which began in February with US-Israeli strikes on Iran, had recently settled into an uneasy stalemate. The renewed attacks on the Islamic republic drew retaliatory barrages aimed at Gulf states and Israel.\n\nIran’s health ministry reported that the attacks killed 97 people and wounded hundreds of others in the Islamic republic.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456475/tehran-eerily-quiet-except-for-small-pro-govt-rallies-after-us-israeli-strikes",
+      "image_url": "https://i.brecorder.com/large/2027/01/02182302e470e31.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "drones-target-us-embassy-education-city-building-and-2027-01-02-b0d094",
+      "slug": "drones-target-us-embassy-education-city-building-and-2027-01-02-b0d094",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Drones target US Embassy, Education City building and logistics facility in Qatar: ministry.",
+      "title_ur": "",
+      "summary_en": "Qatar’s Ministry of Interior said on Saturday that drone attacks targeted the US Embassy building in Doha, a building in Education City and a facility in the Wadi Aba Saleel Logistics Area, causing material damage but no injuries.",
+      "summary_ur": "",
+      "body_en": "Qatar’s Ministry of Interior said on Saturday that drone attacks targeted the US Embassy building in Doha, a building in Education City and a facility in the Wadi Aba Saleel Logistics Area, causing material damage but no injuries.\n\nThe development comes amid a major escalation in the region following fresh US and Israeli airstrikes across Iran on Friday, which prompted retaliatory Iranian attacks across the region. Reuters reported that several countries, including Saudi Arabia, the United Arab Emirates, Qatar, Kuwait and Jordan, had reported attacks or potential threats.\n\nIn three separate statements, the ministry said security authorities and Civil Defence teams responded to reports of the incidents and took necessary measures in coordination with relevant authorities.\n\nStatement on the targeting of a building in Education City by a drone, with no injuries reported. #MOIQatar pic.twitter.com/mw4z8SLuVE.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456474/drones-target-us-embassy-education-city-building-and-logistics-facility-in-qatar-ministry",
+      "image_url": "https://i.brecorder.com/large/2027/01/02175706fc625ee.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "us-strikes-in-iran-what-is-the-mother-2027-01-02-219771",
+      "slug": "us-strikes-in-iran-what-is-the-mother-2027-01-02-219771",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Paris",
+      "cities": [
+        "Paris",
+        "New York",
+        "Tel Aviv"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+      "title_ur": "",
+      "summary_en": "PARIS: The United States says it has used its biggest non-nuclear weapon, nicknamed the “Mother of All Bombs”, against Iran as it and Israel resume strikes against the Middle East nation.",
+      "summary_ur": "",
+      "body_en": "PARIS: The United States says it has used its biggest non-nuclear weapon, nicknamed the “Mother of All Bombs”, against Iran as it and Israel resume strikes against the Middle East nation.\n\nThe GBU-43 Massive Ordnance Air Blast bomb was dropped on Islamic Revolutionary Guard Corps (IRGC) forces on an Iranian island used “to threaten regional neighbours and commercial shipping transiting the Strait of Hormuz,” US Central Command said on X.\n\nHere is what to know about the GBU-43/B Massive Ordnance Air Blast.\n\nThe 9.8-tonne guided bomb is the conventional weapon with the largest explosive fill in the American arsenal, according to the US-based GlobalSecurity.org watchdog.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456473/us-strikes-in-iran-what-is-the-mother-of-all-bombs",
+      "image_url": "https://i.brecorder.com/large/2027/01/0217402637f180e.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "us-rapper-kanye-west-s-concert-in-abu-2027-01-02-92a948",
+      "slug": "us-rapper-kanye-west-s-concert-in-abu-2027-01-02-92a948",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Dubai",
+      "cities": [
+        "Dubai"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say.",
+      "title_ur": "",
+      "summary_en": "DUBAI: A concert by US rapper Kanye West that was scheduled to take place in Abu Dhabi will not go ahead, organisers Theoryelevenme said on their Instagram page.",
+      "summary_ur": "",
+      "body_en": "DUBAI: A concert by US rapper Kanye West that was scheduled to take place in Abu Dhabi will not go ahead, organisers Theoryelevenme said on their Instagram page.\n\nThe cancellation of the concert comes as renewed hostilities flare up in the region after the US and Israel launched fresh attacks on Iran , with Tehran responding by firing at US allies in the Gulf, including the United Arab Emirates.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456470/us-rapper-kanye-wests-concert-in-abu-dhabi-will-not-take-place-organisers-say",
+      "image_url": "https://i.brecorder.com/large/2027/01/02165527adad7bb.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "qatarenergy-suspends-all-port-operations-until-further-notice-2027-01-02-7a669a",
+      "slug": "qatarenergy-suspends-all-port-operations-until-further-notice-2027-01-02-7a669a",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "QatarEnergy suspends all port operations until further notice.",
+      "title_ur": "",
+      "summary_en": "DOHA: QatarEnergy announced on Saturday that it was suspending all port operations until further notice, after Iran threatened to attack terminals in the Gulf and Sea of Oman if they continued servicing tankers.",
+      "summary_ur": "",
+      "body_en": "DOHA: QatarEnergy announced on Saturday that it was suspending all port operations until further notice, after Iran threatened to attack terminals in the Gulf and Sea of Oman if they continued servicing tankers.\n\n“In light of the direct threat to regional ports, all vessels – including oil and gas carriers – have been instructed to immediately clear QatarEnergy’s Ras Laffan and Mesaieed Industrial City ports, and all port operations have been suspended until further notice,” the company said on X.\n\nAll QatarEnergy port operations suspended In light of the direct threat to regional ports, all vessels - including oil and gas carriers - have been instructed to immediately clear QatarEnergy’s Ras Laffan and Mesaieed Industrial City ports, and all port operations have been….",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456471/qatarenergy-suspends-all-port-operations-until-further-notice",
+      "image_url": "https://i.brecorder.com/large/2026/03/042120460d98cbd.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "pakistan-condemns-fresh-escalation-in-middle-east-following-2027-01-02-3025f8",
+      "slug": "pakistan-condemns-fresh-escalation-in-middle-east-following-2027-01-02-3025f8",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
@@ -272,18 +241,18 @@
         "Tel Aviv"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes.",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy.",
       "title_ur": "",
-      "summary_en": "The Foreign Office said that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke on the phone with Iranian Foreign Minister Abbas Araghchi on Saturday, hours after the US and Israel launched a major new round of strikes across the neighbouring country.",
+      "summary_en": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy.",
       "summary_ur": "",
-      "body_en": "The Foreign Office said that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke on the phone with Iranian Foreign Minister Abbas Araghchi on Saturday, hours after the US and Israel launched a major new round of strikes across the neighbouring country.\n\nIn a post on the social media platform X, the Foreign Office said that Dar received a phone call from Araghchi, during which “both leaders discussed the latest regional developments”.\n\n“Araghchi flagged that the unprovoked attack had taken place while Iran was preparing to host a meeting tomorrow of the foreign ministers of Pakistan, Saudi Arabia, Turkiye, Egypt and Qatar in Tehran,” it said.\n\nReceived a telephone call today from the Foreign Minister of the Islamic Republic of Iran, H.E. Seyed Abbas Araghchi @araghchi .",
+      "body_en": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy.\n\nThe Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf states and Israel.\n\nIn a statement, the Foreign Office (FO) said, “Pakistan deeply regrets the renewed hostilities in the Middle East, which are a setback to diplomacy and peaceful settlement of disputes.”.\n\nIt condemned the attacks against Iran, noting that they “undermine ongoing diplomatic efforts for peace and stability in the region and will further exacerbate the situation in the region with far-reaching consequences”.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2055511/dar-speaks-to-irans-araghchi-stresses-need-for-restraint-and-de-escalation-following-fresh-us-israeli-strikes",
-      "image_url": "https://i.dawn.com/large/2026/02/111305488861886.webp",
+      "source_url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+      "image_url": "https://i.dawn.com/large/2027/01/02162147be931a5.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -301,7 +270,7 @@
         "Dubai"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East.",
       "title_ur": "",
       "summary_en": "Pakistan International Airlines (PIA) said on Saturday that it had decided to temporarily suspend all flight operations to the United Arab Emirates (UAE) and Saudi Arabia’s Dammam and Riyadh.",
@@ -320,32 +289,147 @@
       ]
     },
     {
-      "id": "30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-2027-01-02-cf0ad6",
-      "slug": "30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-2027-01-02-cf0ad6",
+      "id": "embassy-advises-pakistanis-in-saudi-arabia-to-stay-2027-01-02-0a1a25",
+      "slug": "embassy-advises-pakistanis-in-saudi-arabia-to-stay-2027-01-02-0a1a25",
       "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad",
-        "Peshawar"
+        "Tel Aviv"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR.",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Embassy advises Pakistanis in Saudi Arabia to stay alert, avoid sharing unverified reports.",
       "title_ur": "",
-      "summary_en": "The military’s media affairs wing said on Saturday that 30 terrorists belonging to India-sponsored proxy Fitna al Khawarij were killed in operations in Khyber Pakhtunkhwa. Fitna al Khawarij is a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan.",
+      "summary_en": "As US-Israeli attacks on Iran reignited the Middle East war, the Pakistani embassy in Riyadh on Saturday urged Pakistanis present in Saudi Arabia to stay vigilant and advised them not to share unverified reports.",
       "summary_ur": "",
-      "body_en": "The military’s media affairs wing said on Saturday that 30 terrorists belonging to India-sponsored proxy Fitna al Khawarij were killed in operations in Khyber Pakhtunkhwa.\n\nFitna al Khawarij is a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan.\n\nIn a statement, Inter-Services Public Relations (ISPR) said: “In continuation of a series of intelligence-based operations (IBOs) being conducted by security forces, 30 khwarij belonging to Indian-sponsored Fitna al Khawarij were killed in multiple engagements in Khyber Pakhtunkhwa.”.\n\nIt said that following sustained “operational pressure and relentless pursuit” by security forces in North Waziristan district, an attempt by khwarij to evade the security cordon was “decisively thwarted”.",
+      "body_en": "As US-Israeli attacks on Iran reignited the Middle East war, the Pakistani embassy in Riyadh on Saturday urged Pakistanis present in Saudi Arabia to stay vigilant and advised them not to share unverified reports.\n\nThe Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf states and Israel.\n\nSaudi Arabia’s defence ministry said it intercepted and destroyed seven ballistic missiles launched from Iran toward Al Kharj, the site of a US military base. Saudi authorities said 12 people died while 13 were injured due to falling debris from intercepted missiles in Riyadh.\n\nIn a statement on X, the Pakistani embassy in Riyadh noted the evolving security situation and advised all Pakistani nationals residing in or visiting the kingdom to “exercise vigilance and take necessary precautionary measures to ensure their personal safety and security”.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
-      "image_url": "https://i.dawn.com/large/2025/02/231939007504655.jpg",
+      "source_url": "https://www.dawn.com/news/2055576/embassy-advises-pakistanis-in-saudi-arabia-to-stay-alert-avoid-sharing-unverified-reports",
+      "image_url": "https://i.dawn.com/large/2026/12/262259466451730.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
         "wire"
+      ]
+    },
+    {
+      "id": "oil-price-seen-surging-towards-100-after-us-2027-01-02-552d8f",
+      "slug": "oil-price-seen-surging-towards-100-after-us-2027-01-02-552d8f",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Tel Aviv",
+      "cities": [
+        "Tel Aviv"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Oil price seen surging towards $100 after US attacks on Iran.",
+      "title_ur": "",
+      "summary_en": "The price of oil is expected to jump back towards $100 a barrel for the first time since November when markets reopen on Monday, after renewed US and Israeli airstrikes on Iran prompted threats from Iran to again strangle shipping from the Gulf.",
+      "summary_ur": "",
+      "body_en": "The price of oil is expected to jump back towards $100 a barrel for the first time since November when markets reopen on Monday, after renewed US and Israeli airstrikes on Iran prompted threats from Iran to again strangle shipping from the Gulf.\n\nIran said on Saturday it would attack any ship in the Gulf, threatening a months-old arrangement under which the majority of tankers sailed out of the Gulf under US protection.\n\nQatar suspended oil and gas loadings on Saturday and Oman, which has become a major loading hub for oil from Saudi Arabia, the UAE, Iraq and Kuwait, also told vessels to leave.\n\nThough markets for globally traded benchmarks were closed for the weekend, prices of US oil futures being traded over the counter had already increased by nearly eight per cent on Saturday on brokerage IG’s platform, data on its website showed.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+      "image_url": "https://i.dawn.com/large/2027/01/021756354ba3327.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
+      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "title_ur": "",
+      "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "summary_ur": "",
+      "body_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFYUGpFbloxTVVQakJOU1ZxR1REVmctQzBKQkwwRWNEX3lOTHVjZjVSeGVFVEVfY3d6eVAwaUthQ1drMExyMHNwX3hhLUZENXljbXFvMUV6elQzMzFUSFltTGF5blhkOHZTcnlPZTk4b3RiR2Q2ZVBuTzZuTVpuVlU3bzUzM0haRW1OSVl1WWhSRXJNMm8wRkJQci1UcXZ3UkhkaWo1TU5oeU5IUDI5Nnl1a1FKbEJNNVQxc015cTloU2EwaTc5QWFPUjFERjA?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-how-to-make-viral-faceless-reels-using-gemini-2027-01-02-82162c",
+      "slug": "reddit-how-to-make-viral-faceless-reels-using-gemini-2027-01-02-82162c",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "How To Make Viral Faceless Reels Using Gemini And ChatGPT: A Complete Guide.",
+      "title_ur": "",
+      "summary_en": "How To Make Viral Faceless Reels Using Gemini And ChatGPT: A Complete Guide.",
+      "summary_ur": "",
+      "body_en": "How To Make Viral Faceless Reels Using Gemini And ChatGPT: A Complete Guide.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclVTcFZWYm1hbC10T3Y2MXZxd3NMVG41dU4wMXA3eHc0cHZGSFlVM0ZtZGh1SWplSkUtcFpEWnlSSFFRTWR6aTA5N3F0RG5IS1NXTkE1SVhMT3RNRTltOEEyT1ZOWWZIcWRDUEs5YUFKbUhRRTVCbHlTTDIwX19GTXpQaEJuTEJhY09DMWVZOWFheEJkSXhkQlh6NDFhUThOOHU1MWU0cjh4TEF2R193NVdNRUJIZGZtOFZGM19PUlhrbXQydl81Y1NOQnpXRExHbUgxVVJqNNIB3AFBVV95cUxNaHBCRmd1ckIxRmFUMFhkaElDeEtVTk5PNHVYb05hS080cVFjdC1ycjVsTmVLNTNkRlhaMWtSWjZ3cWEyaWlhUGNLcjRFeXF5cmlkMTJzZVl2MVBmbGNWTHpPcjJUYl9yYTBkSGF1bzNERWVtMVNDUTN2bzUzTnlFT2g1R0RhQjlVOFpCMUJ0RmZMWVlhb29kWTJXbjZlRHpuVzhzSzJhMzVSMUQyb0s3X3pJZ0s4ZUU1azFDMUpDNERSRFhrUkw0Z2NIeXdaLTk1bk55M3ZZalpvLVgz?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-02-287054",
+      "slug": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-02-287054",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
+      "title_ur": "",
+      "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
+      "summary_ur": "",
+      "body_en": "The 16 Memes That Defined an Extremely Online 2026.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJhdDc2dk1acWpwSTNIeF90dEhfb1hzOC1HNmZ6dTkzRlU0cmV6MHExOXlrQ2JVTE4xbEM5NmRXSlo4ZlZuWUN1VHVWZG9ZUXRLRVBOak9seEg3N3poT3FvUS1VMWc4NFh3VmZYSHJLY0xKQWhQdWU3MmEwMko0LXdwYm9JSUwxSURLXw?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
       ]
     },
     {
@@ -358,7 +442,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
       "title_ur": "",
       "summary_en": "People Are Begging For One Of 2026’s Biggest Food Trends To Go Away—And They Have STRONG Opinions.",
@@ -387,7 +471,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
       "title_ur": "",
       "summary_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
@@ -416,7 +500,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
       "title_ur": "",
       "summary_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
@@ -445,7 +529,7 @@
         "Islamabad"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
       "title_ur": "",
       "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
@@ -465,180 +549,6 @@
       ]
     },
     {
-      "id": "reddit-ai-could-replace-jobs-but-who-will-buy-2027-01-02-74052a",
-      "slug": "reddit-ai-could-replace-jobs-but-who-will-buy-2027-01-02-74052a",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "AI Could Replace Jobs, But Who Will Buy What Companies Sell? Viral X Post Raises Economic Question.",
-      "title_ur": "",
-      "summary_en": "AI Could Replace Jobs, But Who Will Buy What Companies Sell? Viral X Post Raises Economic Question.",
-      "summary_ur": "",
-      "body_en": "AI Could Replace Jobs, But Who Will Buy What Companies Sell? Viral X Post Raises Economic Question.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tcy14ejc3Vl9XbEtVbEpLakc2N3Q4S1FwRTY1dVk3NGY1ZkNQTTVsRXhJTTNyQTFuZG9sWExuV1l2ejROdVFNb2hBWTNBMjRHT0F6NG5lN1BWZ1NONDJIWTRwd0l3TUhsTlllRnlfN1ZKMHhiaGFKMjd0NXJMbHM?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "gold-price-in-pakistan-for-today-january-02-2027-01-02-d8281d",
-      "slug": "gold-price-in-pakistan-for-today-january-02-2027-01-02-d8281d",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Gold price in Pakistan for today, January 02, 2027.",
-      "title_ur": "",
-      "summary_en": "Gold price in Pakistan for today, January 02, 2027.",
-      "summary_ur": "",
-      "body_en": "Gold price in Pakistan for today, January 02, 2027.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbDFvYktSZHV6R0VXMkVYVm1zTkFwdDI3cEhqTFVtcld5bzVxMlNmTzZhSUhleGRXWUdhY0kxYnNzeG9ZOFctck1kTUphUlpWOW9GRzB2LUNlYTg4VjVqemdaUVhJQXdwUWVabGpKSUJmbHdRdE1hWkRWY05yaGxMN3lmbUFzYWdMYWh1T21rY1QtcFRJcHc?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "gold-silver-prices-remain-unchanged-in-pakistan-2027-01-02-16c294",
-      "slug": "gold-silver-prices-remain-unchanged-in-pakistan-2027-01-02-16c294",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Gold, silver prices remain unchanged in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Gold, silver prices remain unchanged in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Gold, silver prices remain unchanged in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aMjNtdjh6MnpiOWJTODV3OVZYVVh0T3NzVVowQ3NmSG9Zclo5dDZwRWU3VWR5c1d4VU9sS3YtN2lQX1AyN2dERUg5WWxET3Uz0gFWQVVfeXFMTW4zOUJKaDlCX19EZ21mV1RJU3FXV1dyZU1JOVQ5R1IyOWxTWXg5MFVyWTJFb3BESkRKdVg3d3c4cWx4RzYyVmt1NlZyUlJJSUlEWE1RLXc?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
-      "slug": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
-      "title_ur": "",
-      "summary_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
-      "summary_ur": "",
-      "body_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3R6N3BCSy1lQkhHZ2I2YVZ1dFpQYmJOV3lYNHZObmprbE9sdGRVNi1abVhfQ3Njd1VyM1V1RGVrTjEySzVic0t2WlUwa3g2dHhnRkNnU01keG1uUkxJVFdHX2ZxWklfMDJONWFrM1MzSFRSX1BQbXp5Y1d5ck9XY0dRQUNpU1Ytb09rNDRvRUNLSERpSWZBMEhKQ3VIcDlsakgwdy1kVFBsTmZrMThDMg?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "gold-prices-in-pakistan-today-02-january-2027-2027-01-02-a79800",
-      "slug": "gold-prices-in-pakistan-today-02-january-2027-2027-01-02-a79800",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Gold prices in Pakistan today – 02 January, 2027.",
-      "title_ur": "",
-      "summary_en": "Gold prices in Pakistan today – 02 January, 2027.",
-      "summary_ur": "",
-      "body_en": "Gold prices in Pakistan today – 02 January, 2027.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVpFLU43NE01NUtRYTM2X08zNTZfMmlMUno2Tlh6LWk4UHBoMnhROFVraDdnSU1QaHpiYWVEVzlpaG5YNG02ZDltV0xPak4zbmFwckNfRjNVbjk1dkc2SlZjclpTQjVQLUt1LTMzQXpNN085VW9OTW1EbG90T24zLTZreEJYT3d4?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "gold-price-in-pakistan-rises-rs1-600-per-2027-01-02-362263",
-      "slug": "gold-price-in-pakistan-rises-rs1-600-per-2027-01-02-362263",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Gold price in Pakistan rises Rs1,600 per tola.",
-      "title_ur": "",
-      "summary_en": "Gold price in Pakistan rises Rs1,600 per tola.",
-      "summary_ur": "",
-      "body_en": "Gold price in Pakistan rises Rs1,600 per tola.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOE1XOTJZWkpKdk9TZDZSWHkyZGdCampjejZsMU5HZHF2NHl0NDZpZXB3WVpMUXZVY1VxTy04Y1dBTU8zNE1GenlVNVprLUZFdG11bGpTbEZyNFdGZVFndWlIRk1ja0t6WHFFemhGRkZSbDZuYk94V2F0SkZKdF9vYU5n?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
       "id": "x-england-cold-health-alert-who-is-most-at-2027-01-02-73d195",
       "slug": "x-england-cold-health-alert-who-is-most-at-2027-01-02-73d195",
       "desk": "SOCIAL",
@@ -648,7 +558,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "title_ur": "",
       "summary_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
@@ -677,7 +587,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -706,7 +616,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
       "title_en": "Rose Parade 2027 postponed: What happens now after historic storm delay.",
       "title_ur": "",
       "summary_en": "Rose Parade 2027 postponed: What happens now after historic storm delay.",
@@ -726,116 +636,201 @@
       ]
     },
     {
-      "id": "facebook-the-new-york-times-dozens-of-people-were-2027-01-02-921dba",
-      "slug": "facebook-the-new-york-times-dozens-of-people-were-2027-01-02-921dba",
+      "id": "gold-rate-in-pakistan-today-saturday-2-january-2027-01-02-970625",
+      "slug": "gold-rate-in-pakistan-today-saturday-2-january-2027-01-02-970625",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Gold rate in Pakistan today, Saturday 2 January: Rs380,136 per tola.",
+      "title_ur": "",
+      "summary_en": "Gold rate in Pakistan today, Saturday 2 January: Rs380,136 per tola.",
+      "summary_ur": "",
+      "body_en": "Gold rate in Pakistan today, Saturday 2 January: Rs380,136 per tola.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1JEaFc2cFF2N21XeHh6SUY4dmx6VWNPek01Y2I3bmNORHJFMkFjcElEX2cycTE3RUJuSHlfN2Z2d3J2T2h6R3RJN09KeVY3Nkc0VmxieUtHSUo1c0lJYnJDaHV5dERac1FiVUdCVDZzRnV1QTNKYmo4OXlyZlpFdmZUZ0J3UF9JWVdxbUx0d1U2TmtzY0N5M1I5cjVUUnFZMVFHOHdaclNyZExG?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-silver-prices-remain-unchanged-in-pakistan-2027-01-02-16c294",
+      "slug": "gold-silver-prices-remain-unchanged-in-pakistan-2027-01-02-16c294",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Gold, silver prices remain unchanged in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Gold, silver prices remain unchanged in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Gold, silver prices remain unchanged in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aMjNtdjh6MnpiOWJTODV3OVZYVVh0T3NzVVowQ3NmSG9Zclo5dDZwRWU3VWR5c1d4VU9sS3YtN2lQX1AyN2dERUg5WWxET3Uz0gFWQVVfeXFMTW4zOUJKaDlCX19EZ21mV1RJU3FXV1dyZU1JOVQ5R1IyOWxTWXg5MFVyWTJFb3BESkRKdVg3d3c4cWx4RzYyVmt1NlZyUlJJSUlEWE1RLXc?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
+      "slug": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "title_ur": "",
+      "summary_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "summary_ur": "",
+      "body_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3R6N3BCSy1lQkhHZ2I2YVZ1dFpQYmJOV3lYNHZObmprbE9sdGRVNi1abVhfQ3Njd1VyM1V1RGVrTjEySzVic0t2WlUwa3g2dHhnRkNnU01keG1uUkxJVFdHX2ZxWklfMDJONWFrM1MzSFRSX1BQbXp5Y1d5ck9XY0dRQUNpU1Ytb09rNDRvRUNLSERpSWZBMEhKQ3VIcDlsakgwdy1kVFBsTmZrMThDMg?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "gold-prices-in-pakistan-today-02-january-2027-2027-01-02-a79800",
+      "slug": "gold-prices-in-pakistan-today-02-january-2027-2027-01-02-a79800",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Gold prices in Pakistan today – 02 January, 2027.",
+      "title_ur": "",
+      "summary_en": "Gold prices in Pakistan today – 02 January, 2027.",
+      "summary_ur": "",
+      "body_en": "Gold prices in Pakistan today – 02 January, 2027.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVpFLU43NE01NUtRYTM2X08zNTZfMmlMUno2Tlh6LWk4UHBoMnhROFVraDdnSU1QaHpiYWVEVzlpaG5YNG02ZDltV0xPak4zbmFwckNfRjNVbjk1dkc2SlZjclpTQjVQLUt1LTMzQXpNN085VW9OTW1EbG90T24zLTZreEJYT3d4?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-price-in-pakistan-rises-rs1-600-per-2027-01-02-362263",
+      "slug": "gold-price-in-pakistan-rises-rs1-600-per-2027-01-02-362263",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Gold price in Pakistan rises Rs1,600 per tola.",
+      "title_ur": "",
+      "summary_en": "Gold price in Pakistan rises Rs1,600 per tola.",
+      "summary_ur": "",
+      "body_en": "Gold price in Pakistan rises Rs1,600 per tola.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOE1XOTJZWkpKdk9TZDZSWHkyZGdCampjejZsMU5HZHF2NHl0NDZpZXB3WVpMUXZVY1VxTy04Y1dBTU8zNE1GenlVNVprLUZFdG11bGpTbEZyNFdGZVFndWlIRk1ja0t6WHFFemhGRkZSbDZuYk94V2F0SkZKdF9vYU5n?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-price-in-pakistan-for-today-january-02-2027-01-02-d8281d",
+      "slug": "gold-price-in-pakistan-for-today-january-02-2027-01-02-d8281d",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Gold price in Pakistan for today, January 02, 2027.",
+      "title_ur": "",
+      "summary_en": "Gold price in Pakistan for today, January 02, 2027.",
+      "summary_ur": "",
+      "body_en": "Gold price in Pakistan for today, January 02, 2027.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbDFvYktSZHV6R0VXMkVYVm1zTkFwdDI3cEhqTFVtcld5bzVxMlNmTzZhSUhleGRXWUdhY0kxYnNzeG9ZOFctck1kTUphUlpWOW9GRzB2LUNlYTg4VjVqemdaUVhJQXdwUWVabGpKSUJmbHdRdE1hWkRWY05yaGxMN3lmbUFzYWdMYWh1T21rY1QtcFRJcHc?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-02-2af8ee",
+      "slug": "threads-70-hilarious-posts-that-capture-the-unmistakable-world-2027-01-02-2af8ee",
       "desk": "SOCIAL",
-      "platform": "FACEBOOK",
+      "platform": "THREADS",
       "region": "New York",
       "cities": [
         "New York",
-        "Muzaffarabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "The New York Times. . Dozens of people were killed and more were feared trapped after an avalanche struck a remote Himalayan community.",
-      "title_ur": "",
-      "summary_en": "The New York Times. . Dozens of people were killed and more were feared trapped after an avalanche struck a remote Himalayan community.",
-      "summary_ur": "",
-      "body_en": "The New York Times. . Dozens of people were killed and more were feared trapped after an avalanche struck a remote Himalayan community.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTkxNTJGZmM3RmU1bG1JZHhVOVNja3NpQXRWWFdJaDdQUE1fTWNZYTRWRm5RSFpwV001VmFfcHJoYjlNYmtKQUJqRloyc0JCWVJJeU9zT2NhQXRLaXRkak5CMFZiNmdtbUEweUI0Mm9QS1BVVkhZelJtV2dpcTZpTEtJaTV3UGJwbWpYbUNsMnUxOGJyZjh1Y3RodVZFUGNxNl9yYjBFTmhBZ0xvb2JSWE9HLS1qSHFWeFlDMS1sVU1QSEdQMUNWTHI3SlgtdHBDSkQ4eg?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "facebook"
-      ]
-    },
-    {
-      "id": "facebook-death-toll-in-kashmir-avalanche-rises-to-72-2027-01-02-6db8d1",
-      "slug": "facebook-death-toll-in-kashmir-avalanche-rises-to-72-2027-01-02-6db8d1",
-      "desk": "SOCIAL",
-      "platform": "FACEBOOK",
-      "region": "Srinagar",
-      "cities": [
-        "Srinagar",
-        "Muzaffarabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13.",
-      "title_ur": "",
-      "summary_en": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13.",
-      "summary_ur": "",
-      "body_en": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0ozRDhSa2ZZcFdRSXpfODZvb05ORjRReURjUld2WTBYWnBvTHRsLVpWUnZkYS1hSkt6X2RjdUNRMWVLeE9IbjZ4TDRpekJ3QzVGZ2kyRkw5SHRTUmFoTW1MWXYwWDZCUVRuQXl6V0xYNVFQcEJUbFlTdC1iaU5LVjhEVHIybmZlaGk3anVUWk1sd2NVaFRqSg?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "facebook"
-      ]
-    },
-    {
-      "id": "facebook-hostile-weather-slows-kashmir-avalanche-rescue-as-toll-2027-01-02-11891c",
-      "slug": "facebook-hostile-weather-slows-kashmir-avalanche-rescue-as-toll-2027-01-02-11891c",
-      "desk": "SOCIAL",
-      "platform": "FACEBOOK",
-      "region": "Srinagar",
-      "cities": [
-        "Srinagar",
-        "Muzaffarabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs.",
-      "title_ur": "",
-      "summary_en": "Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs.",
-      "summary_ur": "",
-      "body_en": "Hostile Weather Slows Kashmir Avalanche Rescue as Toll Climbs.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2h3Z2g2ZGVGV3pJVmIzR21jb1J1WS1CMDRTUGpRdXJ6YnhOcWhYRjQ4YVgyTDBYWUpVQ3F2OV9WbWVscjJZVmNUa2ZPUDJsSTkzamJlUWwya0J4aXRvRTYwUFNEUjUzY25qREl2aERSamJZbU9FRzNnbkxJcHVPWEpJLVpqUU5tc2VUS29BQm1CWE82RDdkaVpsYUs3UGp2cHNDTmVsWVc1czdlS1dCNHMxOHU?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "facebook"
-      ]
-    },
-    {
-      "id": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-02-3758e5",
-      "slug": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-02-3758e5",
-      "desk": "SOCIAL",
-      "platform": "THREADS",
-      "region": "Dubai",
-      "cities": [
         "Dubai"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Meta AI chief apologizes for using a slur at private event.",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
       "title_ur": "",
-      "summary_en": "Meta AI chief apologizes for using a slur at private event.",
+      "summary_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
       "summary_ur": "",
-      "body_en": "Meta AI chief apologizes for using a slur at private event.",
+      "body_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWtBakJ5ODlienIyQlY1VWJ3aE1IRVQ5ODV1b3RpeFZ4QlFRNXhrbmlVR2NSeWZzcGJrcF9RcXYxMGhQM0VMSUpFdzRZcVJhcDBYdFRWM0FKU3lfY3B3R2h5a0xjV0RoZ0Q1eW9XZEkwMXVSZzVLcGZweDE4U24wSFFEWmN1YkRycHRzTERjLXA3Q1NMYmxxZXl3?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94VFZKU2hfN3BDakRWQVZPSDhQWS1iMEhOb1dhdEJrN3pnSkdRLWdvd0ROcnpoZ21SeVh1UnhMSWRvSDFvb3VuWVN0UURJVFQ0YU5WdVJPcTdSalpxc2NoSjZpekVLTHBX?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
@@ -845,27 +840,26 @@
       ]
     },
     {
-      "id": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2027-01-02-0866af",
-      "slug": "threads-is-a-crazed-serial-killer-stalking-nyc-these-2027-01-02-0866af",
+      "id": "threads-gunfire-at-new-jersey-s-american-dream-mall-2027-01-02-8a05bf",
+      "slug": "threads-gunfire-at-new-jersey-s-american-dream-mall-2027-01-02-8a05bf",
       "desk": "SOCIAL",
       "platform": "THREADS",
-      "region": "New York",
+      "region": "Dubai",
       "cities": [
-        "New York",
         "Dubai"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T16:18:54.562934+05:00",
-      "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
+      "published_at": "2027-01-02T19:24:08.777884+05:00",
+      "title_en": "Gunfire at New Jersey's American Dream mall sends shoppers scrambling for cover.",
       "title_ur": "",
-      "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
+      "summary_en": "Gunfire at New Jersey's American Dream mall sends shoppers scrambling for cover.",
       "summary_ur": "",
-      "body_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
+      "body_en": "Gunfire at New Jersey's American Dream mall sends shoppers scrambling for cover.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnB4TnA5RDRjVDZNbjlHUlkxN1FpcFdsbjBtWVFwTHVFYUZKV3BDMEl2OE5zdVhZUlVTa3FMbUxZVWNsWW5ONVBnU0dzdGpnQzBpYVh3WWNuQnE0R1lBdC15M2d4b0ZILTZqZ3ZoV21kVXJJWjl4UG9SWmlrQzc3VmxwemZrUjVhVy1mcENPbHdTeTJWLVVzZHpZS2lMUXYwRWxGdnM0dW9fUG9KV1g5ZW40RXNFSWNJTV9Z?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWWxUT01xV3pNWDd1SnRZekxTeDhwNm9SNldRcmE5bjJNRmdwamZ5OVlQYnN5Tnd4RzJxR2FwYnFyc19ET0t6VEwwX3Uya0VFR3hJTUQ0a19RVE5Jd3IxYThiQTFTMER0MFFKOEdfcHFEaHJiTTRFVmoxTkVCOTJCTThFUnVMdk1vLU1UNzljbnA4ZjdHWWFNQzk2T1pCeXNPc2hCUk8yNXdiNjQ1UHRBazNiZTY?oc=5",
       "image_url": "",
       "image_is_ai": false,
       "image_note": "",
