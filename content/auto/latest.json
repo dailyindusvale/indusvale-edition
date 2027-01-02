@@ -1,57 +1,29 @@
 {
-  "generated_at": "2027-01-02 04:20 PKT",
-  "total_archive": 1250,
+  "generated_at": "2027-01-02 07:33 PKT",
+  "total_archive": 1278,
   "stories": [
     {
-      "id": "petrol-diesel-prices-to-remain-unchanged-for-next-2027-01-02-bb60b8",
-      "slug": "petrol-diesel-prices-to-remain-unchanged-for-next-2027-01-02-bb60b8",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Petrol, diesel prices to remain unchanged for next three days.",
-      "title_ur": "",
-      "summary_en": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday through Monday, as the Oil and Gas Regulatory Authority (OGRA) did not announce a revised price schedule on Friday.",
-      "summary_ur": "",
-      "body_en": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday through Monday, as the Oil and Gas Regulatory Authority (OGRA) did not announce a revised price schedule on Friday.\n\nOn Thursday, the government increased the price of petrol by Rs2 to Rs308 per litre and decreased the diesel rate by Rs2 to Rs309 per litre, effective for Friday, January 1, 2027.\n\nThe same rates will remain effective from Saturday, January 2, till Monday, January 4, 2027.\n\n“No price today. Holiday in Singapore,” the OGRA spokesperson said in a short statement on Friday.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
-      "image_url": "https://i.brecorder.com/large/2026/10/12234111c092490.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "pakistan-says-islamabad-mou-can-never-be-dead-2027-01-02-871822",
-      "slug": "pakistan-says-islamabad-mou-can-never-be-dead-2027-01-02-871822",
+      "id": "us-israel-launch-new-airstrikes-against-iran-after-2027-01-02-93a715",
+      "slug": "us-israel-launch-new-airstrikes-against-iran-after-2027-01-02-93a715",
       "desk": "WIRE",
       "platform": "",
-      "region": "Islamabad",
+      "region": "Tel Aviv",
       "cities": [
-        "Islamabad"
+        "Tel Aviv"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Pakistan says Islamabad MoU ‘can never be dead’.",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting.",
       "title_ur": "",
-      "summary_en": "Pakistan Foreign Ministry spokesperson Ambassador Sajjad Haider Khan said on Friday the Islamabad MoU remained the only document providing a future course for negotiations towards regional peace.",
+      "summary_en": "The US and Israel struck targets in Iran on Friday, a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear program.",
       "summary_ur": "",
-      "body_en": "Pakistan Foreign Ministry spokesperson Ambassador Sajjad Haider Khan said on Friday the Islamabad MoU remained the only document providing a future course for negotiations towards regional peace.\n\nThe Islamabad Memorandum of Understanding (Islamabad MoU) is an interim agreement between the United States and Iran, facilitated by Pakistan, aimed at ending the 2026 Middle East conflict and establishing a framework for diplomatic negotiations. The agreement was announced on June 18, 2026, with US President Donald Trump and Iranian President Masoud Pezeshkian signing it electronically.\n\nResponding to questions at his weekly press briefing at the Ministry of Foreign Affairs here, the spokesperson also termed India’s action on the Indus Waters Treaty illegal, condemned Israel’s continued military aggression against Lebanon, and dismissed Indian criticism of the Pakistan Super League (PSL).\n\nOn the status of the Islamabad MoU, Ambassador Khan said it could never be a “dead MoU”, as the two countries (US and Iran) had, for the first time, signed important provisions of the 14 points that were very close to their foreign policy objectives.",
+      "body_en": "The US and Israel struck targets in Iran on Friday, a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear program.\n\n“This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” US President Donald Trump announced in a social media post.\n\nTrump has demanded Iran return to negotiations that have been stalled for months over Tehran’s refusal to heed American demands that Iran not attempt to develop a nuclear weapon and that it allow shipping through the Strait of Hormuz unimpeded. Iran denies attempting to build an atomic weapon.\n\nREAD ALSO: Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456362/pakistan-says-islamabad-mou-can-never-be-dead",
-      "image_url": "https://i.brecorder.com/large/2026/09/10151220292a431.webp",
+      "source_url": "https://www.brecorder.com/news/40456440/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+      "image_url": "https://i.brecorder.com/large/2027/01/02071813fb73315.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
@@ -59,171 +31,172 @@
       ]
     },
     {
-      "id": "saudi-arabia-approves-67-billion-borrowing-plan-for-2027-01-02-1e9a4e",
-      "slug": "saudi-arabia-approves-67-billion-borrowing-plan-for-2027-01-02-1e9a4e",
-      "desk": "MARKETS",
+      "id": "chinese-optical-equipment-maker-laser-x-seeks-usd307m-2027-01-02-f33e1f",
+      "slug": "chinese-optical-equipment-maker-laser-x-seeks-usd307m-2027-01-02-f33e1f",
+      "desk": "WIRE",
       "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure.",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Chinese optical equipment maker Laser X seeks USD307m in Shanghai IPO.",
       "title_ur": "",
-      "summary_en": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday.",
+      "summary_en": "HONG KONG: Chinese optical equipment maker Laser X Technology (Shenzhen) Co has filed for a Shanghai STAR Market initial public offering to raise 2.05 billion yuan (USD307 million).",
       "summary_ur": "",
-      "body_en": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday.\n\nThe plan comes as attacks by Yemen’s Houthis put further pressure on the world’s top oil exporter’s economy, increasing security concerns.\n\nThe financing is intended to cover a projected budget deficit of around 191 billion riyals and principal repayments on debt maturing in 2027 of about 62 billion riyals, the agency said.\n\nThe kingdom’s original borrowing plan for 2026 projected financing needs of around 217 billion riyals. Saudi Arabia borrowed about 298.4 billion riyals in the first nine months of that year, according to the National Debt Management Center.",
+      "body_en": "HONG KONG: Chinese optical equipment maker Laser X Technology (Shenzhen) Co has filed for a Shanghai STAR Market initial public offering to raise 2.05 billion yuan (USD307 million).\n\nThe company plans to sell up to 10.5 million new shares, representing at least 25 percent of its enlarged share capital, according to a stock exchange filing dated December 30.\n\nFounded in 2017, Laser X makes equipment that helps assemble and test optical components and modules that carry data using light.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456361/saudi-arabia-approves-67-billion-borrowing-plan-for-2027-as-economy-comes-under-pressure",
-      "image_url": "https://i.brecorder.com/large/2024/02/65cd39f8f2a7a.gif",
+      "source_url": "https://www.brecorder.com/news/40456374/chinese-optical-equipment-maker-laser-x-seeks-usd307m-in-shanghai-ipo",
+      "image_url": "https://i.brecorder.com/large/2027/01/02054759cd6970a.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "markets"
+        "wire"
       ]
     },
     {
-      "id": "cuba-nicaragua-depending-on-china-for-drone-systems-2027-01-02-94bd6b",
-      "slug": "cuba-nicaragua-depending-on-china-for-drone-systems-2027-01-02-94bd6b",
+      "id": "pm-vows-promotion-of-quality-education-2027-01-02-0bcd2f",
+      "slug": "pm-vows-promotion-of-quality-education-2027-01-02-0bcd2f",
       "desk": "WIRE",
+      "platform": "",
+      "region": "Lahore",
+      "cities": [
+        "Lahore"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "PM vows promotion of quality education.",
+      "title_ur": "",
+      "summary_en": "LAHORE: Prime Minister Shehbaz Sharif has reaffirmed that promoting quality education across the country remains the government’s top priority.",
+      "summary_ur": "",
+      "body_en": "LAHORE: Prime Minister Shehbaz Sharif has reaffirmed that promoting quality education across the country remains the government’s top priority.\n\nWhile talking to Principal Daanish School Dera Ghazi Khan Afsar Shah, who called on him here on Friday, the premier appreciated the efforts of the school principal, administration and teachers, noting that thirty-five out of fifty-four students selected in the entry test for Daanish University’s Virtual School belong to Daanish School Dera Ghazi Khan.\n\nShehbaz Sharif said all Daanish Schools across the country are operating under uniform standard operating procedures and a common policy, ensuring exemplary performance in academics, co-curricular activities and sports.\n\nHe said the education and training provided at Daanish Schools are comparable to the highest educational standards available in Pakistan, offering students modern facilities, quality teaching and equal opportunities for holistic development.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456372/pm-vows-promotion-of-quality-education",
+      "image_url": "https://i.brecorder.com/large/2024/10/6703190db64bb.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "pti-demands-review-of-counterterrorism-strategy-2027-01-02-94cbfd",
+      "slug": "pti-demands-review-of-counterterrorism-strategy-2027-01-02-94cbfd",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "PTI demands review of counterterrorism strategy.",
+      "title_ur": "",
+      "summary_en": "ISLAMABAD: The Pakistan Tehreek-e-Insaf (PTI) on Friday called for a review of the government’s counterterrorism strategy following the martyrdom of 18 soldiers in Noshki and five in South Waziristan, expressing concern over the deteriorating security situation.",
+      "summary_ur": "",
+      "body_en": "ISLAMABAD: The Pakistan Tehreek-e-Insaf (PTI) on Friday called for a review of the government’s counterterrorism strategy following the martyrdom of 18 soldiers in Noshki and five in South Waziristan, expressing concern over the deteriorating security situation.\n\nIn a statement, the party said the increase in terrorist attacks during 2026 and the latest incidents at the start of 2027 highlighted the need for a comprehensive response to the security challenges facing the country.\n\nIt said military operations and intelligence-based actions alone could not effectively address terrorism, urging the government to build national consensus and tackle political, economic and administrative grievances that militant groups could exploit.\n\nPTI also called for greater involvement of local communities, particularly in Khyber Pakhtunkhwa and Balochistan, in efforts to restore peace and promote development.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456373/pti-demands-review-of-counterterrorism-strategy",
+      "image_url": "https://i.brecorder.com/large/2026/02/090324588acab23.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "business-leader-welcomes-national-cybersecurity-task-force-2027-01-02-1de118",
+      "slug": "business-leader-welcomes-national-cybersecurity-task-force-2027-01-02-1de118",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Karachi",
+      "cities": [
+        "Karachi",
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Business leader welcomes national cybersecurity task force.",
+      "title_ur": "",
+      "summary_en": "KARACHI: Business leader Mian Zahid Hussain has welcomed the formation of a National Cybersecurity Task Force and urged the government and financial regulators to strengthen safeguards against cyber attacks and protect Pakistan’s rapidly expanding digital payment system.",
+      "summary_ur": "",
+      "body_en": "KARACHI: Business leader Mian Zahid Hussain has welcomed the formation of a National Cybersecurity Task Force and urged the government and financial regulators to strengthen safeguards against cyber attacks and protect Pakistan’s rapidly expanding digital payment system.\n\nPrime Minister Muhammad Shehbaz Sharif formed the task force on December 30, led by IT Minister Shaza Fatima Khawaja, with representation from the State Bank of Pakistan (SBP), Pakistan Telecommunication Authority, Pakistan Virtual Assets Regulatory Authority, National CERT and the Ministry of Defence.\n\nZahid Hussain said the country’s digital payment system, which processed transactions worth Rs257 trillion in fiscal year 2026, required stronger protection and uninterrupted services.\n\nCiting SBP figures, he said 13.2 billion digital retail transactions accounted for 92.3 percent of total retail payment volume. He warned that banking disruptions could affect business payments, supply chains and salary disbursements even when customer funds remained secure.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456375/business-leader-welcomes-national-cybersecurity-task-force",
+      "image_url": "https://i.brecorder.com/large/2026/01/1308332291c6f52.webp",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "punjab-cm-declares-2027-the-year-of-ai-2027-01-02-f5c645",
+      "slug": "punjab-cm-declares-2027-the-year-of-ai-2027-01-02-f5c645",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Lahore",
+      "cities": [
+        "Lahore"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Punjab CM declares 2027 the year of AI.",
+      "title_ur": "",
+      "summary_en": "LAHORE: Chief Minister Punjab Marya m Naw az Sharif has dedicated 2027 to the achievements of the sons and daughters of Punjab and declared the New Year as the Year of Artificial Intelligence (AI) in the province.",
+      "summary_ur": "",
+      "body_en": "LAHORE: Chief Minister Punjab Marya m Naw az Sharif has dedicated 2027 to the achievements of the sons and daughters of Punjab and declared the New Year as the Year of Artificial Intelligence (AI) in the province.\n\nIn her special message marking the beginning of New Year 2027, the Chief Minister reaffirmed her commitment to public service and provincial development. She said that Punjab had made remarkable progress across all sectors of life in 2026.\n\nExpressing gratitude for the achievements made during the outgoing year, CM Maryam Nawaz Sharif said that she dedicated every success of 2026 to the people of Punjab. She said that the province would surpass its own records in 2027 and set new benchmarks in public service and development.\n\nThe Chief Minister said that national and international recognition of the decline in crime and corruption during 2026 was a major achievement. She said that the Apni Chhat, Apna Ghar and Suthra Punjab programmes had brought recognition to Pakistan across the world.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://www.brecorder.com/news/40456379/punjab-cm-declares-2027-the-year-of-ai",
+      "image_url": "https://i.brecorder.com/large/2025/11/6928c321b6087.jpg",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "benchmark-us-10-year-yield-closes-2026-above-2027-01-02-d03b7a",
+      "slug": "benchmark-us-10-year-yield-closes-2026-above-2027-01-02-d03b7a",
+      "desk": "MARKETS",
       "platform": "",
       "region": "New York",
       "cities": [
         "New York"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Cuba, Nicaragua depending on China for drone systems, US intelligence says.",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Benchmark US 10-year yield closes 2026 above 5pc for the first time in 25 years.",
       "title_ur": "",
-      "summary_en": "WASHINGTON: Cuba and Nicaragua are relying heavily on China to develop uncrewed drone systems, according to declassified US intelligence seen by Reuters on Friday.",
+      "summary_en": "NEW YORK: Yields on benchmark US 10-year Treasury notes were on pace to close out the year with a 104-basis-point rise, the largest yearly gain since 2022, as investors dealt with persistent inflation, higher oil prices and consequences of the conflict in the Middle East.",
       "summary_ur": "",
-      "body_en": "WASHINGTON: Cuba and Nicaragua are relying heavily on China to develop uncrewed drone systems, according to declassified US intelligence seen by Reuters on Friday.\n\nThe two countries, according to the assessment, are also relying on other partners like Russia for specialized components, training and technical support.\n\n“Beijing probably views shipping UAV components to Cuba and Nicaragua as a low-risk means of supporting these partners,” the assessment said.\n\nA memo outlining the intelligence assessment was being sent to lawmakers on Capitol Hill on Friday. A White House official provided the memo to Reuters .",
+      "body_en": "NEW YORK: Yields on benchmark US 10-year Treasury notes were on pace to close out the year with a 104-basis-point rise, the largest yearly gain since 2022, as investors dealt with persistent inflation, higher oil prices and consequences of the conflict in the Middle East.\n\nThe 10-year yields, which influence financing costs around the world, were poised to end 2026 above the 5 percent threshold for the first time since 2001.\n\nAmid light trading volume, the last trading session of the year saw a spike in yields after reports that President Donald Trump is considering a new strike on Iran pushed oil prices higher.\n\nThe yield on 10-year Treasuries rose 14.4 basis points to 5.2 percent, the highest since October 14, reacting to a sharp rise in oil prices after the reports that President Donald Trump was considering a new attack on Iran.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456360/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says",
-      "image_url": "https://i.brecorder.com/large/2027/01/01210205fad3e5e.webp",
+      "source_url": "https://www.brecorder.com/news/40456380/benchmark-us-10-year-yield-closes-2026-above-5pc-for-the-first-time-in-25-years",
+      "image_url": "https://i.brecorder.com/large/2026/09/10042615c9df3af.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "un-force-says-begins-orderly-withdrawal-from-lebanon-2027-01-02-c1414d",
-      "slug": "un-force-says-begins-orderly-withdrawal-from-lebanon-2027-01-02-c1414d",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "UN force says begins 'orderly' withdrawal from Lebanon.",
-      "title_ur": "",
-      "summary_en": "BEIRUT, LEBANON: The United Nations Interim Force in Lebanon (UNIFIL) said on Friday that it has begun its phased withdrawal from the south of the country, which is set to be completed by the end of the year.",
-      "summary_ur": "",
-      "body_en": "BEIRUT, LEBANON: The United Nations Interim Force in Lebanon (UNIFIL) said on Friday that it has begun its phased withdrawal from the south of the country, which is set to be completed by the end of the year.\n\nDespite the end of their mission, the peacekeepers – deployed since 1978 to act as a buffer between Israel and Lebanon – have been authorised by the UN to continue certain operations until the end of 2027 to avoid an abrupt withdrawal that could lead to new security risks.\n\n“Following yesterday’s conclusion of UNIFIL’s mandate, today it began the process of safe and orderly drawdown and withdrawal, to be completed by the end of 2027,” the force wrote on X.\n\nIt said the withdrawal would take place in phases with “personnel, equipment and facilities withdrawn or transferred in accordance with United Nations procedures”.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456358/un-force-says-begins-orderly-withdrawal-from-lebanon",
-      "image_url": "https://i.brecorder.com/large/2027/01/01202743d73ef15.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "us-chip-curbs-on-china-set-to-become-2027-01-02-49a596",
-      "slug": "us-chip-curbs-on-china-set-to-become-2027-01-02-49a596",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions.",
-      "title_ur": "",
-      "summary_en": "Sweeping new restrictions on Chinese access to sensitive American computer chip technology are likely to become law if President Donald Trump sticks to a pledge not to veto the measure, risking renewed trade tensions between the world’s two biggest economies.",
-      "summary_ur": "",
-      "body_en": "Sweeping new restrictions on Chinese access to sensitive American computer chip technology are likely to become law if President Donald Trump sticks to a pledge not to veto the measure, risking renewed trade tensions between the world’s two biggest economies.\n\nTrump has criticized the legislation, which would strengthen US export controls on advanced chips and chipmaking equipment, but he said he will allow it to come into force without his approval. Congress unanimously passed the bill in December. If Trump does not veto the bill, it will become law on Friday without his signature.\n\nThe restrictions gained broad traction in Congress following the scandal at AI chip leader Nvidia. Beijing has warned it will take countermeasures, and said the legislation will “severely undermine bilateral relations.”.\n\nThe legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies. Its impact will extend across the semiconductor industry, potentially hurting ⁠sales at companies including Advanced Micro Devices, Broadcom and ASML.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456357/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions",
-      "image_url": "https://i.brecorder.com/large/2025/05/6827f5f12e6c9.jpg",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "barcelona-s-lamine-yamal-available-for-espanyol-derby-2027-01-02-d321e7",
-      "slug": "barcelona-s-lamine-yamal-available-for-espanyol-derby-2027-01-02-d321e7",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Barcelona",
-      "cities": [
-        "Barcelona"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Barcelona's Lamine Yamal available for Espanyol derby after month out.",
-      "title_ur": "",
-      "summary_en": "Barcelona forward Lamine Yamal is available for Saturday’s LaLiga clash at Espanyol after missing a month with an injured right hamstring, manager Hansi Flick said.",
-      "summary_ur": "",
-      "body_en": "Barcelona forward Lamine Yamal is available for Saturday’s LaLiga clash at Espanyol after missing a month with an injured right hamstring, manager Hansi Flick said.\n\nThe 19-year-old was forced off during a 2-1 league win over Atletico Madrid on December 2, shortly after he scored Barcelona’s second goal.\n\nLamine has dealt with multiple injuries this season, including a knee injury and an ankle issue in November, forcing him to miss Spain’s Nations League match against Czech Republic and Barcelona’s Champions League clash with Sabah.\n\n“He can play tomorrow. I don’t know how many minutes, but he’s able to start,” Flick told reporters on Friday.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456356/barcelonas-lamine-yamal-available-for-espanyol-derby-after-month-out",
-      "image_url": "https://i.brecorder.com/large/2026/09/14115140b316408.gif",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "anthropic-to-audit-data-practices-vendor-ties-after-2027-01-02-9caafe",
-      "slug": "anthropic-to-audit-data-practices-vendor-ties-after-2027-01-02-9caafe",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents.",
-      "title_ur": "",
-      "summary_en": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday.",
-      "summary_ur": "",
-      "body_en": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday.\n\nIn a post on the company’s X account, Patil said Anthropic had found mistakes while reviewing its user privacy practices and anti-fraud systems, without specifying their nature.\n\nIn a separate notice from December 31, the Claude maker said it had inadvertently shared chat, project and artifact titles from its Claude AI service with Sift, a third-party fraud prevention vendor, along with mobile location data in limited cases.\n\nThe shared information included chat titles, which are usually short summaries automatically generated by Claude but can sometimes contain users’ prompts word for word. The company said full conversations were not shared.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://www.brecorder.com/news/40456355/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
-      "image_url": "https://i.brecorder.com/large/2026/11/22165840e764778.webp",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
+        "markets"
       ]
     },
     {
@@ -236,7 +209,7 @@
         "Islamabad"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "National cybersecurity capabilities must be aligned with modern requirements, PM says.",
       "title_ur": "",
       "summary_en": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats.",
@@ -264,7 +237,7 @@
         "Islamabad"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted.",
       "title_ur": "",
       "summary_en": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”.",
@@ -292,7 +265,7 @@
         "New York"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Cuba says drones built at military site bombed by US were strictly for defence.",
       "title_ur": "",
       "summary_en": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility.",
@@ -320,7 +293,7 @@
         "Islamabad"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups.",
       "title_ur": "",
       "summary_en": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry has warned the Afghan Taliban of “retribution” if it continues to harbour terrorist groups on its soil.",
@@ -339,119 +312,31 @@
       ]
     },
     {
-      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
-      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
-      "title_ur": "",
-      "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
-      "summary_ur": "",
-      "body_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFYUGpFbloxTVVQakJOU1ZxR1REVmctQzBKQkwwRWNEX3lOTHVjZjVSeGVFVEVfY3d6eVAwaUthQ1drMExyMHNwX3hhLUZENXljbXFvMUV6elQzMzFUSFltTGF5blhkOHZTcnlPZTk4b3RiR2Q2ZVBuTzZuTVpuVlU3bzUzM0haRW1OSVl1WWhSRXJNMm8wRkJQci1UcXZ3UkhkaWo1TU5oeU5IUDI5Nnl1a1FKbEJNNVQxc015cTloU2EwaTc5QWFPUjFERjA?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-02-7ecae1",
-      "slug": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-02-7ecae1",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
-      "title_ur": "",
-      "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
-      "summary_ur": "",
-      "body_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2N0T1RVUDhqemZINWxmUVZNZEplWFVzcC1Xd1d0N3Vqd3hUWEpaR0pHREJhQkQtNmlOZ3RsbDVwOFFkd3lQc09jeTFtLUhXWno5RkdfUVIwRTZ1NE9RNDFvTUdZRXVzT2xoc0wzWDZ6NnBHZWVxcmhHbXFnVzV5cUVOZXgta0NLSDR4U0liaVV1WnZHYmVRZWtOdUpBNF82TldNclEtcW9vTkNOcGFLZVBzSGFOdmpOY0tGZ3JjOGdpZTAwcDhvZVVNNGNNcWs?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-02-287054",
-      "slug": "reddit-the-16-memes-that-defined-an-extremely-online-2027-01-02-287054",
-      "desk": "SOCIAL",
-      "platform": "REDDIT",
-      "region": "New York",
-      "cities": [
-        "New York"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "The 16 Memes That Defined an Extremely Online 2026.",
-      "title_ur": "",
-      "summary_en": "The 16 Memes That Defined an Extremely Online 2026.",
-      "summary_ur": "",
-      "body_en": "The 16 Memes That Defined an Extremely Online 2026.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJhdDc2dk1acWpwSTNIeF90dEhfb1hzOC1HNmZ6dTkzRlU0cmV6MHExOXlrQ2JVTE4xbEM5NmRXSlo4ZlZuWUN1VHVWZG9ZUXRLRVBOak9seEg3N3poT3FvUS1VMWc4NFh3VmZYSHJLY0xKQWhQdWU3MmEwMko0LXdwYm9JSUwxSURLXw?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "social",
-        "reddit"
-      ]
-    },
-    {
-      "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-02-ba3620",
-      "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-02-ba3620",
-      "desk": "SOCIAL",
-      "platform": "X",
+      "id": "ecp-issues-final-warning-after-437-lawmakers-including-2027-01-02-91c012",
+      "slug": "ecp-issues-final-warning-after-437-lawmakers-including-2027-01-02-91c012",
+      "desk": "WIRE",
+      "platform": "",
       "region": "Islamabad",
       "cities": [
         "Islamabad"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements.",
       "title_ur": "",
-      "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "summary_en": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP).",
       "summary_ur": "",
-      "body_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "body_en": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP).\n\nAs a result, the electoral watchdog issued a final warning that their membership would be suspended on Jan 16 if they did not comply by Jan 15.\n\nAccording to a list issued by the ECP, the defaulters include 24 senators, 100 members of the National Assembly, 192 members of the Punjab Assembly, 50 members of the Sindh Assembly, 52 members of the Khyber Pakhtunkhwa Assembly and 19 members of the Balochistan Assembly.\n\nUnder Section 137 of the Elections Act, 2017, every member of Parliament and the provincial assemblies is required to file details of their assets and liabilities, as well as those of their spouse and dependent children, as on the preceding June 30, by Dec 31 each year.",
       "body_ur": "",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdm9JcFU5YjV5QU03SkktSmxHX04zUGlQXzIxMG5ZcFBhY2JhdEtfUzZoNHU5TG9YSkxCN3BNUW14TWN6U0JpSXY1Tmt0NjdOR3ZtMXppNmtzTm9vb3ZJazNUZExRRGVmQjF4OEw2N0ZWUFBYRlJOSjVoX2Vqc1VobEVEM1lGR1NTcUp1S2dZMlM5cmRpWmVVV0U4ZUZzM0s3RUxDVTJaV3ZIRmhjM2wzMmQxVGpHbnBBNzhjOXZYTDcyZ0c2NXVzc0I2bkRIcFJ5RVHSAdcBQVVfeXFMTlRnQXJJNklTSDY5S1FhUjFlSTB2UGNYZl85d1RUR2xpd2dINWNrbU5iZ19TUmhfaXJSZ242cjl6eGtsV1p5Qk5aUXB0Q3hHMUVGNTlFYzZ2Zms5NERKenAtV2Y5R1JaYnFsN2Uyelp3WUhNRTlpRVZCRGt4X0gzYmluRXg4MFBSbENnV3F1RjJIMnpFZlhYVk1vaHR6VW5PWE9UZFBRX0J5Ml9QaDJVU2ZCTDhrdmR6RUZTQ3NNbkdIS3BCa1hlMzg1NXRsZzVXRFRrM1k3NUU?oc=5",
-      "image_url": "",
+      "source_url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
+      "image_url": "https://i.dawn.com/large/2026/10/14172217bf52eba.webp",
       "image_is_ai": false,
       "image_note": "",
       "tags": [
-        "social",
-        "x"
+        "wire"
       ]
     },
     {
@@ -464,7 +349,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
       "title_ur": "",
       "summary_en": "Reddit CEO explains why 21-year-olds need not stress over choosing a career path | Trending.",
@@ -493,7 +378,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
       "title_ur": "",
       "summary_en": "The RH Cloud couch costs over $8,000, but designers say these dupes look and feel just as comfortable.",
@@ -522,7 +407,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Seven viral food trends that took Kerala by storm in 2026.",
       "title_ur": "",
       "summary_en": "Seven viral food trends that took Kerala by storm in 2026.",
@@ -542,6 +427,267 @@
       ]
     },
     {
+      "id": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
+      "slug": "reddit-man-uses-chatgpt-to-reconstruct-torn-delhi-metro-2027-01-02-b9685f",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "title_ur": "",
+      "summary_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "summary_ur": "",
+      "body_en": "Man Uses ChatGPT To Reconstruct Torn Delhi Metro Ticket QR Code. Here's What Happened Next.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHFYUGpFbloxTVVQakJOU1ZxR1REVmctQzBKQkwwRWNEX3lOTHVjZjVSeGVFVEVfY3d6eVAwaUthQ1drMExyMHNwX3hhLUZENXljbXFvMUV6elQzMzFUSFltTGF5blhkOHZTcnlPZTk4b3RiR2Q2ZVBuTzZuTVpuVlU3bzUzM0haRW1OSVl1WWhSRXJNMm8wRkJQci1UcXZ3UkhkaWo1TU5oeU5IUDI5Nnl1a1FKbEJNNVQxc015cTloU2EwaTc5QWFPUjFERjA?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-how-to-make-viral-faceless-reels-using-gemini-2027-01-02-82162c",
+      "slug": "reddit-how-to-make-viral-faceless-reels-using-gemini-2027-01-02-82162c",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "How To Make Viral Faceless Reels Using Gemini And ChatGPT: A Complete Guide.",
+      "title_ur": "",
+      "summary_en": "How To Make Viral Faceless Reels Using Gemini And ChatGPT: A Complete Guide.",
+      "summary_ur": "",
+      "body_en": "How To Make Viral Faceless Reels Using Gemini And ChatGPT: A Complete Guide.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclVTcFZWYm1hbC10T3Y2MXZxd3NMVG41dU4wMXA3eHc0cHZGSFlVM0ZtZGh1SWplSkUtcFpEWnlSSFFRTWR6aTA5N3F0RG5IS1NXTkE1SVhMT3RNRTltOEEyT1ZOWWZIcWRDUEs5YUFKbUhRRTVCbHlTTDIwX19GTXpQaEJuTEJhY09DMWVZOWFheEJkSXhkQlh6NDFhUThOOHU1MWU0cjh4TEF2R193NVdNRUJIZGZtOFZGM19PUlhrbXQydl81Y1NOQnpXRExHbUgxVVJqNNIB3AFBVV95cUxNaHBCRmd1ckIxRmFUMFhkaElDeEtVTk5PNHVYb05hS080cVFjdC1ycjVsTmVLNTNkRlhaMWtSWjZ3cWEyaWlhUGNLcjRFeXF5cmlkMTJzZVl2MVBmbGNWTHpPcjJUYl9yYTBkSGF1bzNERWVtMVNDUTN2bzUzTnlFT2g1R0RhQjlVOFpCMUJ0RmZMWVlhb29kWTJXbjZlRHpuVzhzSzJhMzVSMUQyb0s3X3pJZ0s4ZUU1azFDMUpDNERSRFhrUkw0Z2NIeXdaLTk1bk55M3ZZalpvLVgz?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-02-7ecae1",
+      "slug": "reddit-watch-viral-video-saree-shop-uses-ai-virtual-2027-01-02-7ecae1",
+      "desk": "SOCIAL",
+      "platform": "REDDIT",
+      "region": "New York",
+      "cities": [
+        "New York"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
+      "title_ur": "",
+      "summary_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
+      "summary_ur": "",
+      "body_en": "Watch Viral Video: Saree Shop Uses AI Virtual Trial Screen to Let Customers See Themselves in Different Sarees.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2N0T1RVUDhqemZINWxmUVZNZEplWFVzcC1Xd1d0N3Vqd3hUWEpaR0pHREJhQkQtNmlOZ3RsbDVwOFFkd3lQc09jeTFtLUhXWno5RkdfUVIwRTZ1NE9RNDFvTUdZRXVzT2xoc0wzWDZ6NnBHZWVxcmhHbXFnVzV5cUVOZXgta0NLSDR4U0liaVV1WnZHYmVRZWtOdUpBNF82TldNclEtcW9vTkNOcGFLZVBzSGFOdmpOY0tGZ3JjOGdpZTAwcDhvZVVNNGNNcWs?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "reddit"
+      ]
+    },
+    {
+      "id": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-02-ba3620",
+      "slug": "x-pakistan-hockey-coach-punches-under-18-woman-player-2027-01-02-ba3620",
+      "desk": "SOCIAL",
+      "platform": "X",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "title_ur": "",
+      "summary_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "summary_ur": "",
+      "body_en": "Pakistan hockey coach punches under-18 woman player in viral video, causes outrage.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdm9JcFU5YjV5QU03SkktSmxHX04zUGlQXzIxMG5ZcFBhY2JhdEtfUzZoNHU5TG9YSkxCN3BNUW14TWN6U0JpSXY1Tmt0NjdOR3ZtMXppNmtzTm9vb3ZJazNUZExRRGVmQjF4OEw2N0ZWUFBYRlJOSjVoX2Vqc1VobEVEM1lGR1NTcUp1S2dZMlM5cmRpWmVVV0U4ZUZzM0s3RUxDVTJaV3ZIRmhjM2wzMmQxVGpHbnBBNzhjOXZYTDcyZ0c2NXVzc0I2bkRIcFJ5RVHSAdcBQVVfeXFMTlRnQXJJNklTSDY5S1FhUjFlSTB2UGNYZl85d1RUR2xpd2dINWNrbU5iZ19TUmhfaXJSZ242cjl6eGtsV1p5Qk5aUXB0Q3hHMUVGNTlFYzZ2Zms5NERKenAtV2Y5R1JaYnFsN2Uyelp3WUhNRTlpRVZCRGt4X0gzYmluRXg4MFBSbENnV3F1RjJIMnpFZlhYVk1vaHR6VW5PWE9UZFBRX0J5Ml9QaDJVU2ZCTDhrdmR6RUZTQ3NNbkdIS3BCa1hlMzg1NXRsZzVXRFRrM1k3NUU?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "social",
+        "x"
+      ]
+    },
+    {
+      "id": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
+      "slug": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
+      "desk": "WIRE",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "title_ur": "",
+      "summary_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "summary_ur": "",
+      "body_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3R6N3BCSy1lQkhHZ2I2YVZ1dFpQYmJOV3lYNHZObmprbE9sdGRVNi1abVhfQ3Njd1VyM1V1RGVrTjEySzVic0t2WlUwa3g2dHhnRkNnU01keG1uUkxJVFdHX2ZxWklfMDJONWFrM1MzSFRSX1BQbXp5Y1d5ck9XY0dRQUNpU1Ytb09rNDRvRUNLSERpSWZBMEhKQ3VIcDlsakgwdy1kVFBsTmZrMThDMg?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "wire"
+      ]
+    },
+    {
+      "id": "gold-price-in-pakistan-rises-rs1-600-per-2027-01-02-362263",
+      "slug": "gold-price-in-pakistan-rises-rs1-600-per-2027-01-02-362263",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Gold price in Pakistan rises Rs1,600 per tola.",
+      "title_ur": "",
+      "summary_en": "Gold price in Pakistan rises Rs1,600 per tola.",
+      "summary_ur": "",
+      "body_en": "Gold price in Pakistan rises Rs1,600 per tola.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOE1XOTJZWkpKdk9TZDZSWHkyZGdCampjejZsMU5HZHF2NHl0NDZpZXB3WVpMUXZVY1VxTy04Y1dBTU8zNE1GenlVNVprLUZFdG11bGpTbEZyNFdGZVFndWlIRk1ja0t6WHFFemhGRkZSbDZuYk94V2F0SkZKdF9vYU5n?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-price-per-tola-rises-rs1-600-in-2027-01-02-4a7c16",
+      "slug": "gold-price-per-tola-rises-rs1-600-in-2027-01-02-4a7c16",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Gold price per tola rises Rs1,600 in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Gold price per tola rises Rs1,600 in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Gold price per tola rises Rs1,600 in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPak9jd2lwT3p6dkhOVVdOS2tGUzJzTmg4RUFYcGt6QTR1Y0FvOVJSYnNjVUtfcmpKTHBqd09WMEtUZ28zdXJta0dkQXhZeG9Jbm1BZVo2enViWjl6T3ZpLTZrTlptdEVVYXdyeENDdkhoSTVQZ3hXMXNtZ29YNXZfVXdRWm1vaWFRdkJ2M9IBVkFVX3lxTE0wYU83RGhuVGt1elVULXp1d29WNFIxQTI2VG9nZW0wSm5sYnItODE0Z3ZrNy02UW0yUk40OUFWNUFLQXg3LVhqbDJDYVc2TmViTU1DRXBR?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "gold-and-silver-prices-rise-in-pakistan-2027-01-02-b5cc81",
+      "slug": "gold-and-silver-prices-rise-in-pakistan-2027-01-02-b5cc81",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Gold and silver prices rise in Pakistan.",
+      "title_ur": "",
+      "summary_en": "Gold and silver prices rise in Pakistan.",
+      "summary_ur": "",
+      "body_en": "Gold and silver prices rise in Pakistan.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxVkRCZjY1NXk4MzNwTl9Edm51Tk1GR2VlaktUVnJndVZFemI4U1dROVd0a1h3WXNFNm1NRVNHQVkxYU1jY0dCSFFnVk5aWkxuQ1JiM205dExxWmJaTzdnWUw5alRGQjRTeVFRWUctQQ?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-02-8ca391",
+      "slug": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-02-8ca391",
+      "desk": "MARKETS",
+      "platform": "",
+      "region": "Islamabad",
+      "cities": [
+        "Islamabad",
+        "Karachi"
+      ],
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
+      "title_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
+      "title_ur": "",
+      "summary_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
+      "summary_ur": "",
+      "body_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
+      "body_ur": "",
+      "highlights_en": [],
+      "editorial_expanded": false,
+      "source_name": "INDUSVALE",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXI3MWk2UXMwLTh6ZWwwMV9KaEdkOXFOWGJsQWE2U2VNOVZBbkRWdVo3WVlXMjRUYk5RbzZSRXQyVGt5ZEEtZDlvZm1zRDZMM3Z4UUx4akVIbFZOajFKV2VRSFRXMzE5eHR0X25yYkpMdTRuYTY3cllkMlJWRy01VEhxOGpyLWZRTGFlbXpuSjJiZmFvODdBcXNYc3pfYmhwcUJZZ1VzSHVoVmlmeFVINkg2b3hjU3RUcGxMN2xtWUVyajZKeC0tMk5WcEdSZw?oc=5",
+      "image_url": "",
+      "image_is_ai": false,
+      "image_note": "",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
       "id": "x-england-cold-health-alert-who-is-most-at-2027-01-02-73d195",
       "slug": "x-england-cold-health-alert-who-is-most-at-2027-01-02-73d195",
       "desk": "SOCIAL",
@@ -551,7 +697,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
       "title_ur": "",
       "summary_en": "England cold-health alert: Who is most at risk from 8pm on 30 December.",
@@ -580,7 +726,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
       "title_ur": "",
       "summary_en": "Delhi to Srinagar flights: All operations cancelled on December 27 amid heavy snowfall, red alert in J&K.",
@@ -609,7 +755,7 @@
         "Srinagar"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Rose Parade 2027 postponed: What happens now after historic storm delay.",
       "title_ur": "",
       "summary_en": "Rose Parade 2027 postponed: What happens now after historic storm delay.",
@@ -629,150 +775,6 @@
       ]
     },
     {
-      "id": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
-      "slug": "saim-ayub-s-record-breaking-264-not-out-2027-01-02-a676ed",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
-      "title_ur": "",
-      "summary_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
-      "summary_ur": "",
-      "body_en": "Saim Ayub's record-breaking 264 not out guides Kingsmen to historic win - Pakistan Cricket Board (PCB).",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3R6N3BCSy1lQkhHZ2I2YVZ1dFpQYmJOV3lYNHZObmprbE9sdGRVNi1abVhfQ3Njd1VyM1V1RGVrTjEySzVic0t2WlUwa3g2dHhnRkNnU01keG1uUkxJVFdHX2ZxWklfMDJONWFrM1MzSFRSX1BQbXp5Y1d5ck9XY0dRQUNpU1Ytb09rNDRvRUNLSERpSWZBMEhKQ3VIcDlsakgwdy1kVFBsTmZrMThDMg?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "gold-price-per-tola-rises-rs1-600-in-2027-01-02-4a7c16",
-      "slug": "gold-price-per-tola-rises-rs1-600-in-2027-01-02-4a7c16",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Gold price per tola rises Rs1,600 in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Gold price per tola rises Rs1,600 in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Gold price per tola rises Rs1,600 in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPak9jd2lwT3p6dkhOVVdOS2tGUzJzTmg4RUFYcGt6QTR1Y0FvOVJSYnNjVUtfcmpKTHBqd09WMEtUZ28zdXJta0dkQXhZeG9Jbm1BZVo2enViWjl6T3ZpLTZrTlptdEVVYXdyeENDdkhoSTVQZ3hXMXNtZ29YNXZfVXdRWm1vaWFRdkJ2M9IBVkFVX3lxTE0wYU83RGhuVGt1elVULXp1d29WNFIxQTI2VG9nZW0wSm5sYnItODE0Z3ZrNy02UW0yUk40OUFWNUFLQXg3LVhqbDJDYVc2TmViTU1DRXBR?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-02-8ca391",
-      "slug": "pakistan-misses-imf-tax-collection-target-by-rs490-2027-01-02-8ca391",
-      "desk": "MARKETS",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
-      "title_ur": "",
-      "summary_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
-      "summary_ur": "",
-      "body_en": "Pakistan Misses IMF Tax Collection Target by Rs490 Billion in First Half of FY2026-27.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYXI3MWk2UXMwLTh6ZWwwMV9KaEdkOXFOWGJsQWE2U2VNOVZBbkRWdVo3WVlXMjRUYk5RbzZSRXQyVGt5ZEEtZDlvZm1zRDZMM3Z4UUx4akVIbFZOajFKV2VRSFRXMzE5eHR0X25yYkpMdTRuYTY3cllkMlJWRy01VEhxOGpyLWZRTGFlbXpuSjJiZmFvODdBcXNYc3pfYmhwcUJZZ1VzSHVoVmlmeFVINkg2b3hjU3RUcGxMN2xtWUVyajZKeC0tMk5WcEdSZw?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "markets"
-      ]
-    },
-    {
-      "id": "best-to-worst-a-decade-of-asset-returns-2027-01-02-3573b6",
-      "slug": "best-to-worst-a-decade-of-asset-returns-2027-01-02-3573b6",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Islamabad",
-      "cities": [
-        "Islamabad",
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Best to worst: a decade of asset returns in Pakistan.",
-      "title_ur": "",
-      "summary_en": "Best to worst: a decade of asset returns in Pakistan.",
-      "summary_ur": "",
-      "body_en": "Best to worst: a decade of asset returns in Pakistan.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPenlLd0doUHd2TFdaZll6MEMwQWlYcG9tdmRXYXBvclV5SF9hZ0gzdEtsandxTjlMMERwQjFROUZIUjhNR0d1UmNTYUttam5fUnZVTG4taXl0bU5ncnhzNWZyTGQyR0ZzSmloUHd6S204eVQ5MGZieDdtdG9FT1hYT2RTbFZBMm43dml3?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
-      "id": "govt-asked-to-protect-rs257tr-digital-payments-2027-01-02-f59f68",
-      "slug": "govt-asked-to-protect-rs257tr-digital-payments-2027-01-02-f59f68",
-      "desk": "WIRE",
-      "platform": "",
-      "region": "Karachi",
-      "cities": [
-        "Karachi"
-      ],
-      "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
-      "title_en": "Govt asked to protect Rs257tr digital payments.",
-      "title_ur": "",
-      "summary_en": "Govt asked to protect Rs257tr digital payments.",
-      "summary_ur": "",
-      "body_en": "Govt asked to protect Rs257tr digital payments.",
-      "body_ur": "",
-      "highlights_en": [],
-      "editorial_expanded": false,
-      "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDRNYTA1R2Y4eThEVG83MHNkajVmM0E4TTNxOVlBcFF5V1RwS2hSWG54alZ6bm04dE93X1A0M3NBaXFYSnQ2Y3dJZFRBak85US1mMlViS0Q5eld2UEQ5dkgwRGFLSjhiazdndzFuM0VGOW40LXMxeHZVVHdncDJ6SlpCNGdkUnA2T0Fv0gGTAUFVX3lxTFBQWFBpRFBNenV0WGNxa1dYSTY5YXF4TGJvN05KeG1kN0ltaG1jTWE0bHppRVAwVjdzR0RITk5GcEdzeW9zdGRZOXR4NGdVenVpYmpwRWpZOUw4S08tZnRwcGp4OUdlbmt1bG93cWw5NTVoeWpObWczTWRxbWIyVWxncDhrb0JnWm9Ta2JDNjd1a2JfUQ?oc=5",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
-      "tags": [
-        "wire"
-      ]
-    },
-    {
       "id": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-02-3758e5",
       "slug": "threads-meta-ai-chief-apologizes-for-using-a-slur-2027-01-02-3758e5",
       "desk": "SOCIAL",
@@ -782,7 +784,7 @@
         "Dubai"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Meta AI chief apologizes for using a slur at private event.",
       "title_ur": "",
       "summary_en": "Meta AI chief apologizes for using a slur at private event.",
@@ -812,7 +814,7 @@
         "Dubai"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
       "title_ur": "",
       "summary_en": "Is a crazed serial killer stalking NYC? These true crime junkies are sure of it.",
@@ -842,7 +844,7 @@
         "Dubai"
       ],
       "date": "2027-01-02",
-      "published_at": "2027-01-02T04:20:03.368584+05:00",
+      "published_at": "2027-01-02T07:33:21.106469+05:00",
       "title_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
       "title_ur": "",
       "summary_en": "70 Hilarious Posts That Capture The Unmistakable World Of New York Hipsters.",
