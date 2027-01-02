@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 22:21:55 PKT",
+  "updated_at": "2027-01-03 00:13:50 PKT",
   "total_stories": 1413,
   "stories": [
     {
@@ -2448,9 +2448,9 @@
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
       "source_url": "https://www.nation.com.pk/02-Jan-2027/nha-restores-traffic-jaglot-skardu-road-partially-reopens-karakoram-highway",
-      "image_url": "",
-      "image_is_ai": false,
-      "image_note": "",
+      "image_url": "/media/nha-restores-traffic-on-jaglot-skardu-road-partially-2027-01-02-217bbd.webp",
+      "image_is_ai": true,
+      "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
       ],
@@ -2471,18 +2471,19 @@
       "title_ur": "مری، راولپنڈی پولیس نے نئے سال کے ٹریفک پلان کا اعلان کر دیا۔",
       "summary_en": "Murree, Rawalpindi police announce New Year traffic plans.",
       "summary_ur": "مری، راولپنڈی پولیس نے نئے سال کے ٹریفک پلان کا اعلان کر دیا۔",
-      "body_en": "Murree, Rawalpindi police announce New Year traffic plans.",
+      "body_en": "Traffic police in Murree and Rawalpindi have prepared special traffic plans for New Year’s Eve 2027, deploying more than 1,080 personnel to manage traffic, prevent dangerous driving and facilitate visitors.\n\nMurree Traffic Police will deploy over 500 personnel across important roads, intersections, entry and exit points and tourist attractions. Authorities have also formed seven special squads and established 56 checking pickets to prevent one-wheeling.\n\nThe department has cancelled personnel leaves and announced a zero-tolerance policy against traffic violations. Chief Traffic Officer Munir Ahmed Hashmi said Mall Road would remain completely closed to all vehicles on New Year’s Eve.\n\nHe advised tourists and residents to use alternative routes and designated parking areas. Special squads will also assist visitors and respond to emergencies.",
       "body_ur": "مری، راولپنڈی پولیس نے نئے سال کے ٹریفک پلان کا اعلان کر دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FNGtRLXFnWHNDNVFBa1M3bkZrcHJhRkxNQVBMM0VNaWUwcjQwNmdfUWNNbmdrNmlTa0ZYZWpNamNjYkh0WG9uTQ?oc=5",
+      "source_url": "https://propakistani.pk/2026/12/31/special-traffic-plans-announced-for-new-years-eve-in-murree-and-rawalpindi/",
       "image_url": "/media/murree-rawalpindi-police-announce-new-year-traffic-plans-2027-01-02-5d1bc7.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "rain-snow-herald-2027-in-pakistan-2027-01-02-f39859",
@@ -2499,18 +2500,19 @@
       "title_ur": "پاکستان میں 2027 میں بارش، برفباری کا آغاز۔",
       "summary_en": "Rain, snow herald 2027 in Pakistan.",
       "summary_ur": "پاکستان میں 2027 میں بارش، برفباری کا آغاز۔",
-      "body_en": "Rain, snow herald 2027 in Pakistan.",
+      "body_en": "Pakistan is set to begin 2027 with a fresh spell of rain and snowfall across its western and upper regions as a westerly weather system approaches from Iran as the Pakistan Meteorological Department (PMD) forecasts precipitation from Friday night through Monday morning, January 4.\n\nThe system is expected to bring rain and snowfall to parts of Balochistan from Friday night, extending to Khyber-Pakhtunkhwa (K-P), Azad Jammu and Kashmir (Kashmir) and Gilgit-Baltistan (G-B) over the weekend.\n\nLight rain is also likely in Islamabad and parts of Punjab, while Murree may receive snowfall.\n\nHowever, most districts of Sindh are expected to remain cold and dry, although Karachi is bracing for stronger winds and a further intensification of the winter chill.",
       "body_ur": "پاکستان میں 2027 میں بارش، برفباری کا آغاز۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EblBLZmFjc3ZHZHFKWlJWSVlJcEtIc1k0N1RqWm1LNmY4NmFEMDJzWEpSOUJNbmlYUE5Kd1l3Z2hDMWo3dHVDZHhiUlVKQlRoc1ItajI1dFNQN1dQdXZ5RVpMbGd0eTlQRjNkOURnLUhzakROa196LXV3?oc=5",
+      "source_url": "https://tribune.com.pk/story/2648393/rain-snow-herald-2027-in-pakistan",
       "image_url": "/media/rain-snow-herald-2027-in-pakistan-2027-01-02-f39859.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "islamabad-international-airport-history-institutions-and-traffic-data-2027-01-02-eed090",
@@ -2538,7 +2540,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "heaviest-snowfall-in-decades-kills-25-in-indian-2027-01-02-2d9af0",
@@ -2566,7 +2569,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "dozens-feared-dead-in-massive-avalanche-in-indian-2027-01-02-de844b",
@@ -2594,7 +2598,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "at-least-65-dead-as-avalanche-hits-village-2027-01-02-d8db87",
@@ -2622,7 +2627,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "wet-new-year-s-day-lightning-heavy-downpours-2027-01-02-a9fea5",
@@ -2651,7 +2657,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "malaysia-s-care-economy-from-invisible-burden-to-2027-01-02-f2d11c",
@@ -2668,18 +2675,19 @@
       "title_ur": "ملائیشیا کی دیکھ بھال کی معیشت: پوشیدہ بوجھ سے معاشی انجن تک - احمد ابراہیم۔",
       "summary_en": "Malaysia’s care economy: from invisible burden to economic engine — Ahmad Ibrahim.",
       "summary_ur": "ملائیشیا کی دیکھ بھال کی معیشت: پوشیدہ بوجھ سے معاشی انجن تک - احمد ابراہیم۔",
-      "body_en": "Malaysia’s care economy: from invisible burden to economic engine — Ahmad Ibrahim.",
+      "body_en": "JANUARY 1 — Every Malaysian is a stakeholder in the care economy. We are all, at some point in our lives, either giving or receiving care. Yet in Malaysia, this fundamental human activity remains largely invisible—informal, unpaid, and disproportionately shouldered by women.\n\nThis is not just a social issue. It is a significant economic oversight. By failing to recognise, formalise, and invest in care, Malaysia is leaving value on the table.\n\nA recent roundtable convened by the Malaysian Institute of Economic Research (MIER) and INCEIF University brought together policymakers, industry players, and civil society to explore how unlocking the care economy can boost female labour force participation, create opportunities for small businesses, and build a more resilient nation.\n\nThe conversation revealed a sector at a crossroads, brimming with potential but hampered by fragmented governance, outdated regulations, and financing gaps.",
       "body_ur": "ملائیشیا کی دیکھ بھال کی معیشت: پوشیدہ بوجھ سے معاشی انجن تک - احمد ابراہیم۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkMzLURIYTJIWkJFWTBKeEE1cVdEdEhST2QyTlBmSDJseVJPMTV2R3RaYmZnWTNnSkhOVkxvSVItZFU4eUp5QnBlV0RVN1hYZUZUb191dVZiRW5FX2NUNEx0X3c5TVlCQkFUVDJRVEZsYkw5MHJNc3lwMnlsanhyV3VXYWN2dmIxOXdXV19zXzJsX0RFOFpFYUJ5cnNZUGJlX3l0UVA0dXNpYU1LRWctUWFfanhYQ3FRNlk3eU9ITTZNZDFkOThFV2ZPZE1nLVdMODl4NFk4M1J0Nlo3NFHSAd4BQVVfeXFMT0JDMy1ESGEySFpCRVkwSnhBNXFXRHRIUk9kMk5QZkgybHlSTzE1dkd0WmJmZ1kzZ0pITlZMb0lSLWRVOHlKeUJwZVdEVTdYWGVGVG9fdXVWYkVuRV9jVDRMdF93OU1ZQkJBVFQyUVRGbGJMOTByTXN5cDJ5bGp4cld1V2FjdnZiMTl3V1dfc18ybF9ERThaRWFCeXJzWVBiZV95dFFQNHVzaWFNS0VnLVFhX2p4WENxUTZZN3lPSE02TWQxZDk4RVdmT2RNZy1XTDg5eDRZODNSdDZaNzRR?oc=5",
+      "source_url": "https://www.malaymail.com/news/what-you-think/2027/01/01/malaysias-care-economy-from-invisible-burden-to-economic-engine-ahmad-ibrahim/249156",
       "image_url": "/media/malaysia-s-care-economy-from-invisible-burden-to-2027-01-02-f2d11c.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "a-malaysian-punk-gig-charged-rice-for-entry-2027-01-02-0b977e",
@@ -2707,7 +2715,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "sydney-swelters-ahead-of-cool-change-as-bom-2027-01-02-87a58b",
@@ -2735,7 +2744,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "australia-s-economy-is-faltering-and-fears-of-2027-01-02-c7584e",
@@ -2763,7 +2773,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "what-will-the-weather-be-like-on-new-2027-01-02-17f8a0",
@@ -2791,7 +2802,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "stock-market-triggers-next-week-us-iran-conflict-2027-01-02-4120a4",
@@ -2819,7 +2831,8 @@
       "image_note": "Editorial archive photograph (Wikimedia Commons)",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "oil-first-in-line-as-renewed-iran-strikes-2027-01-02-f03026",
@@ -2848,7 +2861,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "oil-gold-stocks-and-ai-the-big-market-2027-01-02-fb0866",
@@ -2876,7 +2890,8 @@
       "image_note": "",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "how-spiking-oil-prices-could-hurt-stock-prices-2027-01-02-873a15",
@@ -2904,7 +2919,8 @@
       "image_note": "",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "the-oil-market-could-be-collateral-damage-in-2027-01-02-272acd",
@@ -2933,7 +2949,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "oil-gold-and-metals-how-commodity-price-swings-2027-01-02-f31df4",
@@ -2989,7 +3006,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-pm-says-economy-grew-faster-than-expected-2027-01-02-0802e7",
@@ -3017,7 +3035,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "markets"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "singapore-formally-charges-megaspeed-with-conspiring-to-illegally-2027-01-02-426a01",
@@ -3045,7 +3064,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "new-zealand-auckland-welcomes-2027-with-fireworks-display-2027-01-02-63b5cd",
@@ -3062,18 +3082,19 @@
       "title_ur": "نیوزی لینڈ: آکلینڈ میں آتش بازی کے ساتھ 2027 کا استقبال کیا گیا۔",
       "summary_en": "New Zealand: Auckland welcomes 2027 with fireworks display.",
       "summary_ur": "نیوزی لینڈ: آکلینڈ میں آتش بازی کے ساتھ 2027 کا استقبال کیا گیا۔",
-      "body_en": "New Zealand: Auckland welcomes 2027 with fireworks display.",
+      "body_en": "A man celebrates the New Year among an estimated million revelers in New York’s Times Square today.\n\nRevelers around the globe bid adieu, sayonara, adios and goodbye to 2026 and welcomed in what they hope will be a peaceful and prosperous 2027.\n\nJan. 1 dawned first on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand.\n\nIn Sydney on the east coast of Australia, crowds enjoyed what organizers said was the city’s largest-ever fireworks and music extravaganza over the Sydney Harbour Bridge and Opera House.",
       "body_ur": "نیوزی لینڈ: آکلینڈ میں آتش بازی کے ساتھ 2027 کا استقبال کیا گیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6ZGplTk9fNnZwakZ1WFhpb3BlTmEwNGlRTjVSLXV5d2VEQ0xlaWdwaldKRjY2dWEwRWVydXYxdkhFOXNtek5UdXJlMzhKRDVuQTQ0Q0RINjM?oc=5",
+      "source_url": "https://www.staradvertiser.com/2027/01/01/breaking-news/world-welcomes-2027-with-fireworks-and-hopes-for-peace/",
       "image_url": "/media/new-zealand-auckland-welcomes-2027-with-fireworks-display-2027-01-02-63b5cd.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "happy-new-year-from-auckland-new-zealand-2027-01-02-fcef01",
@@ -3101,7 +3122,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "fireworks-light-up-sydney-auckland-as-world-welcomes-2027-01-02-ee10ec",
@@ -3130,7 +3152,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "tokyo-yokohama-earthquake-of-1923-2027-01-02-c15cf4",
@@ -3158,7 +3181,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "bank-of-japan-debated-inflationary-impact-of-weak-2027-01-02-718cfe",
@@ -3175,18 +3199,19 @@
       "title_ur": "بینک آف جاپان نے کمزور ین کے افراط زر کے اثرات پر بحث کی، دسمبر کا خلاصہ ظاہر کرتا ہے۔",
       "summary_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows.",
       "summary_ur": "بینک آف جاپان نے کمزور ین کے افراط زر کے اثرات پر بحث کی، دسمبر کا خلاصہ ظاہر کرتا ہے۔",
-      "body_en": "Bank of Japan debated inflationary impact of weak yen, December summary shows.",
+      "body_en": "At its December meeting, the Bank of Japan discussed the risks of rising inflation due to the weakening yen. In the published summary of members’ opinions, one board member noted that the impact of exchange-rate movements on domestic prices is increasing, Channel NewsAsia reports .\n\nThe Bank of Japan’s two-day meeting ended on December 18. The regulator raised interest rates to their highest level in 31 years and indicated the possibility of further increases to counter inflationary pressure.\n\nMore current news is available on the UA.News Telegram channel Telegram .\n\nOne board member believed that the recent depreciation of the yen could lead to additional price increases. In their view, refraining from raising the rate at this meeting involved a significant risk.",
       "body_ur": "بینک آف جاپان نے کمزور ین کے افراط زر کے اثرات پر بحث کی، دسمبر کا خلاصہ ظاہر کرتا ہے۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+      "source_url": "https://ua.news/en/dovkolo-svitu/bank-iaponiyi-obgovoriuvav-vpliv-slabkoyi-ieni-na-infliatsiiu-channel-newsasia",
       "image_url": "/media/bank-of-japan-debated-inflationary-impact-of-weak-2027-01-02-718cfe.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "kyodo-news-digest-dec-31-2027-01-02-c72b6d",
@@ -3214,7 +3239,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "u-a-e-says-co-pilot-in-flydubai-2027-01-02-2835b3",
@@ -3242,7 +3268,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "uae-orders-trial-of-flydubai-co-pilot-over-2027-01-02-e84eaf",
@@ -3260,18 +3287,19 @@
       "title_ur": "متحدہ عرب امارات نے اسرائیل میں خودکش حادثے کے منصوبے پر فلائی دبئی کے شریک پائلٹ کے خلاف مقدمہ چلانے کا حکم دے دیا۔",
       "summary_en": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel.",
       "summary_ur": "متحدہ عرب امارات نے اسرائیل میں خودکش حادثے کے منصوبے پر فلائی دبئی کے شریک پائلٹ کے خلاف مقدمہ چلانے کا حکم دے دیا۔",
-      "body_en": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel.",
+      "body_en": "The United Arab Emirates has ordered an Omani flydubai co-pilot to stand trial on terrorism charges over an alleged plot to crash a Dubai-to-Tel Aviv flight into Ben Gurion Airport.\n\nProsecutors said the investigation revealed a “premeditated terrorist plot aimed at causing loss of life, spreading terror among the public and undermining the security and safety of civil aviation.”.\n\nThe suspect, identified as 29-year-old Hamam al-Hammami, faces charges including hijacking an aircraft, attempted murder, and promoting terrorism. He allegedly prepared videos promoting al-Qaeda and claiming responsibility for the attack.\n\nThe plot unfolded on September 30 aboard flight FZ1073, a Boeing 737 MAX carrying 174 people. Prosecutors said the co-pilot attacked the Indian captain, Smit Machchhar, with a crash axe, causing the aircraft to plunge 16,000 ft in 30 seconds.",
       "body_ur": "متحدہ عرب امارات نے اسرائیل میں خودکش حادثے کے منصوبے پر فلائی دبئی کے شریک پائلٹ کے خلاف مقدمہ چلانے کا حکم دے دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5",
+      "source_url": "https://www.geo.tv/latest/697112-flydubai-co-pilot-to-stand-trial-in-uae-over-alleged-suicide-hijacking-plot",
       "image_url": "/media/uae-orders-trial-of-flydubai-co-pilot-over-2027-01-02-e84eaf.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "uae-orders-trial-of-flydubai-co-pilot-for-2027-01-02-b12bd5",
@@ -3288,18 +3316,19 @@
       "title_ur": "متحدہ عرب امارات نے فلائی دبئی کے شریک پائلٹ کے خلاف قتل اور ہائی جیکنگ کی کوشش کا مقدمہ چلانے کا حکم دے دیا۔",
       "summary_en": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking.",
       "summary_ur": "متحدہ عرب امارات نے فلائی دبئی کے شریک پائلٹ کے خلاف قتل اور ہائی جیکنگ کی کوشش کا مقدمہ چلانے کا حکم دے دیا۔",
-      "body_en": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking.",
+      "body_en": "The case involves an alleged cockpit attack on Indian Captain Smit Machchhar, whose bravery helped save 174 people on board.\n\nStatesman News Service | New Delhi | December 30, 2026 5:13 pm.\n\nUAE Attorney-General Counsellor Dr Hamad Saif Al Shamsi has ordered the accused in the flydubai aircraft hijacking case to stand trial after prosecutors completed their investigation. The Emirates News Agency (WAM) reported that investigators described the incident as a planned terrorist attack aimed at killing people, creating public panic and threatening the safety of civil aviation.\n\nAccording to the Public Prosecution’s findings, the accused allegedly put the lives of passengers and crew members at risk and seriously threatened the safety of the aircraft. The incident left the captain, several crew members and passengers injured. It also caused material damage and financial losses to the airline.",
       "body_ur": "متحدہ عرب امارات نے فلائی دبئی کے شریک پائلٹ کے خلاف قتل اور ہائی جیکنگ کی کوشش کا مقدمہ چلانے کا حکم دے دیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5",
+      "source_url": "https://www.thestatesman.com/world/flydubai-hijacking-case-uae-orders-accused-co-pilot-to-stand-trial-charged-with-terrorism-1503680424.html",
       "image_url": "/media/uae-orders-trial-of-flydubai-co-pilot-for-2027-01-02-b12bd5.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "germany-news-revelers-welcome-the-new-year-2027-01-02-876fac",
@@ -3316,18 +3345,19 @@
       "title_ur": "جرمنی کی خبریں: عزاداروں نے نئے سال کا استقبال کیا۔",
       "summary_en": "Germany news: Revelers welcome the new year.",
       "summary_ur": "جرمنی کی خبریں: عزاداروں نے نئے سال کا استقبال کیا۔",
-      "body_en": "Germany news: Revelers welcome the new year.",
+      "body_en": "This blog has now closed. Read on for a roundup of top stories from and about Germany on New Year's Eve 2026 and New Year's Day 2027.\n\nA German police union has praised the effectiveness of border controls and called for them to remain in place.\n\nThe border controls are a complete success,\" said Manuel Ostermann, chairman of the German Police Union (DPolG), in a Friday statement.\n\nHe added that since September 14, 2024 , when checks at all of Germany's land borders were reintroduced to curb unauthorized entries.",
       "body_ur": "جرمنی کی خبریں: عزاداروں نے نئے سال کا استقبال کیا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmdMdjU4YkJZeGxwMXZnZzAwMktqRmZIZHdRN1FpLVhOb1QycGtFZ3I0NTZaemN2eC1EdnUtakNhSnFiSFFRMlFXOXFnMVZZQklaMkZsbHYzODc3RkpGVjZNZUtFOUZ6ZGxoMk5zT0QxeWxQMG9UcVpYRTlQclFRczBxelI?oc=5",
+      "source_url": "https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353",
       "image_url": "/media/germany-news-revelers-welcome-the-new-year-2027-01-02-876fac.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "from-berlin-germany-to-holly-pond-al-a-2027-01-02-3efdfe",
@@ -3355,7 +3385,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "dw-news-police-have-seized-more-than-51-2027-01-02-40c88e",
@@ -3383,7 +3414,8 @@
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "storm-eric-cuts-power-to-hundreds-of-thousands-2027-01-02-10f787",
@@ -3400,18 +3432,19 @@
       "title_ur": "طوفان ایرک نے فرانس میں سیکڑوں ہزاروں کی بجلی منقطع کردی ، ٹرانسپورٹ میں خلل پڑا۔",
       "summary_en": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport.",
       "summary_ur": "طوفان ایرک نے فرانس میں سیکڑوں ہزاروں کی بجلی منقطع کردی ، ٹرانسپورٹ میں خلل پڑا۔",
-      "body_en": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport.",
+      "body_en": "Storm Eric swept into France on Friday, disrupting New Year’s Day travel and prompting power cuts in western and northern parts of the country.\n\nFrance's national weather service Meteo-France said gusts had topped 100 kph (60 mph) across northern France and were likely ‌to have reached 120-130 kph near the coast.\n\nAbout 500,000 households in several regions were without power at 3 p.m. (1400 GMT) on Friday, electricity network operator Enedis said, with the north-western region of Brittany accounting for 90,000 of the outages.\n\nMeteo-France also warned about possible flooding in southwestern France and issued its highest warning level, Red, for the departments of Gironde and Landes.",
       "body_ur": "طوفان ایرک نے فرانس میں سیکڑوں ہزاروں کی بجلی منقطع کردی ، ٹرانسپورٹ میں خلل پڑا۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
+      "source_url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519",
       "image_url": "/media/storm-eric-cuts-power-to-hundreds-of-thousands-2027-01-02-10f787.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "storm-eric-disrupts-new-year-travel-cuts-power-2027-01-02-926fb4",
@@ -3428,18 +3461,19 @@
       "title_ur": "طوفان ایرک نے نئے سال کے سفر میں خلل ڈالا، پورے فرانس میں بجلی منقطع کردی۔",
       "summary_en": "Storm Eric disrupts New Year travel, cuts power across France.",
       "summary_ur": "طوفان ایرک نے نئے سال کے سفر میں خلل ڈالا، پورے فرانس میں بجلی منقطع کردی۔",
-      "body_en": "Storm Eric disrupts New Year travel, cuts power across France.",
+      "body_en": "Storm Eric swept into France on Friday, disrupting New Year’s Day travel and prompting power cuts in western and northern parts of the country.\n\nFrance's national weather service Meteo-France said gusts had topped 100 kph (60 mph) across northern France and were likely ‌to have reached 120-130 kph near the coast.\n\nAbout 500,000 households in several regions were without power at 3 p.m. (1400 GMT) on Friday, electricity network operator Enedis said, with the north-western region of Brittany accounting for 90,000 of the outages.\n\nMeteo-France also warned about possible flooding in southwestern France and issued its highest warning level, Red, for the departments of Gironde and Landes.",
       "body_ur": "طوفان ایرک نے نئے سال کے سفر میں خلل ڈالا، پورے فرانس میں بجلی منقطع کردی۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmlWejIwVkF5T0dtZExNN292czc2OXFOWFhoTjNjNHVSaUdWMTVYaENEN2kwbG95S1RnOVQ5dmUzSjBUVEZYbHlwWm9TMU9NSFp1bTBZLTFBWFBYXzZOS0F4a1lnTWdDWmI5THBFelRhbXp2VWlIWmlBYndKV2hvdXBuazYzVjVZZVpuZHNQdEF1Smo3OXl0MtIBmAFBVV95cUxPSUxOUHJ4ZHJIUGlPdG1MNkxZdEdXRG01d3hYTWpsZkk4UXJCcnRyUjJsOWdCVTMxWFB5cHEyTjc1ZHRPX0xJZ29sQXFJNG81cFpBc1RBZi0yQWlEVDAzVWJUN0dmd19KX25SY1VIendEQnRDRUU5YW1ta2ZUVWljQmRkY01zdWNkdUNuODhiaGdsdGtla1pydw?oc=5",
+      "source_url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519",
       "image_url": "/media/storm-eric-disrupts-new-year-travel-cuts-power-2027-01-02-926fb4.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "scorching-heat-wave-continues-in-europe-with-record-2027-01-02-509806",
@@ -3457,18 +3491,19 @@
       "title_ur": "برطانیہ اور فرانس میں ریکارڈ توڑ بلندیوں کے ساتھ یورپ میں شدید گرمی کی لہر جاری ہے - ABC News - بریکنگ نیوز، تازہ ترین خبریں اور ویڈیوز۔",
       "summary_en": "Scorching heat wave continues in Europe with record-breaking highs in UK and France - ABC News - Breaking News, Latest News and Videos.",
       "summary_ur": "برطانیہ اور فرانس میں ریکارڈ توڑ بلندیوں کے ساتھ یورپ میں شدید گرمی کی لہر جاری ہے - ABC News - بریکنگ نیوز، تازہ ترین خبریں اور ویڈیوز۔",
-      "body_en": "Scorching heat wave continues in Europe with record-breaking highs in UK and France - ABC News - Breaking News, Latest News and Videos.",
+      "body_en": "An \"omega blocking\" weather pattern over Europe has trapped heat across the continent, fueling an abnormal heat wave and pushing temperatures to record levels in several countries, according to Prof Mikdat Kadioglu, climate and meteorology expert at Istanbul Technical University.\n\nSeveral European countries, including France, the United Kingdom, Belgium, the Netherlands, Spain and Italy, have faced record-high temperatures in recent days.\n\nIn Italy, an Africa-origin heat wave prompted red alerts in eight cities, while in Spain, soaring temperatures have disrupted daily life, particularly in Granada.\n\nFrench weather agency Meteo-France warned that temperatures could reach record levels between June 21-23, with 60 departments under orange alert and extreme heat expected to continue into next week.",
       "body_ur": "برطانیہ اور فرانس میں ریکارڈ توڑ بلندیوں کے ساتھ یورپ میں شدید گرمی کی لہر جاری ہے - ABC News - بریکنگ نیوز، تازہ ترین خبریں اور ویڈیوز۔",
       "highlights_en": [],
       "editorial_expanded": false,
       "source_name": "INDUSVALE",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMGotRC1YSjlJMWxEVVloaEpvcFJTdU8tWU5FQjRuZjhNaHYzTUJ4WklkZUtaaVkyeEtBcEF5NG8xSDdXc1ZjMDY3VGRPLWZCUEFQeWdVS2JRdE16OWQyRXlYZDlHbFNxeHBDeVoxMHJ5aTNYazJkQTB0YWk4VFdhVWZ4S0g4bFJYMFhSLVJrN1R6ZG1JY2tneG8ySl9oSlJvRVp3MnNEMVE5WUpjZjRObNIBtgFBVV95cUxQTF8wVGI1V0k1WVRYRWpSRFVQWVBZU1h1ZlVjaV9Vb1JLbVU2M21LYzAydmk3aW5LZ3pKdUE3RHF0QUNCWmI3dFhFeG5PTFdMazh0dUlmWmlOZVo0UmpJUjBOcDVIRTRCUkxJTlFVZmFQUUdKdHdNRWUybjgxcWNiTXpkckhaUVEyYjItT2RtZ3RQa3pIbkttaHdBbE9tdGJPMHh5bmR1ZFBzMEpZUGpFWFJiNUd6Zw?oc=5",
+      "source_url": "https://www.trtworld.com/article/1cf30765c23d",
       "image_url": "/media/scorching-heat-wave-continues-in-europe-with-record-2027-01-02-509806.webp",
       "image_is_ai": true,
       "image_note": "AI-generated editorial image",
       "tags": [
         "wire"
-      ]
+      ],
+      "web_hydrated": true
     },
     {
       "id": "new-year-s-eve-road-and-station-closures-2027-01-02-6ef52d",
